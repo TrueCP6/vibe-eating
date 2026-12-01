@@ -3,14 +3,19 @@ import { useNavigate, useParams } from 'react-router-dom';
 import { cheapestStore, costRecipe } from '../../shared/pricing';
 import type { Component } from '../../shared/recipes';
 import { STORE_NAMES, STORES } from '../../shared/types';
-import { RECIPE_UNITS } from '../../shared/units';
+import { RECIPE_UNITS, scaledAmount } from '../../shared/units';
 import { Empty, StoreTotals } from '../components';
 import { dietClashes, INGREDIENT_MAP, RECIPE_MAP, usePriceOptions, usePrices } from '../lib/data';
 import { rand } from '../lib/format';
 import { setState, useAppState } from '../lib/store';
 
-const fmt = (c: Component, scale: number) =>
-  `${+(c.amount * scale).toFixed(2)} ${RECIPE_UNITS[c.unit]?.label ?? c.unit} ${INGREDIENT_MAP.get(c.ingredient)?.name ?? c.ingredient}${c.note ? ` (${c.note})` : ''}`;
+const fmt = (c: Component, scale: number) => {
+  const ing = INGREDIENT_MAP.get(c.ingredient);
+  const amount = scaledAmount(c.amount, c.unit, scale, ing);
+  const raw = c.amount * scale;
+  const rounded = Math.abs(amount - raw) > 1e-9 ? ` [rounded up from ${+raw.toFixed(2)}]` : '';
+  return `${+amount.toFixed(2)} ${RECIPE_UNITS[c.unit]?.label ?? c.unit} ${ing?.name ?? c.ingredient}${c.note ? ` (${c.note})` : ''}${rounded}`;
+};
 
 export default function RecipeDetail() {
   const { id } = useParams();

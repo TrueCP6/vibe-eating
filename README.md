@@ -42,6 +42,7 @@ npm run scrape -- --stores=pnp --only=milk-full-cream,eggs-large
 - `unit`: what recipes and prices are compared in: `g`, `ml` or `ea` (items).
 - `include` / `exclude`: words a product name must / must not contain to count as this ingredient.
 - `density` (g per ml) and `perEach` (g per item) let recipes use cups, tbsp or "2 onions".
+- `roundUp` marks an ingredient indivisible: when servings are scaled, its amount rounds up to a multiple of that many items (`1` = whole eggs, tins, onions; `0.5` = halves, used for lemons). Tins use `perEach` as the tin size (400 g).
 - `searches`: optional per-store search terms, e.g. `{ "woolworths": "cake wheat flour" }`.
 
 The Settings page has a helper that builds an entry for you. In the Prices tab you can **pin** a specific product per store if the automatic pick (cheapest per unit that matches) isn't what you buy.

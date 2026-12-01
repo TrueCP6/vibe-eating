@@ -32,6 +32,11 @@ export interface IngredientDef {
   density?: number;
   /** grams (or ml) per single item, for "2 onions" vs a 1kg bag. */
   perEach?: number;
+  /**
+   * Indivisible: scaled recipe amounts round UP to a multiple of this many
+   * items (1 = whole eggs/tins/onions, 0.5 = halves). Needs perEach unless unit is 'ea'.
+   */
+  roundUp?: number;
   tags?: string[];
 }
 

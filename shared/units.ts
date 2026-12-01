@@ -97,6 +97,30 @@ export function recipeQtyToBase(amount: number, unit: string, ing: IngredientDef
   return convertBase(amount * u.factor, u.to, ing.unit, ing);
 }
 
+/** Size of one indivisible step in the ingredient's base unit, if it has one. */
+export function roundStep(ing: IngredientDef): number | undefined {
+  if (!ing.roundUp) return undefined;
+  const each = ing.unit === 'ea' ? 1 : ing.perEach;
+  return each ? ing.roundUp * each : undefined;
+}
+
+/** Round a base quantity up to the ingredient's indivisible step (no-op if divisible). */
+export function roundUpBase(qty: number, ing: IngredientDef): number {
+  const step = roundStep(ing);
+  return step ? Math.ceil(qty / step - 1e-9) * step : qty;
+}
+
+/**
+ * A recipe amount scaled to some servings, in the recipe's own unit, rounded
+ * up for indivisible ingredients (2 eggs at 0.6x -> 2, not 1.2).
+ */
+export function scaledAmount(amount: number, unit: string, scale: number, ing: IngredientDef | undefined): number {
+  const raw = amount * scale;
+  if (!ing || !roundStep(ing)) return raw;
+  const base = recipeQtyToBase(raw, unit, ing);
+  return base ? raw * (roundUpBase(base, ing) / base) : raw;
+}
+
 export function formatQty(qty: number, unit: BaseUnit): string {
   const small = (q: number) => (q < 10 ? `${+q.toFixed(q < 1 ? 2 : 1)}` : `${Math.round(q)}`);
   if (unit === 'g') return qty >= 1000 ? `${+(qty / 1000).toFixed(2)} kg` : `${small(qty)} g`;

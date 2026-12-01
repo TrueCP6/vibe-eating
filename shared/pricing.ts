@@ -1,7 +1,7 @@
 import type { Component, IngredientOption, Recipe, RecipeItem } from './recipes';
 import type { IngredientDef, PriceFile, Product, StoreId } from './types';
 import { STORES } from './types';
-import { convertBase, recipeQtyToBase } from './units';
+import { convertBase, recipeQtyToBase, roundUpBase } from './units';
 
 export interface PriceOptions {
   /** Use loyalty-card promo prices (Smart Shopper / Xtra Savings) where known. */
@@ -109,8 +109,9 @@ function resolveOption(option: IngredientOption, store: StoreId, ingredients: Ma
   for (const component of option) {
     const ingredient = ingredients.get(component.ingredient);
     if (!ingredient) return undefined;
-    const baseQty = recipeQtyToBase(component.amount * scale, component.unit, ingredient);
-    if (baseQty === undefined) return undefined;
+    const rawQty = recipeQtyToBase(component.amount * scale, component.unit, ingredient);
+    if (rawQty === undefined) return undefined;
+    const baseQty = roundUpBase(rawQty, ingredient);
     const pick = pickProduct(prices, ingredient, store, opts);
     if (!pick) return undefined;
     out.push({ component, ingredient, baseQty, pick, cost: pick.perBase * baseQty });
