@@ -1,0 +1,42 @@
+name: Ultimate chicken shawarmas
+servings: 4
+tags: [chicken, wraps, middle-eastern]
+source: cookbook photo (user)
+notes: The book says it serves 2–8 and makes 6–8 shawarmas; costed here as 4 servings of 2 shawarmas each. Greek yoghurt is lactose-free; where a store has none, plain lactose-free yoghurt is used.
+ingredients:
+  # Chicken and marinade
+  - use: { ingredient: chicken-thigh-fillets, amount: 567, unit: g, note: 1¼ lb boneless, skinless }
+    substitutes:
+      - { ingredient: chicken-thighs, amount: 750, unit: g, note: bone-in; remove skin and bones }
+      - { ingredient: chicken-breast, amount: 567, unit: g, note: fillets }
+  - use: { ingredient: ground-turmeric, amount: 1, unit: tsp }
+  - use: { ingredient: ground-cinnamon, amount: 1, unit: tsp }
+  - use: { ingredient: ground-coriander, amount: 1, unit: tsp }
+  - use: { ingredient: ground-cumin, amount: 1, unit: tsp }
+  - use: { ingredient: cayenne-pepper, amount: 1, unit: tsp }
+  - use: { ingredient: garlic, amount: 4, unit: ea, note: fat cloves, crushed }
+  - use: { ingredient: lemons, amount: 1, unit: ea, note: finely grated zest of 1 (unwaxed) and the juice of ½ }
+  - use: { ingredient: lactose-free-greek-yoghurt, amount: 4, unit: tbsp }
+    substitutes:
+      - { ingredient: lactose-free-yoghurt, amount: 4, unit: tbsp }
+  - use: { ingredient: olive-oil, amount: 3, unit: tbsp, note: about 2 tbsp for the marinade, a drizzle for frying }
+  - use: { ingredient: sea-salt-flakes, amount: 1, unit: tsp, note: Maldon, a generous amount }
+    substitutes:
+      - { ingredient: salt, amount: 0.5, unit: tsp }
+  - use: { ingredient: black-pepper, amount: 0.5, unit: tsp, note: freshly ground }
+  # To serve
+  - use: { ingredient: flatbreads, amount: 8, unit: ea, note: round flatbreads of your choosing }
+    substitutes:
+      - { ingredient: pita-breads, amount: 8, unit: ea }
+  - use: { ingredient: lactose-free-greek-yoghurt, amount: 0.75, unit: cup }
+    substitutes:
+      - { ingredient: lactose-free-yoghurt, amount: 0.75, unit: cup }
+  - use: { ingredient: tomatoes, amount: 4, unit: ea, note: large, sliced, each slice cut in half }
+  - use: { ingredient: red-onion, amount: 1, unit: ea, note: large, halved and finely sliced into half-moons }
+  - use: { ingredient: fresh-coriander, amount: 28, unit: g, note: 1 small bunch (cilantro), roughly chopped }
+  - use: { ingredient: gherkins, amount: 100, unit: g, note: gherkins or cucumbers in brine, as many as you like, finely sliced }
+instructions:
+  - Place the chicken thigh fillets in a bowl. Add the spices, garlic, lemon zest and juice, yoghurt, a good drizzle of olive oil (about 2 tablespoons), and a generous amount of salt and black pepper. Using your hands, work the marinade into the chicken, ensuring it is mixed evenly and coats every exposed part of all the fillets. Cover the bowl with plastic wrap and marinate for at least 30 minutes or overnight in the fridge.
+  - Drizzle a little olive oil into a large frying pan set over medium heat. When the oil is hot, add the chicken, reducing the heat if the thighs begin to cook too quickly. Fry gently until the thighs have a nice, deep golden-brown crust and are cooked through, 10–12 minutes on each side. When done, remove and cut the thighs crosswise very thinly.
+  - To serve, lay a flatbread on your work surface. Spread Greek yoghurt across the surface. Place a line of tomato half-moons down the middle. Stack some shredded chicken over the tomatoes, then follow with the onion, coriander and a few slices of pickled cucumbers. Fold up the bottom of the flatbread, then fold over the sides to enclose the filling as tightly as possible.
+  - Repeat with the remaining flatbreads and filling. To make the shawarmas easier to eat and to hold the juices in, wrap the base with some doubled-up waxed or parchment paper, or a square of foil.

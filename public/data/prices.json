@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-01T19:01:01.449Z",
+ "generatedAt": "2026-12-01T19:15:28.494Z",
  "stores": {
   "pnp": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:14:12.377Z",
-   "stockCheckedAt": "2026-12-01T19:01:07.949Z",
-   "products": 24,
+   "stockCheckedAt": "2026-12-01T19:15:47.331Z",
+   "products": 60,
    "branch": "Pick n Pay Claremont"
   },
   "woolworths": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:23:10.193Z",
-   "stockCheckedAt": "2026-12-01T19:01:39.403Z",
-   "products": 24,
+   "stockCheckedAt": "2026-12-01T19:17:22.696Z",
+   "products": 72,
    "branch": "Woolworths Cavendish (store 3701)"
   },
   "checkers": {
@@ -40918,6 +40918,1828 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-6009171564452",
      "image": "https://assets.woolworthsstatic.co.za/Pink-Lady-Apple-Wedges-Dried-Fruit-125-g-6009171564452.jpg?V=gPIZ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTIyLzYwMDkxNzE1NjQ0NTJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "lactose-free-greek-yoghurt": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000001028564_EA",
+     "name": "Lancewood Greek Delight Fat Free Plain Yoghurt 700g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 59.99,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Greek-Style/lancewood-greek-delight-fat-free-plain-yoghurt-700g/p/000000000001028564_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h78/hfc/86002250055710/silo-product-image-v2-24Nov2026-060041-6009617226944-Straight_on-487233-107_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000884038_EA",
+     "name": "Lancewood Lactose Free Plain Yoghurt 1kg",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 46.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Low-Fat-%26-Medium-Fat-Yoghurts/lancewood-lactose-free-plain-yoghurt-1kg/p/000000000000884038_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h20/h9a/86001879056414/silo-product-image-v2-24Nov2026-060042-6009617225718-Straight_on-487161-634_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000925886_EA",
+     "name": "Lancewood Lactose Free Plain Double Cream Yoghurt 1kg",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 59.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Double-Cream/lancewood-lactose-free-plain-double-cream-yoghurt-1kg/p/000000000000925886_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h45/h1d/86111005769758/silo-product-image-v2-25Nov2026-060035-6009617226111-Straight_on-488077-193_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001049002_EA",
+     "name": "Lancewood Greek Delight Fat Free Plain Yoghurt 6 Pack",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 39.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Greek-Style/lancewood-greek-delight-fat-free-plain-yoghurt-6-pack/p/000000000001049002_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3f/hd7/84283832533022/silo-product-image-v2-06Nov2026-060052-6009617227231-Straight_on-481464-258_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001029694_EA",
+     "name": "Lancewood Greek Delight Double Cream Yoghurt 6 x 100g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 39.99,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Greek-Style/lancewood-greek-delight-double-cream-yoghurt-6-x-100g/p/000000000001029694_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6d/h24/86111005999134/silo-product-image-v2-25Nov2026-060035-6009617227040-Straight_on-488113-192_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001028563_EA",
+     "name": "Lancewood Greek Delight Fat Free Plain Yoghurt 150g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 16.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Greek-Style/lancewood-greek-delight-fat-free-plain-yoghurt-150g/p/000000000001028563_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha2/h08/86002281807902/silo-product-image-v2-24Nov2026-060041-6009617226937-Straight_on-487227-597_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000946550_EA",
+     "name": "Lancewood Double Cream Plain Greek Style Yoghurt 700g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 59.99,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Double-Cream/lancewood-double-cream-plain-greek-style-yoghurt-700g/p/000000000000946550_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd2/h6e/86111006031902/silo-product-image-v2-25Nov2026-060035-6009617226388-Straight_on-488089-189_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001047670_EA",
+     "name": "PnP Simply Greek Fat Free Plain Yoghurt 650g",
+     "brand": "PICK N PAY",
+     "price": 49.99,
+     "size": {
+      "qty": 650,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Greek-Style/pnp-simply-greek-fat-free-plain-yoghurt-650g/p/000000000001047670_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h75/h0c/83309601030174/silo-product-image-v2-29Oct2026-060027-6009242181229-Straight_on-480252-149_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000882680_EA",
+     "name": "Lancewood Lactose Free Tropical Fruit Yoghurt 1kg",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 59.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Dessert-Yoghurts/lancewood-lactose-free-tropical-fruit-yoghurt-1kg/p/000000000000882680_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h58/h56/86110878302238/silo-product-image-v2-25Nov2026-060035-6009617225732-Straight_on-488071-688_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001047674_EA",
+     "name": "Dewfresh Fat Free Greek Style Plain Yoghurt 650g",
+     "brand": "DEWFRESH",
+     "price": 52.99,
+     "size": {
+      "qty": 650,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Fat-Free-Yoghurts/dewfresh-fat-free-greek-style-plain-yoghurt-650g/p/000000000001047674_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h79/h88/82489965183006/silo-product-image-v2-23Oct2026-060059-6002138003308-Straight_on-478092-312_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000973503_EA",
+     "name": "Lancewood Greek Delight Double Cream Plain Yoghurt 150g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 16.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Greek-Style/lancewood-greek-delight-double-cream-plain-yoghurt-150g/p/000000000000973503_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc2/hae/86001882071070/silo-product-image-v2-24Nov2026-060042-6009617226524-Straight_on-487191-636_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001049039_EA",
+     "name": "PnP Simply Greek Double Cream Plain Yoghurt 650g",
+     "brand": "PICK N PAY",
+     "price": 49.99,
+     "size": {
+      "qty": 650,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Greek-Style/pnp-simply-greek-double-cream-plain-yoghurt-650g/p/000000000001049039_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he7/h93/83309686554654/silo-product-image-v2-29Oct2026-060027-6009242181212-Straight_on-480250-135_400Wx400H",
+     "inStock": false
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6008000866255",
+     "name": "High Protein Lactose Free Low Fat Plain Yoghurt 500 g",
+     "brand": "GUT CLUB™",
+     "price": 99.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6008000866255",
+     "image": "https://assets.woolworthsstatic.co.za/High-Protein-Lactose-Free-Low-Fat-Plain-Yoghurt-500-g-6008000866255.jpg?V=$e1f&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTE2LzYwMDgwMDA4NjYyNTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226670107",
+     "name": "Lactose Free Low Fat Ayrshire Plain Yoghurt 1 kg",
+     "price": 64.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226670107",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Low-Fat-Ayrshire-Plain-Yoghurt-1-kg-6009226670107.jpg?V=5eeR&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA4LTAxLzYwMDkyMjY2NzAxMDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009101173105",
+     "name": "Greek Style Full Cream Plain Yoghurt 1 kg",
+     "brand": "GUT CLUB™",
+     "price": 67.99,
+     "wasPrice": 77.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009101173105",
+     "image": "https://assets.woolworthsstatic.co.za/Greek-Style-Full-Cream-Plain-Yoghurt-1-kg-6009101173105.jpg?V=9wJt&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTAxLzYwMDkxMDExNzMxMDVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182008044",
+     "name": "High Protein Lactose Free Low Fat Plain Yoghurt 200 g",
+     "brand": "GUT CLUB™",
+     "price": 46.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182008044",
+     "image": "https://assets.woolworthsstatic.co.za/High-Protein-Lactose-Free-Low-Fat-Plain-Yoghurt-200-g-6009182008044.jpg?V=3Xm3&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTE2LzYwMDkxODIwMDgwNDRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875493054",
+     "name": "Lactose Free Ayrshire Full Cream Plain Yoghurt 1 kg",
+     "brand": "Ayrshire",
+     "price": 64.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875493054",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Ayrshire-Full-Cream-Plain-Yoghurt-1-kg-6007875493054.jpg?V=v3PK&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTEzLzYwMDc4NzU0OTMwNTRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009175653770",
+     "name": "Lactose Free Low Fat Ayrshire Plain Yoghurt 500 g",
+     "brand": "Ayrshire",
+     "price": 41.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009175653770",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Low-Fat-Ayrshire-Plain-Yoghurt-500-g-6009175653770.jpg?V=ZYNP&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA4LTAxLzYwMDkxNzU2NTM3NzBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245710884",
+     "name": "Lactose Free Full Cream Ayrshire Plain Yoghurt with Salted Caramel 150 g",
+     "brand": "Ayrshire",
+     "price": 23.99,
+     "promo": "Mydifference: Buy Any 3 Save 15% Plant Love & Free From Lactose Yoghurt",
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245710884",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Full-Cream-Ayrshire-Plain-Yoghurt-with-Salted-Caramel-150-g-6009245710884.jpg?V=OkSC&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTI4LzYwMDkyNDU3MTA4ODRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233588044",
+     "name": "Ayrshire Low Fat Lactose Free Blueberry Yoghurt 500 g",
+     "brand": "Low Fat",
+     "price": 48.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233588044",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Low-Fat-Lactose-Free-Blueberry-Yoghurt-500-g-6009233588044.jpg?V=VRKg&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEwLTI4LzYwMDkyMzM1ODgwNDRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245710891",
+     "name": "Lactose Free Full Cream Ayrshire Plain Yoghurt with Mixed Fruit 150 g",
+     "brand": "Ayrshire",
+     "price": 23.99,
+     "promo": "Mydifference: Buy Any 3 Save 15% Plant Love & Free From Lactose Yoghurt",
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245710891",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Full-Cream-Ayrshire-Plain-Yoghurt-with-Mixed-Fruit-150-g-6009245710891.jpg?V=sk@q&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTI4LzYwMDkyNDU3MTA4OTFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189131578",
+     "name": "Greek Style Fat Free Plain Yoghurt 1 kg",
+     "brand": "GUT CLUB™",
+     "price": 67.99,
+     "wasPrice": 77.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189131578",
+     "image": "https://assets.woolworthsstatic.co.za/Greek-Style-Fat-Free-Plain-Yoghurt-1-kg-6009189131578.jpg?V=L128&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA4LTMxLzYwMDkxODkxMzE1NzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226003455",
+     "name": "Lactose Free Medium Fat Cream Cheese 175 g",
+     "price": 49.99,
+     "size": {
+      "qty": 175,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226003455",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Medium-Fat-Cream-Cheese-175-g-6009226003455.jpg?V=KtTf&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTEwLzYwMDkyMjYwMDM0NTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189131561",
+     "name": "Greek Style Fat Free Plain Yoghurt 4 x 150 g",
+     "brand": "GUT CLUB™",
+     "price": 56.99,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189131561",
+     "image": "https://assets.woolworthsstatic.co.za/Greek-Style-Fat-Free-Plain-Yoghurt-4-x-150-g-6009189131561.jpg?V=0dKE&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA4LTIxLzYwMDkxODkxMzE1NjFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "chicken-thigh-fillets": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000270513_EA",
+     "name": "PnP Live Well Deboned Skinless Chicken Thighs 10 Pack",
+     "brand": "PICK N PAY",
+     "price": 69.83417999999999,
+     "size": {
+      "qty": 582,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-live-well-deboned-skinless-chicken-thighs-10-pack/p/000000000000270513_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd6/hbf/62801196646430/silo-product-image-v2-23Jun2026-060033-6001000801073-Straight_on-440593-622_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000967408_EA",
+     "name": "No Name Frozen Deboned Skinless Thighs 1.5kg",
+     "brand": "PICK N PAY",
+     "price": 119.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Frozen-Food/Frozen-Chicken/Frozen-Chicken-Portions/no-name-frozen-deboned-skinless-thighs-1-5kg/p/000000000000967408_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h03/ha9/15746996043806/silo-product-image-v2-03Sep2025-180025-6009242017481-Straight_on-349389-976_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000270485_EA",
+     "name": "PnP Chicken Thighs 4 Pack",
+     "brand": "PICK N PAY",
+     "price": 43.995,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-chicken-thighs-4-pack/p/000000000000270485_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h74/h16/12142030848030/silo-product-image-v2-23May2025-180028-6001000800793-Straight_on-326779-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000270445_EA",
+     "name": "PnP Skinless Chicken Fillet Breast 12 Pack",
+     "brand": "PICK N PAY",
+     "price": 169.98,
+     "size": {
+      "qty": 2000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-skinless-chicken-fillet-breast-12-pack/p/000000000000270445_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2c/h4d/62801225547806/silo-product-image-v2-23Jun2026-060033-6001000800397-Straight_on-440589-736_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000866120_EA",
+     "name": "No Name IQF Frozen Chicken Thighs 5kg",
+     "brand": "PICK N PAY",
+     "price": 236.99,
+     "promo": "1 For R229.99",
+     "size": {
+      "qty": 5000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Frozen-Food/Frozen-Chicken/Frozen-Chicken-Portions/no-name-iqf-frozen-chicken-thighs-5kg/p/000000000000866120_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha3/ha3/11496372502558/silo-product-image-v2-04Oct2024-180044-6009218705381-Straight_on-252880-24_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000545056_EA",
+     "name": "PnP Live Well 4 Drumsticks & 4 Thighs Skinless Chicken",
+     "brand": "PICK N PAY",
+     "price": 73.47332,
+     "size": {
+      "qty": 668,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-live-well-4-drumsticks-4-thighs-skinless-chicken/p/000000000000545056_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1f/h83/11128368463902/silo-product-image-v2-16Mar2023-190155-6001007267223-Straight_on-111710-14402_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "2032880000007",
+     "name": "Free Range Skinless Chicken Thigh Fillets Avg 700 g",
+     "price": 199.79,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2032880000007",
+     "image": "https://assets.woolworthsstatic.co.za/Free-Range-Skinless-Chicken-Thigh-Fillets-Avg-700-g-2032880000007.jpg?V=rH6A&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAyLTA1LzIwMzI4ODAwMDAwMDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "2024980000001",
+     "name": "Skinless Chicken Thigh Fillets Avg 700 g",
+     "price": 165.59,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2024980000001",
+     "image": "https://assets.woolworthsstatic.co.za/Skinless-Chicken-Thigh-Fillets-Avg-700-g-2024980000001.jpg?V=JdWc&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAyLTA1LzIwMjQ5ODAwMDAwMDFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "2083490000000",
+     "name": "Free Range Chicken Thighs Avg 1.1 kg",
+     "price": 189.74,
+     "size": {
+      "qty": 1100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2083490000000",
+     "image": "https://assets.woolworthsstatic.co.za/Free-Range-Chicken-Thighs-Avg-1-1-kg-2083490000000.jpg?V=oP0o&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAxLTMxLzIwODM0OTAwMDAwMDBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "2562930000003",
+     "name": "2 Free Range Spicy Yoghurt Chicken Thigh Espetadas Avg 800 g",
+     "price": 169.84,
+     "promo": "Buy any 2 Save 20% Marinated Braai",
+     "size": {
+      "qty": 800,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2562930000003",
+     "image": "https://assets.woolworthsstatic.co.za/2-Free-Range-Spicy-Yoghurt-Chicken-Thigh-Espetadas-Avg-800-g-2562930000003.jpg?V=TUpK&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA5LTMwLzI1NjI5MzAwMDAwMDNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "2084860000002",
+     "name": "Free Range Skinless Chicken Breast Avg 1.2 kg",
+     "price": 155.99,
+     "size": {
+      "qty": 1200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2084860000002",
+     "image": "https://assets.woolworthsstatic.co.za/Free-Range-Skinless-Chicken-Breast-Avg-1-2-kg-2084860000002.jpg?V=b0sD&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAyLTA1LzIwODQ4NjAwMDAwMDJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "2084930000000",
+     "name": "Skinless Chicken Breast Fillets Avg 900 g",
+     "price": 111.59,
+     "promo": "REDUCED PRICE SHOWN",
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2084930000000",
+     "image": "https://assets.woolworthsstatic.co.za/Skinless-Chicken-Breast-Fillets-Avg-900-g-2084930000000.jpg?V=FGqy&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAyLTA1LzIwODQ5MzAwMDAwMDBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "2020200000004",
+     "name": "Free Range Skinless Chicken Breast Avg 430 g",
+     "brand": "Free Range Skinless Chicken Breast Avg 435 g",
+     "price": 97.49,
+     "size": {
+      "qty": 430,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2020200000004",
+     "image": "https://assets.woolworthsstatic.co.za/Free-Range-Skinless-Chicken-Breast-Avg-435-g-2020200000004.jpg?V=68hp&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAyLTE3LzIwMjAyMDAwMDAwMDRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "2070340000006",
+     "name": "Skinless Chicken Breast Fillets Avg 1.5 kg",
+     "price": 187.49,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2070340000006",
+     "image": "https://assets.woolworthsstatic.co.za/Skinless-Chicken-Breast-Fillets-Avg-1-5-kg-2070340000006.jpg?V=nRiv&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAyLTA0LzIwNzAzNDAwMDAwMDZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "2563090000001",
+     "name": "Free Range Chicken Drumstick Fillets Avg 800 g",
+     "price": 168.09,
+     "size": {
+      "qty": 800,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2563090000001",
+     "image": "https://assets.woolworthsstatic.co.za/Free-Range-Chicken-Drumstick-Fillets-Avg-800-g-2563090000001.jpg?V=CIX8&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTA4LzI1NjMwOTAwMDAwMDFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": false
+    },
+    {
+     "store": "woolworths",
+     "id": "2032140000006",
+     "name": "Free Range Skinless Drumsticks & Thighs Avg 800 g",
+     "price": 144.29,
+     "size": {
+      "qty": 800,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2032140000006",
+     "image": "https://assets.woolworthsstatic.co.za/Free-Range-Skinless-Drumsticks-Thighs-Avg-800-g-2032140000006.jpg?V=YneD&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAyLTA1LzIwMzIxNDAwMDAwMDZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "2034260000003",
+     "name": "Chicken Thighs Avg 2.3 kg",
+     "price": 298.98,
+     "size": {
+      "qty": 2300,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2034260000003",
+     "image": "https://assets.woolworthsstatic.co.za/Chicken-Thighs-Avg-2-3-kg-2034260000003.jpg?V=Yguy&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA2LTI4LzIwMzQyNjAwMDAwMDNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "2084900000009",
+     "name": "Chicken Drumsticks & Thighs Avg 900 g",
+     "price": 119.59,
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2084900000009",
+     "image": "https://assets.woolworthsstatic.co.za/Chicken-Drumsticks-Thighs-Avg-900-g-2084900000009.jpg?V=Xvc4&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA2LTI4LzIwODQ5MDAwMDAwMDlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "flatbreads": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000989025_EA",
+     "name": "Indian Affair Garlic Naan Bread",
+     "brand": "INDIAN AFFAIR",
+     "price": 25.99,
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Wraps-%26-Pitas/Naan/indian-affair-garlic-naan-bread/p/000000000000989025_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h59/h9d/62014518591518/silo-product-image-v2-12Jun2026-123311-6009813640315-Straight_on-352620-168_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000972267_EA",
+     "name": "Turkish Plain Flatbread 3 Pack",
+     "brand": "TURKISH",
+     "price": 39.99,
+     "size": {
+      "qty": 3,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Bread-%26-Rolls/Speciality-Bread/turkish-plain-flatbread-3-pack/p/000000000000972267_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h28/h64/48121987137566/silo-product-image-v2-10Apr2026-180048-6009813640520-Straight_on-421367-7_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001016399_EA",
+     "name": "Everyone Loves White Pita Breads 6 Pack",
+     "brand": "EVERYONE LOVES",
+     "price": 46.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Wraps-%26-Pitas/Pitas/everyone-loves-white-pita-breads-6-pack/p/000000000001016399_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb6/hb3/33377477034014/silo-product-image-v2-23Jan2026-180024-6009813640322-Straight_on-398782-568_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001021401_EA",
+     "name": "Everyone Loves Sourdough Oval Pitas 6 Pack",
+     "brand": "EVERYONE LOVES",
+     "price": 46.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Wraps-%26-Pitas/Pitas/everyone-loves-sourdough-oval-pitas-6-pack/p/000000000001021401_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8c/he1/33732285857822/silo-product-image-v2-27Jan2026-180041-6009813640599-Straight_on-399570-119_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000993059_EA",
+     "name": "Meze Foods Easy Fill Pita Pockets 5 Pack",
+     "brand": "MEZE FOODS",
+     "price": 48.99,
+     "size": {
+      "qty": 5,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Wraps-%26-Pitas/Pitas/meze-foods-easy-fill-pita-pockets-5-pack/p/000000000000993059_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h97/h46/15274477158430/silo-product-image-v2-27Aug2025-180113-6001725121845-Straight_on-348207-641_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000989076_EA",
+     "name": "Turkish Chilli & Garlic Flatbread 3 Pack",
+     "brand": "TURKISH",
+     "price": 39.99,
+     "size": {
+      "qty": 3,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Bread-%26-Rolls/Speciality-Bread/turkish-chilli-garlic-flatbread-3-pack/p/000000000000989076_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h52/h0d/12245793570846/silo-product-image-v2-29May2025-180025-6009813640537-Straight_on-327914-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001003451_EA",
+     "name": "Tortilla Affair Sourdough Wraps 5 Pack",
+     "brand": "TORTILLA AFFAIR",
+     "price": 36.99,
+     "size": {
+      "qty": 5,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Wraps-%26-Pitas/Wraps-%26-Tortillas/tortilla-affair-sourdough-wraps-5-pack/p/000000000001003451_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb4/h89/65307300757534/silo-product-image-v2-23Jul2026-060040-6009813640582-Straight_on-448845-125_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000716771_EA",
+     "name": "PnP White Tortilla Wraps 6 Pack",
+     "brand": "PICK N PAY",
+     "price": 37.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Wraps-%26-Pitas/Wraps-%26-Tortillas/pnp-white-tortilla-wraps-6-pack/p/000000000000716771_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/heb/h2d/67681740750878/silo-product-image-v2-19Aug2026-060028-6001007444938-Straight_on-459742-950_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001018880_EA",
+     "name": "Everyone Loves Mini Pita Breads 10 Pack",
+     "brand": "EVERYONE LOVES",
+     "price": 46.99,
+     "size": {
+      "qty": 10,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Wraps-%26-Pitas/Pitas/everyone-loves-mini-pita-breads-10-pack/p/000000000001018880_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9e/h10/31210034102302/silo-product-image-v2-19Dec2025-180043-6009813640377-Straight_on-386650-946_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000787508_EA",
+     "name": "PnP Large White Tortilla Wrap 6 Pack",
+     "brand": "PICK N PAY",
+     "price": 47.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Wraps-%26-Pitas/Wraps-%26-Tortillas/pnp-large-white-tortilla-wrap-6-pack/p/000000000000787508_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8f/hf1/67681807433758/silo-product-image-v2-19Aug2026-060028-6001000052062-Straight_on-459738-952_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000787510_EA",
+     "name": "PnP Large Brown Tortilla Wraps 6 Pack",
+     "brand": "PICK N PAY",
+     "price": 47.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Wraps-%26-Pitas/Wraps-%26-Tortillas/pnp-large-brown-tortilla-wraps-6-pack/p/000000000000787510_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h35/67681740980254/silo-product-image-v2-19Aug2026-060028-6001000052086-Straight_on-459740-953_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000716772_EA",
+     "name": "PnP Brown Tortilla Wraps 6 Pack",
+     "brand": "PICK N PAY",
+     "price": 37.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Wraps-%26-Pitas/Wraps-%26-Tortillas/pnp-brown-tortilla-wraps-6-pack/p/000000000000716772_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf3/h1f/67681740324894/silo-product-image-v2-19Aug2026-060028-6001007444945-Straight_on-459744-951_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20130381",
+     "name": "Heat & Eat Plain Naan Breads 2 pk",
+     "brand": "Heat & Eat",
+     "price": 48.99,
+     "size": {
+      "qty": 2,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20130381",
+     "image": "https://assets.woolworthsstatic.co.za/Heat-Eat-Plain-Naan-Breads-2-pk-20130381.jpg?V=zSWS&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTI0LzIwMTMwMzgxX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6001009012111",
+     "name": "Heat & Eat Garlic Naan Breads 2 pk",
+     "brand": "Heat & Eat",
+     "price": 52.99,
+     "size": {
+      "qty": 2,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001009012111",
+     "image": "https://assets.woolworthsstatic.co.za/Heat-Eat-Garlic-Naan-Breads-2-pk-6001009012111.jpg?V=GMFd&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTE1LzYwMDEwMDkwMTIxMTFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20018771",
+     "name": "White Pita Breads 6 pk",
+     "price": 44.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20018771",
+     "image": "https://assets.woolworthsstatic.co.za/White-Pita-Breads-6-pk-20018771.jpg?V=75Ia&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTEwLzIwMDE4NzcxX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245382203",
+     "name": "Sea Salt Sourdough Flatbread Crackers 150 g",
+     "price": 41.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245382203",
+     "image": "https://assets.woolworthsstatic.co.za/Sea-Salt-Sourdough-Flatbread-Crackers-150-g-6009245382203.jpg?V=aRUc&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA5LTMwLzYwMDkyNDUzODIyMDNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009204538528",
+     "name": "Wholewheat Pita Breads 6 pk",
+     "price": 44.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009204538528",
+     "image": "https://assets.woolworthsstatic.co.za/Wholewheat-Pita-Breads-6-pk-6009204538528.jpg?V=A1EK&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTEwLzYwMDkyMDQ1Mzg1MjhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6001009028594",
+     "name": "Mini Pita Breads 12 pk",
+     "price": 44.99,
+     "size": {
+      "qty": 12,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001009028594",
+     "image": "https://assets.woolworthsstatic.co.za/Mini-Pita-Breads-12-pk-6001009028594.jpg?V=YLCw&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTEwLzYwMDEwMDkwMjg1OTRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184330006",
+     "name": "Fresh Butter Rotis 6 x 75 g",
+     "price": 79.99,
+     "size": {
+      "qty": 450,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184330006",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Butter-Rotis-6-x-75-g-6009184330006.jpg?V=r80H&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTEwLTA0LzYwMDkxODQzMzAwMDZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233983085",
+     "name": "Stoneground Flour Wraps 6 pk",
+     "price": 38.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233983085",
+     "image": "https://assets.woolworthsstatic.co.za/Stoneground-Flour-Wraps-6-pk-6009233983085.jpg?V=i8pO&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTEwLzYwMDkyMzM5ODMwODVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184329970",
+     "name": "White Wraps 6 pk",
+     "price": 38.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184329970",
+     "image": "https://assets.woolworthsstatic.co.za/White-Wraps-6-pk-6009184329970.jpg?V=9Q74&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTEwLzYwMDkxODQzMjk5NzBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223079361",
+     "name": "Multiseed & Oats Sandwich Thins 8 Slices",
+     "price": 16.99,
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223079361",
+     "image": "https://assets.woolworthsstatic.co.za/Multiseed-Oats-Sandwich-Thins-8-Slices-6009223079361.jpg?V=ThV@&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTAxLTI5LzYwMDkyMjMwNzkzNjFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009207542263",
+     "name": "Stoneground Flour Burritos 4 x 90 g",
+     "price": 55.99,
+     "promo": "Buy Any 2 Save 20% Taco Tuesday",
+     "size": {
+      "qty": 360,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009207542263",
+     "image": "https://assets.woolworthsstatic.co.za/Stoneground-Flour-Burritos-4-x-90-g-6009207542263.jpg?V=W05p&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA0LTIxLzYwMDkyMDc1NDIyNjNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245831855",
+     "name": "White Flour Wraps 6 pk",
+     "price": 39.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245831855",
+     "image": "https://assets.woolworthsstatic.co.za/White-Flour-Wraps-6-pk-6009245831855.jpg?V=j8Uu&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAyLTA0LzYwMDkyNDU4MzE4NTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "pita-breads": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000001016399_EA",
+     "name": "Everyone Loves White Pita Breads 6 Pack",
+     "brand": "EVERYONE LOVES",
+     "price": 46.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Wraps-%26-Pitas/Pitas/everyone-loves-white-pita-breads-6-pack/p/000000000001016399_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb6/hb3/33377477034014/silo-product-image-v2-23Jan2026-180024-6009813640322-Straight_on-398782-568_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001018880_EA",
+     "name": "Everyone Loves Mini Pita Breads 10 Pack",
+     "brand": "EVERYONE LOVES",
+     "price": 46.99,
+     "size": {
+      "qty": 10,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Wraps-%26-Pitas/Pitas/everyone-loves-mini-pita-breads-10-pack/p/000000000001018880_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9e/h10/31210034102302/silo-product-image-v2-19Dec2025-180043-6009813640377-Straight_on-386650-946_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000993059_EA",
+     "name": "Meze Foods Easy Fill Pita Pockets 5 Pack",
+     "brand": "MEZE FOODS",
+     "price": 48.99,
+     "size": {
+      "qty": 5,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Wraps-%26-Pitas/Pitas/meze-foods-easy-fill-pita-pockets-5-pack/p/000000000000993059_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h97/h46/15274477158430/silo-product-image-v2-27Aug2025-180113-6001725121845-Straight_on-348207-641_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000989025_EA",
+     "name": "Indian Affair Garlic Naan Bread",
+     "brand": "INDIAN AFFAIR",
+     "price": 25.99,
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Wraps-%26-Pitas/Naan/indian-affair-garlic-naan-bread/p/000000000000989025_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h59/h9d/62014518591518/silo-product-image-v2-12Jun2026-123311-6009813640315-Straight_on-352620-168_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000603534_EA",
+     "name": "Meze Foods Cocktail Pita Pocket 10 Pack",
+     "brand": "MEZE FOODS",
+     "price": 48.99,
+     "size": {
+      "qty": 10,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Wraps-%26-Pitas/Pitas/meze-foods-cocktail-pita-pocket-10-pack/p/000000000000603534_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h19/h02/48121991659550/silo-product-image-v2-10Apr2026-180052-6001725120183-Straight_on-421213-20_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000639522_EA",
+     "name": "Meze Foods Oval Pita Pocket 5 Pack",
+     "brand": "MEZE FOODS CC",
+     "price": 48.99,
+     "size": {
+      "qty": 5,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Bakery/Wraps-%26-Pitas/Pitas/meze-foods-oval-pita-pocket-5-pack/p/000000000000639522_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha3/hcd/48121978028062/silo-product-image-v2-10Apr2026-180052-6001725120510-Straight_on-421215-108_400Wx400H",
+     "inStock": false
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20018771",
+     "name": "White Pita Breads 6 pk",
+     "price": 44.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20018771",
+     "image": "https://assets.woolworthsstatic.co.za/White-Pita-Breads-6-pk-20018771.jpg?V=75Ia&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTEwLzIwMDE4NzcxX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009204538528",
+     "name": "Wholewheat Pita Breads 6 pk",
+     "price": 44.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009204538528",
+     "image": "https://assets.woolworthsstatic.co.za/Wholewheat-Pita-Breads-6-pk-6009204538528.jpg?V=A1EK&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTEwLzYwMDkyMDQ1Mzg1MjhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6001009028594",
+     "name": "Mini Pita Breads 12 pk",
+     "price": 44.99,
+     "size": {
+      "qty": 12,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001009028594",
+     "image": "https://assets.woolworthsstatic.co.za/Mini-Pita-Breads-12-pk-6001009028594.jpg?V=YLCw&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTEwLzYwMDEwMDkwMjg1OTRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233983085",
+     "name": "Stoneground Flour Wraps 6 pk",
+     "price": 38.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233983085",
+     "image": "https://assets.woolworthsstatic.co.za/Stoneground-Flour-Wraps-6-pk-6009233983085.jpg?V=i8pO&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTEwLzYwMDkyMzM5ODMwODVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184329970",
+     "name": "White Wraps 6 pk",
+     "price": 38.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184329970",
+     "image": "https://assets.woolworthsstatic.co.za/White-Wraps-6-pk-6009184329970.jpg?V=9Q74&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTEwLzYwMDkxODQzMjk5NzBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009211254374",
+     "name": "Multi-Seed Wraps 6 pk",
+     "price": 38.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009211254374",
+     "image": "https://assets.woolworthsstatic.co.za/Multi-Seed-Wraps-6-pk-6009211254374.jpg?V=Erp$&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTEwLzYwMDkyMTEyNTQzNzRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20130381",
+     "name": "Heat & Eat Plain Naan Breads 2 pk",
+     "brand": "Heat & Eat",
+     "price": 48.99,
+     "size": {
+      "qty": 2,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20130381",
+     "image": "https://assets.woolworthsstatic.co.za/Heat-Eat-Plain-Naan-Breads-2-pk-20130381.jpg?V=zSWS&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTI0LzIwMTMwMzgxX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6001009012111",
+     "name": "Heat & Eat Garlic Naan Breads 2 pk",
+     "brand": "Heat & Eat",
+     "price": 52.99,
+     "size": {
+      "qty": 2,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001009012111",
+     "image": "https://assets.woolworthsstatic.co.za/Heat-Eat-Garlic-Naan-Breads-2-pk-6001009012111.jpg?V=GMFd&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTE1LzYwMDEwMDkwMTIxMTFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223401230",
+     "name": "Plain Bagels 4 pk",
+     "price": 48.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223401230",
+     "image": "https://assets.woolworthsstatic.co.za/Plain-Bagels-4-pk-6009223401230.jpg?V=aD4e&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTE4LzYwMDkyMjM0MDEyMzBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184330006",
+     "name": "Fresh Butter Rotis 6 x 75 g",
+     "price": 79.99,
+     "size": {
+      "qty": 450,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184330006",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Butter-Rotis-6-x-75-g-6009184330006.jpg?V=r80H&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTEwLTA0LzYwMDkxODQzMzAwMDZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20033897",
+     "name": "White Sandwich Bread 700 g",
+     "price": 22.99,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20033897",
+     "image": "https://assets.woolworthsstatic.co.za/White-Sandwich-Bread-700-g-20033897.jpg?V=f8vp&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTA4LTE5LzIwMDMzODk3X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20018702",
+     "name": "White Thick Slice Bread 700 g",
+     "price": 22.99,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20018702",
+     "image": "https://assets.woolworthsstatic.co.za/White-Thick-Slice-Bread-700-g-20018702.jpg?V=W7DN&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTI5LzIwMDE4NzAyX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "gherkins": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000104928_EA",
+     "name": "Miami Sweet & Tangy Gherkins 380g",
+     "brand": "MIAMI CANNERS CC",
+     "price": 49.99,
+     "size": {
+      "qty": 380,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/miami-sweet-tangy-gherkins-380g/p/000000000000104928_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1e/h4a/10773356937246/silo-product-image-v2-15Mar2022-180829-6001317008035-Straight_on-8649-23341_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000246723_EA",
+     "name": "Miami Sweet & Tangy Cucumbers 760g",
+     "brand": "MIAMI CANNERS CC",
+     "price": 54.99,
+     "size": {
+      "qty": 760,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/miami-sweet-tangy-cucumbers-760g/p/000000000000246723_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8d/h6e/10773353660446/silo-product-image-v2-15Mar2022-180829-6001317008042-Straight_on-8643-23338_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000378402_EA",
+     "name": "PnP Sweet & Sour Baby Gherkins 410g",
+     "brand": "PICK N PAY",
+     "price": 42.99,
+     "size": {
+      "qty": 410,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/pnp-sweet-sour-baby-gherkins-410g/p/000000000000378402_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h4c/86110878040094/silo-product-image-v2-25Nov2026-060035-6001007173104-Straight_on-487889-689_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000145120_EA",
+     "name": "Miami Sweet & Sour Cucumbers 760g",
+     "brand": "MIAMI CANNERS CC",
+     "price": 54.99,
+     "size": {
+      "qty": 760,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/miami-sweet-sour-cucumbers-760g/p/000000000000145120_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h0e/11121934762014/silo-product-image-v2-16Mar2023-181802-6001317008271-Straight_on-119144-3997_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000551214_EA",
+     "name": "Miami Sweet & Tangy Sliced Sandwich Gherkins 380g",
+     "brand": "MIAMI CANNERS CC",
+     "price": 50.99,
+     "size": {
+      "qty": 380,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/miami-sweet-tangy-sliced-sandwich-gherkins-380g/p/000000000000551214_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h69/hcc/10772889436190/silo-product-image-v2-15Mar2022-180543-6001317008080-Straight_on-6524-22419_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000138634_EA",
+     "name": "Miami Dill Cucumbers 760g",
+     "brand": "MIAMI CANNERS CC",
+     "price": 54.99,
+     "size": {
+      "qty": 760,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/miami-dill-cucumbers-760g/p/000000000000138634_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h7a/h1c/10773357854750/silo-product-image-v2-15Mar2022-180830-6001317008318-Straight_on-8645-23347_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000378403_EA",
+     "name": "PnP Dill Gherkins 740g",
+     "brand": "PICK N PAY",
+     "price": 54.99,
+     "size": {
+      "qty": 740,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/pnp-dill-gherkins-740g/p/000000000000378403_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hbf/h0b/86110877581342/silo-product-image-v2-25Nov2026-060035-6001007173050-Straight_on-487879-683_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000197399_EA",
+     "name": "Miami Cocktail Gherkins 265g",
+     "brand": "MIAMI CANNERS CC",
+     "price": 47.99,
+     "size": {
+      "qty": 265,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/miami-cocktail-gherkins-265g/p/000000000000197399_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2a/h0e/11544310284318/silo-product-image-v2-21Dec2024-180059-6001317008110-Straight_on-279159-2445_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000307059_EA",
+     "name": "Offenau Sweet & Sour Gherkins 680g",
+     "brand": "RIESES FOOD IMPORTS",
+     "price": 49.99,
+     "size": {
+      "qty": 680,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/offenau-sweet-sour-gherkins-680g/p/000000000000307059_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h75/h38/11638584115230/silo-product-image-v2-01Apr2025-180323-6004791001608-Straight_on-304569-1059_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000378330_EA",
+     "name": "PnP Sweet & Sour Gherkins 740g",
+     "brand": "PICK N PAY",
+     "price": 54.99,
+     "size": {
+      "qty": 740,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/pnp-sweet-sour-gherkins-740g/p/000000000000378330_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h0e/h1a/86110880759838/silo-product-image-v2-25Nov2026-060035-6001007173111-Straight_on-487893-691_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000378404_EA",
+     "name": "PnP Mild Dill Tail Gherkins 270g",
+     "brand": "PICK N PAY",
+     "price": 42.99,
+     "size": {
+      "qty": 270,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/pnp-mild-dill-tail-gherkins-270g/p/000000000000378404_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h48/h02/86110877810718/silo-product-image-v2-25Nov2026-060035-6001007173067-Straight_on-487885-686_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000551213_EA",
+     "name": "Miami Hamburger Gherkins 380g",
+     "brand": "MIAMI CANNERS CC",
+     "price": 50.99,
+     "size": {
+      "qty": 380,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/miami-hamburger-gherkins-380g/p/000000000000551213_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hdc/hbe/10772889829406/silo-product-image-v2-15Mar2022-180543-6001317008073-Straight_on-6526-22420_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009178245170",
+     "name": "Whole Sweet and Sour Gherkins 780 g",
+     "price": 65.99,
+     "size": {
+      "qty": 780,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178245170",
+     "image": "https://assets.woolworthsstatic.co.za/Whole-Sweet-and-Sour-Gherkins-780-g-6009178245170.jpg?V=6cFY&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA2LTA0LzYwMDkxNzgyNDUxNzBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6005000184709",
+     "name": "Mild Dill Gherkins 780 g",
+     "price": 67.99,
+     "size": {
+      "qty": 780,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6005000184709",
+     "image": "https://assets.woolworthsstatic.co.za/Mild-Dill-Gherkins-780-g-6005000184709.jpg?V=H9mm&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA2LTAzLzYwMDUwMDAxODQ3MDlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6005000184723",
+     "name": "Sweet and Sour Gherkins 385 g",
+     "price": 47.99,
+     "size": {
+      "qty": 385,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6005000184723",
+     "image": "https://assets.woolworthsstatic.co.za/Sweet-and-Sour-Gherkins-385-g-6005000184723.jpg?V=@g6f&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA2LTAzLzYwMDUwMDAxODQ3MjNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6005000184761",
+     "name": "Mild Dill Gherkins 385 g",
+     "price": 47.99,
+     "size": {
+      "qty": 385,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6005000184761",
+     "image": "https://assets.woolworthsstatic.co.za/Mild-Dill-Gherkins-385-g-6005000184761.jpg?V=eTHw&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA2LTAzLzYwMDUwMDAxODQ3NjFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "40122878",
+     "name": "Kuhne Sweet and Sour Barrel Gherkins 970 g",
+     "price": 146.99,
+     "size": {
+      "qty": 970,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-40122878",
+     "image": "https://assets.woolworthsstatic.co.za/Kuhne-Sweet-and-Sour-Barrel-Gherkins-970-g-40122878.jpg?V=Gtp6&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA4LTA3LzQwMTIyODc4X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217871179",
+     "name": "Pickled Sliced Cucumber 385 g",
+     "price": 57.99,
+     "size": {
+      "qty": 385,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217871179",
+     "image": "https://assets.woolworthsstatic.co.za/Pickled-Sliced-Cucumber-385-g-6009217871179.jpg?V=$dy@&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA1LTE4LzYwMDkyMTc4NzExNzlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178245279",
+     "name": "Sliced Pickled Jalapeños 400 g",
+     "price": 59.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178245279",
+     "image": "https://assets.woolworthsstatic.co.za/Sliced-Pickled-Jalapenos-400-g-6009178245279.jpg?V=GblU&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTEwLTA1LzYwMDkxNzgyNDUyNzlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "4012200405765",
+     "name": "Kuhne Garlic Barrel Pickles 970 g",
+     "price": 149.99,
+     "size": {
+      "qty": 970,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-4012200405765",
+     "image": "https://assets.woolworthsstatic.co.za/Kuhne-Garlic-Barrel-Pickles-970-g-4012200405765.jpg?V=RZtf&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA1LTE2LzQwMTIyMDA0MDU3NjVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009195275365",
+     "name": "Whole Baby Beetroot 780 g",
+     "price": 78.99,
+     "size": {
+      "qty": 780,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009195275365",
+     "image": "https://assets.woolworthsstatic.co.za/Whole-Baby-Beetroot-780-g-6009195275365.jpg?V=JlfW&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA2LTAzLzYwMDkxOTUyNzUzNjVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009249177065",
+     "name": "Pickled Red Onion Petals Jar 280 g",
+     "price": 52.99,
+     "size": {
+      "qty": 280,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009249177065",
+     "image": "https://assets.woolworthsstatic.co.za/Pickled-Red-Onion-Petals-Jar-280-g-6009249177065.jpg?V=oMCW&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTEwLTE1LzYwMDkyNDkxNzcwNjVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009195242305",
+     "name": "Pickled Red Onion Petals 90 g",
+     "price": 23.99,
+     "size": {
+      "qty": 90,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009195242305",
+     "image": "https://assets.woolworthsstatic.co.za/Pickled-Red-Onion-Petals-90-g-6009195242305.jpg?V=Y4gk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTEwLzYwMDkxOTUyNDIzMDVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173164391",
+     "name": "Sliced Red Onions 70 g",
+     "price": 17.99,
+     "size": {
+      "qty": 70,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173164391",
+     "image": "https://assets.woolworthsstatic.co.za/Sliced-Red-Onions-70-g-6009173164391.jpg?V=oAcO&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTExLTIxLzYwMDkxNzMxNjQzOTFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "sea-salt-flakes": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000400808_EA",
+     "name": "Maldon Sea Salt Flakes 125g",
+     "brand": "PETROW CONSUMER BRANDS",
+     "price": 119.99,
+     "promo": "Save 17%",
+     "size": {
+      "qty": 125,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Salt-%26-Pepper/Salt/maldon-sea-salt-flakes-125g/p/000000000000400808_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h4e/hb1/11208398536734/silo-product-image-v2-23Jun2023-180841-5011428300035-Straight_on-155884-2433_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001021647_EA",
+     "name": "Maldon Sea Salt Flakes 55g",
+     "brand": "PETROW CONSUMER BRANDS",
+     "price": 159.99,
+     "promo": "Save 17%",
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Salt-%26-Pepper/Salt/maldon-sea-salt-flakes-55g/p/000000000001021647_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc4/h0e/45278963728414/silo-product-image-v2-05Mar2026-180028-5011428000232-Straight_on-411830-69_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000254689_EA",
+     "name": "Maldon Sea Salt Flakes 250g",
+     "brand": "PETROW CONSUMER BRANDS",
+     "price": 179.99,
+     "promo": "Save 17%",
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Jam%2C-Honey-%26-Spreads/Savoury-Spreads/maldon-sea-salt-flakes-250g/p/000000000000254689_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf8/h68/10788902469662/silo-product-image-v2-31Mar2022-180128-5011428100048-Straight_on-16581-972_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000832578_EA",
+     "name": "Cerebos Coarse Salt Doy Refill 200g",
+     "brand": "CEREBOS LTD",
+     "price": 29.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Salt-%26-Pepper/Salt/cerebos-coarse-salt-doy-refill-200g/p/000000000000832578_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h03/hb6/11187586596894/silo-product-image-v2-01Jun2023-182051-6001021317355-Straight_on-144512-4353_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000222543_EA",
+     "name": "Cerebos Coarse Sea Salt Grinder 100g",
+     "brand": "CEREBOS LTD",
+     "price": 45.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Salt-%26-Pepper/Salt/cerebos-coarse-sea-salt-grinder-100g/p/000000000000222543_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h58/hf3/11120082714654/silo-product-image-v2-16Mar2023-180633-6001021316686-Straight_on-114281-1039_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000156941_EA",
+     "name": "Buffalo Iodated Coarse Salt Kosher 1kg",
+     "brand": "CEREBOS LIMITED",
+     "price": 19.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Salt-%26-Pepper/Salt/buffalo-iodated-coarse-salt-kosher-1kg/p/000000000000156941_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc6/h8a/11120078192670/silo-product-image-v2-16Mar2023-180630-6001339002059-Straight_on-113910-1030_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000141731_EA",
+     "name": "Cerebos Sea Salt In Flask 500g",
+     "brand": "CEREBOS LTD",
+     "price": 35.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Salt-%26-Pepper/Salt/cerebos-sea-salt-in-flask-500g/p/000000000000141731_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h31/h4d/11120092282910/silo-product-image-v2-16Mar2023-180636-6001021021030-Straight_on-114299-1049_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000679840_EA",
+     "name": "Cape Herb Sea Salt Grinder Large 380g",
+     "brand": "CAPE HERB AND SPICE",
+     "price": 59.99,
+     "size": {
+      "qty": 380,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Salt-%26-Pepper/Salt/cape-herb-sea-salt-grinder-large-380g/p/000000000000679840_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf5/h3c/11398633553950/silo-product-image-v2-09Apr2024-170852-6006507004798-Straight_on-38426-1171_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000912853_EA",
+     "name": "Flanagan's Moreish Irish Paddy's Sea Salt  Flavoured Kettle Fried Chips 125g",
+     "brand": "NATIONAL BRANDS LTD",
+     "price": 33.99,
+     "size": {
+      "qty": 125,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chips-%26-Dip/Chips/Potato-Chips/flanagan-s-moreish-irish-paddy-s-sea-salt-flavoured-kettle-fried-chips-125g/p/000000000000912853_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h0b/h08/32608916602910/silo-product-image-v2-10Jan2026-180048-6009702440996-Straight_on-394819-2199_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001001713_EA",
+     "name": "Cerebos Iodated Sea Salt Flask 750g",
+     "brand": "CEREBOS LTD",
+     "price": 42.99,
+     "size": {
+      "qty": 750,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Salt-%26-Pepper/Salt/cerebos-iodated-sea-salt-flask-750g/p/000000000001001713_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hdc/hda/13164294275102/silo-product-image-v2-10Jul2025-180045-6001021318734-Straight_on-334298-880_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000955222_EA",
+     "name": "Royal Kalahari Coarse Ancient Dessert Salt Refill 500g",
+     "brand": "MONDELEZ SOUTH AFRICA",
+     "price": 24.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Salt-%26-Pepper/Salt/royal-kalahari-coarse-ancient-dessert-salt-refill-500g/p/000000000000955222_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h99/hf1/11446698016798/silo-product-image-v2-15Jul2024-131333-6004560001259-Straight_on-227233-533_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000371395_EA",
+     "name": "Khoisan Coarse Sea Salt 1kg",
+     "brand": "KHOISAN",
+     "price": 89.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Salt-%26-Pepper/Salt/khoisan-coarse-sea-salt-1kg/p/000000000000371395_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd8/h80/30533194448926/silo-product-image-v2-09Dec2025-180049-6007698000736-Straight_on-384020-440_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009207762098",
+     "name": "Salt Flakes 65 g",
+     "price": 53.99,
+     "size": {
+      "qty": 65,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009207762098",
+     "image": "https://assets.woolworthsstatic.co.za/Salt-Flakes-65-g-6009207762098.jpg?V=ZsnS&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAyLTI3LzYwMDkyMDc3NjIwOThfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "5011428100048",
+     "name": "Maldon Sea Salt 250 g",
+     "price": 184.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-5011428100048",
+     "image": "https://assets.woolworthsstatic.co.za/Maldon-Sea-Salt-250-g-5011428100048.jpg?V=t11v&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE5LzUwMTE0MjgxMDAwNDhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009214702339",
+     "name": "Sea Salt in Grinder 250 g",
+     "price": 46.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009214702339",
+     "image": "https://assets.woolworthsstatic.co.za/Sea-Salt-in-Grinder-250-g-6009214702339.jpg?V=yNzJ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA5LTI2LzYwMDkyMTQ3MDIzMzlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009207761893",
+     "name": "Fleur De Sel Sea Salt Crystals 100 g",
+     "price": 56.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009207761893",
+     "image": "https://assets.woolworthsstatic.co.za/Fleur-De-Sel-Sea-Salt-Crystals-100-g-6009207761893.jpg?V=0JQE&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTAzLTA2LzYwMDkyMDc3NjE4OTNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009880062539",
+     "name": "Oryx Coarse Desert Salt Refill 250 g",
+     "price": 40.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009880062539",
+     "image": "https://assets.woolworthsstatic.co.za/Oryx-Coarse-Desert-Salt-Refill-250-g-6009880062539.jpg?V=dznu&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE5LzYwMDk4ODAwNjI1MzlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009207761930",
+     "name": "Coarse Sea Salt Refill 500 g",
+     "price": 72.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009207761930",
+     "image": "https://assets.woolworthsstatic.co.za/Coarse-Sea-Salt-Refill-500-g-6009207761930.jpg?V=D3cR&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAyLTE0LzYwMDkyMDc3NjE5MzBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009214758312",
+     "name": "Sea Salt in Grinder 90 g",
+     "price": 45.99,
+     "size": {
+      "qty": 90,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009214758312",
+     "image": "https://assets.woolworthsstatic.co.za/Sea-Salt-in-Grinder-90-g-6009214758312.jpg?V=VgKz&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTEwLTA0LzYwMDkyMTQ3NTgzMTJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009207761923",
+     "name": "Coarse Pink Salt Refill 500 g",
+     "price": 56.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009207761923",
+     "image": "https://assets.woolworthsstatic.co.za/Coarse-Pink-Salt-Refill-500-g-6009207761923.jpg?V=tqCk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTA3LTIzLzYwMDkyMDc3NjE5MjNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6001021021023",
+     "name": "Cerebos Iodated Table Salt 500 g",
+     "price": 36.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001021021023",
+     "image": "https://assets.woolworthsstatic.co.za/Cerebos-Iodated-Table-Salt-500-g-6001021021023.jpg?V=gxMG&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA2LTI2LzYwMDEwMjEwMjEwMjNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6001021023119",
+     "name": "Cerebos Iodated Table Salt 1 kg",
+     "price": 25.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001021023119",
+     "image": "https://assets.woolworthsstatic.co.za/Cerebos-Iodated-Table-Salt-1-kg-6001021023119.jpg?V=AiRC&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA2LTI2LzYwMDEwMjEwMjMxMTlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6001009014047",
+     "name": "Black Pepper and Sea Salt Set",
+     "price": 70,
+     "url": "https://www.woolworths.co.za/prod/_/A-6001009014047",
+     "image": "https://assets.woolworthsstatic.co.za/Black-Pepper-and-Sea-Salt-Set-6001009014047.jpg?V=TPlI&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTExLTAzLzYwMDEwMDkwMTQwNDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009214702322",
+     "name": "Pink Salt in Grinder 250 g",
+     "price": 47.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009214702322",
+     "image": "https://assets.woolworthsstatic.co.za/Pink-Salt-in-Grinder-250-g-6009214702322.jpg?V=h1PU&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA5LTI2LzYwMDkyMTQ3MDIzMjJfaGVyby5qcGcifQ&&w=310&q=85",
      "inStock": true
     }
    ]
