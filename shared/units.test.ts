@@ -62,3 +62,7 @@ describe('formatQty', () => {
   it('keeps small amounts visible', () => expect(formatQty(0.25, 'g')).toBe('0.25 g'));
   it('rounds normal amounts', () => expect(formatQty(638.2, 'g')).toBe('638 g'));
 });
+
+describe('graded eggs', () => {
+  it('reads "30 x >51g" as 30 eggs', () => expect(parseSize('Nulaid Grade 1 Large Eggs 30 x >51g')).toEqual({ qty: 30, unit: 'ea' }));
+});

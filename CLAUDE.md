@@ -38,5 +38,4 @@ Personal meal app for one user (South Africa) with unusual dietary requirements 
 - Everything else is not specified yet: don't build or extend other UI until the user does. The rest of `src/` is a provisional placeholder.
 
 ## Open questions
-- Checkers' firewall returns 403 to the scraper. Bypassing it needs the user's approval.
-- The user's diet, preferred meals, and Pick n Pay store/region are unknown.
+- The user's diet and Pick n Pay store/region are unknown. Pick n Pay's minimum order (R100) is unverified.

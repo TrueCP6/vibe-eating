@@ -21,6 +21,10 @@ export function parseSize(name: string): Size | undefined {
   const n = ` ${name.replace(/×/g, 'x')} `;
   const unitRe = '(mg|kg|g|gr|ml|cl|l|lt|litres?|liters?)';
 
+  // Eggs graded by minimum weight: "Nulaid Large Eggs 30 x >51g" is 30 eggs.
+  const graded = n.match(/(\d+)\s*x\s*>\s*\d+\s*g\b/i);
+  if (graded) return { qty: num(graded[1]), unit: 'ea' };
+
   const multi = [...n.matchAll(new RegExp(`(\\d+)\\s*x\\s*(\\d+(?:[.,]\\d+)?)\\s*${unitRe}\\b`, 'gi'))];
   if (multi.length) {
     const m = multi[multi.length - 1];

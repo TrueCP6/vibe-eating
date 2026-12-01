@@ -60,7 +60,7 @@ The Settings page has a helper that builds an entry for you. In the Prices tab y
 ## Notes and limits
 
 - Scraping is for personal use, once a week, with pauses between requests. Store sites change; if a store's scrape fails, last week's prices are kept and the Prices tab shows the failure.
-- **Checkers**' firewall (AWS WAF on CloudFront) blocks the scraper from this environment: Node's `fetch` and headless Chromium get HTTP 403 (plain `curl` gets through). Getting past it means disguising the client, which is on hold pending a decision. It may work from GitHub Actions; the first scheduled run will show.
+- **Checkers** scrapes fine from GitHub Actions, which is where the weekly scrape runs. Its firewall blocks the scraper from some other environments (e.g. Claude's cloud sandbox), so a local `npm run scrape` may report Checkers as failed and keep last week's Checkers prices.
 - Pick n Pay prices come from store `WC21`; set `PNP_STORE_CODE` to change it.
 - Loyalty-card promos (Smart Shopper, Xtra Savings) are stored separately and only used if you switch them on in Settings.
 - Loose produce sold without a pack size (e.g. "PnP Lemons") can't be priced per kg and is skipped.
