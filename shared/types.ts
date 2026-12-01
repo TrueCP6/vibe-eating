@@ -1,0 +1,72 @@
+export const STORES = ['checkers', 'pnp', 'woolworths'] as const;
+export type StoreId = (typeof STORES)[number];
+
+export const STORE_NAMES: Record<StoreId, string> = {
+  checkers: 'Checkers',
+  pnp: 'Pick n Pay',
+  woolworths: 'Woolworths',
+};
+
+/** Base dimension every quantity is normalised to. */
+export type BaseUnit = 'g' | 'ml' | 'ea';
+
+export interface Size {
+  qty: number;
+  unit: BaseUnit;
+}
+
+/** One ingredient we track prices for (data/ingredients.json). */
+export interface IngredientDef {
+  id: string;
+  name: string;
+  /** Dimension recipes and prices are compared in. */
+  unit: BaseUnit;
+  /** Search term sent to every store (override per store with `searches`). */
+  search: string;
+  searches?: Partial<Record<StoreId, string>>;
+  /** Every word/phrase here must appear in a product name for it to count. */
+  include?: string[];
+  /** A product is ignored if its name contains any of these. */
+  exclude?: string[];
+  /** grams per ml, for converting e.g. "1 cup flour" to grams. */
+  density?: number;
+  /** grams (or ml) per single item, for "2 onions" vs a 1kg bag. */
+  perEach?: number;
+  tags?: string[];
+}
+
+/** A product as scraped from a store's search results. */
+export interface Product {
+  store: StoreId;
+  id: string;
+  name: string;
+  brand?: string;
+  /** Normal shelf price in rand. */
+  price: number;
+  /** Pre-sale price, if the shelf price is a sale price. */
+  wasPrice?: number;
+  /** Loyalty-card / combo promotion text (Smart Shopper, Xtra Savings, ...). */
+  promo?: string;
+  /** Promo price, when the promo is a simple "R xx.xx" price. */
+  promoPrice?: number;
+  size?: Size;
+  url?: string;
+  image?: string;
+}
+
+export interface StoreRunStatus {
+  ok: boolean;
+  scrapedAt?: string;
+  error?: string;
+  products: number;
+}
+
+export interface PriceFile {
+  generatedAt: string;
+  stores: Record<StoreId, StoreRunStatus>;
+  /** ingredientId -> store -> candidate products (best search matches). */
+  ingredients: Record<string, Partial<Record<StoreId, Product[]>>>;
+}
+
+/** Compact weekly history: date -> ingredientId -> store -> cheapest price per base unit. */
+export type PriceHistory = Record<string, Record<string, Partial<Record<StoreId, number>>>>;

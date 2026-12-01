@@ -1,0 +1,60 @@
+# Vibe Eating
+
+A personal meal planner that costs recipes against **Checkers**, **Pick n Pay** and **Woolworths** prices, so you can see what meals cost and which store is cheapest this week.
+
+- **Web + installable PWA**: open it in a browser on your computer, or "Add to Home Screen" on your phone. Works offline with the last prices.
+- **Weekly price scrape**: a GitHub Action runs every Sunday morning, searches each store for every tracked ingredient, and commits `public/data/prices.json`.
+- **Compare stores**: per-ingredient price per kg / L / item, recipe cost per store, and a weekly basket total per store (rounded up to whole packs) plus a "cheapest mix" split.
+- **Your diet**: mark ingredient types or specific ingredients to avoid; clashing recipes are flagged and hidden.
+
+## Stack
+
+| Part | Tech |
+| --- | --- |
+| App | React 18 + TypeScript + Vite, `vite-plugin-pwa` (static site, no server) |
+| Scraper | TypeScript (`tsx`); Pick n Pay & Checkers via their site search APIs, Woolworths via headless Chromium (Playwright) |
+| Shared logic | `shared/` – size parsing, unit conversion, product matching, costing (unit-tested with Vitest) |
+| Hosting / schedule | GitHub Actions (weekly scrape) + GitHub Pages (or any static host) |
+
+Recipes, plan, pinned products and settings live in the browser's local storage. Use **Settings → Export / Import backup** to move them between devices.
+
+## Develop
+
+```bash
+npm install
+npm run dev          # app at http://localhost:5173
+npm test             # unit tests
+npm run scrape       # refresh prices (all stores)
+npm run scrape -- --stores=pnp --only=milk-full-cream,eggs-large
+```
+
+## Tracked ingredients
+
+`data/ingredients.json` lists what the scraper searches for. Each entry:
+
+```json
+{ "id": "olive-oil", "name": "Olive oil", "unit": "ml", "search": "extra virgin olive oil",
+  "include": ["olive oil"], "exclude": ["spray", "blend"], "density": 0.91, "tags": ["pantry"] }
+```
+
+- `unit`: what recipes and prices are compared in: `g`, `ml` or `ea` (items).
+- `include` / `exclude`: words a product name must / must not contain to count as this ingredient.
+- `density` (g per ml) and `perEach` (g per item) let recipes use cups, tbsp or "2 onions".
+- `searches`: optional per-store search terms, e.g. `{ "woolworths": "cake wheat flour" }`.
+
+The Settings page has a helper that builds an entry for you. In the Prices tab you can **pin** a specific product per store if the automatic pick (cheapest per unit that matches) isn't what you buy.
+
+## Deploy
+
+1. Push to `main`. The **Deploy to GitHub Pages** workflow builds and publishes the app.
+   - GitHub Pages on a *private* repo needs a paid GitHub plan. Otherwise connect the repo to Netlify, Vercel or Cloudflare Pages (build `npm run build`, output `dist`). The weekly price commits trigger a redeploy there too.
+2. In the repo's **Settings → Pages**, set the source to **GitHub Actions**.
+3. **Actions → Scrape prices → Run workflow** fetches the first prices without waiting for Sunday.
+
+## Notes and limits
+
+- Scraping is for personal use, once a week, with pauses between requests. Store sites change; if a store's scrape fails, last week's prices are kept and the Prices tab shows the failure.
+- **Checkers** currently answers the scraper's requests with HTTP 403 from its firewall (the same request works from `curl`), so it has no prices yet.
+- Pick n Pay prices come from store `WC21`; set `PNP_STORE_CODE` to change it.
+- Loyalty-card promos (Smart Shopper, Xtra Savings) are stored separately and only used if you switch them on in Settings.
+- Loose produce sold without a pack size (e.g. "PnP Lemons") can't be priced per kg and is skipped.

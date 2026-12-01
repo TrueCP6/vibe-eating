@@ -1,0 +1,59 @@
+import { describe, expect, it } from 'vitest';
+import { buildBasket, pickProduct } from './pricing';
+import type { IngredientDef, PriceFile } from './types';
+import { parseSize, recipeQtyToBase } from './units';
+
+describe('parseSize', () => {
+  it.each([
+    ['Clover Fresh Full Cream Milk 2L ', { qty: 2000, unit: 'ml' }],
+    ['Long Life Full Cream Milk 6 x 1 L', { qty: 6000, unit: 'ml' }],
+    ['PnP UHT Full Cream Milk 6 x 1L', { qty: 6000, unit: 'ml' }],
+    ['Doritos Sweet Chilli 20 x 145g', { qty: 2900, unit: 'g' }],
+    ['PnP Large Eggs 30 Pack', { qty: 30, unit: 'ea' }],
+    ['Tastic Rice 2kg', { qty: 2000, unit: 'g' }],
+    ['Olive Oil 750ml', { qty: 750, unit: 'ml' }],
+    ['Butter 500 g', { qty: 500, unit: 'g' }],
+    ['Bananas per kg', { qty: 1000, unit: 'g' }],
+    ['Lemons 1,5kg', { qty: 1500, unit: 'g' }],
+    ['Large Eggs 18s', { qty: 18, unit: 'ea' }],
+  ])('%s', (name, want) => expect(parseSize(name)).toEqual(want));
+
+  it('returns undefined with no size', () => expect(parseSize('Fresh Basil')).toBeUndefined());
+});
+
+const milk: IngredientDef = { id: 'milk', name: 'Milk', unit: 'ml', search: 'milk', include: ['milk'], exclude: ['choc'], density: 1.03 };
+const eggs: IngredientDef = { id: 'eggs', name: 'Eggs', unit: 'ea', search: 'eggs', perEach: 55 };
+
+describe('conversions', () => {
+  it('cups to ml', () => expect(recipeQtyToBase(2, 'cup', milk)).toBe(500));
+  it('grams of eggs to count', () => expect(recipeQtyToBase(110, 'g', eggs)).toBeCloseTo(2));
+});
+
+const prices: PriceFile = {
+  generatedAt: '',
+  stores: {} as PriceFile['stores'],
+  ingredients: {
+    milk: {
+      pnp: [
+        { store: 'pnp', id: 'a', name: 'Milk 1L', price: 20, size: { qty: 1000, unit: 'ml' } },
+        { store: 'pnp', id: 'b', name: 'Milk 2L', price: 30, size: { qty: 2000, unit: 'ml' } },
+        { store: 'pnp', id: 'c', name: 'Choc Milk 2L', price: 10, size: { qty: 2000, unit: 'ml' } },
+      ],
+      checkers: [{ store: 'checkers', id: 'd', name: 'Milk 2L', price: 40, promoPrice: 25, promo: 'Now R25', size: { qty: 2000, unit: 'ml' } }],
+    },
+  },
+};
+
+describe('pricing', () => {
+  const opts = { usePromos: false, pins: {} };
+  it('picks cheapest per unit, respecting excludes', () => expect(pickProduct(prices, milk, 'pnp', opts)?.product.id).toBe('b'));
+  it('honours pins', () => expect(pickProduct(prices, milk, 'pnp', { usePromos: false, pins: { milk: { pnp: 'a' } } })?.product.id).toBe('a'));
+  it('uses promos only when asked', () => {
+    expect(pickProduct(prices, milk, 'checkers', opts)?.perBase).toBeCloseTo(0.02);
+    expect(pickProduct(prices, milk, 'checkers', { usePromos: true, pins: {} })?.perBase).toBeCloseTo(0.0125);
+  });
+  it('rounds basket up to whole packs', () => {
+    const basket = buildBasket([{ line: { ingredientId: 'milk', amount: 3, unit: 'l' }, scale: 1 }], new Map([['milk', milk]]), prices, opts);
+    expect(basket[0].perStore.pnp).toMatchObject({ packs: 2, cost: 60 });
+  });
+});

@@ -1,0 +1,43 @@
+import react from '@vitejs/plugin-react';
+import { defineConfig } from 'vite';
+import { VitePWA } from 'vite-plugin-pwa';
+
+// BASE_PATH lets the same build serve from a sub-path (e.g. GitHub Pages "/vibe-eating/").
+const base = process.env.BASE_PATH || '/';
+
+export default defineConfig({
+  base,
+  plugins: [
+    react(),
+    VitePWA({
+      registerType: 'autoUpdate',
+      includeAssets: ['icons/*.png', 'icons/*.svg'],
+      manifest: {
+        name: 'Vibe Eating',
+        short_name: 'Vibe Eating',
+        description: 'Recipes for my diet, costed against Checkers, Pick n Pay and Woolworths prices.',
+        theme_color: '#1f7a4d',
+        background_color: '#f6f5f1',
+        display: 'standalone',
+        start_url: base,
+        scope: base,
+        icons: [
+          { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+          { src: 'icons/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        ],
+      },
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}'],
+        // Prices change weekly: try the network first, fall back to the cached copy offline.
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => url.pathname.endsWith('/data/prices.json') || url.pathname.endsWith('/data/history.json'),
+            handler: 'NetworkFirst',
+            options: { cacheName: 'price-data', networkTimeoutSeconds: 5 },
+          },
+        ],
+      },
+    }),
+  ],
+});
