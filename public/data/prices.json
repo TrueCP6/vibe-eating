@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-01T18:32:32.438Z",
+ "generatedAt": "2026-12-01T18:44:58.858Z",
  "stores": {
   "pnp": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:14:12.377Z",
-   "stockCheckedAt": "2026-12-01T14:45:11.082Z",
-   "products": 720,
+   "stockCheckedAt": "2026-12-01T18:45:02.946Z",
+   "products": 12,
    "branch": "Pick n Pay Claremont"
   },
   "woolworths": {
@@ -16267,86 +16267,166 @@
    "pnp": [
     {
      "store": "pnp",
-     "id": "000000000001003077_EA",
-     "name": "Aj's Onion & Garlic Red Chilli Sauce 250ml",
-     "brand": "AJ'S",
-     "price": 38.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Sauces/Chilli-Sauce/aj-s-onion-garlic-red-chilli-sauce-250ml/p/000000000001003077_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6c/h09/28552348368926/silo-product-image-v2-08Nov2025-180025-6009830600095-Straight_on-371000-94_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000781890_EA",
-     "name": "Calisto's Red Chilli Pepe Sauce 250ml",
-     "brand": "CALISTO'S",
-     "price": 44.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Sauces/Hot-Sauces/calisto-s-red-chilli-pepe-sauce-250ml/p/000000000000781890_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h68/h45/32360145780766/silo-product-image-v2-06Jan2026-180104-6009880378357-Straight_on-392068-1805_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000438075_EA",
-     "name": "Bandito's Guadala Red Chilli Sauce 250ml",
-     "brand": "BANDITO'S",
-     "price": 46.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Sauces/Hot-Sauces/bandito-s-guadala-red-chilli-sauce-250ml/p/000000000000438075_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc0/h6e/10571657216030/silo-product-image-v2-03Nov2021-180329-6009611231159-front-2807990-60645_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000001046012_EA",
-     "name": "PnP Roasted Red Pepper & Chilli Pesto 130g",
+     "id": "000000000000537629_EA",
+     "name": "PnP Let's Cook Thai Chillies 50g",
      "brand": "PICK N PAY",
-     "price": 59.99,
+     "price": 15.99,
      "size": {
-      "qty": 130,
+      "qty": 50,
       "unit": "g"
      },
-     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Pesto/pnp-roasted-red-pepper-chilli-pesto-130g/p/000000000001046012_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h7c/h7b/68669906386974/silo-product-image-v2-29Aug2026-060103-6009242284623-Straight_on-462066-280_400Wx400H",
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-let-s-cook-thai-chillies-50g/p/000000000000537629_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h73/h3e/26651813904414/silo-product-image-v2-08Oct2025-180053-6001007262853-Straight_on-359244-506_400Wx400H",
      "inStock": true
     },
     {
      "store": "pnp",
-     "id": "000000000000979066_EA",
-     "name": "Amina's Wonder Spice Red Chilli Paste 125g",
-     "brand": "AMINA'S",
-     "price": 16.99,
+     "id": "000000000000778840_EA",
+     "name": "PnP Bird's Eye Chillies 50g",
+     "brand": "PICK N PAY",
+     "price": 15.99,
      "size": {
-      "qty": 125,
+      "qty": 50,
       "unit": "g"
      },
-     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Spice-Pastes/amina-s-wonder-spice-red-chilli-paste-125g/p/000000000000979066_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h35/h64/12728265867294/silo-product-image-v2-25Jun2025-180038-6009637113439-Straight_on-332139-105_400Wx400H",
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-bird-s-eye-chillies-50g/p/000000000000778840_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8e/h56/81400035704862/silo-product-image-v2-10Oct2026-060051-6001000014947-Straight_on-472934-396_400Wx400H",
      "inStock": true
     },
     {
      "store": "pnp",
-     "id": "000000000000969469_EA",
-     "name": "Salad Farm Gourmet Gluten Free Red Chilli 140g",
-     "brand": "SALAD FARM CC",
-     "price": 44.99,
+     "id": "000000000000537626_EA",
+     "name": "PnP Let's Cook Serrano Chillies 50g",
+     "brand": "PICK N PAY",
+     "price": 15.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-let-s-cook-serrano-chillies-50g/p/000000000000537626_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h4f/h07/81400068866078/silo-product-image-v2-10Oct2026-060050-6001007262822-Straight_on-472950-329_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000458199_EA",
+     "name": "PnP Ginger in Netting",
+     "brand": "PICK N PAY",
+     "price": 32.99,
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-ginger-in-netting/p/000000000000458199_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5e/hf8/67129666109470/silo-product-image-v2-12Aug2026-060040-6001007223229-Straight_on-454465-838_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000895050_EA",
+     "name": "PnP Crushed Garlic & Chilli 100g",
+     "brand": "PICK N PAY",
+     "price": 24.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-crushed-garlic-chilli-100g/p/000000000000895050_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h02/h3c/63044258791454/silo-product-image-v2-26Jun2026-060029-6009218259846-Straight_on-440981-28_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000899922_EA",
+     "name": "PnP Let's Cook Crushed Garlic 100g",
+     "brand": "PICK N PAY",
+     "price": 23.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-let-s-cook-crushed-garlic-100g/p/000000000000899922_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he0/h18/63044262789150/silo-product-image-v2-26Jun2026-060029-6009218132668-Straight_on-440977-27_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000398208_EA",
+     "name": "Hq Foods Pure Crushed Garlic 375ml",
+     "brand": "HQ FOODS CC",
+     "price": 39.99,
+     "size": {
+      "qty": 375,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/hq-foods-pure-crushed-garlic-375ml/p/000000000000398208_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd2/h26/12112802086942/silo-product-image-v2-21May2025-180110-6001475010062-Straight_on-322666-107_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000312407_EA",
+     "name": "PnP Garlic in Netting",
+     "brand": "PICK N PAY",
+     "price": 34.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-garlic-in-netting/p/000000000000312407_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h67/79254909386782/silo-product-image-v2-18Sep2026-060030-6001007342012-Straight_on-467347-745_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000810123_EA",
+     "name": "PnP Crushed Garlic, Ginger & Chilli 60g",
+     "brand": "PICK N PAY",
+     "price": 24.99,
+     "size": {
+      "qty": 60,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-crushed-garlic-ginger-chilli-60g/p/000000000000810123_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h31/hc7/69634353692702/silo-product-image-v2-08Sep2026-060039-6001000493025-Straight_on-464763-3_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000537628_EA",
+     "name": "PnP Let's Cook Jalapeno Chillies 70g",
+     "brand": "PICK N PAY",
+     "price": 15.99,
+     "size": {
+      "qty": 70,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-let-s-cook-jalapeno-chillies-70g/p/000000000000537628_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/hcf/26651921285150/silo-product-image-v2-08Oct2025-180053-6001007262846-Straight_on-359242-588_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000696891_EA",
+     "name": "Staffords Chilli Paste 140g",
+     "brand": "STAFFORD BROTHERS & DRAEGER(PTY)LTD",
+     "price": 49.99,
      "size": {
       "qty": 140,
       "unit": "g"
      },
-     "url": "https://www.pnp.co.za/All-Products/Deli-%26-Party/Dips-%26-Pates/Dips/salad-farm-gourmet-gluten-free-red-chilli-140g/p/000000000000969469_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/heb/h87/46246116753438/silo-product-image-v2-19Mar2026-180045-6002817004626-Straight_on-414772-120_400Wx400H",
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/staffords-chilli-paste-140g/p/000000000000696891_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha9/h6a/11208644231198/silo-product-image-v2-23Jun2023-181049-6001409001197-Straight_on-156684-2816_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000228078_EA",
+     "name": "Hq Foods Crushed Garlic 100ml",
+     "brand": "HQ FOODS CC",
+     "price": 19.99,
+     "size": {
+      "qty": 100,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/hq-foods-crushed-garlic-100ml/p/000000000000228078_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hdb/hf5/11638654861342/silo-product-image-v2-01Apr2025-180338-6001475018921-Straight_on-304429-1162_400Wx400H",
      "inStock": true
     }
    ],
