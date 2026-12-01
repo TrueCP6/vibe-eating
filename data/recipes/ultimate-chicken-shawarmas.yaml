@@ -20,9 +20,7 @@ ingredients:
     substitutes:
       - { ingredient: lactose-free-yoghurt, amount: 4, unit: tbsp }
   - use: { ingredient: olive-oil, amount: 3, unit: tbsp, note: about 2 tbsp for the marinade, a drizzle for frying }
-  - use: { ingredient: sea-salt-flakes, amount: 1, unit: tsp, note: Maldon, a generous amount }
-    substitutes:
-      - { ingredient: salt, amount: 0.5, unit: tsp }
+  - use: { ingredient: salt, amount: 0.5, unit: tsp, note: a generous pinch (the book uses Maldon sea salt flakes) }
   - use: { ingredient: black-pepper, amount: 0.5, unit: tsp, note: freshly ground }
   # To serve
   - use: { ingredient: flatbreads, amount: 8, unit: ea, note: round flatbreads of your choosing }
