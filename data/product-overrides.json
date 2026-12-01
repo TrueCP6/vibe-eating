@@ -2,8 +2,19 @@
   "pnp": {
     "000000000000312407_EA": {
       "name": "PnP Garlic in Netting",
-      "size": { "qty": 150, "unit": "g" },
+      "size": {
+        "qty": 150,
+        "unit": "g"
+      },
       "note": "3 bulbs × ~50 g (about 10 cloves of ~5 g each); the listing gives no weight"
+    },
+    "000000000000458199_EA": {
+      "name": "PnP Ginger in Netting",
+      "size": {
+        "qty": 150,
+        "unit": "g"
+      },
+      "note": "about 150 g per net (from the user); the listing gives no weight"
     }
   }
 }

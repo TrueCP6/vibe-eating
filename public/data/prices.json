@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-01T18:44:58.858Z",
+ "generatedAt": "2026-12-01T18:56:04.740Z",
  "stores": {
   "pnp": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:14:12.377Z",
-   "stockCheckedAt": "2026-12-01T18:45:02.946Z",
-   "products": 12,
+   "stockCheckedAt": "2026-12-01T18:56:11.274Z",
+   "products": 147,
    "branch": "Pick n Pay Claremont"
   },
   "woolworths": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:23:10.193Z",
-   "stockCheckedAt": "2026-12-01T14:35:13.125Z",
-   "products": 12,
+   "stockCheckedAt": "2026-12-01T18:55:32.486Z",
+   "products": 93,
    "branch": "Woolworths Cavendish (store 3701)"
   },
   "checkers": {
@@ -1968,10 +1968,140 @@
    "pnp": [
     {
      "store": "pnp",
-     "id": "000000000000251704_KGM",
-     "name": "PnP Live Well Bulk Lean Beef Mince",
+     "id": "000000000000251704_KGM@900g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (900g)",
+     "brand": "PICK N PAY",
+     "price": 125.99,
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@1000g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (1kg)",
      "brand": "PICK N PAY",
      "price": 139.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@1100g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (1.1kg)",
+     "brand": "PICK N PAY",
+     "price": 153.99,
+     "size": {
+      "qty": 1100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@1200g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (1.2kg)",
+     "brand": "PICK N PAY",
+     "price": 167.99,
+     "size": {
+      "qty": 1200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@1300g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (1.3kg)",
+     "brand": "PICK N PAY",
+     "price": 181.99,
+     "size": {
+      "qty": 1300,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@1400g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (1.4kg)",
+     "brand": "PICK N PAY",
+     "price": 195.99,
+     "size": {
+      "qty": 1400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@2000g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (2kg)",
+     "brand": "PICK N PAY",
+     "price": 279.98,
+     "size": {
+      "qty": 2000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@3000g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (3kg)",
+     "brand": "PICK N PAY",
+     "price": 419.97,
+     "size": {
+      "qty": 3000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@4000g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (4kg)",
+     "brand": "PICK N PAY",
+     "price": 559.96,
+     "size": {
+      "qty": 4000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@5000g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (5kg)",
+     "brand": "PICK N PAY",
+     "price": 699.95,
+     "size": {
+      "qty": 5000,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
      "inStock": true
@@ -1992,6 +2122,118 @@
     },
     {
      "store": "pnp",
+     "id": "000000000000261176_KGM@400g",
+     "name": "PnP Beef Mince (400g)",
+     "brand": "PICK N PAY",
+     "price": 55.6,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000261176_KGM@500g",
+     "name": "PnP Beef Mince (500g)",
+     "brand": "PICK N PAY",
+     "price": 69.5,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000261176_KGM@600g",
+     "name": "PnP Beef Mince (600g)",
+     "brand": "PICK N PAY",
+     "price": 83.39,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000261176_KGM@700g",
+     "name": "PnP Beef Mince (700g)",
+     "brand": "PICK N PAY",
+     "price": 97.29,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000261176_KGM@800g",
+     "name": "PnP Beef Mince (800g)",
+     "brand": "PICK N PAY",
+     "price": 111.19,
+     "size": {
+      "qty": 800,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000261176_KGM@900g",
+     "name": "PnP Beef Mince (900g)",
+     "brand": "PICK N PAY",
+     "price": 125.09,
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000261176_KGM@1000g",
+     "name": "PnP Beef Mince (1kg)",
+     "brand": "PICK N PAY",
+     "price": 138.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000261176_KGM@1500g",
+     "name": "PnP Beef Mince (1.5kg)",
+     "brand": "PICK N PAY",
+     "price": 208.49,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
      "id": "000000000000959740_EA",
      "name": "PnP Ground Beef 400g",
      "brand": "PICK N PAY",
@@ -2006,40 +2248,378 @@
     },
     {
      "store": "pnp",
-     "id": "000000000000261176_KGM",
-     "name": "PnP Beef Mince",
+     "id": "000000000000216597_KGM@400g",
+     "name": "PnP Live Well Lean Beef Mince (400g)",
      "brand": "PICK N PAY",
-     "price": 138.99,
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000216597_KGM",
-     "name": "PnP Live Well Lean Beef Mince",
-     "brand": "PICK N PAY",
-     "price": 144.99,
+     "price": 58,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
      "inStock": true
     },
     {
      "store": "pnp",
-     "id": "000000000000308539_KGM",
-     "name": "PnP Pork & Beef Mince",
+     "id": "000000000000216597_KGM@500g",
+     "name": "PnP Live Well Lean Beef Mince (500g)",
      "brand": "PICK N PAY",
-     "price": 129.99,
+     "price": 72.5,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@600g",
+     "name": "PnP Live Well Lean Beef Mince (600g)",
+     "brand": "PICK N PAY",
+     "price": 86.99,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@700g",
+     "name": "PnP Live Well Lean Beef Mince (700g)",
+     "brand": "PICK N PAY",
+     "price": 101.49,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@800g",
+     "name": "PnP Live Well Lean Beef Mince (800g)",
+     "brand": "PICK N PAY",
+     "price": 115.99,
+     "size": {
+      "qty": 800,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@900g",
+     "name": "PnP Live Well Lean Beef Mince (900g)",
+     "brand": "PICK N PAY",
+     "price": 130.49,
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@1000g",
+     "name": "PnP Live Well Lean Beef Mince (1kg)",
+     "brand": "PICK N PAY",
+     "price": 144.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@2000g",
+     "name": "PnP Live Well Lean Beef Mince (2kg)",
+     "brand": "PICK N PAY",
+     "price": 289.98,
+     "size": {
+      "qty": 2000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@3000g",
+     "name": "PnP Live Well Lean Beef Mince (3kg)",
+     "brand": "PICK N PAY",
+     "price": 434.97,
+     "size": {
+      "qty": 3000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@4000g",
+     "name": "PnP Live Well Lean Beef Mince (4kg)",
+     "brand": "PICK N PAY",
+     "price": 579.96,
+     "size": {
+      "qty": 4000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@5000g",
+     "name": "PnP Live Well Lean Beef Mince (5kg)",
+     "brand": "PICK N PAY",
+     "price": 724.95,
+     "size": {
+      "qty": 5000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@400g",
+     "name": "PnP Pork & Beef Mince (400g)",
+     "brand": "PICK N PAY",
+     "price": 52,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
      "inStock": true
     },
     {
      "store": "pnp",
-     "id": "000000000000195544_KGM",
-     "name": "PnP Extra Lean Beef Mince",
+     "id": "000000000000308539_KGM@500g",
+     "name": "PnP Pork & Beef Mince (500g)",
      "brand": "PICK N PAY",
-     "price": 149.99,
+     "price": 65,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@600g",
+     "name": "PnP Pork & Beef Mince (600g)",
+     "brand": "PICK N PAY",
+     "price": 77.99,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@700g",
+     "name": "PnP Pork & Beef Mince (700g)",
+     "brand": "PICK N PAY",
+     "price": 90.99,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@750g",
+     "name": "PnP Pork & Beef Mince (750g)",
+     "brand": "PICK N PAY",
+     "price": 97.49,
+     "size": {
+      "qty": 750,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@800g",
+     "name": "PnP Pork & Beef Mince (800g)",
+     "brand": "PICK N PAY",
+     "price": 103.99,
+     "size": {
+      "qty": 800,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@900g",
+     "name": "PnP Pork & Beef Mince (900g)",
+     "brand": "PICK N PAY",
+     "price": 116.99,
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@1000g",
+     "name": "PnP Pork & Beef Mince (1kg)",
+     "brand": "PICK N PAY",
+     "price": 129.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@1100g",
+     "name": "PnP Pork & Beef Mince (1.1kg)",
+     "brand": "PICK N PAY",
+     "price": 142.99,
+     "size": {
+      "qty": 1100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@1200g",
+     "name": "PnP Pork & Beef Mince (1.2kg)",
+     "brand": "PICK N PAY",
+     "price": 155.99,
+     "size": {
+      "qty": 1200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000195544_KGM@1500g",
+     "name": "PnP Extra Lean Beef Mince (1.5kg)",
+     "brand": "PICK N PAY",
+     "price": 224.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-lean-beef-mince/p/000000000000195544_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfe/hd3/69771847565342/silo-product-image-v2-10Sep2026-060047-2009056000000-Straight_on-465587-257_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000195544_KGM@2000g",
+     "name": "PnP Extra Lean Beef Mince (2kg)",
+     "brand": "PICK N PAY",
+     "price": 299.98,
+     "size": {
+      "qty": 2000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-lean-beef-mince/p/000000000000195544_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfe/hd3/69771847565342/silo-product-image-v2-10Sep2026-060047-2009056000000-Straight_on-465587-257_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000195544_KGM@2500g",
+     "name": "PnP Extra Lean Beef Mince (2.5kg)",
+     "brand": "PICK N PAY",
+     "price": 374.98,
+     "size": {
+      "qty": 2500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-lean-beef-mince/p/000000000000195544_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfe/hd3/69771847565342/silo-product-image-v2-10Sep2026-060047-2009056000000-Straight_on-465587-257_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000195544_KGM@3000g",
+     "name": "PnP Extra Lean Beef Mince (3kg)",
+     "brand": "PICK N PAY",
+     "price": 449.97,
+     "size": {
+      "qty": 3000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-lean-beef-mince/p/000000000000195544_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfe/hd3/69771847565342/silo-product-image-v2-10Sep2026-060047-2009056000000-Straight_on-465587-257_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000195544_KGM@4000g",
+     "name": "PnP Extra Lean Beef Mince (4kg)",
+     "brand": "PICK N PAY",
+     "price": 599.96,
+     "size": {
+      "qty": 4000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-lean-beef-mince/p/000000000000195544_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfe/hd3/69771847565342/silo-product-image-v2-10Sep2026-060047-2009056000000-Straight_on-465587-257_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000195544_KGM@5000g",
+     "name": "PnP Extra Lean Beef Mince (5kg)",
+     "brand": "PICK N PAY",
+     "price": 749.95,
+     "size": {
+      "qty": 5000,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-lean-beef-mince/p/000000000000195544_KGM",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfe/hd3/69771847565342/silo-product-image-v2-10Sep2026-060047-2009056000000-Straight_on-465587-257_400Wx400H",
      "inStock": true
@@ -2060,23 +2640,274 @@
     },
     {
      "store": "pnp",
-     "id": "000000000000725591_KGM",
-     "name": "PnP Egte Braai Griller",
+     "id": "000000000000725591_KGM@400g",
+     "name": "PnP Egte Braai Griller (400g)",
      "brand": "PICK N PAY",
-     "price": 79.99,
+     "price": 32,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
      "inStock": true
     },
     {
      "store": "pnp",
-     "id": "000000000000111004_KGM",
-     "name": "PnP Bulk Farmstyle Boerewors P/kg",
+     "id": "000000000000725591_KGM@600g",
+     "name": "PnP Egte Braai Griller (600g)",
+     "brand": "PICK N PAY",
+     "price": 47.99,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000725591_KGM@800g",
+     "name": "PnP Egte Braai Griller (800g)",
+     "brand": "PICK N PAY",
+     "price": 63.99,
+     "size": {
+      "qty": 800,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000725591_KGM@1000g",
+     "name": "PnP Egte Braai Griller (1kg)",
+     "brand": "PICK N PAY",
+     "price": 79.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000725591_KGM@1500g",
+     "name": "PnP Egte Braai Griller (1.5kg)",
+     "brand": "PICK N PAY",
+     "price": 119.98,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000725591_KGM@2000g",
+     "name": "PnP Egte Braai Griller (2kg)",
+     "brand": "PICK N PAY",
+     "price": 159.98,
+     "size": {
+      "qty": 2000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000725591_KGM@3000g",
+     "name": "PnP Egte Braai Griller (3kg)",
+     "brand": "PICK N PAY",
+     "price": 239.97,
+     "size": {
+      "qty": 3000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000725591_KGM@4000g",
+     "name": "PnP Egte Braai Griller (4kg)",
+     "brand": "PICK N PAY",
+     "price": 319.96,
+     "size": {
+      "qty": 4000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000725591_KGM@5000g",
+     "name": "PnP Egte Braai Griller (5kg)",
+     "brand": "PICK N PAY",
+     "price": 399.95,
+     "size": {
+      "qty": 5000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@900g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (900g)",
+     "brand": "PICK N PAY",
+     "price": 89.99,
+     "wasPrice": 107.99,
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@1000g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (1kg)",
      "brand": "PICK N PAY",
      "price": 99.99,
      "wasPrice": 119.99,
      "size": {
       "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@1100g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (1.1kg)",
+     "brand": "PICK N PAY",
+     "price": 109.99,
+     "wasPrice": 131.99,
+     "size": {
+      "qty": 1100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@1200g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (1.2kg)",
+     "brand": "PICK N PAY",
+     "price": 119.99,
+     "wasPrice": 143.99,
+     "size": {
+      "qty": 1200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@1300g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (1.3kg)",
+     "brand": "PICK N PAY",
+     "price": 129.99,
+     "wasPrice": 155.99,
+     "size": {
+      "qty": 1300,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@1400g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (1.4kg)",
+     "brand": "PICK N PAY",
+     "price": 139.99,
+     "wasPrice": 167.99,
+     "size": {
+      "qty": 1400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@2000g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (2kg)",
+     "brand": "PICK N PAY",
+     "price": 199.98,
+     "wasPrice": 239.98,
+     "size": {
+      "qty": 2000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@3000g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (3kg)",
+     "brand": "PICK N PAY",
+     "price": 299.97,
+     "wasPrice": 359.97,
+     "size": {
+      "qty": 3000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@4000g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (4kg)",
+     "brand": "PICK N PAY",
+     "price": 399.96,
+     "wasPrice": 479.96,
+     "size": {
+      "qty": 4000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@5000g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (5kg)",
+     "brand": "PICK N PAY",
+     "price": 499.95,
+     "wasPrice": 599.95,
+     "size": {
+      "qty": 5000,
       "unit": "g"
      },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
@@ -2099,10 +2930,140 @@
     },
     {
      "store": "pnp",
-     "id": "000000000000179658_KGM",
-     "name": "PnP Extra Trim Lean Beef Mince",
+     "id": "000000000000179658_KGM@400g",
+     "name": "PnP Extra Trim Lean Beef Mince (400g)",
+     "brand": "PICK N PAY",
+     "price": 62,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-trim-lean-beef-mince/p/000000000000179658_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hff/h6a/11462157926430/silo-product-image-v2-06Aug2024-180056-2009052000000-Straight_on-238945-10_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000179658_KGM@500g",
+     "name": "PnP Extra Trim Lean Beef Mince (500g)",
+     "brand": "PICK N PAY",
+     "price": 77.5,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-trim-lean-beef-mince/p/000000000000179658_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hff/h6a/11462157926430/silo-product-image-v2-06Aug2024-180056-2009052000000-Straight_on-238945-10_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000179658_KGM@600g",
+     "name": "PnP Extra Trim Lean Beef Mince (600g)",
+     "brand": "PICK N PAY",
+     "price": 92.99,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-trim-lean-beef-mince/p/000000000000179658_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hff/h6a/11462157926430/silo-product-image-v2-06Aug2024-180056-2009052000000-Straight_on-238945-10_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000179658_KGM@700g",
+     "name": "PnP Extra Trim Lean Beef Mince (700g)",
+     "brand": "PICK N PAY",
+     "price": 108.49,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-trim-lean-beef-mince/p/000000000000179658_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hff/h6a/11462157926430/silo-product-image-v2-06Aug2024-180056-2009052000000-Straight_on-238945-10_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000179658_KGM@750g",
+     "name": "PnP Extra Trim Lean Beef Mince (750g)",
+     "brand": "PICK N PAY",
+     "price": 116.24,
+     "size": {
+      "qty": 750,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-trim-lean-beef-mince/p/000000000000179658_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hff/h6a/11462157926430/silo-product-image-v2-06Aug2024-180056-2009052000000-Straight_on-238945-10_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000179658_KGM@800g",
+     "name": "PnP Extra Trim Lean Beef Mince (800g)",
+     "brand": "PICK N PAY",
+     "price": 123.99,
+     "size": {
+      "qty": 800,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-trim-lean-beef-mince/p/000000000000179658_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hff/h6a/11462157926430/silo-product-image-v2-06Aug2024-180056-2009052000000-Straight_on-238945-10_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000179658_KGM@900g",
+     "name": "PnP Extra Trim Lean Beef Mince (900g)",
+     "brand": "PICK N PAY",
+     "price": 139.49,
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-trim-lean-beef-mince/p/000000000000179658_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hff/h6a/11462157926430/silo-product-image-v2-06Aug2024-180056-2009052000000-Straight_on-238945-10_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000179658_KGM@1000g",
+     "name": "PnP Extra Trim Lean Beef Mince (1kg)",
      "brand": "PICK N PAY",
      "price": 154.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-trim-lean-beef-mince/p/000000000000179658_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hff/h6a/11462157926430/silo-product-image-v2-06Aug2024-180056-2009052000000-Straight_on-238945-10_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000179658_KGM@1100g",
+     "name": "PnP Extra Trim Lean Beef Mince (1.1kg)",
+     "brand": "PICK N PAY",
+     "price": 170.49,
+     "size": {
+      "qty": 1100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-trim-lean-beef-mince/p/000000000000179658_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hff/h6a/11462157926430/silo-product-image-v2-06Aug2024-180056-2009052000000-Straight_on-238945-10_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000179658_KGM@1200g",
+     "name": "PnP Extra Trim Lean Beef Mince (1.2kg)",
+     "brand": "PICK N PAY",
+     "price": 185.99,
+     "size": {
+      "qty": 1200,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-trim-lean-beef-mince/p/000000000000179658_KGM",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hff/h6a/11462157926430/silo-product-image-v2-06Aug2024-180056-2009052000000-Straight_on-238945-10_400Wx400H",
      "inStock": true
@@ -2255,15 +3216,15 @@
     },
     {
      "store": "woolworths",
-     "id": "6001009032447",
-     "name": "Halaal Lean Beef Mince 500 g",
-     "price": 74.99,
+     "id": "6009223531906",
+     "name": "Wagyu Beef Mince 500 g",
+     "price": 109.99,
      "size": {
       "qty": 500,
       "unit": "g"
      },
-     "url": "https://www.woolworths.co.za/prod/_/A-6001009032447",
-     "image": "https://assets.woolworthsstatic.co.za/Halaal-Lean-Beef-Mince-500-g-6001009032447.jpg?V=mpOz&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA4LTE4LzYwMDEwMDkwMzI0NDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223531906",
+     "image": "https://assets.woolworthsstatic.co.za/Wagyu-Beef-Mince-500-g-6009223531906.jpg?V=B1nT&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA5LTE0LzYwMDkyMjM1MzE5MDZfaGVyby5qcGcifQ&&w=310&q=85",
      "inStock": true
     }
    ],
@@ -9063,510 +10024,6 @@
      },
      "url": "https://www.checkers.co.za/search?Search=Bananas%20650g",
      "image": "https://catalog.sixty60.co.za/v2/files/6a5f7c61b8312eaf144f3bed?width=600&height=600",
-     "inStock": false
-    }
-   ]
-  },
-  "apples": {
-   "pnp": [
-    {
-     "store": "pnp",
-     "id": "000000000000672959_EA",
-     "name": "PnP Kidz Red Apples 1kg",
-     "brand": "PICK N PAY",
-     "price": 24.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-kidz-red-apples-1kg/p/000000000000672959_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hdf/h65/11187006341150/silo-product-image-v2-01Jun2023-181712-6001007301668-Straight_on-138625-3440_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000672908_EA",
-     "name": "PnP Golden Delicious Apples 1.5kg",
-     "brand": "PICK N PAY",
-     "price": 34.99,
-     "size": {
-      "qty": 1500,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-golden-delicious-apples-1-5kg/p/000000000000672908_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h97/hc8/62498805547038/silo-product-image-v2-19Jun2026-060047-6001007300845-Straight_on-439663-599_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000672950_EA",
-     "name": "PnP Top Red Apples 1.5kg",
-     "brand": "PICK N PAY",
-     "price": 39.99,
-     "size": {
-      "qty": 1500,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-top-red-apples-1-5kg/p/000000000000672950_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h43/hba/79174332416030/silo-product-image-v2-17Sep2026-060039-6001007301453-Straight_on-466985-477_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000672944_EA",
-     "name": "PnP Kidz Yellow Apples 1kg",
-     "brand": "PICK N PAY",
-     "price": 24.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-kidz-yellow-apples-1kg/p/000000000000672944_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6c/h2b/11126010282014/silo-product-image-v2-16Mar2023-184651-6001007301309-Straight_on-103811-10636_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000672935_EA",
-     "name": "PnP Granny Smith Apples 1.5kg",
-     "brand": "PICK N PAY",
-     "price": 39.99,
-     "size": {
-      "qty": 1500,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-granny-smith-apples-1-5kg/p/000000000000672935_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h44/hd2/79174420660254/silo-product-image-v2-17Sep2026-060039-6001007301149-Straight_on-466983-537_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000262130_EA",
-     "name": "PnP Honey Red Apples 1kg",
-     "brand": "PICK N PAY",
-     "price": 36.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-honey-red-apples-1kg/p/000000000000262130_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9e/h90/14356527546398/silo-product-image-v2-09Aug2025-180048-6001007035631-Straight_on-341828-696_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000672900_EA",
-     "name": "PnP Fuji Apples 1.5kg",
-     "brand": "PICK N PAY",
-     "price": 32.99,
-     "size": {
-      "qty": 1500,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-fuji-apples-1-5kg/p/000000000000672900_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h78/h73/66731944181790/silo-product-image-v2-07Aug2026-060041-6001007300623-Straight_on-452329-514_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000761804_EA",
-     "name": "PnP Joya Apples 1kg",
-     "brand": "PICK N PAY",
-     "price": 36.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-joya-apples-1kg/p/000000000000761804_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h7c/ha1/11398661537822/silo-product-image-v2-09Apr2024-170858-6001000006768-Straight_on-38079-1215_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000741766_EA",
-     "name": "PnP Apples Seasonal 1.5kg",
-     "brand": "PICK N PAY",
-     "price": 36.99,
-     "size": {
-      "qty": 1500,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-apples-seasonal-1-5kg/p/000000000000741766_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h20/ha9/66731970986014/silo-product-image-v2-07Aug2026-060041-6001007336141-Straight_on-452343-594_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000989704_EA",
-     "name": "PnP Giga Apples 1kg",
-     "brand": "PICK N PAY",
-     "price": 34.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-giga-apples-1kg/p/000000000000989704_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h24/hdc/29571052634142/silo-product-image-v2-25Nov2025-180043-6009229398565-Straight_on-378524-122_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000672929_EA",
-     "name": "PnP Golden Delicious Apples 4 Pack",
-     "brand": "PICK N PAY",
-     "price": 27.99,
-     "size": {
-      "qty": 4,
-      "unit": "ea"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-golden-delicious-apples-4-pack/p/000000000000672929_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd9/h6d/62498808332318/silo-product-image-v2-19Jun2026-060047-6001007301002-Straight_on-439667-596_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000458036_EA",
-     "name": "PnP Golden Apple",
-     "brand": "PICK N PAY",
-     "price": 6.99,
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-golden-apple/p/000000000000458036_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hbb/h00/83197023158302/silo-product-image-v2-28Oct2026-060053-01000627-Straight_on-479974-62_400Wx400H",
-     "inStock": true
-    }
-   ],
-   "woolworths": [
-    {
-     "store": "woolworths",
-     "id": "20051396",
-     "name": "Pink Lady® Apples 1 kg",
-     "price": 42.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20051396",
-     "image": "https://assets.woolworthsstatic.co.za/Pink-Lady-Apples-1-kg-20051396.jpg?V=CO8U&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTIxLzIwMDUxMzk2X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20069322",
-     "name": "Kids™ Sweetest Little Red Apples 1 kg",
-     "brand": "Kids",
-     "price": 39.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20069322",
-     "image": "https://assets.woolworthsstatic.co.za/Kids-Sweetest-Little-Red-Apples-1-kg-20069322.jpg?V=CZdZ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTMxLzIwMDY5MzIyX2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20016388",
-     "name": "Golden Delicious Apples 1.5 kg",
-     "price": 38.99,
-     "size": {
-      "qty": 1500,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20016388",
-     "image": "https://assets.woolworthsstatic.co.za/Golden-Delicious-Apples-1-5-kg-20016388.jpg?V=W8wk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTIxLzIwMDE2Mzg4X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20051518",
-     "name": "Top Red Apples 1.5 kg",
-     "price": 56.99,
-     "size": {
-      "qty": 1500,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20051518",
-     "image": "https://assets.woolworthsstatic.co.za/Top-Red-Apples-1-5-kg-20051518.jpg?V=r5ya&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTIxLzIwMDUxNTE4X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20016425",
-     "name": "Granny Smith Apples 1.5 kg",
-     "price": 44.99,
-     "size": {
-      "qty": 1500,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20016425",
-     "image": "https://assets.woolworthsstatic.co.za/Granny-Smith-Apples-1-5-kg-20016425.jpg?V=4sBk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTIyLzIwMDE2NDI1X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20199487",
-     "name": "Kids™ Sweet Baby Golden Apples 1 kg",
-     "brand": "Kids",
-     "price": 34.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20199487",
-     "image": "https://assets.woolworthsstatic.co.za/Kids-Sweet-Baby-Golden-Apples-1-kg-20199487.jpg?V=Gcop&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA5LTIwLzIwMTk5NDg3X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20044138",
-     "name": "Top Red Apples 4 pk",
-     "price": 30.99,
-     "size": {
-      "qty": 4,
-      "unit": "ea"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20044138",
-     "image": "https://assets.woolworthsstatic.co.za/Top-Red-Apples-4-pk-20044138.jpg?V=lWHm&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTA1LzIwMDQ0MTM4X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20069285",
-     "name": "Seasonal Apples 1.5 kg",
-     "price": 33.99,
-     "size": {
-      "qty": 1500,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20069285",
-     "image": "https://assets.woolworthsstatic.co.za/Seasonal-Apples-1-5-kg-20069285.jpg?V=XQBi&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTIyLzIwMDY5Mjg1X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009182264549",
-     "name": "Joya® Apples 4 pk",
-     "price": 31.99,
-     "size": {
-      "qty": 4,
-      "unit": "ea"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009182264549",
-     "image": "https://assets.woolworthsstatic.co.za/Joya-Apples-4-pk-6009182264549.jpg?V=XOSR&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTA1LzYwMDkxODIyNjQ1NDlfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20016371",
-     "name": "Golden Delicious Apples 4 pk",
-     "price": 28.99,
-     "size": {
-      "qty": 4,
-      "unit": "ea"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20016371",
-     "image": "https://assets.woolworthsstatic.co.za/Golden-Delicious-Apples-4-pk-20016371.jpg?V=6QG$&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTA1LzIwMDE2MzcxX2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009184335803",
-     "name": "Joya® Apples 1 kg",
-     "price": 40.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009184335803",
-     "image": "https://assets.woolworthsstatic.co.za/Joya-Apples-1-kg-6009184335803.jpg?V=LL$T&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA4LTIzLzYwMDkxODQzMzU4MDNfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009249203542",
-     "name": "Cripps Red Apples 1.5 kg",
-     "price": 36.99,
-     "size": {
-      "qty": 1500,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009249203542",
-     "image": "https://assets.woolworthsstatic.co.za/Cripps-Red-Apples-1-5-kg-6009249203542.jpg?V=wlIQ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTEwLTE2LzYwMDkyNDkyMDM1NDJfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    }
-   ],
-   "checkers": [
-    {
-     "store": "checkers",
-     "id": "5d3af63af434cf8420737d7b",
-     "name": "Golden Delicious Apples 1.5kg",
-     "brand": "Freshmark",
-     "price": 32.99,
-     "wasPrice": 3299,
-     "size": {
-      "qty": 1500,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Golden%20Delicious%20Apples%201.5kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5f792b2571480667da26b8?width=600&height=600",
-     "inStock": true
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af63af434cf8420737d79",
-     "name": "Top Red Apples 1.5kg",
-     "brand": "Freshmark",
-     "price": 39.99,
-     "wasPrice": 3999,
-     "size": {
-      "qty": 1500,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Top%20Red%20Apples%201.5kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a694698705c0e69aeb16425?width=600&height=600",
-     "inStock": true
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af648f434cf842073829f",
-     "name": "Pink Lady™ Apples 1kg",
-     "brand": "Pink Lady",
-     "price": 32.99,
-     "wasPrice": 3299,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Pink%20Lady%E2%84%A2%20Apples%201kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a6946a60a06b41428adb67c?width=600&height=600",
-     "inStock": true
-    },
-    {
-     "store": "checkers",
-     "id": "6113b9a6f28983df0df7fd86",
-     "name": "Hyper Value Golden Delicious Apples 2kg",
-     "brand": "Hyper Value",
-     "price": 39.99,
-     "wasPrice": 3999,
-     "promo": "Buy 3 & Save 15%",
-     "size": {
-      "qty": 2000,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Hyper%20Value%20Golden%20Delicious%20Apples%202kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5f804521dd1ce0b2bf8be3?width=600&height=600",
-     "inStock": true
-    },
-    {
-     "store": "checkers",
-     "id": "5db2b6ab280e5b57ebe9a228",
-     "name": "Cripps Pink Apples 1.5kg",
-     "brand": "Freshmark",
-     "price": 32.99,
-     "wasPrice": 3299,
-     "size": {
-      "qty": 1500,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Cripps%20Pink%20Apples%201.5kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5f797db8312eaf144f3772?width=600&height=600",
-     "inStock": true
-    },
-    {
-     "store": "checkers",
-     "id": "6113b9a6f28983df0df7fd87",
-     "name": "Hyper Value Red Apples 2kg",
-     "brand": "Hyper Value",
-     "price": 39.99,
-     "wasPrice": 3999,
-     "promo": "Buy 3 & Save 15%",
-     "size": {
-      "qty": 2000,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Hyper%20Value%20Red%20Apples%202kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5f805c78dbbdb2a4008214?width=600&height=600",
-     "inStock": true
-    },
-    {
-     "store": "checkers",
-     "id": "5db2b6aa280e5b57ebe9a226",
-     "name": "Cripps Red Apples 1.5kg",
-     "brand": "Freshmark",
-     "price": 32.99,
-     "wasPrice": 3299,
-     "size": {
-      "qty": 1500,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Cripps%20Red%20Apples%201.5kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5f795274fc8960841df16f?width=600&height=600",
-     "inStock": true
-    },
-    {
-     "store": "checkers",
-     "id": "61a5c624807db37fcb388e6f",
-     "name": "Extra Large Top Red Apple",
-     "brand": "Freshmark",
-     "price": 4.99,
-     "wasPrice": 499,
-     "url": "https://www.checkers.co.za/search?Search=Extra%20Large%20Top%20Red%20Apple",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a6948abbcbd045fb3491721?width=600&height=600",
-     "inStock": true
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af63af434cf8420737d7d",
-     "name": "Starking Apples 1.5kg",
-     "brand": "Freshmark",
-     "price": 32.99,
-     "wasPrice": 3299,
-     "size": {
-      "qty": 1500,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Starking%20Apples%201.5kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a6947224705ecdafb25e021?width=600&height=600",
-     "inStock": true
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af63af434cf8420737d99",
-     "name": "Frooties™ Mini Red Apples 8s",
-     "brand": "Freshmark",
-     "price": 19.99,
-     "wasPrice": 1999,
-     "size": {
-      "qty": 8,
-      "unit": "ea"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Frooties%E2%84%A2%20Mini%20Red%20Apples%208s",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5afe5dd976ba887ca8fe08?width=600&height=600",
-     "inStock": true
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af648f434cf842073826b",
-     "name": "Extra Large Granny Smith Apple",
-     "brand": "Freshmark",
-     "price": 4.99,
-     "wasPrice": 499,
-     "url": "https://www.checkers.co.za/search?Search=Extra%20Large%20Granny%20Smith%20Apple",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a6946b0ed6f4d726f9f6d2d?width=600&height=600",
-     "inStock": true
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af63af434cf8420737d7a",
-     "name": "Granny Smith Apples 1.5kg",
-     "brand": "Freshmark",
-     "price": 32.99,
-     "wasPrice": 3299,
-     "size": {
-      "qty": 1500,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Granny%20Smith%20Apples%201.5kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5f7bec745efcce53fcd47a?width=600&height=600",
      "inStock": false
     }
    ]
@@ -22760,10 +23217,140 @@
    "pnp": [
     {
      "store": "pnp",
-     "id": "000000000000251704_KGM",
-     "name": "PnP Live Well Bulk Lean Beef Mince",
+     "id": "000000000000251704_KGM@900g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (900g)",
+     "brand": "PICK N PAY",
+     "price": 125.99,
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@1000g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (1kg)",
      "brand": "PICK N PAY",
      "price": 139.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@1100g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (1.1kg)",
+     "brand": "PICK N PAY",
+     "price": 153.99,
+     "size": {
+      "qty": 1100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@1200g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (1.2kg)",
+     "brand": "PICK N PAY",
+     "price": 167.99,
+     "size": {
+      "qty": 1200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@1300g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (1.3kg)",
+     "brand": "PICK N PAY",
+     "price": 181.99,
+     "size": {
+      "qty": 1300,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@1400g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (1.4kg)",
+     "brand": "PICK N PAY",
+     "price": 195.99,
+     "size": {
+      "qty": 1400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@2000g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (2kg)",
+     "brand": "PICK N PAY",
+     "price": 279.98,
+     "size": {
+      "qty": 2000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@3000g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (3kg)",
+     "brand": "PICK N PAY",
+     "price": 419.97,
+     "size": {
+      "qty": 3000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@4000g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (4kg)",
+     "brand": "PICK N PAY",
+     "price": 559.96,
+     "size": {
+      "qty": 4000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251704_KGM@5000g",
+     "name": "PnP Live Well Bulk Lean Beef Mince (5kg)",
+     "brand": "PICK N PAY",
+     "price": 699.95,
+     "size": {
+      "qty": 5000,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-bulk-lean-beef-mince/p/000000000000251704_KGM",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h89/11447241670686/silo-product-image-v2-15Jul2024-131527-2009712000000-Straight_on-231176-1391_400Wx400H",
      "inStock": true
@@ -22784,30 +23371,350 @@
     },
     {
      "store": "pnp",
-     "id": "000000000000195544_KGM",
-     "name": "PnP Extra Lean Beef Mince",
+     "id": "000000000000195544_KGM@1500g",
+     "name": "PnP Extra Lean Beef Mince (1.5kg)",
      "brand": "PICK N PAY",
-     "price": 149.99,
+     "price": 224.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-lean-beef-mince/p/000000000000195544_KGM",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfe/hd3/69771847565342/silo-product-image-v2-10Sep2026-060047-2009056000000-Straight_on-465587-257_400Wx400H",
      "inStock": true
     },
     {
      "store": "pnp",
-     "id": "000000000000261176_KGM",
-     "name": "PnP Beef Mince",
+     "id": "000000000000195544_KGM@2000g",
+     "name": "PnP Extra Lean Beef Mince (2kg)",
      "brand": "PICK N PAY",
-     "price": 138.99,
+     "price": 299.98,
+     "size": {
+      "qty": 2000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-lean-beef-mince/p/000000000000195544_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfe/hd3/69771847565342/silo-product-image-v2-10Sep2026-060047-2009056000000-Straight_on-465587-257_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000195544_KGM@2500g",
+     "name": "PnP Extra Lean Beef Mince (2.5kg)",
+     "brand": "PICK N PAY",
+     "price": 374.98,
+     "size": {
+      "qty": 2500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-lean-beef-mince/p/000000000000195544_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfe/hd3/69771847565342/silo-product-image-v2-10Sep2026-060047-2009056000000-Straight_on-465587-257_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000195544_KGM@3000g",
+     "name": "PnP Extra Lean Beef Mince (3kg)",
+     "brand": "PICK N PAY",
+     "price": 449.97,
+     "size": {
+      "qty": 3000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-lean-beef-mince/p/000000000000195544_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfe/hd3/69771847565342/silo-product-image-v2-10Sep2026-060047-2009056000000-Straight_on-465587-257_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000195544_KGM@4000g",
+     "name": "PnP Extra Lean Beef Mince (4kg)",
+     "brand": "PICK N PAY",
+     "price": 599.96,
+     "size": {
+      "qty": 4000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-lean-beef-mince/p/000000000000195544_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfe/hd3/69771847565342/silo-product-image-v2-10Sep2026-060047-2009056000000-Straight_on-465587-257_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000195544_KGM@5000g",
+     "name": "PnP Extra Lean Beef Mince (5kg)",
+     "brand": "PICK N PAY",
+     "price": 749.95,
+     "size": {
+      "qty": 5000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-extra-lean-beef-mince/p/000000000000195544_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfe/hd3/69771847565342/silo-product-image-v2-10Sep2026-060047-2009056000000-Straight_on-465587-257_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000261176_KGM@400g",
+     "name": "PnP Beef Mince (400g)",
+     "brand": "PICK N PAY",
+     "price": 55.6,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
      "inStock": true
     },
     {
      "store": "pnp",
-     "id": "000000000000216597_KGM",
-     "name": "PnP Live Well Lean Beef Mince",
+     "id": "000000000000261176_KGM@500g",
+     "name": "PnP Beef Mince (500g)",
+     "brand": "PICK N PAY",
+     "price": 69.5,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000261176_KGM@600g",
+     "name": "PnP Beef Mince (600g)",
+     "brand": "PICK N PAY",
+     "price": 83.39,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000261176_KGM@700g",
+     "name": "PnP Beef Mince (700g)",
+     "brand": "PICK N PAY",
+     "price": 97.29,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000261176_KGM@800g",
+     "name": "PnP Beef Mince (800g)",
+     "brand": "PICK N PAY",
+     "price": 111.19,
+     "size": {
+      "qty": 800,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000261176_KGM@900g",
+     "name": "PnP Beef Mince (900g)",
+     "brand": "PICK N PAY",
+     "price": 125.09,
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000261176_KGM@1000g",
+     "name": "PnP Beef Mince (1kg)",
+     "brand": "PICK N PAY",
+     "price": 138.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000261176_KGM@1500g",
+     "name": "PnP Beef Mince (1.5kg)",
+     "brand": "PICK N PAY",
+     "price": 208.49,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-beef-mince/p/000000000000261176_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hc7/80407672619038/silo-product-image-v2-30Sep2026-060109-2009054000000-Straight_on-469507-492_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@400g",
+     "name": "PnP Live Well Lean Beef Mince (400g)",
+     "brand": "PICK N PAY",
+     "price": 58,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@500g",
+     "name": "PnP Live Well Lean Beef Mince (500g)",
+     "brand": "PICK N PAY",
+     "price": 72.5,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@600g",
+     "name": "PnP Live Well Lean Beef Mince (600g)",
+     "brand": "PICK N PAY",
+     "price": 86.99,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@700g",
+     "name": "PnP Live Well Lean Beef Mince (700g)",
+     "brand": "PICK N PAY",
+     "price": 101.49,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@800g",
+     "name": "PnP Live Well Lean Beef Mince (800g)",
+     "brand": "PICK N PAY",
+     "price": 115.99,
+     "size": {
+      "qty": 800,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@900g",
+     "name": "PnP Live Well Lean Beef Mince (900g)",
+     "brand": "PICK N PAY",
+     "price": 130.49,
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@1000g",
+     "name": "PnP Live Well Lean Beef Mince (1kg)",
      "brand": "PICK N PAY",
      "price": 144.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@2000g",
+     "name": "PnP Live Well Lean Beef Mince (2kg)",
+     "brand": "PICK N PAY",
+     "price": 289.98,
+     "size": {
+      "qty": 2000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@3000g",
+     "name": "PnP Live Well Lean Beef Mince (3kg)",
+     "brand": "PICK N PAY",
+     "price": 434.97,
+     "size": {
+      "qty": 3000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@4000g",
+     "name": "PnP Live Well Lean Beef Mince (4kg)",
+     "brand": "PICK N PAY",
+     "price": 579.96,
+     "size": {
+      "qty": 4000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000216597_KGM@5000g",
+     "name": "PnP Live Well Lean Beef Mince (5kg)",
+     "brand": "PICK N PAY",
+     "price": 724.95,
+     "size": {
+      "qty": 5000,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-live-well-lean-beef-mince/p/000000000000216597_KGM",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h75/44012871647262/silo-product-image-v2-18Feb2026-180122-2009053000000-Straight_on-404038-103_400Wx400H",
      "inStock": true
@@ -22856,10 +23763,140 @@
     },
     {
      "store": "pnp",
-     "id": "000000000000308539_KGM",
-     "name": "PnP Pork & Beef Mince",
+     "id": "000000000000308539_KGM@400g",
+     "name": "PnP Pork & Beef Mince (400g)",
+     "brand": "PICK N PAY",
+     "price": 52,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@500g",
+     "name": "PnP Pork & Beef Mince (500g)",
+     "brand": "PICK N PAY",
+     "price": 65,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@600g",
+     "name": "PnP Pork & Beef Mince (600g)",
+     "brand": "PICK N PAY",
+     "price": 77.99,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@700g",
+     "name": "PnP Pork & Beef Mince (700g)",
+     "brand": "PICK N PAY",
+     "price": 90.99,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@750g",
+     "name": "PnP Pork & Beef Mince (750g)",
+     "brand": "PICK N PAY",
+     "price": 97.49,
+     "size": {
+      "qty": 750,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@800g",
+     "name": "PnP Pork & Beef Mince (800g)",
+     "brand": "PICK N PAY",
+     "price": 103.99,
+     "size": {
+      "qty": 800,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@900g",
+     "name": "PnP Pork & Beef Mince (900g)",
+     "brand": "PICK N PAY",
+     "price": 116.99,
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@1000g",
+     "name": "PnP Pork & Beef Mince (1kg)",
      "brand": "PICK N PAY",
      "price": 129.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@1100g",
+     "name": "PnP Pork & Beef Mince (1.1kg)",
+     "brand": "PICK N PAY",
+     "price": 142.99,
+     "size": {
+      "qty": 1100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000308539_KGM@1200g",
+     "name": "PnP Pork & Beef Mince (1.2kg)",
+     "brand": "PICK N PAY",
+     "price": 155.99,
+     "size": {
+      "qty": 1200,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Beef/Burgers%2C-Mince-%26-Sausage/pnp-pork-beef-mince/p/000000000000308539_KGM",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb8/28024915460126/silo-product-image-v2-31Oct2025-180057-2094238000000-Straight_on-367708-873_400Wx400H",
      "inStock": true
@@ -22880,22 +23917,278 @@
     },
     {
      "store": "pnp",
-     "id": "000000000000725591_KGM",
-     "name": "PnP Egte Braai Griller",
+     "id": "000000000000725591_KGM@400g",
+     "name": "PnP Egte Braai Griller (400g)",
      "brand": "PICK N PAY",
-     "price": 79.99,
+     "price": 32,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
      "inStock": true
     },
     {
      "store": "pnp",
-     "id": "000000000000241328_KGM",
-     "name": "PnP Bulk Country Classic Boerewors",
+     "id": "000000000000725591_KGM@600g",
+     "name": "PnP Egte Braai Griller (600g)",
+     "brand": "PICK N PAY",
+     "price": 47.99,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000725591_KGM@800g",
+     "name": "PnP Egte Braai Griller (800g)",
+     "brand": "PICK N PAY",
+     "price": 63.99,
+     "size": {
+      "qty": 800,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000725591_KGM@1000g",
+     "name": "PnP Egte Braai Griller (1kg)",
+     "brand": "PICK N PAY",
+     "price": 79.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000725591_KGM@1500g",
+     "name": "PnP Egte Braai Griller (1.5kg)",
+     "brand": "PICK N PAY",
+     "price": 119.98,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000725591_KGM@2000g",
+     "name": "PnP Egte Braai Griller (2kg)",
+     "brand": "PICK N PAY",
+     "price": 159.98,
+     "size": {
+      "qty": 2000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000725591_KGM@3000g",
+     "name": "PnP Egte Braai Griller (3kg)",
+     "brand": "PICK N PAY",
+     "price": 239.97,
+     "size": {
+      "qty": 3000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000725591_KGM@4000g",
+     "name": "PnP Egte Braai Griller (4kg)",
+     "brand": "PICK N PAY",
+     "price": 319.96,
+     "size": {
+      "qty": 4000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000725591_KGM@5000g",
+     "name": "PnP Egte Braai Griller (5kg)",
+     "brand": "PICK N PAY",
+     "price": 399.95,
+     "size": {
+      "qty": 5000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-egte-braai-griller/p/000000000000725591_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h2e/11366144016414/silo-product-image-v2-19Feb2024-100049-2091484000000-Straight_on-204605-2294_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@900g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (900g)",
+     "brand": "PICK N PAY",
+     "price": 89.99,
+     "wasPrice": 107.99,
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@1000g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (1kg)",
+     "brand": "PICK N PAY",
+     "price": 99.99,
+     "wasPrice": 119.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@1100g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (1.1kg)",
+     "brand": "PICK N PAY",
+     "price": 109.99,
+     "wasPrice": 131.99,
+     "size": {
+      "qty": 1100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@1200g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (1.2kg)",
      "brand": "PICK N PAY",
      "price": 119.99,
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-country-classic-boerewors/p/000000000000241328_KGM",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8f/h2c/79751139590174/silo-product-image-v2-24Sep2026-060034-2009692000000-Straight_on-469105-214_400Wx400H",
+     "wasPrice": 143.99,
+     "size": {
+      "qty": 1200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@1300g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (1.3kg)",
+     "brand": "PICK N PAY",
+     "price": 129.99,
+     "wasPrice": 155.99,
+     "size": {
+      "qty": 1300,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@1400g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (1.4kg)",
+     "brand": "PICK N PAY",
+     "price": 139.99,
+     "wasPrice": 167.99,
+     "size": {
+      "qty": 1400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@2000g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (2kg)",
+     "brand": "PICK N PAY",
+     "price": 199.98,
+     "wasPrice": 239.98,
+     "size": {
+      "qty": 2000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@3000g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (3kg)",
+     "brand": "PICK N PAY",
+     "price": 299.97,
+     "wasPrice": 359.97,
+     "size": {
+      "qty": 3000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@4000g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (4kg)",
+     "brand": "PICK N PAY",
+     "price": 399.96,
+     "wasPrice": 479.96,
+     "size": {
+      "qty": 4000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000111004_KGM@5000g",
+     "name": "PnP Bulk Farmstyle Boerewors P/kg (5kg)",
+     "brand": "PICK N PAY",
+     "price": 499.95,
+     "wasPrice": 599.95,
+     "size": {
+      "qty": 5000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Boerewors-%26-Sausages/pnp-bulk-farmstyle-boerewors-p-kg/p/000000000000111004_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h68/82252140511262/silo-product-image-v2-20Oct2026-060038-2009693000000-Straight_on-476586-1_400Wx400H",
      "inStock": true
     }
    ],
@@ -23016,6 +24309,19 @@
     },
     {
      "store": "woolworths",
+     "id": "6009217583010",
+     "name": "Free Range Extra Lean Venison Mince 500 g",
+     "price": 86.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217583010",
+     "image": "https://assets.woolworthsstatic.co.za/Free-Range-Extra-Lean-Venison-Mince-500-g-6009217583010.jpg?V=0tNm&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE0LzYwMDkyMTc1ODMwMTBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": false
+    },
+    {
+     "store": "woolworths",
      "id": "6009207125848",
      "name": "Sosatie Beef Frikkadels 600 g",
      "price": 99.99,
@@ -23039,19 +24345,6 @@
      "url": "https://www.woolworths.co.za/prod/_/A-6009233410482",
      "image": "https://assets.woolworthsstatic.co.za/Halaal-Free-Range-Beef-Frikkadels-12-pk-6009233410482.jpg?V=AfVw&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTExLTA1LzYwMDkyMzM0MTA0ODJfaGVyby5qcGcifQ&&w=310&q=85",
      "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009217583010",
-     "name": "Free Range Extra Lean Venison Mince 500 g",
-     "price": 86.99,
-     "size": {
-      "qty": 500,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009217583010",
-     "image": "https://assets.woolworthsstatic.co.za/Free-Range-Extra-Lean-Venison-Mince-500-g-6009217583010.jpg?V=0tNm&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE0LzYwMDkyMTc1ODMwMTBfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": false
     }
    ],
    "checkers": [
@@ -28646,6 +29939,10 @@
      "name": "PnP Ginger in Netting",
      "brand": "PICK N PAY",
      "price": 32.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-ginger-in-netting/p/000000000000458199_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5e/hf8/67129666109470/silo-product-image-v2-12Aug2026-060040-6001007223229-Straight_on-454465-838_400Wx400H",
      "inStock": true
@@ -28899,6 +30196,19 @@
     },
     {
      "store": "woolworths",
+     "id": "20008277",
+     "name": "Fresh Peeled Garlic 50 g",
+     "price": 29.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20008277",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Peeled-Garlic-50-g-20008277.jpg?V=laRb&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA4LTA0LzIwMDA4Mjc3X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
      "id": "20150501",
      "name": "Garlic Min 120 g",
      "price": 37.99,
@@ -28947,19 +30257,6 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-6009175612517",
      "image": "https://assets.woolworthsstatic.co.za/Ginger-Lemonade-1-L-6009175612517.jpg?V=6W3Y&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTE1LzYwMDkxNzU2MTI1MTdfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009189555572",
-     "name": "Black Garlic 50 g",
-     "price": 48.99,
-     "size": {
-      "qty": 50,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009189555572",
-     "image": "https://assets.woolworthsstatic.co.za/Black-Garlic-50-g-6009189555572.jpg?V=KS@7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAyLTE5LzYwMDkxODk1NTU1NzJfaGVyby5qcGcifQ&&w=310&q=85",
      "inStock": true
     }
    ],
@@ -36975,20 +38272,6 @@
     },
     {
      "store": "woolworths",
-     "id": "6009207869117",
-     "name": "Ayrshire Full Cream Lactose Free Milk 2 L",
-     "brand": "Ayrshire",
-     "price": 47.99,
-     "size": {
-      "qty": 2000,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009207869117",
-     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Full-Cream-Lactose-Free-Milk-2-L-6009207869117.jpg?V=bx1u&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTAyLTIwLzYwMDkyMDc4NjkxMTdfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
      "id": "6009189248115",
      "name": "Ayrshire Full Cream Lactose Free Milk 1 L",
      "brand": "Ayrshire",
@@ -37054,6 +38337,20 @@
      "url": "https://www.woolworths.co.za/prod/_/A-6009207869124",
      "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Low-Fat-Lactose-Free-Milk-2-L-6009207869124.jpg?V=uM7E&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTAyLTIwLzYwMDkyMDc4NjkxMjRfaGVyby5qcGcifQ&&w=310&q=85",
      "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009207869117",
+     "name": "Ayrshire Full Cream Lactose Free Milk 2 L",
+     "brand": "Ayrshire",
+     "price": 47.99,
+     "size": {
+      "qty": 2000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009207869117",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Full-Cream-Lactose-Free-Milk-2-L-6009207869117.jpg?V=bx1u&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTAyLTIwLzYwMDkyMDc4NjkxMTdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": false
     },
     {
      "store": "woolworths",
@@ -39404,6 +40701,1158 @@
      },
      "url": "https://www.checkers.co.za/search?Search=Simple%20Truth%20Lactose%20Free%20Full%20Cream%20Milk%201L",
      "image": "https://catalog.sixty60.co.za/v2/files/6a5daacd3113a04ed297900f?width=600&height=600",
+     "inStock": true
+    }
+   ]
+  },
+  "apples-red": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000672950_EA",
+     "name": "PnP Top Red Apples 1.5kg",
+     "brand": "PICK N PAY",
+     "price": 39.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-top-red-apples-1-5kg/p/000000000000672950_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h43/hba/79174332416030/silo-product-image-v2-17Sep2026-060039-6001007301453-Straight_on-466985-477_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672959_EA",
+     "name": "PnP Kidz Red Apples 1kg",
+     "brand": "PICK N PAY",
+     "price": 24.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-kidz-red-apples-1kg/p/000000000000672959_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hdf/h65/11187006341150/silo-product-image-v2-01Jun2023-181712-6001007301668-Straight_on-138625-3440_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000742119_EA",
+     "name": "PnP Apples Top Red 4 Pack",
+     "brand": "PICK N PAY",
+     "price": 32.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-apples-top-red-4-pack/p/000000000000742119_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he8/hfd/11470079492126/silo-product-image-v2-21Aug2024-180114-6001007498481-Straight_on-242502-1155_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000262130_EA",
+     "name": "PnP Honey Red Apples 1kg",
+     "brand": "PICK N PAY",
+     "price": 36.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-honey-red-apples-1kg/p/000000000000262130_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9e/h90/14356527546398/silo-product-image-v2-09Aug2025-180048-6001007035631-Straight_on-341828-696_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672908_EA",
+     "name": "PnP Golden Delicious Apples 1.5kg",
+     "brand": "PICK N PAY",
+     "price": 34.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-golden-delicious-apples-1-5kg/p/000000000000672908_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h97/hc8/62498805547038/silo-product-image-v2-19Jun2026-060047-6001007300845-Straight_on-439663-599_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000458037_EA",
+     "name": "PnP Red Apples",
+     "brand": "PICK N PAY",
+     "price": 6.99,
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-red-apples/p/000000000000458037_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc2/hb3/28024659443742/silo-product-image-v2-31Oct2025-180055-01000214-Straight_on-367582-825_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672944_EA",
+     "name": "PnP Kidz Yellow Apples 1kg",
+     "brand": "PICK N PAY",
+     "price": 24.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-kidz-yellow-apples-1kg/p/000000000000672944_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6c/h2b/11126010282014/silo-product-image-v2-16Mar2023-184651-6001007301309-Straight_on-103811-10636_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000741762_EA",
+     "name": "PnP Apples Honey Red 4 Apples",
+     "brand": "PICK N PAY",
+     "price": 29.99,
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-apples-honey-red-4-apples/p/000000000000741762_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he6/h34/14356517847070/silo-product-image-v2-09Aug2025-180045-6001007094287-Straight_on-341842-678_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20051518",
+     "name": "Top Red Apples 1.5 kg",
+     "price": 56.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20051518",
+     "image": "https://assets.woolworthsstatic.co.za/Top-Red-Apples-1-5-kg-20051518.jpg?V=r5ya&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTIxLzIwMDUxNTE4X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20044138",
+     "name": "Top Red Apples 4 pk",
+     "price": 30.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20044138",
+     "image": "https://assets.woolworthsstatic.co.za/Top-Red-Apples-4-pk-20044138.jpg?V=lWHm&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTA1LzIwMDQ0MTM4X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20069322",
+     "name": "Kids™ Sweetest Little Red Apples 1 kg",
+     "brand": "Kids",
+     "price": 39.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20069322",
+     "image": "https://assets.woolworthsstatic.co.za/Kids-Sweetest-Little-Red-Apples-1-kg-20069322.jpg?V=CZdZ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTMxLzIwMDY5MzIyX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20016753",
+     "name": "Forelle Pears 1 kg",
+     "price": 42.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20016753",
+     "image": "https://assets.woolworthsstatic.co.za/Forelle-Pears-1-kg-20016753.jpg?V=6TS8&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA3LTEwLzIwMDE2NzUzX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009249203542",
+     "name": "Cripps Red Apples 1.5 kg",
+     "price": 36.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009249203542",
+     "image": "https://assets.woolworthsstatic.co.za/Cripps-Red-Apples-1-5-kg-6009249203542.jpg?V=wlIQ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTEwLTE2LzYwMDkyNDkyMDM1NDJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20096250",
+     "name": "Seedless Red Grapes 500 g",
+     "price": 63.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20096250",
+     "image": "https://assets.woolworthsstatic.co.za/Seedless-Red-Grapes-500-g-20096250.jpg?V=YLhi&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTIyLzIwMDk2MjUwX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20101763",
+     "name": "Bulk Ripen at Home Pears 1.5 kg",
+     "brand": "Ripen at Home Pears 1.5 kg",
+     "price": 39.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20101763",
+     "image": "https://assets.woolworthsstatic.co.za/Ripen-at-Home-Pears-1-5-kg-20101763.jpg?V=gIKU&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTIxLzIwMTAxNzYzX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20016388",
+     "name": "Golden Delicious Apples 1.5 kg",
+     "price": 38.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20016388",
+     "image": "https://assets.woolworthsstatic.co.za/Golden-Delicious-Apples-1-5-kg-20016388.jpg?V=W8wk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTIxLzIwMDE2Mzg4X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20016425",
+     "name": "Granny Smith Apples 1.5 kg",
+     "price": 44.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20016425",
+     "image": "https://assets.woolworthsstatic.co.za/Granny-Smith-Apples-1-5-kg-20016425.jpg?V=4sBk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTIyLzIwMDE2NDI1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20051396",
+     "name": "Pink Lady® Apples 1 kg",
+     "price": 42.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20051396",
+     "image": "https://assets.woolworthsstatic.co.za/Pink-Lady-Apples-1-kg-20051396.jpg?V=CO8U&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTIxLzIwMDUxMzk2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20069285",
+     "name": "Seasonal Apples 1.5 kg",
+     "price": 33.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20069285",
+     "image": "https://assets.woolworthsstatic.co.za/Seasonal-Apples-1-5-kg-20069285.jpg?V=XQBi&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTIyLzIwMDY5Mjg1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20051587",
+     "name": "Ripe & Ready Juicy Pears 6 pk",
+     "price": 33.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20051587",
+     "image": "https://assets.woolworthsstatic.co.za/Ripe-Ready-Juicy-Pears-6-pk-20051587.jpg?V=V5Sm&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTEwLzIwMDUxNTg3X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": false
+    }
+   ]
+  },
+  "apples-golden-delicious": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000672908_EA",
+     "name": "PnP Golden Delicious Apples 1.5kg",
+     "brand": "PICK N PAY",
+     "price": 34.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-golden-delicious-apples-1-5kg/p/000000000000672908_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h97/hc8/62498805547038/silo-product-image-v2-19Jun2026-060047-6001007300845-Straight_on-439663-599_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672944_EA",
+     "name": "PnP Kidz Yellow Apples 1kg",
+     "brand": "PICK N PAY",
+     "price": 24.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-kidz-yellow-apples-1kg/p/000000000000672944_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6c/h2b/11126010282014/silo-product-image-v2-16Mar2023-184651-6001007301309-Straight_on-103811-10636_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672929_EA",
+     "name": "PnP Golden Delicious Apples 4 Pack",
+     "brand": "PICK N PAY",
+     "price": 27.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-golden-delicious-apples-4-pack/p/000000000000672929_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd9/h6d/62498808332318/silo-product-image-v2-19Jun2026-060047-6001007301002-Straight_on-439667-596_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672959_EA",
+     "name": "PnP Kidz Red Apples 1kg",
+     "brand": "PICK N PAY",
+     "price": 24.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-kidz-red-apples-1kg/p/000000000000672959_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hdf/h65/11187006341150/silo-product-image-v2-01Jun2023-181712-6001007301668-Straight_on-138625-3440_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000458036_EA",
+     "name": "PnP Golden Apple",
+     "brand": "PICK N PAY",
+     "price": 6.99,
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-golden-apple/p/000000000000458036_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hbb/h00/83197023158302/silo-product-image-v2-28Oct2026-060053-01000627-Straight_on-479974-62_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672950_EA",
+     "name": "PnP Top Red Apples 1.5kg",
+     "brand": "PICK N PAY",
+     "price": 39.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-top-red-apples-1-5kg/p/000000000000672950_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h43/hba/79174332416030/silo-product-image-v2-17Sep2026-060039-6001007301453-Straight_on-466985-477_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000262130_EA",
+     "name": "PnP Honey Red Apples 1kg",
+     "brand": "PICK N PAY",
+     "price": 36.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-honey-red-apples-1kg/p/000000000000262130_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9e/h90/14356527546398/silo-product-image-v2-09Aug2025-180048-6001007035631-Straight_on-341828-696_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672935_EA",
+     "name": "PnP Granny Smith Apples 1.5kg",
+     "brand": "PICK N PAY",
+     "price": 39.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-granny-smith-apples-1-5kg/p/000000000000672935_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h44/hd2/79174420660254/silo-product-image-v2-17Sep2026-060039-6001007301149-Straight_on-466983-537_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672900_EA",
+     "name": "PnP Fuji Apples 1.5kg",
+     "brand": "PICK N PAY",
+     "price": 32.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-fuji-apples-1-5kg/p/000000000000672900_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h78/h73/66731944181790/silo-product-image-v2-07Aug2026-060041-6001007300623-Straight_on-452329-514_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20016388",
+     "name": "Golden Delicious Apples 1.5 kg",
+     "price": 38.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20016388",
+     "image": "https://assets.woolworthsstatic.co.za/Golden-Delicious-Apples-1-5-kg-20016388.jpg?V=W8wk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTIxLzIwMDE2Mzg4X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20016371",
+     "name": "Golden Delicious Apples 4 pk",
+     "price": 28.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20016371",
+     "image": "https://assets.woolworthsstatic.co.za/Golden-Delicious-Apples-4-pk-20016371.jpg?V=6QG$&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTA1LzIwMDE2MzcxX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20199487",
+     "name": "Kids™ Sweet Baby Golden Apples 1 kg",
+     "brand": "Kids",
+     "price": 34.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20199487",
+     "image": "https://assets.woolworthsstatic.co.za/Kids-Sweet-Baby-Golden-Apples-1-kg-20199487.jpg?V=Gcop&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA5LTIwLzIwMTk5NDg3X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20051518",
+     "name": "Top Red Apples 1.5 kg",
+     "price": 56.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20051518",
+     "image": "https://assets.woolworthsstatic.co.za/Top-Red-Apples-1-5-kg-20051518.jpg?V=r5ya&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTIxLzIwMDUxNTE4X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20069322",
+     "name": "Kids™ Sweetest Little Red Apples 1 kg",
+     "brand": "Kids",
+     "price": 39.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20069322",
+     "image": "https://assets.woolworthsstatic.co.za/Kids-Sweetest-Little-Red-Apples-1-kg-20069322.jpg?V=CZdZ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTMxLzIwMDY5MzIyX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20016746",
+     "name": "Forelle Pears 4 pk",
+     "price": 35.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20016746",
+     "image": "https://assets.woolworthsstatic.co.za/Forelle-Pears-4-pk-20016746.jpg?V=rjmq&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTIyLzIwMDE2NzQ2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20051396",
+     "name": "Pink Lady® Apples 1 kg",
+     "price": 42.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20051396",
+     "image": "https://assets.woolworthsstatic.co.za/Pink-Lady-Apples-1-kg-20051396.jpg?V=CO8U&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTIxLzIwMDUxMzk2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20069285",
+     "name": "Seasonal Apples 1.5 kg",
+     "price": 33.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20069285",
+     "image": "https://assets.woolworthsstatic.co.za/Seasonal-Apples-1-5-kg-20069285.jpg?V=XQBi&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTIyLzIwMDY5Mjg1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20101763",
+     "name": "Bulk Ripen at Home Pears 1.5 kg",
+     "brand": "Ripen at Home Pears 1.5 kg",
+     "price": 39.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20101763",
+     "image": "https://assets.woolworthsstatic.co.za/Ripen-at-Home-Pears-1-5-kg-20101763.jpg?V=gIKU&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTIxLzIwMTAxNzYzX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20016425",
+     "name": "Granny Smith Apples 1.5 kg",
+     "price": 44.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20016425",
+     "image": "https://assets.woolworthsstatic.co.za/Granny-Smith-Apples-1-5-kg-20016425.jpg?V=4sBk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTIyLzIwMDE2NDI1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184335803",
+     "name": "Joya® Apples 1 kg",
+     "price": 40.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184335803",
+     "image": "https://assets.woolworthsstatic.co.za/Joya-Apples-1-kg-6009184335803.jpg?V=LL$T&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA4LTIzLzYwMDkxODQzMzU4MDNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20016432",
+     "name": "Granny Smith Apples 4 pk",
+     "price": 30.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20016432",
+     "image": "https://assets.woolworthsstatic.co.za/Granny-Smith-Apples-4-pk-20016432.jpg?V=4wgU&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTA3LzIwMDE2NDMyX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "apples-granny-smith": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000672935_EA",
+     "name": "PnP Granny Smith Apples 1.5kg",
+     "brand": "PICK N PAY",
+     "price": 39.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-granny-smith-apples-1-5kg/p/000000000000672935_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h44/hd2/79174420660254/silo-product-image-v2-17Sep2026-060039-6001007301149-Straight_on-466983-537_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001049634_EA",
+     "name": "Tropika Green Apple Dairy Fruit Mix 2L",
+     "brand": "CLOVER",
+     "price": 42.99,
+     "promo": "2 For R64.00",
+     "size": {
+      "qty": 2000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Soft-Drinks-%26-Juice/Juices/Fresh-Fruit-Juice/tropika-green-apple-dairy-fruit-mix-2l/p/000000000001049634_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h11/h6a/82489865961502/silo-product-image-v2-23Oct2026-060056-6001299037351-Straight_on-478032-206_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001035617_EA",
+     "name": "Mmmore Green Apple Glow Cables 125g",
+     "brand": "MMMORE",
+     "price": 28.99,
+     "size": {
+      "qty": 125,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chocolates-%26-Sweets/Sweets-%26-Gum/Gummies-%26-Chews/mmmore-green-apple-glow-cables-125g/p/000000000001035617_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb7/he7/81649082662942/silo-product-image-v2-13Oct2026-060050-6009242299207-Straight_on-474168-566_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001049817_EA",
+     "name": "Tropika Green Apple Dairy Blend 500ml",
+     "brand": "CLOVER",
+     "price": 22.99,
+     "promo": "2 For R32.00",
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Soft-Drinks-%26-Juice/Juices/Fresh-Fruit-Juice/tropika-green-apple-dairy-blend-500ml/p/000000000001049817_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h4f/he8/82489951813662/silo-product-image-v2-23Oct2026-060056-6001299037337-Straight_on-478028-293_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001050016_EA",
+     "name": "Tropika Green Apple Flavoured Dairy Fruit Mix 300ml",
+     "brand": "CLOVER",
+     "price": 13.99,
+     "size": {
+      "qty": 300,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Soft-Drinks-%26-Juice/Juices/Long-Life-Fruit-Juice/tropika-green-apple-flavoured-dairy-fruit-mix-300ml/p/000000000001050016_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h74/h80/84283522154526/silo-product-image-v2-06Nov2026-060035-6001299037467-Straight_on-481030-275_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001006854_EA",
+     "name": "Vuse Aqua Green Apple 3% Pro Pen",
+     "brand": "BRITISH AMERICAN TOBACCO SA",
+     "price": 170,
+     "url": "https://www.pnp.co.za/All-Products/Liquor-Store/E-Cigarettes/Liquids/vuse-aqua-green-apple-3-pro-pen/p/000000000001006854_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h39/hc6/79669912010782/silo-product-image-v2-23Sep2026-060046-6001237054983-Straight_on-468911-123_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001050017_EA",
+     "name": "Tropika Eazy Green Apple Flavoured Dairy Fruit Mix 200ml",
+     "brand": "CLOVER",
+     "price": 9.99,
+     "size": {
+      "qty": 200,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Soft-Drinks-%26-Juice/Juices/Long-Life-Fruit-Juice/tropika-eazy-green-apple-flavoured-dairy-fruit-mix-200ml/p/000000000001050017_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h89/h3b/84283547484190/silo-product-image-v2-06Nov2026-060035-6001299037092-Straight_on-481020-179_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001050017_CK",
+     "name": "Tropika Eazy Green Apple Flavoured Dairy Fruit Mix 200ml x 6",
+     "brand": "CLOVER",
+     "price": 54.99,
+     "size": {
+      "qty": 200,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Soft-Drinks-%26-Juice/Juices/Long-Life-Fruit-Juice/tropika-eazy-green-apple-flavoured-dairy-fruit-mix-200ml-x-6/p/000000000001050017_CK",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h90/h9a/84283548139550/silo-product-image-v2-06Nov2026-060035-6001299037108-Straight_on-481022-178_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000886604_EA",
+     "name": "Hi-Chew Grape & Green Apple 100g",
+     "brand": "WINLEX E (PTY) LTD (CONFECTIONERY)",
+     "price": 49.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chocolates-%26-Sweets/Sweets-%26-Gum/Gummies-%26-Chews/hi-chew-grape-green-apple-100g/p/000000000000886604_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h21/h1f/11249841733662/silo-product-image-v2-25Aug2023-180750-4902888973499-Straight_on-167255-989_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000811258_EA",
+     "name": "Aquamarine Conditioner Green Apple 400ml",
+     "brand": "REVLON SA",
+     "price": 41.99,
+     "promo": "Save 10%",
+     "size": {
+      "qty": 400,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Personal-Care-%26-Hygiene/Hair-Care-%26-Colourants/Shampoo-%26-Conditioner/Conditioner/aquamarine-conditioner-green-apple-400ml/p/000000000000811258_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h88/h4f/12113148149790/silo-product-image-v2-21May2025-180135-6001378053821-Straight_on-322614-259_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000854098_EA",
+     "name": "Hi-Chew Stick Green Apple 35g",
+     "brand": "WINLEX E (PTY) LTD (CONFECTIONERY)",
+     "price": 19.99,
+     "size": {
+      "qty": 35,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chocolates-%26-Sweets/Sweets-%26-Gum/Gummies-%26-Chews/hi-chew-stick-green-apple-35g/p/000000000000854098_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc5/hb3/11252310802462/silo-product-image-v2-26Aug2023-180237-47112964-Straight_on-170919-2967_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001002923_EA",
+     "name": "Vuse Go Green Apple 2.0 3000 Puff Disposable Vape",
+     "brand": "VUSE GO",
+     "price": 200,
+     "url": "https://www.pnp.co.za/All-Products/Liquor-Store/E-Cigarettes/Devices/vuse-go-green-apple-2-0-3000-puff-disposable-vape/p/000000000001002923_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h92/he5/14614427435038/silo-product-image-v2-15Aug2025-180023-6001237054747-Straight_on-344475-14_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20016425",
+     "name": "Granny Smith Apples 1.5 kg",
+     "price": 44.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20016425",
+     "image": "https://assets.woolworthsstatic.co.za/Granny-Smith-Apples-1-5-kg-20016425.jpg?V=4sBk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTIyLzIwMDE2NDI1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20016432",
+     "name": "Granny Smith Apples 4 pk",
+     "price": 30.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20016432",
+     "image": "https://assets.woolworthsstatic.co.za/Granny-Smith-Apples-4-pk-20016432.jpg?V=4wgU&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTA3LzIwMDE2NDMyX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20016371",
+     "name": "Golden Delicious Apples 4 pk",
+     "price": 28.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20016371",
+     "image": "https://assets.woolworthsstatic.co.za/Golden-Delicious-Apples-4-pk-20016371.jpg?V=6QG$&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTA1LzIwMDE2MzcxX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217824632",
+     "name": "Green Apple Flavoured Cables 175 g",
+     "price": 44.99,
+     "size": {
+      "qty": 175,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217824632",
+     "image": "https://assets.woolworthsstatic.co.za/Green-Apple-Flavoured-Cables-175-g-6009217824632.jpg?V=dQHL&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTAyLTA5LzYwMDkyMTc4MjQ2MzJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "2032920000004",
+     "name": "Whole Chicken Avg 1.3 kg",
+     "price": 71.49,
+     "promo": "REDUCED PRICE SHOWN",
+     "size": {
+      "qty": 1300,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2032920000004",
+     "image": "https://assets.woolworthsstatic.co.za/Whole-Chicken-Avg-1-3-kg-2032920000004.jpg?V=wlpB&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA2LTI4LzIwMzI5MjAwMDAwMDRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6008000464901",
+     "name": "Handmade Granny Smith Apple Sauce 225 g",
+     "price": 64.99,
+     "size": {
+      "qty": 225,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6008000464901",
+     "image": "https://assets.woolworthsstatic.co.za/Handmade-Granny-Smith-Apple-Sauce-225-g-6008000464901.jpg?V=DEPF&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTEyLTE4LzYwMDgwMDA0NjQ5MDFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009214567839",
+     "name": "Apple Flavoured Green Tea Sparkling Kombucha 330 ml",
+     "price": 29.99,
+     "size": {
+      "qty": 330,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009214567839",
+     "image": "https://assets.woolworthsstatic.co.za/Apple-Flavoured-Green-Tea-Sparkling-Kombucha-330-ml-6009214567839.jpg?V=zSit&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTEyLTE5LzYwMDkyMTQ1Njc4MzlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223189992",
+     "name": "Apple & Green Tea Sparkling Fermented Kombucha 1 L",
+     "price": 68.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223189992",
+     "image": "https://assets.woolworthsstatic.co.za/Apple-Green-Tea-Sparkling-Fermented-Kombucha-1-L-6009223189992.jpg?V=vZXO&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTEwLTE3LzYwMDkyMjMxODk5OTJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20004255",
+     "name": "Fresh Parsley 30 g",
+     "price": 15.99,
+     "size": {
+      "qty": 30,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20004255",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Parsley-30-g-20004255.jpg?V=GG7S&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA2LTE5LzIwMDA0MjU1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "apples-pink-lady": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000741740_EA",
+     "name": "PnP Apples Pink Lady 4 Pack",
+     "brand": "PICK N PAY",
+     "price": 29.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-apples-pink-lady-4-pack/p/000000000000741740_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h06/hea/11555039936542/silo-product-image-v2-15Jan2025-180047-6001007044275-Straight_on-282568-578_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000262130_EA",
+     "name": "PnP Honey Red Apples 1kg",
+     "brand": "PICK N PAY",
+     "price": 36.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-honey-red-apples-1kg/p/000000000000262130_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9e/h90/14356527546398/silo-product-image-v2-09Aug2025-180048-6001007035631-Straight_on-341828-696_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672908_EA",
+     "name": "PnP Golden Delicious Apples 1.5kg",
+     "brand": "PICK N PAY",
+     "price": 34.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-golden-delicious-apples-1-5kg/p/000000000000672908_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h97/hc8/62498805547038/silo-product-image-v2-19Jun2026-060047-6001007300845-Straight_on-439663-599_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672900_EA",
+     "name": "PnP Fuji Apples 1.5kg",
+     "brand": "PICK N PAY",
+     "price": 32.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-fuji-apples-1-5kg/p/000000000000672900_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h78/h73/66731944181790/silo-product-image-v2-07Aug2026-060041-6001007300623-Straight_on-452329-514_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672935_EA",
+     "name": "PnP Granny Smith Apples 1.5kg",
+     "brand": "PICK N PAY",
+     "price": 39.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-granny-smith-apples-1-5kg/p/000000000000672935_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h44/hd2/79174420660254/silo-product-image-v2-17Sep2026-060039-6001007301149-Straight_on-466983-537_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672950_EA",
+     "name": "PnP Top Red Apples 1.5kg",
+     "brand": "PICK N PAY",
+     "price": 39.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-top-red-apples-1-5kg/p/000000000000672950_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h43/hba/79174332416030/silo-product-image-v2-17Sep2026-060039-6001007301453-Straight_on-466985-477_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672959_EA",
+     "name": "PnP Kidz Red Apples 1kg",
+     "brand": "PICK N PAY",
+     "price": 24.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-kidz-red-apples-1kg/p/000000000000672959_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hdf/h65/11187006341150/silo-product-image-v2-01Jun2023-181712-6001007301668-Straight_on-138625-3440_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672944_EA",
+     "name": "PnP Kidz Yellow Apples 1kg",
+     "brand": "PICK N PAY",
+     "price": 24.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-kidz-yellow-apples-1kg/p/000000000000672944_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6c/h2b/11126010282014/silo-product-image-v2-16Mar2023-184651-6001007301309-Straight_on-103811-10636_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001005235_EA",
+     "name": "Montagu Choice Grade Apple Pink Lady Wedges 100g",
+     "brand": "MONTAGU DRIED FRUIT & NUT PTY LTD",
+     "price": 49.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Dried-Fruit%2C-Nuts-%26-Seeds/Dried-Fruit/montagu-choice-grade-apple-pink-lady-wedges-100g/p/000000000001005235_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf8/h3e/14942694735902/silo-product-image-v2-22Aug2025-180132-6009696687612-Straight_on-347299-280_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000741762_EA",
+     "name": "PnP Apples Honey Red 4 Apples",
+     "brand": "PICK N PAY",
+     "price": 29.99,
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-apples-honey-red-4-apples/p/000000000000741762_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he6/h34/14356517847070/silo-product-image-v2-09Aug2025-180045-6001007094287-Straight_on-341842-678_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000458037_EA",
+     "name": "PnP Red Apples",
+     "brand": "PICK N PAY",
+     "price": 6.99,
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Fruit/Apples-%26-Pears/Apples/pnp-red-apples/p/000000000000458037_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc2/hb3/28024659443742/silo-product-image-v2-31Oct2025-180055-01000214-Straight_on-367582-825_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20051396",
+     "name": "Pink Lady® Apples 1 kg",
+     "price": 42.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20051396",
+     "image": "https://assets.woolworthsstatic.co.za/Pink-Lady-Apples-1-kg-20051396.jpg?V=CO8U&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTIxLzIwMDUxMzk2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20069322",
+     "name": "Kids™ Sweetest Little Red Apples 1 kg",
+     "brand": "Kids",
+     "price": 39.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20069322",
+     "image": "https://assets.woolworthsstatic.co.za/Kids-Sweetest-Little-Red-Apples-1-kg-20069322.jpg?V=CZdZ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTMxLzIwMDY5MzIyX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20051518",
+     "name": "Top Red Apples 1.5 kg",
+     "price": 56.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20051518",
+     "image": "https://assets.woolworthsstatic.co.za/Top-Red-Apples-1-5-kg-20051518.jpg?V=r5ya&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTIxLzIwMDUxNTE4X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20016425",
+     "name": "Granny Smith Apples 1.5 kg",
+     "price": 44.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20016425",
+     "image": "https://assets.woolworthsstatic.co.za/Granny-Smith-Apples-1-5-kg-20016425.jpg?V=4sBk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTIyLzIwMDE2NDI1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20016432",
+     "name": "Granny Smith Apples 4 pk",
+     "price": 30.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20016432",
+     "image": "https://assets.woolworthsstatic.co.za/Granny-Smith-Apples-4-pk-20016432.jpg?V=4wgU&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTA3LzIwMDE2NDMyX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20044138",
+     "name": "Top Red Apples 4 pk",
+     "price": 30.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20044138",
+     "image": "https://assets.woolworthsstatic.co.za/Top-Red-Apples-4-pk-20044138.jpg?V=lWHm&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTA1LzIwMDQ0MTM4X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184335803",
+     "name": "Joya® Apples 1 kg",
+     "price": 40.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184335803",
+     "image": "https://assets.woolworthsstatic.co.za/Joya-Apples-1-kg-6009184335803.jpg?V=LL$T&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA4LTIzLzYwMDkxODQzMzU4MDNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20199487",
+     "name": "Kids™ Sweet Baby Golden Apples 1 kg",
+     "brand": "Kids",
+     "price": 34.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20199487",
+     "image": "https://assets.woolworthsstatic.co.za/Kids-Sweet-Baby-Golden-Apples-1-kg-20199487.jpg?V=Gcop&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA5LTIwLzIwMTk5NDg3X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20016388",
+     "name": "Golden Delicious Apples 1.5 kg",
+     "price": 38.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20016388",
+     "image": "https://assets.woolworthsstatic.co.za/Golden-Delicious-Apples-1-5-kg-20016388.jpg?V=W8wk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTIxLzIwMDE2Mzg4X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182264549",
+     "name": "Joya® Apples 4 pk",
+     "price": 31.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182264549",
+     "image": "https://assets.woolworthsstatic.co.za/Joya-Apples-4-pk-6009182264549.jpg?V=XOSR&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTA1LzYwMDkxODIyNjQ1NDlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20069285",
+     "name": "Seasonal Apples 1.5 kg",
+     "price": 33.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20069285",
+     "image": "https://assets.woolworthsstatic.co.za/Seasonal-Apples-1-5-kg-20069285.jpg?V=XQBi&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTIyLzIwMDY5Mjg1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009171564452",
+     "name": "Pink Lady Apple Wedges Dried Fruit 125 g",
+     "price": 66.99,
+     "size": {
+      "qty": 125,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009171564452",
+     "image": "https://assets.woolworthsstatic.co.za/Pink-Lady-Apple-Wedges-Dried-Fruit-125-g-6009171564452.jpg?V=gPIZ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTIyLzYwMDkxNzE1NjQ0NTJfaGVyby5qcGcifQ&&w=310&q=85",
      "inStock": true
     }
    ]
