@@ -80,7 +80,8 @@ export default function PricesPage() {
             {open === ing.id && (
               <div className="candidates">
                 {STORES.map((s) => {
-                  const list = prices.ingredients[ing.id]?.[s] ?? [];
+                  // Only products that count as this ingredient and are in stock.
+                  const list = (prices.ingredients[ing.id]?.[s] ?? []).filter((p) => matchesIngredient(p, ing) && p.inStock !== false);
                   const chosen = picks[s]?.product.id;
                   return (
                     <div key={s} className="cand-store">
@@ -92,13 +93,12 @@ export default function PricesPage() {
                           </button>
                         )}
                       </h3>
-                      {list.length === 0 && <p className="muted small">No results.</p>}
+                      {list.length === 0 && <p className="muted small">No matching products in stock.</p>}
                       <ul>
                         {list.map((p) => {
                           const per = pricePerBase(p, ing, opts);
-                          const ok = matchesIngredient(p, ing);
                           return (
-                            <li key={p.id} className={`${p.id === chosen ? 'chosen' : ''} ${ok && p.inStock !== false ? '' : 'nomatch'}`}>
+                            <li key={p.id} className={p.id === chosen ? 'chosen' : ''}>
                               <button className="link" onClick={() => pin(ing, s, p.id)} disabled={per === undefined} title={per === undefined ? 'Pack size unknown' : 'Use this product'}>
                                 {p.id === chosen ? '●' : '○'}
                               </button>
@@ -111,7 +111,6 @@ export default function PricesPage() {
                                   p.name
                                 )}
                                 {p.promo && <span className="chip promo">{p.promo}</span>}
-                                {p.inStock === false && <span className="chip oos">out of stock</span>}
                               </span>
                               <span className="num">
                                 {rand(effectivePrice(p, opts))}
@@ -125,7 +124,6 @@ export default function PricesPage() {
                     </div>
                   );
                 })}
-                <p className="muted small">Greyed-out products didn't pass this ingredient's include/exclude filters, but you can still pick them.</p>
               </div>
             )}
           </li>
