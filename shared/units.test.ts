@@ -66,3 +66,12 @@ describe('formatQty', () => {
 describe('graded eggs', () => {
   it('reads "30 x >51g" as 30 eggs', () => expect(parseSize('Nulaid Grade 1 Large Eggs 30 x >51g')).toEqual({ qty: 30, unit: 'ea' }));
 });
+
+describe('product overrides', () => {
+  it('gives a size to a listing without one', async () => {
+    const { applyOverride } = await import('./overrides');
+    const garlic = { store: 'pnp' as const, id: 'g1', name: 'PnP Garlic in Netting', price: 34.99 };
+    expect(applyOverride(garlic, { pnp: { g1: { size: { qty: 150, unit: 'g' } } } }).size).toEqual({ qty: 150, unit: 'g' });
+    expect(applyOverride(garlic, {}).size).toBeUndefined();
+  });
+});

@@ -53,6 +53,10 @@ The Settings page has a helper that builds an entry for you. In the Prices tab y
 2. In the repo's **Settings → Pages**, set the source to **GitHub Actions**.
 3. **Actions → Scrape prices → Run workflow** fetches the first prices without waiting for Sunday.
 
+## Products without a pack size
+
+Some listings give no weight (e.g. "PnP Garlic in Netting"), so they can't be priced per kg. Give them a size in `data/product-overrides.json`, keyed by store and product id (shown in `public/data/prices.json`). The scraper applies it every week.
+
 ## Delivery terms
 
 `data/stores.json` holds each delivery service's fee tiers, minimum order and item cap, with the source and the date each was checked. Update it when a store changes its terms. If you subscribe to Pick n Pay Smart Shopper Pro (free delivery over R350), add `{ "minSubtotal": 350, "fee": 0 }` to Pick n Pay's `feeTiers`.

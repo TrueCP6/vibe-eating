@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-01T11:26:51.419Z",
+ "generatedAt": "2026-12-01T12:26:23.740Z",
  "stores": {
   "pnp": {
    "ok": true,
-   "scrapedAt": "2026-12-01T11:30:12.602Z",
-   "products": 677
+   "scrapedAt": "2026-12-01T12:26:26.839Z",
+   "products": 12
   },
   "woolworths": {
    "ok": true,
@@ -7104,6 +7104,10 @@
      "name": "PnP Garlic in Netting",
      "brand": "PICK N PAY",
      "price": 34.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-garlic-in-netting/p/000000000000312407_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h67/79254909386782/silo-product-image-v2-18Sep2026-060030-6001007342012-Straight_on-467347-745_400Wx400H"
     },

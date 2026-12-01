@@ -10,6 +10,8 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import type { ProductOverrides } from '../shared/overrides';
+import { applyOverride } from '../shared/overrides';
 import { pickProduct } from '../shared/pricing';
 import type { IngredientDef, PriceFile, PriceHistory, Product, StoreId } from '../shared/types';
 import { STORES } from '../shared/types';
@@ -22,6 +24,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const INGREDIENTS = resolve(root, 'data/ingredients.json');
 const PRICES = resolve(root, 'public/data/prices.json');
 const HISTORY = resolve(root, 'public/data/history.json');
+const OVERRIDES = resolve(root, 'data/product-overrides.json');
 const RESULTS_PER_SEARCH = 12;
 
 const arg = (name: string) => process.argv.find((a) => a.startsWith(`--${name}=`))?.split('=')[1];
@@ -40,6 +43,7 @@ async function main() {
   const ingredients = only ? all.filter((i) => only.includes(i.id)) : all;
   const stores = (arg('stores')?.split(',') as StoreId[] | undefined) ?? [...STORES];
 
+  const overrides = readJson<ProductOverrides>(OVERRIDES, {});
   const prev = readJson<PriceFile | null>(PRICES, null);
   const out: PriceFile = {
     generatedAt: new Date().toISOString(),
@@ -64,7 +68,7 @@ async function main() {
       for (const ing of ingredients) {
         const query = ing.searches?.[store] ?? ing.search;
         try {
-          const products = await searchers[store](query, RESULTS_PER_SEARCH);
+          const products = (await searchers[store](query, RESULTS_PER_SEARCH)).map((p) => applyOverride(p, overrides));
           (out.ingredients[ing.id] ??= {})[store] = products;
           found += products.length;
           const best = pickProduct(out, ing, store, { usePromos: false, pins: {} });
