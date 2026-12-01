@@ -4,12 +4,16 @@ import type { PurchaseComparison } from '../../shared/optimizer';
 import { comparePurchases } from '../../shared/optimizer';
 import { effectivePrice } from '../../shared/pricing';
 import { STORE_NAMES, STORES } from '../../shared/types';
-import { formatQty } from '../../shared/units';
+import type { IngredientDef } from '../../shared/types';
+import { formatQty, recipeQtyToBase, roundUpBase } from '../../shared/units';
 import { Empty } from '../components';
 import { INGREDIENT_MAP, RECIPE_MAP, RECIPES, usePriceOptions, usePrices } from '../lib/data';
 import { rand } from '../lib/format';
 import { getHighs, STORE_TERMS } from '../lib/solver';
 import { setState, useAppState } from '../lib/store';
+
+/** "800 g", "1.2 L", "2" (items); "–" if a recipe unit can't be converted. */
+const needLabel = (qty: number, ing: IngredientDef) => (qty > 0 ? formatQty(qty, ing.unit) : '–');
 
 /** Basket: meals with servings; the optimiser runs over the whole basket at once. */
 export default function BasketPage() {
@@ -30,21 +34,31 @@ export default function BasketPage() {
     [plan],
   );
 
-  // Ingredients the basket could use: what the recipes call for, then substitutes only.
+  // Ingredients the basket could use, with the total needed: what the recipes call for, then substitutes only.
   const tickable = useMemo(() => {
-    const main = new Set<string>();
-    const subs = new Set<string>();
-    for (const { recipe } of entries)
+    const main = new Map<string, number>();
+    const subs = new Map<string, number>();
+    for (const { recipe, servings } of entries)
       for (const item of recipe.ingredients) {
         if (item.optional) continue;
-        item.options[0].forEach((c) => main.add(c.ingredient));
-        item.options.slice(1).forEach((o) => o.forEach((c) => subs.add(c.ingredient)));
+        item.options.forEach((option, o) =>
+          option.forEach((c) => {
+            const ing = INGREDIENT_MAP.get(c.ingredient);
+            const raw = ing && recipeQtyToBase(c.amount * (servings / recipe.servings), c.unit, ing);
+            const target = o === 0 ? main : subs;
+            target.set(c.ingredient, (target.get(c.ingredient) ?? 0) + (raw ? roundUpBase(raw, ing) : 0));
+          }),
+        );
       }
-    const list = (ids: Set<string>) => [...ids].flatMap((id) => INGREDIENT_MAP.get(id) ?? []).sort((a, b) => a.name.localeCompare(b.name));
-    return { main: list(main), subs: list(new Set([...subs].filter((id) => !main.has(id)))) };
+    const list = (m: Map<string, number>) =>
+      [...m].flatMap(([id, qty]) => {
+        const ingredient = INGREDIENT_MAP.get(id);
+        return ingredient ? [{ ingredient, qty }] : [];
+      }).sort((a, b) => a.ingredient.name.localeCompare(b.ingredient.name));
+    return { main: list(main), subs: list(new Map([...subs].filter(([id]) => !main.has(id)))) };
   }, [entries]);
   const toggleHave = (id: string) => setState((s) => ({ ...s, have: s.have.includes(id) ? s.have.filter((x) => x !== id) : [...s.have, id] }));
-  const haveInBasket = [...tickable.main, ...tickable.subs].filter((i) => haveSet.has(i.id)).length;
+  const haveInBasket = [...tickable.main, ...tickable.subs].filter((i) => haveSet.has(i.ingredient.id)).length;
 
   useEffect(() => {
     if (!prices || !entries.length) {
@@ -116,11 +130,13 @@ export default function BasketPage() {
       {entries.length > 0 && (
         <section className="card">
           <h2>Already have</h2>
-          <p className="muted small">Tick what's already at home; it won't be bought and the cheapest order is worked out again.</p>
+          <p className="muted small">Amounts are for the whole basket. Tick what you have enough of at home; it won't be bought and the cheapest order is worked out again.</p>
           <div className="have-list">
-            {tickable.main.map((i) => (
+            {tickable.main.map(({ ingredient: i, qty }) => (
               <label key={i.id} className="have-item">
-                <input type="checkbox" checked={haveSet.has(i.id)} onChange={() => toggleHave(i.id)} /> {i.name}
+                <input type="checkbox" checked={haveSet.has(i.id)} onChange={() => toggleHave(i.id)} />
+                <span className="have-name">{i.name}</span>
+                <span className="have-qty">{needLabel(qty, i)}</span>
               </label>
             ))}
           </div>
@@ -128,9 +144,11 @@ export default function BasketPage() {
             <>
               <h3 className="small muted">Substitutes</h3>
               <div className="have-list">
-                {tickable.subs.map((i) => (
+                {tickable.subs.map(({ ingredient: i, qty }) => (
                   <label key={i.id} className="have-item">
-                    <input type="checkbox" checked={haveSet.has(i.id)} onChange={() => toggleHave(i.id)} /> {i.name}
+                    <input type="checkbox" checked={haveSet.has(i.id)} onChange={() => toggleHave(i.id)} />
+                    <span className="have-name">{i.name}</span>
+                    <span className="have-qty">{needLabel(qty, i)}</span>
                   </label>
                 ))}
               </div>

@@ -36,7 +36,7 @@ Personal meal app for one user (South Africa) with unusual dietary requirements 
 
 ## UI
 - **Basket**: add several meals, set the servings of each, and run the optimiser over the **whole basket** (combined quantities across all meals), not per recipe, to get the cheapest way to order the week's ingredients.
-- **Already have**: tick off ingredients already at home (incl. substitutes); ticked ones aren't bought and the optimiser reruns over the rest. An item is covered if any of its options is fully at home; parts of a multi-ingredient substitute that are at home aren't bought.
+- **Already have**: tick off ingredients already at home (incl. substitutes); each shows the total amount the whole basket needs, so the user can judge whether what's left is enough; ticked ones aren't bought and the optimiser reruns over the rest. An item is covered if any of its options is fully at home; parts of a multi-ingredient substitute that are at home aren't bought.
 - Everything else is not specified yet: don't build or extend other UI until the user does. The rest of `src/` is a provisional placeholder.
 
 ## Open questions
