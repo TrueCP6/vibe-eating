@@ -235,3 +235,34 @@ describe('substitution rule', () => {
     expect(plan.orders[0].lines.map((l) => l.ingredient.id)).toEqual(['lamb']);
   });
 });
+
+describe('already at home', () => {
+  const sub = (first: string, second: string, g = 100): Recipe =>
+    parseRecipe('r', `name: R\nservings: 1\ningredients:\n  - use: { ingredient: ${first}, amount: ${g}, unit: g }\n    substitutes:\n      - { ingredient: ${second}, amount: ${g}, unit: g }\ninstructions: [x]\n`);
+
+  it('does not buy ticked ingredients and re-optimises the stores', async () => {
+    // Without "a", Checkers is cheapest for "b" alone.
+    const { ingredients, prices } = setup({ a: { pnp: [100, 100], checkers: [300, 100] }, b: { pnp: [60, 100], checkers: [50, 100] } });
+    const entries = [{ recipe: recipeOf({ a: 100, b: 100 }), servings: 1 }];
+    const before = await optimisePurchase(entries, ingredients, prices, opts, terms(), highs);
+    expect(before.orders.map((o) => o.store)).toEqual(['pnp']);
+    const after = await optimisePurchase(entries, ingredients, prices, opts, terms(), highs, STORES, new Set(['a']));
+    expect(after.orders.map((o) => o.store)).toEqual(['checkers']);
+    expect(after.total).toBeCloseTo(90);
+    expect(after.fromHome).toEqual(['a (R)']);
+  });
+
+  it('a substitute at home covers the item', async () => {
+    const { ingredients, prices } = setup({ a: { pnp: [100, 100] }, b: { pnp: [10, 100] } });
+    const plan = await optimisePurchase([{ recipe: sub('a', 'b'), servings: 1 }], ingredients, prices, opts, terms(), highs, STORES, new Set(['b']));
+    expect(plan.orders).toEqual([]);
+    expect(plan.fromHome).toHaveLength(1);
+  });
+
+  it('only buys the missing parts of a multi-ingredient substitute', async () => {
+    const { ingredients, prices } = setup({ blend: {}, x: { pnp: [10, 100] }, y: { pnp: [20, 100] } });
+    const recipe = parseRecipe('r', `name: R\nservings: 1\ningredients:\n  - use: { ingredient: blend, amount: 10, unit: g }\n    substitutes:\n      - - { ingredient: x, amount: 5, unit: g }\n        - { ingredient: y, amount: 5, unit: g }\ninstructions: [x]\n`);
+    const plan = await optimisePurchase([{ recipe, servings: 1 }], ingredients, prices, opts, terms(), highs, STORES, new Set(['x']));
+    expect(plan.orders[0].lines.map((l) => l.ingredient.id)).toEqual(['y']);
+  });
+});

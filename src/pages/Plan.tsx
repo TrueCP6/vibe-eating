@@ -13,7 +13,8 @@ import { setState, useAppState } from '../lib/store';
 
 /** Basket: meals with servings; the optimiser runs over the whole basket at once. */
 export default function BasketPage() {
-  const { plan } = useAppState();
+  const { plan, have } = useAppState();
+  const haveSet = useMemo(() => new Set(have), [have]);
   const { prices, loading } = usePrices();
   const opts = usePriceOptions();
   const [result, setResult] = useState<PurchaseComparison>();
@@ -29,6 +30,22 @@ export default function BasketPage() {
     [plan],
   );
 
+  // Ingredients the basket could use: what the recipes call for, then substitutes only.
+  const tickable = useMemo(() => {
+    const main = new Set<string>();
+    const subs = new Set<string>();
+    for (const { recipe } of entries)
+      for (const item of recipe.ingredients) {
+        if (item.optional) continue;
+        item.options[0].forEach((c) => main.add(c.ingredient));
+        item.options.slice(1).forEach((o) => o.forEach((c) => subs.add(c.ingredient)));
+      }
+    const list = (ids: Set<string>) => [...ids].flatMap((id) => INGREDIENT_MAP.get(id) ?? []).sort((a, b) => a.name.localeCompare(b.name));
+    return { main: list(main), subs: list(new Set([...subs].filter((id) => !main.has(id)))) };
+  }, [entries]);
+  const toggleHave = (id: string) => setState((s) => ({ ...s, have: s.have.includes(id) ? s.have.filter((x) => x !== id) : [...s.have, id] }));
+  const haveInBasket = [...tickable.main, ...tickable.subs].filter((i) => haveSet.has(i.id)).length;
+
   useEffect(() => {
     if (!prices || !entries.length) {
       setResult(undefined);
@@ -37,14 +54,14 @@ export default function BasketPage() {
     let cancelled = false;
     setSolving(true);
     getHighs()
-      .then((highs) => comparePurchases(entries, INGREDIENT_MAP, prices, opts, STORE_TERMS, highs))
+      .then((highs) => comparePurchases(entries, INGREDIENT_MAP, prices, opts, STORE_TERMS, highs, haveSet))
       .then((r) => !cancelled && (setResult(r), setError(undefined)))
       .catch((e: Error) => !cancelled && setError(e.message))
       .finally(() => !cancelled && setSolving(false));
     return () => {
       cancelled = true;
     };
-  }, [entries, prices, opts]);
+  }, [entries, prices, opts, haveSet]);
 
   const update = (i: number, servings: number) =>
     setState((s) => ({ ...s, plan: s.plan.map((p, j) => (j === i ? { ...p, servings: Math.max(1, servings) } : p)) }));
@@ -95,6 +112,37 @@ export default function BasketPage() {
           )}
         </div>
       </section>
+
+      {entries.length > 0 && (
+        <section className="card">
+          <h2>Already have</h2>
+          <p className="muted small">Tick what's already at home; it won't be bought and the cheapest order is worked out again.</p>
+          <div className="have-list">
+            {tickable.main.map((i) => (
+              <label key={i.id} className="have-item">
+                <input type="checkbox" checked={haveSet.has(i.id)} onChange={() => toggleHave(i.id)} /> {i.name}
+              </label>
+            ))}
+          </div>
+          {tickable.subs.length > 0 && (
+            <>
+              <h3 className="small muted">Substitutes</h3>
+              <div className="have-list">
+                {tickable.subs.map((i) => (
+                  <label key={i.id} className="have-item">
+                    <input type="checkbox" checked={haveSet.has(i.id)} onChange={() => toggleHave(i.id)} /> {i.name}
+                  </label>
+                ))}
+              </div>
+            </>
+          )}
+          {haveInBasket > 0 && (
+            <button className="link danger" onClick={() => setState((s) => ({ ...s, have: [] }))}>
+              Untick all
+            </button>
+          )}
+        </section>
+      )}
 
       {loading && <p className="muted">Loading prices…</p>}
       {!loading && !prices && <Empty>No price data yet. Run the weekly scrape (see README).</Empty>}

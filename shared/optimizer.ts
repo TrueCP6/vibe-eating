@@ -59,6 +59,8 @@ export interface PurchasePlan {
   assignments: SlotAssignment[];
   /** Recipe items no allowed store can supply. */
   unavailable: string[];
+  /** Recipe items fully covered by what's already at home (nothing bought). */
+  fromHome: string[];
 }
 
 const SUBSTITUTION_TIEBREAK = 0.01;
@@ -72,6 +74,8 @@ export async function optimisePurchase(
   terms: Record<StoreId, DeliveryTerms>,
   highs: Highs,
   allowedStores: readonly StoreId[] = STORES,
+  /** Ingredient ids already at home: never bought; an item is skipped if any of its options is fully at home. */
+  have: ReadonlySet<string> = new Set(),
 ): Promise<PurchasePlan> {
   const stores = [...allowedStores];
 
@@ -83,21 +87,27 @@ export async function optimisePurchase(
   }
   const slots: Slot[] = [];
   const unavailable: string[] = [];
+  const fromHome: string[] = [];
   for (const { recipe, servings } of entries) {
     const scale = servings / recipe.servings;
     for (const item of recipe.ingredients) {
       if (item.optional) continue; // garnishes etc. aren't bought
+      const label = itemLabel(item, ingredients);
+      // Covered at home (by the first choice or a substitute): free, so always the cheapest.
+      if (item.options.some((o) => o.every((c) => have.has(c.ingredient)))) {
+        fromHome.push(`${label} (${recipe.name})`);
+        continue;
+      }
       const per: Slot['per'] = {};
       for (const s of stores) {
-        const r = resolveItem(item, s, ingredients, prices, opts, scale);
+        const r = resolveItem(item, s, ingredients, prices, opts, scale, have);
         if (r) per[s] = r;
       }
-      const label = itemLabel(item, ingredients);
       if (Object.keys(per).length) slots.push({ recipe: recipe.name, item: label, per });
       else unavailable.push(`${label} (${recipe.name})`);
     }
   }
-  if (!slots.length) return { feasible: unavailable.length === 0, orders: [], total: 0, assignments: [], unavailable };
+  if (!slots.length) return { feasible: unavailable.length === 0, orders: [], total: 0, assignments: [], unavailable, fromHome };
 
   // Ingredients each store might need, with every product (pack size) that could supply them.
   const packInfo = new Map<StoreId, Map<string, { ingredient: IngredientDef; picks: ProductPick[] }>>();
@@ -171,7 +181,7 @@ export async function optimisePurchase(
 
   const lp = ['Minimize', ` obj: ${obj.join(' + ')}`, 'Subject To', ...cons, 'Bounds', ...bounds, 'General', ...ints.map((v) => ` ${v}`), 'Binary', ...bins.map((v) => ` ${v}`), 'End'].join('\n');
   const sol = highs.solve(lp);
-  if (sol.Status !== 'Optimal') return { feasible: false, orders: [], total: Infinity, assignments: [], unavailable };
+  if (sol.Status !== 'Optimal') return { feasible: false, orders: [], total: Infinity, assignments: [], unavailable, fromHome };
 
   const val = (name: string) => Math.round((sol.Columns[name] as { Primal?: number } | undefined)?.Primal ?? 0);
   const orders: StoreOrder[] = [];
@@ -198,7 +208,7 @@ export async function optimisePurchase(
   const assignments: SlotAssignment[] = slots.flatMap((slot, k) =>
     (Object.entries(slot.per) as [StoreId, ResolvedItem][]).filter(([s]) => val(`x${k}_${si(s)}`)).map(([s, r]) => ({ recipe: slot.recipe, item: slot.item, store: s, optionIndex: r.optionIndex })),
   );
-  return { feasible: true, orders, total: orders.reduce((a, o) => a + o.total, 0), assignments, unavailable };
+  return { feasible: true, orders, total: orders.reduce((a, o) => a + o.total, 0), assignments, unavailable, fromHome };
 }
 
 export interface PurchaseComparison {
@@ -214,9 +224,10 @@ export async function comparePurchases(
   opts: PriceOptions,
   terms: Record<StoreId, DeliveryTerms>,
   highs: Highs,
+  have: ReadonlySet<string> = new Set(),
 ): Promise<PurchaseComparison> {
-  const best = await optimisePurchase(entries, ingredients, prices, opts, terms, highs);
+  const best = await optimisePurchase(entries, ingredients, prices, opts, terms, highs, STORES, have);
   const singleStore = {} as Record<StoreId, PurchasePlan>;
-  for (const s of STORES) singleStore[s] = await optimisePurchase(entries, ingredients, prices, opts, terms, highs, [s]);
+  for (const s of STORES) singleStore[s] = await optimisePurchase(entries, ingredients, prices, opts, terms, highs, [s], have);
   return { best, singleStore };
 }

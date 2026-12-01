@@ -19,6 +19,8 @@ export interface AppState {
   pins: Record<string, Partial<Record<StoreId, string>>>;
   settings: Settings;
   plan: PlanItem[];
+  /** Ingredient ids ticked off as already at home (not bought). */
+  have: string[];
 }
 
 const KEY = 'vibe-eating:v1';
@@ -28,6 +30,7 @@ const initial = (): AppState => ({
   pins: {},
   settings: { usePromos: false, avoidTags: [], avoidIngredients: [] },
   plan: [],
+  have: [],
 });
 
 function load(): AppState {

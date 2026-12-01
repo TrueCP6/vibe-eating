@@ -104,9 +104,10 @@ export interface ResolvedItem {
   cost: number;
 }
 
-function resolveOption(option: IngredientOption, store: StoreId, ingredients: Map<string, IngredientDef>, prices: PriceFile | undefined, opts: PriceOptions, scale: number): ResolvedComponent[] | undefined {
+function resolveOption(option: IngredientOption, store: StoreId, ingredients: Map<string, IngredientDef>, prices: PriceFile | undefined, opts: PriceOptions, scale: number, have: ReadonlySet<string>): ResolvedComponent[] | undefined {
   const out: ResolvedComponent[] = [];
   for (const component of option) {
+    if (have.has(component.ingredient)) continue; // already at home: nothing to buy
     const ingredient = ingredients.get(component.ingredient);
     if (!ingredient) return undefined;
     const rawQty = recipeQtyToBase(component.amount * scale, component.unit, ingredient);
@@ -119,10 +120,13 @@ function resolveOption(option: IngredientOption, store: StoreId, ingredients: Ma
   return out;
 }
 
-/** Best option for a recipe slot that this store can fully supply (best first), or undefined. */
-export function resolveItem(item: RecipeItem, store: StoreId, ingredients: Map<string, IngredientDef>, prices: PriceFile | undefined, opts: PriceOptions, scale = 1): ResolvedItem | undefined {
+/**
+ * Best option for a recipe slot that this store can fully supply (best first), or undefined.
+ * Ingredients in `have` (already at home) count as available and aren't bought.
+ */
+export function resolveItem(item: RecipeItem, store: StoreId, ingredients: Map<string, IngredientDef>, prices: PriceFile | undefined, opts: PriceOptions, scale = 1, have: ReadonlySet<string> = new Set()): ResolvedItem | undefined {
   for (let i = 0; i < item.options.length; i++) {
-    const components = resolveOption(item.options[i], store, ingredients, prices, opts, scale);
+    const components = resolveOption(item.options[i], store, ingredients, prices, opts, scale, have);
     if (components) return { optionIndex: i, components, cost: components.reduce((a, c) => a + c.cost, 0) };
   }
   return undefined;
