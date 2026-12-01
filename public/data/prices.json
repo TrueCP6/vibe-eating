@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-01T18:56:04.740Z",
+ "generatedAt": "2026-12-01T19:01:01.449Z",
  "stores": {
   "pnp": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:14:12.377Z",
-   "stockCheckedAt": "2026-12-01T18:56:11.274Z",
-   "products": 147,
+   "stockCheckedAt": "2026-12-01T19:01:07.949Z",
+   "products": 24,
    "branch": "Pick n Pay Claremont"
   },
   "woolworths": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:23:10.193Z",
-   "stockCheckedAt": "2026-12-01T18:55:32.486Z",
-   "products": 93,
+   "stockCheckedAt": "2026-12-01T19:01:39.403Z",
+   "products": 24,
    "branch": "Woolworths Cavendish (store 3701)"
   },
   "checkers": {
@@ -18777,20 +18777,6 @@
    "pnp": [
     {
      "store": "pnp",
-     "id": "000000000000673038_EA",
-     "name": "PnP Herbs Parsley 20g",
-     "brand": "PICK N PAY",
-     "price": 14.99,
-     "size": {
-      "qty": 20,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Salad-%26-Herbs/Fresh-Herbs/pnp-herbs-parsley-20g/p/000000000000673038_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h4f/h31/67616903102494/silo-product-image-v2-18Aug2026-060036-6001007302306-Straight_on-459140-858_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
      "id": "000000000000673050_EA",
      "name": "PnP Let's Cook Italian Parsley 20g",
      "brand": "PICK N PAY",
@@ -18801,6 +18787,20 @@
      },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Salad-%26-Herbs/Fresh-Herbs/pnp-let-s-cook-italian-parsley-20g/p/000000000000673050_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h33/h4f/67616844120094/silo-product-image-v2-18Aug2026-060036-6001007303051-Straight_on-459148-821_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000673038_EA",
+     "name": "PnP Herbs Parsley 20g",
+     "brand": "PICK N PAY",
+     "price": 14.99,
+     "size": {
+      "qty": 20,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Salad-%26-Herbs/Fresh-Herbs/pnp-herbs-parsley-20g/p/000000000000673038_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h4f/h31/67616903102494/silo-product-image-v2-18Aug2026-060036-6001007302306-Straight_on-459140-858_400Wx400H",
      "inStock": true
     },
     {
@@ -18849,16 +18849,17 @@
     },
     {
      "store": "pnp",
-     "id": "000000000000673040_EA",
-     "name": "PnP Let's Cook Rosemary 20g",
-     "brand": "PICK N PAY",
-     "price": 14.99,
+     "id": "000000000000422346_EA",
+     "name": "Robertsons Italian Herbs Dry Herbs Refill 15g",
+     "brand": "UNILEVER S.A.",
+     "price": 19.99,
+     "promo": "2 For R25.00",
      "size": {
-      "qty": 20,
+      "qty": 15,
       "unit": "g"
      },
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Salad-%26-Herbs/Fresh-Herbs/pnp-let-s-cook-rosemary-20g/p/000000000000673040_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h90/he5/67616812564510/silo-product-image-v2-18Aug2026-060036-6001007302313-Straight_on-459144-778_400Wx400H",
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Herbs/robertsons-italian-herbs-dry-herbs-refill-15g/p/000000000000422346_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc8/h71/10869347188766/silo-product-image-v2-08Jun2022-180358-6001087006002-Straight_on-41018-39666_400Wx400H",
      "inStock": true
     },
     {
@@ -18877,6 +18878,48 @@
     },
     {
      "store": "pnp",
+     "id": "000000000000230087_EA",
+     "name": "Robertsons Dried Parsley 14g",
+     "brand": "UNILEVER S.A.",
+     "price": 34.99,
+     "size": {
+      "qty": 14,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Herbs/robertsons-dried-parsley-14g/p/000000000000230087_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hdb/h4c/10868258078750/silo-product-image-v2-08Jun2022-180212-6001038233150-Straight_on-40421-37310_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000979551_EA",
+     "name": "PnP Parsley Bottle 16g",
+     "brand": "PICK N PAY",
+     "price": 23.99,
+     "size": {
+      "qty": 16,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Herbs/pnp-parsley-bottle-16g/p/000000000000979551_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb8/ha1/32608579092510/silo-product-image-v2-10Jan2026-180054-6009242002630-Straight_on-394775-2295_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001020288_EA",
+     "name": "Hinds Spices Italian Herbs Refill 12g",
+     "brand": "RHODES",
+     "price": 17.99,
+     "size": {
+      "qty": 12,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Herbs/hinds-spices-italian-herbs-refill-12g/p/000000000001020288_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h38/ha4/81400345886750/silo-product-image-v2-10Oct2026-060104-6001010002668-Straight_on-473184-405_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
      "id": "000000000000838430_EA",
      "name": "Qualifresh Parsley Refill 10g",
      "brand": "MOR NAP ENTERPRISES CC",
@@ -18891,75 +18934,20 @@
     },
     {
      "store": "pnp",
-     "id": "000000000000673031_EA",
-     "name": "PnP Let's Cook Basil 20g",
-     "brand": "PICK N PAY",
-     "price": 14.99,
+     "id": "000000000001041154_EA",
+     "name": "Hinds Parsley 35g",
+     "brand": "RHODES",
+     "price": 24.99,
      "size": {
-      "qty": 20,
+      "qty": 35,
       "unit": "g"
      },
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Salad-%26-Herbs/Fresh-Herbs/pnp-let-s-cook-basil-20g/p/000000000000673031_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc1/h91/67270364168222/silo-product-image-v2-14Aug2026-060146-6001007302238-Straight_on-456329-333_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000673049_EA",
-     "name": "PnP Let's Cook Herbs Dill 20g",
-     "brand": "PICK N PAY",
-     "price": 14.99,
-     "size": {
-      "qty": 20,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Salad-%26-Herbs/Fresh-Herbs/pnp-let-s-cook-herbs-dill-20g/p/000000000000673049_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h4e/hd3/85415710064670/silo-product-image-v2-18Nov2026-060039-6001007302542-Straight_on-484234-55_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000312407_EA",
-     "name": "PnP Garlic in Netting",
-     "brand": "PICK N PAY",
-     "price": 34.99,
-     "size": {
-      "qty": 150,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-garlic-in-netting/p/000000000000312407_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h67/79254909386782/silo-product-image-v2-18Sep2026-060030-6001007342012-Straight_on-467347-745_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000230087_EA",
-     "name": "Robertsons Dried Parsley 14g",
-     "brand": "UNILEVER S.A.",
-     "price": 34.99,
-     "size": {
-      "qty": 14,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Herbs/robertsons-dried-parsley-14g/p/000000000000230087_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hdb/h4c/10868258078750/silo-product-image-v2-08Jun2022-180212-6001038233150-Straight_on-40421-37310_400Wx400H",
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Herbs/hinds-parsley-35g/p/000000000001041154_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h61/h7b/82489711755294/silo-product-image-v2-23Oct2026-060052-6001010002781-Straight_on-477978-275_400Wx400H",
      "inStock": true
     }
    ],
    "woolworths": [
-    {
-     "store": "woolworths",
-     "id": "20004255",
-     "name": "Fresh Parsley 30 g",
-     "price": 15.99,
-     "size": {
-      "qty": 30,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20004255",
-     "image": "https://assets.woolworthsstatic.co.za/Fresh-Parsley-30-g-20004255.jpg?V=GG7S&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA2LTE5LzIwMDA0MjU1X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
     {
      "store": "woolworths",
      "id": "20128104",
@@ -18988,6 +18976,32 @@
     },
     {
      "store": "woolworths",
+     "id": "20099251",
+     "name": "Fresh Basil 30 g",
+     "price": 15.99,
+     "size": {
+      "qty": 30,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20099251",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Basil-30-g-20099251.jpg?V=Qsmd&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA2LTE5LzIwMDk5MjUxX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20004255",
+     "name": "Fresh Parsley 30 g",
+     "price": 15.99,
+     "size": {
+      "qty": 30,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20004255",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Parsley-30-g-20004255.jpg?V=GG7S&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA2LTE5LzIwMDA0MjU1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
      "id": "20021863",
      "name": "Fresh Chives 20 g",
      "price": 15.99,
@@ -19010,6 +19024,19 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-20115999",
      "image": "https://assets.woolworthsstatic.co.za/Fresh-Dill-20-g-20115999.jpg?V=UXHh&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA2LTE5LzIwMTE1OTk5X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009000106419",
+     "name": "Italian Herbs 10 g",
+     "price": 35.99,
+     "size": {
+      "qty": 10,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009000106419",
+     "image": "https://assets.woolworthsstatic.co.za/Italian-Herbs-10-g-6009000106419.jpg?V=kpqc&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTEyLzYwMDkwMDAxMDY0MTlfaGVyby5qcGcifQ&&w=310&q=85",
      "inStock": true
     },
     {
@@ -19049,41 +19076,15 @@
     },
     {
      "store": "woolworths",
-     "id": "20115982",
-     "name": "Fresh Mint 20 g",
-     "price": 15.99,
+     "id": "20008277",
+     "name": "Fresh Peeled Garlic 50 g",
+     "price": 29.99,
      "size": {
-      "qty": 20,
+      "qty": 50,
       "unit": "g"
      },
-     "url": "https://www.woolworths.co.za/prod/_/A-20115982",
-     "image": "https://assets.woolworthsstatic.co.za/Fresh-Mint-20-g-20115982.jpg?V=8U$n&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA2LTE5LzIwMTE1OTgyX2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20004231",
-     "name": "Spring Onions 100 g",
-     "price": 24.99,
-     "size": {
-      "qty": 100,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20004231",
-     "image": "https://assets.woolworthsstatic.co.za/Spring-Onions-100-g-20004231.jpg?V=6FsX&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTE2LzIwMDA0MjMxX2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009173963116",
-     "name": "Parsley Refill 8 g",
-     "price": 26.99,
-     "size": {
-      "qty": 8,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009173963116",
-     "image": "https://assets.woolworthsstatic.co.za/Parsley-Refill-8-g-6009173963116.jpg?V=EVOh&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA4LzYwMDkxNzM5NjMxMTZfaGVyby5qcGcifQ&&w=310&q=85",
+     "url": "https://www.woolworths.co.za/prod/_/A-20008277",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Peeled-Garlic-50-g-20008277.jpg?V=laRb&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA4LTA0LzIwMDA4Mjc3X2hlcm8uanBnIn0&&w=310&q=85",
      "inStock": true
     },
     {
@@ -20621,6 +20622,19 @@
     },
     {
      "store": "woolworths",
+     "id": "20082024",
+     "name": "Fresh Rosemary 20 g",
+     "price": 15.99,
+     "size": {
+      "qty": 20,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20082024",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Rosemary-20-g-20082024.jpg?V=$e@m&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTE2LzIwMDgyMDI0X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
      "id": "6008000449786",
      "name": "Organic Thyme 15 g",
      "price": 35.99,
@@ -20630,19 +20644,6 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-6008000449786",
      "image": "https://assets.woolworthsstatic.co.za/Organic-Thyme-15-g-6008000449786.jpg?V=KH9B&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTI5LzYwMDgwMDA0NDk3ODZfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009233910302",
-     "name": "Crunchy Nibbles Oregano and Thyme Flavoured Soya and Multigrain 30 g",
-     "price": 17.99,
-     "size": {
-      "qty": 30,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009233910302",
-     "image": "https://assets.woolworthsstatic.co.za/Crunchy-Nibbles-Oregano-and-Thyme-Flavoured-Soya-and-Multigrain-30-g-6009233910302.jpg?V=irfg&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA5LTE2LzYwMDkyMzM5MTAzMDJfaGVyby5qcGcifQ&&w=310&q=85",
      "inStock": true
     }
    ],
