@@ -1,8 +1,9 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { recipeNutrition } from '../../shared/nutrition';
 import { cheapestStore, costRecipe } from '../../shared/pricing';
 import { STORE_NAMES } from '../../shared/types';
-import { Empty } from '../components';
+import { Empty, NutritionLine } from '../components';
 import { dietClashes, INGREDIENT_MAP, RECIPES, usePriceOptions, usePrices } from '../lib/data';
 import { rand } from '../lib/format';
 import { useAppState } from '../lib/store';
@@ -22,7 +23,7 @@ export default function RecipesPage() {
         const best = cheapestStore(complete);
         const total = costs.find((c) => c.store === best)?.total;
         const ids = r.ingredients.map((i) => i.options[0].map((c) => c.ingredient)).flat();
-        return { r, best, perServing: total !== undefined ? total / r.servings : undefined, clashes: dietClashes(ids, settings.avoidTags, settings.avoidIngredients) };
+        return { r, best, nutrition: recipeNutrition(r, INGREDIENT_MAP).perServing, perServing: total !== undefined ? total / r.servings : undefined, clashes: dietClashes(ids, settings.avoidTags, settings.avoidIngredients) };
       }),
     [prices, opts, settings],
   );
@@ -47,7 +48,7 @@ export default function RecipesPage() {
       )}
       {shown.length === 0 && <Empty>No recipes. Add YAML files to data/recipes/.</Empty>}
       <ul className="recipe-grid">
-        {shown.map(({ r, best, perServing, clashes }) => (
+        {shown.map(({ r, best, perServing, nutrition, clashes }) => (
           <li key={r.id}>
             <Link to={`/recipes/${r.id}`} className="recipe-card">
               <div className="recipe-name">{r.name}</div>
@@ -62,6 +63,7 @@ export default function RecipesPage() {
                 <strong>{rand(perServing)}</strong>
                 <span className="muted small"> / serving{best ? ` at ${STORE_NAMES[best]}` : ' (no store has everything)'}</span>
               </div>
+              <NutritionLine n={nutrition} />
               {clashes.length > 0 && <div className="warn small">Contains: {clashes.join(', ')}</div>}
             </Link>
           </li>

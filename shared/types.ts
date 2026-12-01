@@ -42,7 +42,20 @@ export interface IngredientDef {
    * (lowest price per kg/L/item) rather than the cheapest way to cover the amount.
    */
   perishable: boolean;
+  /**
+   * Typical nutrition per 100 g (per 100 ml for ml ingredients) as the recipe
+   * amount counts it, e.g. bone-in chicken includes the bone, lemons are juiced.
+   * carbs = total carbohydrate.
+   */
+  nutrition?: Nutrients;
   tags?: string[];
+}
+
+export interface Nutrients {
+  kcal: number;
+  protein: number;
+  carbs: number;
+  fat: number;
 }
 
 /** A product as scraped from a store's search results. */

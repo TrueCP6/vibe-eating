@@ -1,12 +1,13 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import type { PurchaseComparison } from '../../shared/optimizer';
+import { recipeNutrition, scaleNutrients, sumNutrients } from '../../shared/nutrition';
 import { comparePurchases } from '../../shared/optimizer';
 import { effectivePrice } from '../../shared/pricing';
 import { STORE_NAMES, STORES } from '../../shared/types';
 import type { IngredientDef } from '../../shared/types';
 import { formatQty, recipeQtyToBase, roundUpBase } from '../../shared/units';
-import { Empty } from '../components';
+import { Empty, NutritionLine } from '../components';
 import { INGREDIENT_MAP, RECIPE_MAP, RECIPES, usePriceOptions, usePrices } from '../lib/data';
 import { ago, rand } from '../lib/format';
 import { getHighs, STORE_TERMS } from '../lib/solver';
@@ -99,7 +100,10 @@ export default function BasketPage() {
             if (!r) return null;
             return (
               <li key={i}>
-                <Link to={`/recipes/${r.id}`}>{r.name}</Link>
+                <div className="plan-name">
+                  <Link to={`/recipes/${r.id}`}>{r.name}</Link>
+                  <NutritionLine n={recipeNutrition(r, INGREDIENT_MAP).perServing} suffix=" per serving" />
+                </div>
                 <div className="stepper" aria-label="servings">
                   <button onClick={() => update(i, p.servings - 1)} aria-label="fewer servings">−</button>
                   <span>{p.servings} serv.</span>
@@ -110,6 +114,15 @@ export default function BasketPage() {
             );
           })}
         </ul>
+        {entries.length > 0 && (
+          <p className="small">
+            Whole basket:{' '}
+            <NutritionLine
+              inline
+              n={sumNutrients(entries.map(({ recipe, servings }) => scaleNutrients(recipeNutrition(recipe, INGREDIENT_MAP).perServing, servings)))}
+            />
+          </p>
+        )}
         <div className="row">
           <select value="" onChange={(e) => add(e.target.value)} aria-label="Add a meal">
             <option value="">+ Add a meal…</option>

@@ -23,6 +23,7 @@ Personal meal app for one user (South Africa) with unusual dietary requirements 
 - **Indivisible ingredients**: when servings are scaled, amounts round **up** to whole items: eggs, tins (chopped tomatoes, chickpeas), garlic cloves, onions, red onions, red pepper, fresh chillies, fresh tomatoes, carrots, bananas, apples, chicken thighs/drumsticks (pieces); lemons round up to halves. Everything weighed or poured (dairy, mince, chicken breast, potatoes, grains, pasta, oils, spices, herbs, nuts, tomato paste, eggplant, baby marrow…) stays divisible.
 - **Perishable or not** is stored for every ingredient. Non-perishables: buy the **best-value pack** (lowest price per kg/L/item), not the least amount (e.g. 1 L olive oil instead of 500 ml if it's cheaper per litre). Perishables: buy the least that covers the need.
 - The optimiser **minimises the cost of what the recipes actually use** (only the used share of bulk non-perishables counts); the **displayed total includes the bulk packs** actually bought, with an extra line showing the cost of just the ingredients the meals use. *(inferred safeguards: a bulk pack is at most 10× what the basket needs; each non-perishable is bought from one store only.)*
+- **Nutrition**: every ingredient stores protein, carbs, fat and calories; each recipe shows **calories and protein per serving**, on the Basket, Recipes and recipe pages (next to the recipe prices).
 - Across stores, pick the cheapest overall combination even if a chosen store has to use a substitution that another store wouldn't need.
 
 ## Core purpose

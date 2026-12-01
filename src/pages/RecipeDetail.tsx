@@ -1,10 +1,11 @@
 import { useMemo, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
+import { recipeNutrition } from '../../shared/nutrition';
 import { cheapestStore, costRecipe } from '../../shared/pricing';
 import type { Component } from '../../shared/recipes';
 import { STORE_NAMES, STORES } from '../../shared/types';
 import { RECIPE_UNITS, scaledAmount } from '../../shared/units';
-import { Empty, StoreTotals } from '../components';
+import { Empty, NutritionLine, StoreTotals } from '../components';
 import { dietClashes, INGREDIENT_MAP, RECIPE_MAP, usePriceOptions, usePrices } from '../lib/data';
 import { rand } from '../lib/format';
 import { setState, useAppState } from '../lib/store';
@@ -26,7 +27,8 @@ export default function RecipeDetail() {
   const recipe = id ? RECIPE_MAP.get(id) : undefined;
   const [servings, setServings] = useState(recipe?.servings ?? 1);
   const costs = useMemo(() => (recipe ? costRecipe(recipe, INGREDIENT_MAP, prices, opts, servings) : []), [recipe, prices, opts, servings]);
-  if (!recipe) return <Empty>Recipe not found.</Empty>;
+  const nutrition = useMemo(() => (recipe ? recipeNutrition(recipe, INGREDIENT_MAP) : undefined), [recipe]);
+  if (!recipe || !nutrition) return <Empty>Recipe not found.</Empty>;
 
   const scale = servings / recipe.servings;
   const ids = recipe.ingredients.flatMap((i) => i.options[0].map((c) => c.ingredient));
@@ -55,6 +57,14 @@ export default function RecipeDetail() {
           <button onClick={() => setServings((s) => s + 1)} aria-label="more servings">+</button>
         </div>
       </div>
+
+      <h2>Per serving</h2>
+      <NutritionLine n={nutrition.perServing} full />
+      <p className="muted small">
+        Approximate, from typical values per ingredient, for the recipe as written ({recipe.servings} serving{recipe.servings === 1 ? '' : 's'}; first choices, not
+        substitutions{recipe.ingredients.some((i) => i.optional) ? ', without optional extras' : ''}).
+        {nutrition.missing.length > 0 && ` Not counted: ${nutrition.missing.join(', ')}.`}
+      </p>
 
       <h2>Cost of ingredients used</h2>
       <StoreTotals

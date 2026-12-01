@@ -468,9 +468,15 @@ button:focus-visible {
   border-bottom: 1px solid var(--line);
   flex-wrap: wrap;
 }
-.plan-list li a {
+.plan-name {
   flex: 1;
   min-width: 8rem;
+}
+.nutrition {
+  color: var(--muted);
+}
+.nutrition strong {
+  font-weight: 600;
 }
 .shop-list li {
   background: var(--surface);
