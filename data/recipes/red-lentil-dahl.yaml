@@ -1,0 +1,34 @@
+name: Quick & easy red lentil dahl
+servings: 8
+tags: [vegan, vegetarian, curry, one-pot, legume]
+source: https://www.noracooks.com/red-lentil-dahl/
+ingredients:
+  - use: { ingredient: olive-oil, amount: 1, unit: tbsp }
+  - use: { ingredient: onions, amount: 1, unit: ea, note: large yellow onion, chopped small }
+  - use: { ingredient: garlic, amount: 5, unit: ea, note: cloves, minced }
+  - use: { ingredient: fresh-ginger, amount: 8, unit: g, note: 1 tbsp, peeled and grated }
+  - use: { ingredient: garam-masala, amount: 1, unit: tbsp }
+  - use: { ingredient: ground-turmeric, amount: 1, unit: tsp }
+  - use: { ingredient: chilli-flakes, amount: 0.5, unit: tsp }
+  - use: { ingredient: lentils-red, amount: 270, unit: g, note: dried }
+  - use: { ingredient: chopped-tomatoes, amount: 400, unit: g, note: 1 can diced tomatoes, with the juice }
+  - use: { ingredient: coconut-milk, amount: 400, unit: ml, note: 1 can full-fat (light works, less creamy) }
+  - use: { ingredient: vegetable-stock, amount: 705, unit: ml, note: vegetable broth }
+    substitutes:
+      - { ingredient: vegetable-stock-powder, amount: 15, unit: g, note: about 3 tsp, in 705 ml water (check the pack) }
+      - { ingredient: vegetable-stock-concentrate, amount: 40, unit: g, note: e.g. 1½ stock pots, in 705 ml water (check the pack) }
+  - use: { ingredient: salt, amount: 1, unit: tsp, note: or to taste }
+  - use: { ingredient: lemons, amount: 0.5, unit: ea, note: juiced }
+  - use: { ingredient: spinach, amount: 90, unit: g, note: baby spinach }
+  # For serving
+  - use: { ingredient: basmati-rice, amount: 250, unit: g, note: dry, for about 740 g cooked rice, to serve }
+    substitutes:
+      - { ingredient: rice-white, amount: 250, unit: g, note: dry }
+    optional: true
+instructions:
+  - In a large pot over medium heat, fry the onion in the oil for 5 minutes, stirring often. Add the garlic and ginger and cook 1 more minute, until fragrant.
+  - Stir in the garam masala, turmeric and chilli flakes. Add a few tablespoons of water if it's too dry.
+  - Add the lentils, the tomatoes with their juice, the coconut milk and the stock. Stir well, bring to the boil on high, then simmer about 15 minutes, stirring now and then, until the lentils are soft.
+  - Stir in the lemon juice and the spinach until it wilts. Season with salt to taste (about 1 tsp).
+  - Serve with rice and naan. A drizzle of coconut milk or plain yoghurt on top is good.
+notes: Keeps about 4 days in the fridge and freezes well. No coconut? Use cashew cream, or unsweetened almond, cashew or soy milk. Instant Pot - sauté the onion, garlic, ginger and spices, add the lentils, tomatoes, coconut milk and stock, cook 10 minutes at high pressure, quick release, then stir in the lemon and spinach.

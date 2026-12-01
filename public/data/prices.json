@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-01T13:56:50.605Z",
+ "generatedAt": "2026-12-01T14:04:47.853Z",
  "stores": {
   "pnp": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:14:12.377Z",
-   "stockCheckedAt": "2026-12-01T13:57:17.252Z",
-   "products": 106,
+   "stockCheckedAt": "2026-12-01T14:04:59.024Z",
+   "products": 48,
    "branch": "Pick n Pay Claremont"
   },
   "woolworths": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:23:10.193Z",
-   "stockCheckedAt": "2026-12-01T13:58:43.530Z",
-   "products": 108,
+   "stockCheckedAt": "2026-12-01T14:05:49.641Z",
+   "products": 48,
    "branch": "Woolworths Cavendish (store 3701)"
   },
   "checkers": {
@@ -32866,6 +32866,2543 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-6009245611648",
      "image": "https://assets.woolworthsstatic.co.za/Taste-Hack-Red-Wine-Flavour-Concentrate-Tubs-4-x-24-g-6009245611648.jpg?V=tX@k&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTA5LzYwMDkyNDU2MTE2NDhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "vegetable-stock": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000181904_EA",
+     "name": "Ina Paarman's Vegetable Stock Powder 150g",
+     "brand": "INA PAARMAN'S",
+     "price": 54.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/ina-paarman-s-vegetable-stock-powder-150g/p/000000000000181904_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9d/hab/11121281040414/silo-product-image-v2-16Mar2023-181403-6003105000658-Straight_on-117309-2960_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000515687_EA",
+     "name": "Knorr Vegetable Stock Pot 4 x 28g",
+     "brand": "UNILEVER S.A.",
+     "price": 39.99,
+     "promo": "Buy 3, Pay For 2 (Smart Price)",
+     "size": {
+      "qty": 112,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorr-vegetable-stock-pot-4-x-28g/p/000000000000515687_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8e/h4f/10868245397534/silo-product-image-v2-08Jun2022-180209-6001087011341-Straight_on-41292-37243_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000493532_EA",
+     "name": "Ina Paarman's Vegetable Stock 200g",
+     "brand": "INA PAARMAN'S",
+     "price": 51.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/ina-paarman-s-vegetable-stock-200g/p/000000000000493532_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha2/h69/11560568127518/silo-product-image-v2-24Jan2025-180055-6003105003260-Straight_on-285542-788_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000886759_EA",
+     "name": "Knorrox Vegetable Curry Flavour Stock Powder 100g",
+     "brand": "UNILEVER S.A.",
+     "price": 16.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorrox-vegetable-curry-flavour-stock-powder-100g/p/000000000000886759_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/h7f/11197680123934/silo-product-image-v2-09Jun2023-180152-6001087389754-Straight_on-151313-1178_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001018923_EA",
+     "name": "Denny Vegetable Flavoured Stock Powder 10 x 17g",
+     "brand": "DENNY",
+     "price": 32.99,
+     "promo": "Save 10%",
+     "size": {
+      "qty": 170,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/denny-vegetable-flavoured-stock-powder-10-x-17g/p/000000000001018923_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5e/h64/31130013892638/silo-product-image-v2-18Dec2025-180026-6001365000777-Straight_on-385210-724_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000395115_EA",
+     "name": "Imana Stock Cube Garlic & Herb 12ea",
+     "brand": "IMANA FOODS",
+     "price": 16.99,
+     "size": {
+      "qty": 12,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/imana-stock-cube-garlic-herb-12ea/p/000000000000395115_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb6/h99/11398462046238/silo-product-image-v2-09Apr2024-170817-6002657003094-Straight_on-38213-899_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000515685_EA",
+     "name": "Knorr Chicken Stock Pot 4 x 28g",
+     "brand": "UNILEVER S.A.",
+     "price": 39.99,
+     "promo": "Buy 3, Pay For 2 (Smart Price)",
+     "size": {
+      "qty": 112,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorr-chicken-stock-pot-4-x-28g/p/000000000000515685_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h54/h06/10870021226526/silo-product-image-v2-08Jun2022-180509-6001087011334-Straight_on-41287-41145_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000401175_EA",
+     "name": "Nature's Choice Vegetable Stock 280g",
+     "brand": "NATURE'S CHOICE",
+     "price": 94.99,
+     "size": {
+      "qty": 280,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/nature-s-choice-vegetable-stock-280g/p/000000000000401175_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h99/h8e/11250066915358/silo-product-image-v2-25Aug2023-181015-6007732000715-Straight_on-167971-1336_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000117504_EA",
+     "name": "Knorrox Chicken Stock Cubes 12 x 10g",
+     "brand": "UNILEVER S.A.",
+     "price": 19.99,
+     "size": {
+      "qty": 120,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorrox-chicken-stock-cubes-12-x-10g/p/000000000000117504_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha1/hef/11192402804766/silo-product-image-v2-02Jun2023-180106-6001038062552-Straight_on-149544-7632_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000139407_EA",
+     "name": "Ina Paarman's Chicken Stock Powder 150g",
+     "brand": "INA PAARMAN'S",
+     "price": 54.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/ina-paarman-s-chicken-stock-powder-150g/p/000000000000139407_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hcc/hb9/11121265213470/silo-product-image-v2-16Mar2023-181357-6003105000665-Straight_on-117243-2932_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000515686_EA",
+     "name": "Knorr Beef Stock Pot 4 x 28g",
+     "brand": "UNILEVER S.A.",
+     "price": 39.99,
+     "promo": "Buy 3, Pay For 2 (Smart Price)",
+     "size": {
+      "qty": 112,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorr-beef-stock-pot-4-x-28g/p/000000000000515686_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3c/h7c/10870014869534/silo-product-image-v2-08Jun2022-180508-6001087011327-Straight_on-41282-41130_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000907553_EA",
+     "name": "Knorrox Garlic & Onion Stock Powder 100g",
+     "brand": "UNILEVER S.A.",
+     "price": 16.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorrox-garlic-onion-stock-powder-100g/p/000000000000907553_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h64/h40/29667932373022/silo-product-image-v2-26Nov2025-180026-6001087389761-Straight_on-378932-179_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009178233245",
+     "name": "Vegetable Liquid Stock Concentrate Stick Pack 8 x 25 g",
+     "price": 64.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178233245",
+     "image": "https://assets.woolworthsstatic.co.za/Vegetable-Liquid-Stock-Concentrate-Stick-Pack-8-x-25-g-6009178233245.jpg?V=yoe2&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA1LTA4LzYwMDkxNzgyMzMyNDVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20081126",
+     "name": "Vegetable Stock Powder 150 g",
+     "price": 59.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20081126",
+     "image": "https://assets.woolworthsstatic.co.za/Vegetable-Stock-Powder-150-g-20081126.jpg?V=Emxo&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA2LTIwLzIwMDgxMTI2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6005000817478",
+     "name": "Organic Liquid Vegetable Stock 500 ml",
+     "price": 69.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6005000817478",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Liquid-Vegetable-Stock-500-ml-6005000817478.jpg?V=6z$w&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE2LTA1LTMxLzYwMDUwMDA4MTc0NzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245611624",
+     "name": "Vegetable Stock Concentrate Tubs 4 x 24 g",
+     "price": 49.99,
+     "size": {
+      "qty": 96,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245611624",
+     "image": "https://assets.woolworthsstatic.co.za/Vegetable-Stock-Concentrate-Tubs-4-x-24-g-6009245611624.jpg?V=xTi7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTA5LzYwMDkyNDU2MTE2MjRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217821693",
+     "name": "Fresh Sweet & Sour Stir-Fry Sauce 250 g",
+     "price": 44.99,
+     "promo": "Buy Noodles, StirFry and a Sauce for R125",
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217821693",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Sweet-Sour-Stir-Fry-Sauce-250-g-6009217821693.jpg?V=p6XO&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTEwLTI5LzYwMDkyMTc4MjE2OTNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223700838",
+     "name": "Thai Coconut Sauce 225 g",
+     "price": 44.99,
+     "promo": "Buy Noodles, StirFry and a Sauce for R125",
+     "size": {
+      "qty": 225,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223700838",
+     "image": "https://assets.woolworthsstatic.co.za/Thai-Coconut-Sauce-225-g-6009223700838.jpg?V=VZxz&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA5LTI4LzYwMDkyMjM3MDA4MzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": false
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182970518",
+     "name": "Cheese and Onion Flavoured Potato Bake 32 g",
+     "price": 19.99,
+     "size": {
+      "qty": 32,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182970518",
+     "image": "https://assets.woolworthsstatic.co.za/Cheese-and-Onion-Flavoured-Potato-Bake-32-g-6009182970518.jpg?V=fCdh&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTExLTA3LzYwMDkxODI5NzA1MThfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184396286",
+     "name": "Fresh Sweet & Sour Stir-Fry Sauce 100 g",
+     "price": 25.99,
+     "promo": "Buy Noodles, StirFry and a Sauce for R80",
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184396286",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Sweet-Sour-Stir-Fry-Sauce-100-g-6009184396286.jpg?V=v6CW&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTEwLTI5LzYwMDkxODQzOTYyODZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182970525",
+     "name": "Cheese and Bacon Flavoured Potato Bake 32 g",
+     "price": 19.99,
+     "size": {
+      "qty": 32,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182970525",
+     "image": "https://assets.woolworthsstatic.co.za/Cheese-and-Bacon-Flavoured-Potato-Bake-32-g-6009182970525.jpg?V=Ybeg&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTExLTA3LzYwMDkxODI5NzA1MjVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6005000285505",
+     "name": "Thai Coconut Sauce  100 g",
+     "price": 25.99,
+     "promo": "Buy Noodles, StirFry and a Sauce for R80",
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6005000285505",
+     "image": "https://assets.woolworthsstatic.co.za/Thai-Coconut-Sauce-100-g-6005000285505.jpg?V=zAdH&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAyLTI3LzYwMDUwMDAyODU1MDVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": false
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245346151",
+     "name": "Babes Creamed Spinach, Sweet Potato and Bone Broth Meal 120 g",
+     "brand": "Wooliesbabes",
+     "price": 29.99,
+     "size": {
+      "qty": 120,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245346151",
+     "image": "https://assets.woolworthsstatic.co.za/Babes-Creamed-Spinach-Sweet-Potato-and-Bone-Broth-Meal-120-g-6009245346151.jpg?V=AiN@&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA3LTE4LzYwMDkyNDUzNDYxNTFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245346045",
+     "name": "Babes Sweet Potato, Squash, Cauliflower and Bone Broth 120 g",
+     "brand": "Wooliesbabes",
+     "price": 29.99,
+     "size": {
+      "qty": 120,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245346045",
+     "image": "https://assets.woolworthsstatic.co.za/Babes-Sweet-Potato-Squash-Cauliflower-and-Bone-Broth-120-g-6009245346045.jpg?V=COa@&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA3LTE4LzYwMDkyNDUzNDYwNDVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "vanilla-extract": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000386929_EA",
+     "name": "Robertsons Vanilla Essence 40ml",
+     "brand": "UNILEVER S.A.",
+     "price": 15.99,
+     "size": {
+      "qty": 40,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/robertsons-vanilla-essence-40ml/p/000000000000386929_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf1/h59/11326064197662/silo-product-image-v2-08Dec2023-144532-60017024-Straight_on-194873-4060_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000264171_EA",
+     "name": "Robertsons Vanilla Essence 100ml",
+     "brand": "UNILEVER S.A.",
+     "price": 31.99,
+     "size": {
+      "qty": 100,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/robertsons-vanilla-essence-100ml/p/000000000000264171_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he6/h05/11124382498846/silo-product-image-v2-16Mar2023-183631-6001038172558-Straight_on-125926-7997_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000730246_EA",
+     "name": "PnP Vanilla Flavour Essence 40ml",
+     "brand": "PICK N PAY",
+     "price": 12.99,
+     "size": {
+      "qty": 40,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/pnp-vanilla-flavour-essence-40ml/p/000000000000730246_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h4f/h8a/62051760013342/silo-product-image-v2-12Jun2026-180104-6001007494711-Straight_on-437206-245_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000504792_EA",
+     "name": "Staffords Vanila Extract & Seeds 50ml",
+     "brand": "STAFFORD BROTHERS & DRAEGER(PTY)LTD",
+     "price": 159.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/staffords-vanila-extract-seeds-50ml/p/000000000000504792_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf7/h1b/11002264682526/silo-product-image-v2-02Nov2022-180225-6001409001005-Straight_on-69374-2723_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001018875_EA",
+     "name": "Health Connection Concentrated Vanilla Bean Extract 50ml",
+     "brand": "HEALTH CONNECTION WHOLEFOODS (PTY)L",
+     "price": 129.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/health-connection-concentrated-vanilla-bean-extract-50ml/p/000000000001018875_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2c/h13/31209979969566/silo-product-image-v2-19Dec2025-180035-6009614734947-Straight_on-386366-763_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001012845_EA",
+     "name": "Cake's Choice Vanilla Essence 40ml",
+     "brand": "CAKE'S CHOICE",
+     "price": 12.99,
+     "size": {
+      "qty": 40,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/cake-s-choice-vanilla-essence-40ml/p/000000000001012845_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3b/h3e/33378012921886/silo-product-image-v2-23Jan2026-180044-6009803282068-Straight_on-398744-611_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000106692_EA",
+     "name": "Robertsons Vanilla Essence 500ml",
+     "brand": "UNILEVER S.A.",
+     "price": 73.99,
+     "promo": "Save 10%",
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/robertsons-vanilla-essence-500ml/p/000000000000106692_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h29/hc7/11642443923486/silo-product-image-v2-02Apr2025-180243-6001171150451-Straight_on-307181-2463_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000980237_EA",
+     "name": "Natural Gourmay Vanilla Flavour 50ml",
+     "brand": "NATURAL GOURMAY",
+     "price": 54.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/natural-gourmay-vanilla-flavour-50ml/p/000000000000980237_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h0b/ha1/12491036655646/silo-product-image-v2-12Jun2025-180104-6009888518250-Straight_on-329950-43_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000730437_EA",
+     "name": "PnP Vanilla Flavour Essence 100ml",
+     "brand": "PICK N PAY",
+     "price": 28.99,
+     "size": {
+      "qty": 100,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/pnp-vanilla-flavour-essence-100ml/p/000000000000730437_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6d/h0d/62052137762846/silo-product-image-v2-12Jun2026-180104-6001007494681-Straight_on-437202-232_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000730446_EA",
+     "name": "PnP Caramel Flavour Essence 40ml",
+     "brand": "PICK N PAY",
+     "price": 12.99,
+     "promo": "2 For R18.00",
+     "size": {
+      "qty": 40,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/pnp-caramel-flavour-essence-40ml/p/000000000000730446_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h0c/hdf/80628215644190/silo-product-image-v2-02Oct2026-060046-6001007494636-Straight_on-470655-349_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001026038_EA",
+     "name": "Natural Gourmay Butter Vanila Paste 50ml",
+     "brand": "NATURAL GOURMAY",
+     "price": 52.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/natural-gourmay-butter-vanila-paste-50ml/p/000000000001026038_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h45/hc1/46121706881054/silo-product-image-v2-17Mar2026-180047-6009888518304-Straight_on-414438-17_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000390090_EA",
+     "name": "Robertsons Caramel Flavour Essence 40ml",
+     "brand": "UNILEVER S.A.",
+     "price": 14.99,
+     "size": {
+      "qty": 40,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/robertsons-caramel-flavour-essence-40ml/p/000000000000390090_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd1/h95/30108244410398/silo-product-image-v2-02Dec2025-180045-60016973-Straight_on-380120-488_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009171979638",
+     "name": "Vanilla Extract 50 ml",
+     "price": 185.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009171979638",
+     "image": "https://assets.woolworthsstatic.co.za/Vanilla-Extract-50-ml-6009171979638.jpg?V=TSkx&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTAyLTAxLzYwMDkxNzE5Nzk2MzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173755391",
+     "name": "Vanilla Essence 50 ml",
+     "price": 29.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173755391",
+     "image": "https://assets.woolworthsstatic.co.za/Vanilla-Essence-50-ml-6009173755391.jpg?V=UEq4&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTEwLTEzLzYwMDkxNzM3NTUzOTFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009171981990",
+     "name": "Vanilla Paste 50 ml",
+     "price": 185.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009171981990",
+     "image": "https://assets.woolworthsstatic.co.za/Vanilla-Paste-50-ml-6009171981990.jpg?V=e3WL&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTAyLTAxLzYwMDkxNzE5ODE5OTBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189232992",
+     "name": "Vanilla Essence 200 ml",
+     "price": 57.99,
+     "size": {
+      "qty": 200,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189232992",
+     "image": "https://assets.woolworthsstatic.co.za/Vanilla-Essence-200-ml-6009189232992.jpg?V=DFWB&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTEwLTEzLzYwMDkxODkyMzI5OTJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223663720",
+     "name": "Caramel Flavoured Essence 50 ml",
+     "price": 36.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223663720",
+     "image": "https://assets.woolworthsstatic.co.za/Caramel-Flavoured-Essence-50-ml-6009223663720.jpg?V=vLDn&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA5LTIyLzYwMDkyMjM2NjM3MjBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223663638",
+     "name": "Almond Flavoured Essence 50 ml",
+     "price": 36.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223663638",
+     "image": "https://assets.woolworthsstatic.co.za/Almond-Flavoured-Essence-50-ml-6009223663638.jpg?V=BJOs&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA5LTIyLzYwMDkyMjM2NjM2MzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009211163744",
+     "name": "Elderflower Flavoured Syrup 500 ml",
+     "price": 69.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009211163744",
+     "image": "https://assets.woolworthsstatic.co.za/Elderflower-Flavoured-Syrup-500-ml-6009211163744.jpg?V=fV3q&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTEwLTA4LzYwMDkyMTExNjM3NDRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009195030414",
+     "name": "Icing Sugar 500 g",
+     "price": 44.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009195030414",
+     "image": "https://assets.woolworthsstatic.co.za/Icing-Sugar-500-g-6009195030414.jpg?V=H4zN&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTAxLTE0LzYwMDkxOTUwMzA0MTRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226660344",
+     "name": "Molasses 375 g",
+     "price": 49.99,
+     "size": {
+      "qty": 375,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226660344",
+     "image": "https://assets.woolworthsstatic.co.za/Molasses-375-g-6009226660344.jpg?V=wqqw&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTEyLTA1LzYwMDkyMjY2NjAzNDRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009214210476",
+     "name": "Cinnamon Sugar 60 g",
+     "price": 29.99,
+     "size": {
+      "qty": 60,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009214210476",
+     "image": "https://assets.woolworthsstatic.co.za/Cinnamon-Sugar-60-g-6009214210476.jpg?V=qiz2&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTEwLTExLzYwMDkyMTQyMTA0NzZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875922486",
+     "name": "Demerara Sugar 750 g",
+     "price": 53.99,
+     "size": {
+      "qty": 750,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875922486",
+     "image": "https://assets.woolworthsstatic.co.za/Demerara-Sugar-750-g-6007875922486.jpg?V=AoIE&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA1LTI5LzYwMDc4NzU5MjI0ODZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009195030391",
+     "name": "Muscovado Sugar 750 g",
+     "price": 54.99,
+     "size": {
+      "qty": 750,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009195030391",
+     "image": "https://assets.woolworthsstatic.co.za/Muscovado-Sugar-750-g-6009195030391.jpg?V=VV9B&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTI4LzYwMDkxOTUwMzAzOTFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "vanilla-essence": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000386929_EA",
+     "name": "Robertsons Vanilla Essence 40ml",
+     "brand": "UNILEVER S.A.",
+     "price": 15.99,
+     "size": {
+      "qty": 40,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/robertsons-vanilla-essence-40ml/p/000000000000386929_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf1/h59/11326064197662/silo-product-image-v2-08Dec2023-144532-60017024-Straight_on-194873-4060_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000264171_EA",
+     "name": "Robertsons Vanilla Essence 100ml",
+     "brand": "UNILEVER S.A.",
+     "price": 31.99,
+     "size": {
+      "qty": 100,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/robertsons-vanilla-essence-100ml/p/000000000000264171_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he6/h05/11124382498846/silo-product-image-v2-16Mar2023-183631-6001038172558-Straight_on-125926-7997_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000730246_EA",
+     "name": "PnP Vanilla Flavour Essence 40ml",
+     "brand": "PICK N PAY",
+     "price": 12.99,
+     "size": {
+      "qty": 40,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/pnp-vanilla-flavour-essence-40ml/p/000000000000730246_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h4f/h8a/62051760013342/silo-product-image-v2-12Jun2026-180104-6001007494711-Straight_on-437206-245_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000106692_EA",
+     "name": "Robertsons Vanilla Essence 500ml",
+     "brand": "UNILEVER S.A.",
+     "price": 73.99,
+     "promo": "Save 10%",
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/robertsons-vanilla-essence-500ml/p/000000000000106692_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h29/hc7/11642443923486/silo-product-image-v2-02Apr2025-180243-6001171150451-Straight_on-307181-2463_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000730437_EA",
+     "name": "PnP Vanilla Flavour Essence 100ml",
+     "brand": "PICK N PAY",
+     "price": 28.99,
+     "size": {
+      "qty": 100,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/pnp-vanilla-flavour-essence-100ml/p/000000000000730437_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6d/h0d/62052137762846/silo-product-image-v2-12Jun2026-180104-6001007494681-Straight_on-437202-232_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001012845_EA",
+     "name": "Cake's Choice Vanilla Essence 40ml",
+     "brand": "CAKE'S CHOICE",
+     "price": 12.99,
+     "size": {
+      "qty": 40,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/cake-s-choice-vanilla-essence-40ml/p/000000000001012845_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3b/h3e/33378012921886/silo-product-image-v2-23Jan2026-180044-6009803282068-Straight_on-398744-611_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001018875_EA",
+     "name": "Health Connection Concentrated Vanilla Bean Extract 50ml",
+     "brand": "HEALTH CONNECTION WHOLEFOODS (PTY)L",
+     "price": 129.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/health-connection-concentrated-vanilla-bean-extract-50ml/p/000000000001018875_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2c/h13/31209979969566/silo-product-image-v2-19Dec2025-180035-6009614734947-Straight_on-386366-763_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000711667_EA",
+     "name": "Nomu Vanilla Bean Paste 50ml",
+     "brand": "NOMU BRANDS (PTY) LTD",
+     "price": 199.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/nomu-vanilla-bean-paste-50ml/p/000000000000711667_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha5/h00/63562464395294/silo-product-image-v2-01Jul2026-060055-6009657344387-Straight_on-442113-181_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000980237_EA",
+     "name": "Natural Gourmay Vanilla Flavour 50ml",
+     "brand": "NATURAL GOURMAY",
+     "price": 54.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/natural-gourmay-vanilla-flavour-50ml/p/000000000000980237_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h0b/ha1/12491036655646/silo-product-image-v2-12Jun2025-180104-6009888518250-Straight_on-329950-43_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001018876_EA",
+     "name": "Health Connection Concentrated Vanilla Bean Paste 50ml",
+     "brand": "HEALTH CONNECTION WHOLEFOODS (PTY)L",
+     "price": 149.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Decorations-%26-Accessories/Essences-%26-Flavouring/health-connection-concentrated-vanilla-bean-paste-50ml/p/000000000001018876_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hbb/h2d/31209872588830/silo-product-image-v2-19Dec2025-180035-6009614734954-Straight_on-386370-908_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009173755391",
+     "name": "Vanilla Essence 50 ml",
+     "price": 29.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173755391",
+     "image": "https://assets.woolworthsstatic.co.za/Vanilla-Essence-50-ml-6009173755391.jpg?V=UEq4&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTEwLTEzLzYwMDkxNzM3NTUzOTFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189232992",
+     "name": "Vanilla Essence 200 ml",
+     "price": 57.99,
+     "size": {
+      "qty": 200,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189232992",
+     "image": "https://assets.woolworthsstatic.co.za/Vanilla-Essence-200-ml-6009189232992.jpg?V=DFWB&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTEwLTEzLzYwMDkxODkyMzI5OTJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009171979638",
+     "name": "Vanilla Extract 50 ml",
+     "price": 185.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009171979638",
+     "image": "https://assets.woolworthsstatic.co.za/Vanilla-Extract-50-ml-6009171979638.jpg?V=TSkx&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTAyLTAxLzYwMDkxNzE5Nzk2MzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223663720",
+     "name": "Caramel Flavoured Essence 50 ml",
+     "price": 36.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223663720",
+     "image": "https://assets.woolworthsstatic.co.za/Caramel-Flavoured-Essence-50-ml-6009223663720.jpg?V=vLDn&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA5LTIyLzYwMDkyMjM2NjM3MjBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009171981990",
+     "name": "Vanilla Paste 50 ml",
+     "price": 185.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009171981990",
+     "image": "https://assets.woolworthsstatic.co.za/Vanilla-Paste-50-ml-6009171981990.jpg?V=e3WL&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTAyLTAxLzYwMDkxNzE5ODE5OTBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189232961",
+     "name": "Rose Flavoured Essence 50 ml",
+     "price": 29.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189232961",
+     "image": "https://assets.woolworthsstatic.co.za/Rose-Flavoured-Essence-50-ml-6009189232961.jpg?V=3gVn&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTAyLTAxLzYwMDkxODkyMzI5NjFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223663638",
+     "name": "Almond Flavoured Essence 50 ml",
+     "price": 36.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223663638",
+     "image": "https://assets.woolworthsstatic.co.za/Almond-Flavoured-Essence-50-ml-6009223663638.jpg?V=BJOs&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA5LTIyLzYwMDkyMjM2NjM2MzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "507744190",
+     "name": "Hello, Good Stuff! Bi-Phase Oil Serum",
+     "brand": "ESSENCE",
+     "price": 110.36,
+     "wasPrice": 137.95,
+     "url": "https://www.woolworths.co.za/prod/_/A-507744190",
+     "image": "https://assets.woolworthsstatic.co.za/Hello-Good-Stuff-Bi-Phase-Oil-Serum-30ml-507744190.jpg?V=Aedv&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTEwLTI0LzUwNzc0NDE5MF8zME1MX2hlcm8uanBnIn0&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "511973310",
+     "name": "Fairy Nude Nail Polish",
+     "brand": "ESSENCE",
+     "price": 44.95,
+     "url": "https://www.woolworths.co.za/prod/_/A-511973310",
+     "image": "https://assets.woolworthsstatic.co.za/Fairy-Nude-Nail-Polish-8ml-511973310.jpg?V=CwF1&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTIzLzUxMTk3MzMxMF84TUxfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "511969414",
+     "name": "Silky Blur Hydrating Longwear Concealer",
+     "brand": "ESSENCE",
+     "price": 79.95,
+     "url": "https://www.woolworths.co.za/prod/_/A-511969414",
+     "image": "https://assets.woolworthsstatic.co.za/Silky-Blur-Hydrating-Longwear-Concealer-190-511969414.jpg?V=MS9f&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTIzLzUxMTk2OTQxNF8xOTBfaGVyby5qcGcifQ&&w=310&q=85"
+    }
+   ]
+  },
+  "bicarbonate-of-soda": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000184104_EA",
+     "name": "Robertsons Bicarbonate of Soda 500g",
+     "brand": "UNILEVER S.A.",
+     "price": 38.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/robertsons-bicarbonate-of-soda-500g/p/000000000000184104_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he5/hcc/11375990439966/silo-product-image-v2-01Mar2024-180451-6001038186500-Straight_on-208639-3709_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000490876_EA",
+     "name": "Robertsons Bicarbonate of Soda 100g",
+     "brand": "UNILEVER S.A.",
+     "price": 15.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/robertsons-bicarbonate-of-soda-100g/p/000000000000490876_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h19/hcf/11375970549790/silo-product-image-v2-01Mar2024-180445-6009613041930-Straight_on-209499-3680_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001018528_EA",
+     "name": "Icon Golden Lion Bicarbonate Of Soda 500g",
+     "brand": "ICON",
+     "price": 26.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/icon-golden-lion-bicarbonate-of-soda-500g/p/000000000001018528_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha1/hd2/46121634660382/silo-product-image-v2-17Mar2026-180044-6009900652580-Straight_on-414446-9_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000224815_EA",
+     "name": "Robertsons Bicarbonate of Soda 14g",
+     "brand": "UNILEVER S.A.",
+     "price": 4.99,
+     "size": {
+      "qty": 14,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/robertsons-bicarbonate-of-soda-14g/p/000000000000224815_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h78/hb0/12491114446878/silo-product-image-v2-12Jun2025-180106-6001038183356-Straight_on-329592-58_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000147321_EA",
+     "name": "Moir's Bicarbonate Of Soda 500g",
+     "brand": "MOIR'S",
+     "price": 38.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/moir-s-bicarbonate-of-soda-500g/p/000000000000147321_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd3/h44/11208422850590/silo-product-image-v2-23Jun2023-180858-6001325481011-Straight_on-155962-2469_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000730434_EA",
+     "name": "PnP Bicarbonate of Soda 14g",
+     "brand": "PICK N PAY",
+     "price": 2.99,
+     "size": {
+      "qty": 14,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/pnp-bicarbonate-of-soda-14g/p/000000000000730434_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1e/h3a/11124874018846/silo-product-image-v2-16Mar2023-183940-6001007494599-Straight_on-110597-8827_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001027814_EA",
+     "name": "BrilliantBake Bicarbonate Of Soda 500g",
+     "brand": "BRILLIANT",
+     "price": 48.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/brilliantbake-bicarbonate-of-soda-500g/p/000000000001027814_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8e/he0/48683886084126/silo-product-image-v2-18Apr2026-180108-6007812009799-Straight_on-424419-729_400Wx400H",
+     "inStock": false
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009173755315",
+     "name": "Bicarbonate Of Soda 200 g",
+     "price": 34.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173755315",
+     "image": "https://assets.woolworthsstatic.co.za/Bicarbonate-Of-Soda-200-g-6009173755315.jpg?V=XMUG&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA1LTI1LzYwMDkxNzM3NTUzMTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173755322",
+     "name": "Baking Powder 100 g",
+     "price": 34.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173755322",
+     "image": "https://assets.woolworthsstatic.co.za/Baking-Powder-100-g-6009173755322.jpg?V=d4GQ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA1LTI1LzYwMDkxNzM3NTUzMjJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "7622210934000",
+     "name": "Royal Baking Powder Refill 200 g",
+     "price": 37.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-7622210934000",
+     "image": "https://assets.woolworthsstatic.co.za/Royal-Baking-Powder-Refill-200-g-7622210934000.jpg?V=WgF9&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTEwLTA5Lzc2MjIyMTA5MzQwMDBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223663720",
+     "name": "Caramel Flavoured Essence 50 ml",
+     "price": 36.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223663720",
+     "image": "https://assets.woolworthsstatic.co.za/Caramel-Flavoured-Essence-50-ml-6009223663720.jpg?V=vLDn&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA5LTIyLzYwMDkyMjM2NjM3MjBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223663638",
+     "name": "Almond Flavoured Essence 50 ml",
+     "price": 36.99,
+     "size": {
+      "qty": 50,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223663638",
+     "image": "https://assets.woolworthsstatic.co.za/Almond-Flavoured-Essence-50-ml-6009223663638.jpg?V=BJOs&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA5LTIyLzYwMDkyMjM2NjM2MzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009657344332",
+     "name": "Nomu Unsweetened Cocoa Drink Powder 150 g",
+     "price": 119.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009657344332",
+     "image": "https://assets.woolworthsstatic.co.za/Nomu-Unsweetened-Cocoa-Drink-Powder-150-g-6009657344332.jpg?V=hgX9&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE5LzYwMDk2NTczNDQzMzJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184539386",
+     "name": "Desiccated Coconut 200 g",
+     "price": 42.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184539386",
+     "image": "https://assets.woolworthsstatic.co.za/Desiccated-Coconut-200-g-6009184539386.jpg?V=rCTE&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE0LTA5LTI1LzYwMDkxODQ1MzkzODZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009195030414",
+     "name": "Icing Sugar 500 g",
+     "price": 44.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009195030414",
+     "image": "https://assets.woolworthsstatic.co.za/Icing-Sugar-500-g-6009195030414.jpg?V=H4zN&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTAxLTE0LzYwMDkxOTUwMzA0MTRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009195036447",
+     "name": "Coconut Sugar 300 g",
+     "price": 84.99,
+     "size": {
+      "qty": 300,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009195036447",
+     "image": "https://assets.woolworthsstatic.co.za/Coconut-Sugar-300-g-6009195036447.jpg?V=WqYT&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTAxLTI0LzYwMDkxOTUwMzY0NDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875922486",
+     "name": "Demerara Sugar 750 g",
+     "price": 53.99,
+     "size": {
+      "qty": 750,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875922486",
+     "image": "https://assets.woolworthsstatic.co.za/Demerara-Sugar-750-g-6007875922486.jpg?V=AoIE&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA1LTI5LzYwMDc4NzU5MjI0ODZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223163565",
+     "name": "48 % Cocoa Chocolate Drops 200 g",
+     "price": 129.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223163565",
+     "image": "https://assets.woolworthsstatic.co.za/48-Cocoa-Chocolate-Drops-200-g-6009223163565.jpg?V=@s34&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTAzLTE4LzYwMDkyMjMxNjM1NjVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189862496",
+     "name": "Xylitol Castor Sugar Alternative 500 g",
+     "price": 121.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189862496",
+     "image": "https://assets.woolworthsstatic.co.za/Xylitol-Castor-Sugar-Alternative-500-g-6009189862496.jpg?V=rAgq&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTE5LzYwMDkxODk4NjI0OTZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "baking-powder": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000588569_EA",
+     "name": "Snowflake Baking Powder Refill 200g",
+     "brand": "PREMIER FMCG",
+     "price": 37.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/snowflake-baking-powder-refill-200g/p/000000000000588569_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h0a/hde/10844463562782/silo-product-image-v2-20May2022-111117-6001205725754-Straight_on-35201-23251_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000789500_EA",
+     "name": "Royal Baking Powder 50g",
+     "brand": "MONDELEZ SOUTH AFRICA",
+     "price": 12.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/royal-baking-powder-50g/p/000000000000789500_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h59/h60/11375942860830/silo-product-image-v2-01Mar2024-180436-7622210933881-Straight_on-209971-3635_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000789475_EA",
+     "name": "Royal Baking Powder Refill 200g",
+     "brand": "MONDELEZ SOUTH AFRICA",
+     "price": 36.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/royal-baking-powder-refill-200g/p/000000000000789475_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h05/ha2/11126608953374/silo-product-image-v2-16Mar2023-185026-7622210934000-Straight_on-109564-11598_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000789501_EA",
+     "name": "Royal Baking Powder Refill 500g",
+     "brand": "MONDELEZ SOUTH AFRICA",
+     "price": 64.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/royal-baking-powder-refill-500g/p/000000000000789501_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/h3b/11047604060190/silo-product-image-v2-14Dec2022-180126-7622210933812-Straight_on-81978-5150_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000693410_EA",
+     "name": "Snowflake Baking Powder 50g",
+     "brand": "PREMIER FMCG",
+     "price": 11.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/snowflake-baking-powder-50g/p/000000000000693410_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd9/h4a/10844457533470/silo-product-image-v2-20May2022-111117-6001205730567-Straight_on-35215-23250_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000104643_EA",
+     "name": "Robertsons Baking Powder 50g",
+     "brand": "UNILEVER S.A.",
+     "price": 10.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/robertsons-baking-powder-50g/p/000000000000104643_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h57/h43/27889422925854/silo-product-image-v2-29Oct2025-180144-6009613041022-Straight_on-365853-568_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000730440_EA",
+     "name": "PnP Baking Powder 200g",
+     "brand": "PICK N PAY",
+     "price": 34.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/pnp-baking-powder-200g/p/000000000000730440_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he3/he4/34849572126750/silo-product-image-v2-13Feb2026-180045-6001007494551-Straight_on-403111-30_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000490876_EA",
+     "name": "Robertsons Bicarbonate of Soda 100g",
+     "brand": "UNILEVER S.A.",
+     "price": 15.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/robertsons-bicarbonate-of-soda-100g/p/000000000000490876_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h19/hcf/11375970549790/silo-product-image-v2-01Mar2024-180445-6009613041930-Straight_on-209499-3680_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000183524_EA",
+     "name": "Anchor Yeast Instant Dry Yeast 10g",
+     "brand": "RYMCO",
+     "price": 6.99,
+     "promo": "4 For R19.00",
+     "size": {
+      "qty": 10,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/anchor-yeast-instant-dry-yeast-10g/p/000000000000183524_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h02/h7d/27009288994846/silo-product-image-v2-15Oct2025-180027-60087157-Straight_on-362170-362_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000184104_EA",
+     "name": "Robertsons Bicarbonate of Soda 500g",
+     "brand": "UNILEVER S.A.",
+     "price": 38.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/robertsons-bicarbonate-of-soda-500g/p/000000000000184104_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he5/hcc/11375990439966/silo-product-image-v2-01Mar2024-180451-6001038186500-Straight_on-208639-3709_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000138299_EA",
+     "name": "Gold Star Yeast Instant Dry 10g",
+     "brand": "RYMCO",
+     "price": 6.99,
+     "size": {
+      "qty": 10,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/gold-star-yeast-instant-dry-10g/p/000000000000138299_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1b/hf4/10984181923870/silo-product-image-v2-19Oct2022-180206-6001323106718-Straight_on-63267-1081_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000317906_EA",
+     "name": "Robertson Baking Powder Pouch 200g",
+     "brand": "RETAILER BRANDS",
+     "price": 36.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/robertson-baking-powder-pouch-200g/p/000000000000317906_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h4c/h09/85415584989214/silo-product-image-v2-18Nov2026-060030-6009613041534-Straight_on-484618-9_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009173755322",
+     "name": "Baking Powder 100 g",
+     "price": 34.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173755322",
+     "image": "https://assets.woolworthsstatic.co.za/Baking-Powder-100-g-6009173755322.jpg?V=d4GQ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA1LTI1LzYwMDkxNzM3NTUzMjJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "7622210934000",
+     "name": "Royal Baking Powder Refill 200 g",
+     "price": 37.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-7622210934000",
+     "image": "https://assets.woolworthsstatic.co.za/Royal-Baking-Powder-Refill-200-g-7622210934000.jpg?V=WgF9&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTEwLTA5Lzc2MjIyMTA5MzQwMDBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173755315",
+     "name": "Bicarbonate Of Soda 200 g",
+     "price": 34.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173755315",
+     "image": "https://assets.woolworthsstatic.co.za/Bicarbonate-Of-Soda-200-g-6009173755315.jpg?V=XMUG&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA1LTI1LzYwMDkxNzM3NTUzMTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173755346",
+     "name": "Gelatine Powder 60 g",
+     "brand": "Gelatine Powder 50 g",
+     "price": 44.99,
+     "size": {
+      "qty": 60,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173755346",
+     "image": "https://assets.woolworthsstatic.co.za/Gelatine-Powder-50-g-6009173755346.jpg?V=o4JX&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAzLTAzLzYwMDkxNzM3NTUzNDZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009195030414",
+     "name": "Icing Sugar 500 g",
+     "price": 44.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009195030414",
+     "image": "https://assets.woolworthsstatic.co.za/Icing-Sugar-500-g-6009195030414.jpg?V=H4zN&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTAxLTE0LzYwMDkxOTUwMzA0MTRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173755292",
+     "name": "Instant Dry Yeast 50 g",
+     "price": 43.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173755292",
+     "image": "https://assets.woolworthsstatic.co.za/Instant-Dry-Yeast-50-g-6009173755292.jpg?V=ERzu&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAzLTAzLzYwMDkxNzM3NTUyOTJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20036461",
+     "name": "Cake Wheat Flour 2.5 kg",
+     "price": 43.99,
+     "size": {
+      "qty": 2500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20036461",
+     "image": "https://assets.woolworthsstatic.co.za/Cake-Wheat-Flour-2-5-kg-20036461.jpg?V=COBy&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTEwLzIwMDM2NDYxX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20082512",
+     "name": "Self-Raising Wheat Flour 1 kg",
+     "price": 26.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20082512",
+     "image": "https://assets.woolworthsstatic.co.za/Self-Raising-Wheat-Flour-1-kg-20082512.jpg?V=OMdo&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTEwLzIwMDgyNTEyX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189232954",
+     "name": "Vanilla Flavoured Custard Powder 200 g",
+     "price": 39.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189232954",
+     "image": "https://assets.woolworthsstatic.co.za/Vanilla-Flavoured-Custard-Powder-200-g-6009189232954.jpg?V=Pkqe&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTAzLTA3LzYwMDkxODkyMzI5NTRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6001205126742",
+     "name": "Snowflake Self Raising Wheat Flour 1 kg",
+     "price": 26.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001205126742",
+     "image": "https://assets.woolworthsstatic.co.za/Snowflake-Self-Raising-Wheat-Flour-1-kg-6001205126742.jpg?V=f$Kj&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE5LzYwMDEyMDUxMjY3NDJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875611212",
+     "name": "Nutritional Yeast Flakes 100 g",
+     "price": 89.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875611212",
+     "image": "https://assets.woolworthsstatic.co.za/Nutritional-Yeast-Flakes-100-g-6007875611212.jpg?V=2ZY3&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA5LTE2LzYwMDc4NzU2MTEyMTJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6001205102562",
+     "name": "Snowflake Cake Wheat Flour 2.5 kg",
+     "price": 41.99,
+     "size": {
+      "qty": 2500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001205102562",
+     "image": "https://assets.woolworthsstatic.co.za/Snowflake-Cake-Wheat-Flour-2-5-kg-6001205102562.jpg?V=3li4&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE5LzYwMDEyMDUxMDI1NjJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "dark-chocolate": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000626235_EA",
+     "name": "Cadbury Bournville Dark Chocolate Slab 80g",
+     "brand": "MONDELEZ SOUTH AFRICA ",
+     "price": 24.99,
+     "size": {
+      "qty": 80,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chocolates-%26-Sweets/Chocolates/Chocolate-Slabs/cadbury-bournville-dark-chocolate-slab-80g/p/000000000000626235_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf9/ha9/10773193490462/silo-product-image-v2-15Mar2022-180721-6001065601120-Straight_on-7860-23026_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000751546_EA",
+     "name": "Nestle KitKat 4 Finger Dark Chocolate Bar 41.5g",
+     "brand": "NESTLE SOUTH AFRICA",
+     "price": 15.99,
+     "promo": "3 For R33.00",
+     "size": {
+      "qty": 41.5,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chocolates-%26-Sweets/Chocolates/Chocolate-Bars/nestle-kitkat-4-finger-dark-chocolate-bar-41-5g/p/000000000000751546_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf8/h8a/11216999972894/silo-product-image-v2-04Jul2023-180203-6009188002176-Straight_on-159656-190_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000261997_EA",
+     "name": "Lindt Excellence 70% Cocoa Dark Chocolate 100g",
+     "brand": "LINDT & SPRUNGLI SA",
+     "price": 99.99,
+     "promo": "R69.99",
+     "promoPrice": 69.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chocolates-%26-Sweets/Chocolates/Speciality-Chocolates/lindt-excellence-70-cocoa-dark-chocolate-100g/p/000000000000261997_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd8/h6c/11057480957982/silo-product-image-v2-31Dec2022-180102-3046920028004-Straight_on-85139-411_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000306485_EA",
+     "name": "Jungle Dark Chocolate Energy Bar 48g",
+     "brand": "TIGER BRANDS",
+     "price": 14.99,
+     "size": {
+      "qty": 48,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Cereal%2C-Protein-%26-Energy-Bars/jungle-dark-chocolate-energy-bar-48g/p/000000000000306485_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf0/h57/84752803069982/silo-product-image-v2-11Nov2026-060039-6001120606077-Straight_on-482546-530_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000600832_EA",
+     "name": "Lindt Excellence 90% Cocoa Dark Chocolate Slab 100g",
+     "brand": "LINDT & SPRUNGLI SA",
+     "price": 99.99,
+     "promo": "R69.99",
+     "promoPrice": 69.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chocolates-%26-Sweets/Chocolates/Speciality-Chocolates/lindt-excellence-90-cocoa-dark-chocolate-slab-100g/p/000000000000600832_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h04/h1c/11057517527070/silo-product-image-v2-31Dec2022-180106-3046920029759-Straight_on-85025-502_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000166446_EA",
+     "name": "Staffords Magicmelts Dark Chocolate 150g",
+     "brand": "STAFFORD BROTHERS & DRAEGER(PTY)LTD",
+     "price": 53.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Sugar%2C-Flour-%26-Baking/Flour-%26-Baking-Powder/Baking-%26-Cocoa-Powder/staffords-magicmelts-dark-chocolate-150g/p/000000000000166446_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h94/h91/11127019077662/silo-product-image-v2-16Mar2023-185258-6001409000701-Straight_on-106046-12247_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000167169_EA",
+     "name": "Lindt Excellence Dark 85% 100g",
+     "brand": "LINDT & SPRUNGLI SA",
+     "price": 99.99,
+     "promo": "R69.99",
+     "promoPrice": 69.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chocolates-%26-Sweets/Chocolates/Speciality-Chocolates/lindt-excellence-dark-85-100g/p/000000000000167169_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5f/h47/11057490133022/silo-product-image-v2-31Dec2022-180102-3046920028363-Straight_on-85143-415_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001016995_EA",
+     "name": "Lindt Excellence Pistachio Dark Chocolate Slab 100g",
+     "brand": "LINDT & SPRUNGLI SA",
+     "price": 99.99,
+     "promo": "R69.99",
+     "promoPrice": 69.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chocolates-%26-Sweets/Chocolates/Chocolate-Slabs/lindt-excellence-pistachio-dark-chocolate-slab-100g/p/000000000001016995_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h98/haa/61915680079902/silo-product-image-v2-10Jun2026-180032-3046920022866-Straight_on-436790-160_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000171084_EA",
+     "name": "Canderel Dark Chocolate 30g",
+     "brand": "AMKA PRODUCTS PTY LTD",
+     "price": 24.99,
+     "promo": "Save 15%",
+     "size": {
+      "qty": 30,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chocolates-%26-Sweets/Chocolates/Chocolate-Bars/canderel-dark-chocolate-30g/p/000000000000171084_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6a/h37/11119997386782/silo-product-image-v2-16Mar2023-180541-3329757000086-Straight_on-114035-902_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000826022_EA",
+     "name": "Canderel Chocolate Slab Simply Dark 100g",
+     "brand": "AMKA PRODUCTS PTY LTD",
+     "price": 74.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chocolates-%26-Sweets/Chocolates/Chocolate-Slabs/canderel-chocolate-slab-simply-dark-100g/p/000000000000826022_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he2/hf5/11405555892254/silo-product-image-v2-23Apr2024-115358-7640110709184-Straight_on-132738-161_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000387658_EA",
+     "name": "Lindt Excellence Touch of Sea Salt Dark Chocolate 100g",
+     "brand": "LINDT & SPRUNGLI SA",
+     "price": 99.99,
+     "promo": "R69.99",
+     "promoPrice": 69.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chocolates-%26-Sweets/Chocolates/Speciality-Chocolates/lindt-excellence-touch-of-sea-salt-dark-chocolate-100g/p/000000000000387658_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb2/hbb/11057489739806/silo-product-image-v2-31Dec2022-180102-3046920029674-Straight_on-85153-418_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000787474_EA",
+     "name": "Nova Chocolate Sugar Free Roast Cacao Dark Chocolate 100g",
+     "brand": "NOVA CHOCOLATE (PTY) LTD",
+     "price": 69.99,
+     "promo": "R59.99",
+     "promoPrice": 59.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Healthy-Snacks/nova-chocolate-sugar-free-roast-cacao-dark-chocolate-100g/p/000000000000787474_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf2/he2/11366249562142/silo-product-image-v2-19Feb2024-100115-700371603144-Straight_on-206051-2463_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "3046920028004",
+     "name": "Lindt Excellence 70 % Cocoa Dark Chocolate 100 g",
+     "price": 99.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-3046920028004",
+     "image": "https://assets.woolworthsstatic.co.za/Lindt-Excellence-70-Cocoa-Dark-Chocolate-100-g-3046920028004.jpg?V=zFW1&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTE2LzMwNDY5MjAwMjgwMDRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "3046920028363",
+     "name": "Lindt Excellence 85 % Cocoa Dark Chocolate 100 g",
+     "price": 99.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-3046920028363",
+     "image": "https://assets.woolworthsstatic.co.za/Lindt-Excellence-85-Cocoa-Dark-Chocolate-100-g-3046920028363.jpg?V=VsVj&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTE2LzMwNDY5MjAwMjgzNjNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "3046920029674",
+     "name": "Lindt Excellence Touch Of Sea Salt Dark Chocolate 100 g",
+     "price": 99.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-3046920029674",
+     "image": "https://assets.woolworthsstatic.co.za/Lindt-Excellence-Touch-Of-Sea-Salt-Dark-Chocolate-100-g-3046920029674.jpg?V=xHF1&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTE2LzMwNDY5MjAwMjk2NzRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "3046920028752",
+     "name": "Lindt Excellence Mint Intense Dark Chocolate 100 g",
+     "price": 99.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-3046920028752",
+     "image": "https://assets.woolworthsstatic.co.za/Lindt-Excellence-Mint-Intense-Dark-Chocolate-100-g-3046920028752.jpg?V=cIdQ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTE2LzMwNDY5MjAwMjg3NTJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "3046920029759",
+     "name": "Lindt Excellence 90 % Cocoa Dark Chocolate 100 g",
+     "price": 99.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-3046920029759",
+     "image": "https://assets.woolworthsstatic.co.za/Lindt-Excellence-90-Cocoa-Dark-Chocolate-100-g-3046920029759.jpg?V=THRZ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTE2LzMwNDY5MjAwMjk3NTlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "3046920029780",
+     "name": "Lindt Excellence Mild 70 % Cocoa Dark Chocolate",
+     "price": 99.99,
+     "url": "https://www.woolworths.co.za/prod/_/A-3046920029780",
+     "image": "https://assets.woolworthsstatic.co.za/Lindt-Excellence-Mild-70-Cocoa-Dark-Chocolate-3046920029780.jpg?V=zr4y&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTE2LzMwNDY5MjAwMjk3ODBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "3046920028370",
+     "name": "Lindt Excellence Intense Orange Dark Chocolate 100 g",
+     "price": 99.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-3046920028370",
+     "image": "https://assets.woolworthsstatic.co.za/Lindt-Excellence-Intense-Orange-Dark-Chocolate-100-g-3046920028370.jpg?V=2UxI&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTE2LzMwNDY5MjAwMjgzNzBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "3046920023344",
+     "name": "Lindt Excellence Caramelised Hazelnut Dark Chocolate Slab 100 g",
+     "price": 99.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-3046920023344",
+     "image": "https://assets.woolworthsstatic.co.za/Lindt-Excellence-Caramelised-Hazelnut-Dark-Chocolate-Slab-100-g-3046920023344.jpg?V=NyFg&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTE2LzMwNDY5MjAwMjMzNDRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "3046920027281",
+     "name": "Lindt Excellence Caramel Dark Chocolate 100 g",
+     "price": 99.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-3046920027281",
+     "image": "https://assets.woolworthsstatic.co.za/Lindt-Excellence-Caramel-Dark-Chocolate-100-g-3046920027281.jpg?V=sR3g&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTE2LzMwNDY5MjAwMjcyODFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "3046920010047",
+     "name": "Lindt Excellence 78 % Cocoa Dark Chocolate 100 g",
+     "price": 99.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-3046920010047",
+     "image": "https://assets.woolworthsstatic.co.za/Lindt-Excellence-78-Cocoa-Dark-Chocolate-100-g-3046920010047.jpg?V=cAJT&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTE2LzMwNDY5MjAwMTAwNDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "3046920022866",
+     "name": "Lindt Excellence Pistachio and Sea Salt Dark Chocolate Slab 100 g",
+     "price": 99.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-3046920022866",
+     "image": "https://assets.woolworthsstatic.co.za/Lindt-Excellence-Pistachio-and-Sea-Salt-Dark-Chocolate-Slab-100-g-3046920022866.jpg?V=Kvww&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAzLTMxLzMwNDY5MjAwMjI4NjZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "7610400071628",
+     "name": "Lindt Excellence Chilli Dark Chocolate Slab 100 g",
+     "price": 99.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-7610400071628",
+     "image": "https://assets.woolworthsstatic.co.za/Lindt-Excellence-Chilli-Dark-Chocolate-Slab-100-g-7610400071628.jpg?V=URC$&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA3LTMwLzc2MTA0MDAwNzE2MjhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "vegetable-stock-powder": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000181904_EA",
+     "name": "Ina Paarman's Vegetable Stock Powder 150g",
+     "brand": "INA PAARMAN'S",
+     "price": 54.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/ina-paarman-s-vegetable-stock-powder-150g/p/000000000000181904_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9d/hab/11121281040414/silo-product-image-v2-16Mar2023-181403-6003105000658-Straight_on-117309-2960_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000515687_EA",
+     "name": "Knorr Vegetable Stock Pot 4 x 28g",
+     "brand": "UNILEVER S.A.",
+     "price": 39.99,
+     "promo": "Buy 3, Pay For 2 (Smart Price)",
+     "size": {
+      "qty": 112,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorr-vegetable-stock-pot-4-x-28g/p/000000000000515687_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8e/h4f/10868245397534/silo-product-image-v2-08Jun2022-180209-6001087011341-Straight_on-41292-37243_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000886759_EA",
+     "name": "Knorrox Vegetable Curry Flavour Stock Powder 100g",
+     "brand": "UNILEVER S.A.",
+     "price": 16.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorrox-vegetable-curry-flavour-stock-powder-100g/p/000000000000886759_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/h7f/11197680123934/silo-product-image-v2-09Jun2023-180152-6001087389754-Straight_on-151313-1178_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001018923_EA",
+     "name": "Denny Vegetable Flavoured Stock Powder 10 x 17g",
+     "brand": "DENNY",
+     "price": 32.99,
+     "promo": "Save 10%",
+     "size": {
+      "qty": 170,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/denny-vegetable-flavoured-stock-powder-10-x-17g/p/000000000001018923_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5e/h64/31130013892638/silo-product-image-v2-18Dec2025-180026-6001365000777-Straight_on-385210-724_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000907553_EA",
+     "name": "Knorrox Garlic & Onion Stock Powder 100g",
+     "brand": "UNILEVER S.A.",
+     "price": 16.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorrox-garlic-onion-stock-powder-100g/p/000000000000907553_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h64/h40/29667932373022/silo-product-image-v2-26Nov2025-180026-6001087389761-Straight_on-378932-179_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000493532_EA",
+     "name": "Ina Paarman's Vegetable Stock 200g",
+     "brand": "INA PAARMAN'S",
+     "price": 51.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/ina-paarman-s-vegetable-stock-200g/p/000000000000493532_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha2/h69/11560568127518/silo-product-image-v2-24Jan2025-180055-6003105003260-Straight_on-285542-788_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000139407_EA",
+     "name": "Ina Paarman's Chicken Stock Powder 150g",
+     "brand": "INA PAARMAN'S",
+     "price": 54.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/ina-paarman-s-chicken-stock-powder-150g/p/000000000000139407_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hcc/hb9/11121265213470/silo-product-image-v2-16Mar2023-181357-6003105000665-Straight_on-117243-2932_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000401175_EA",
+     "name": "Nature's Choice Vegetable Stock 280g",
+     "brand": "NATURE'S CHOICE",
+     "price": 94.99,
+     "size": {
+      "qty": 280,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/nature-s-choice-vegetable-stock-280g/p/000000000000401175_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h99/h8e/11250066915358/silo-product-image-v2-25Aug2023-181015-6007732000715-Straight_on-167971-1336_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000515685_EA",
+     "name": "Knorr Chicken Stock Pot 4 x 28g",
+     "brand": "UNILEVER S.A.",
+     "price": 39.99,
+     "promo": "Buy 3, Pay For 2 (Smart Price)",
+     "size": {
+      "qty": 112,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorr-chicken-stock-pot-4-x-28g/p/000000000000515685_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h54/h06/10870021226526/silo-product-image-v2-08Jun2022-180509-6001087011334-Straight_on-41287-41145_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000230820_EA",
+     "name": "Ina Paarman's Beef Stock Powder 150g",
+     "brand": "INA PAARMAN'S",
+     "price": 54.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/ina-paarman-s-beef-stock-powder-150g/p/000000000000230820_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h7d/h75/11121259020318/silo-product-image-v2-16Mar2023-181355-6003105000863-Straight_on-117225-2924_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001018990_EA",
+     "name": "Denny Chicken Flavoured Stock Powder 10 x 17g",
+     "brand": "DENNY",
+     "price": 32.99,
+     "promo": "Save 10%",
+     "size": {
+      "qty": 170,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/denny-chicken-flavoured-stock-powder-10-x-17g/p/000000000001018990_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he9/hb8/31130014220318/silo-product-image-v2-18Dec2025-180026-6001365000708-Straight_on-385202-727_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000886675_EA",
+     "name": "KNORROX Stock Powder Beef 100g",
+     "brand": "UNILEVER S.A.",
+     "price": 17.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorrox-stock-powder-beef-100g/p/000000000000886675_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf3/h86/11197679665182/silo-product-image-v2-09Jun2023-180152-6001087389778-Straight_on-151323-1179_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20081126",
+     "name": "Vegetable Stock Powder 150 g",
+     "price": 59.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20081126",
+     "image": "https://assets.woolworthsstatic.co.za/Vegetable-Stock-Powder-150-g-20081126.jpg?V=Emxo&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA2LTIwLzIwMDgxMTI2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20081133",
+     "name": "Chicken Stock Powder 150 g",
+     "price": 59.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20081133",
+     "image": "https://assets.woolworthsstatic.co.za/Chicken-Stock-Powder-150-g-20081133.jpg?V=SsqB&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAxLTA0LzIwMDgxMTMzX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20081140",
+     "name": "Beef Stock Powder 150 g",
+     "price": 59.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20081140",
+     "image": "https://assets.woolworthsstatic.co.za/Beef-Stock-Powder-150-g-20081140.jpg?V=SEuV&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA2LTE5LzIwMDgxMTQwX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245611624",
+     "name": "Vegetable Stock Concentrate Tubs 4 x 24 g",
+     "price": 49.99,
+     "size": {
+      "qty": 96,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245611624",
+     "image": "https://assets.woolworthsstatic.co.za/Vegetable-Stock-Concentrate-Tubs-4-x-24-g-6009245611624.jpg?V=xTi7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTA5LzYwMDkyNDU2MTE2MjRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178233245",
+     "name": "Vegetable Liquid Stock Concentrate Stick Pack 8 x 25 g",
+     "price": 64.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178233245",
+     "image": "https://assets.woolworthsstatic.co.za/Vegetable-Liquid-Stock-Concentrate-Stick-Pack-8-x-25-g-6009178233245.jpg?V=yoe2&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA1LTA4LzYwMDkxNzgyMzMyNDVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6005000817478",
+     "name": "Organic Liquid Vegetable Stock 500 ml",
+     "price": 69.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6005000817478",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Liquid-Vegetable-Stock-500-ml-6005000817478.jpg?V=6z$w&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE2LTA1LTMxLzYwMDUwMDA4MTc0NzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223344711",
+     "name": "Brown Onion Flavoured Thickener 40 g",
+     "price": 24.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223344711",
+     "image": "https://assets.woolworthsstatic.co.za/Brown-Onion-Flavoured-Thickener-40-g-6009223344711.jpg?V=Z1sX&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTExLTA1LzYwMDkyMjMzNDQ3MTFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "7811593267908",
+     "name": "The Harvest Table Organic Beef Bone Broth Powder 150 g",
+     "price": 429.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-7811593267908",
+     "image": "https://assets.woolworthsstatic.co.za/The-Harvest-Table-Organic-Beef-Bone-Broth-Powder-150-g-7811593267908.jpg?V=iXeu&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA5LTE2Lzc4MTE1OTMyNjc5MDhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189094101",
+     "name": "Mushroom Liquid Stock Concentrate Stick Pack 8 x 25 g",
+     "price": 63.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189094101",
+     "image": "https://assets.woolworthsstatic.co.za/Mushroom-Liquid-Stock-Concentrate-Stick-Pack-8-x-25-g-6009189094101.jpg?V=Rvsq&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE1LTA0LTAxLzYwMDkxODkwOTQxMDFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223211785",
+     "name": "Onion Flavoured Gravy Powder 32 g",
+     "price": 24.99,
+     "size": {
+      "qty": 32,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223211785",
+     "image": "https://assets.woolworthsstatic.co.za/Onion-Flavoured-Gravy-Powder-32-g-6009223211785.jpg?V=Lxq0&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTExLTA1LzYwMDkyMjMyMTE3ODVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223211808",
+     "name": "Meat Flavoured Gravy Powder 32 g",
+     "price": 24.99,
+     "size": {
+      "qty": 32,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223211808",
+     "image": "https://assets.woolworthsstatic.co.za/Meat-Flavoured-Gravy-Powder-32-g-6009223211808.jpg?V=jFsk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTExLTA1LzYwMDkyMjMyMTE4MDhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223211792",
+     "name": "Mushroom Sauce Powder 38 g",
+     "price": 24.99,
+     "size": {
+      "qty": 38,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223211792",
+     "image": "https://assets.woolworthsstatic.co.za/Mushroom-Sauce-Powder-38-g-6009223211792.jpg?V=AJlC&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTExLTA1LzYwMDkyMjMyMTE3OTJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "vegetable-stock-concentrate": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000181904_EA",
+     "name": "Ina Paarman's Vegetable Stock Powder 150g",
+     "brand": "INA PAARMAN'S",
+     "price": 54.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/ina-paarman-s-vegetable-stock-powder-150g/p/000000000000181904_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9d/hab/11121281040414/silo-product-image-v2-16Mar2023-181403-6003105000658-Straight_on-117309-2960_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000515687_EA",
+     "name": "Knorr Vegetable Stock Pot 4 x 28g",
+     "brand": "UNILEVER S.A.",
+     "price": 39.99,
+     "promo": "Buy 3, Pay For 2 (Smart Price)",
+     "size": {
+      "qty": 112,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorr-vegetable-stock-pot-4-x-28g/p/000000000000515687_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8e/h4f/10868245397534/silo-product-image-v2-08Jun2022-180209-6001087011341-Straight_on-41292-37243_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000493532_EA",
+     "name": "Ina Paarman's Vegetable Stock 200g",
+     "brand": "INA PAARMAN'S",
+     "price": 51.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/ina-paarman-s-vegetable-stock-200g/p/000000000000493532_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha2/h69/11560568127518/silo-product-image-v2-24Jan2025-180055-6003105003260-Straight_on-285542-788_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000438912_EA",
+     "name": "Ina Paarman's Chicken Stock Concentrate 200g",
+     "brand": "INA PAARMAN'S",
+     "price": 51.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/ina-paarman-s-chicken-stock-concentrate-200g/p/000000000000438912_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h88/hd0/11573614608414/silo-product-image-v2-08Feb2025-180144-6003105003178-Straight_on-289606-1182_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000886759_EA",
+     "name": "Knorrox Vegetable Curry Flavour Stock Powder 100g",
+     "brand": "UNILEVER S.A.",
+     "price": 16.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorrox-vegetable-curry-flavour-stock-powder-100g/p/000000000000886759_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/h7f/11197680123934/silo-product-image-v2-09Jun2023-180152-6001087389754-Straight_on-151313-1178_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001018923_EA",
+     "name": "Denny Vegetable Flavoured Stock Powder 10 x 17g",
+     "brand": "DENNY",
+     "price": 32.99,
+     "promo": "Save 10%",
+     "size": {
+      "qty": 170,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/denny-vegetable-flavoured-stock-powder-10-x-17g/p/000000000001018923_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5e/h64/31130013892638/silo-product-image-v2-18Dec2025-180026-6001365000777-Straight_on-385210-724_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000438900_EA",
+     "name": "Ina Paarman's Beef Stock Concentrate 200g",
+     "brand": "INA PAARMAN'S",
+     "price": 51.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/ina-paarman-s-beef-stock-concentrate-200g/p/000000000000438900_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h32/h74/11560568455198/silo-product-image-v2-24Jan2025-180055-6003105003185-Straight_on-285538-787_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000401175_EA",
+     "name": "Nature's Choice Vegetable Stock 280g",
+     "brand": "NATURE'S CHOICE",
+     "price": 94.99,
+     "size": {
+      "qty": 280,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/nature-s-choice-vegetable-stock-280g/p/000000000000401175_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h99/h8e/11250066915358/silo-product-image-v2-25Aug2023-181015-6007732000715-Straight_on-167971-1336_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000515685_EA",
+     "name": "Knorr Chicken Stock Pot 4 x 28g",
+     "brand": "UNILEVER S.A.",
+     "price": 39.99,
+     "promo": "Buy 3, Pay For 2 (Smart Price)",
+     "size": {
+      "qty": 112,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorr-chicken-stock-pot-4-x-28g/p/000000000000515685_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h54/h06/10870021226526/silo-product-image-v2-08Jun2022-180509-6001087011334-Straight_on-41287-41145_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000438901_EA",
+     "name": "Ina Paarman's Fish Stock Concentrate 200g",
+     "brand": "INA PAARMAN'S",
+     "price": 51.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/ina-paarman-s-fish-stock-concentrate-200g/p/000000000000438901_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9d/h51/11611422130206/silo-product-image-v2-19Mar2025-180046-6003105003192-Straight_on-299297-91_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000907553_EA",
+     "name": "Knorrox Garlic & Onion Stock Powder 100g",
+     "brand": "UNILEVER S.A.",
+     "price": 16.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorrox-garlic-onion-stock-powder-100g/p/000000000000907553_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h64/h40/29667932373022/silo-product-image-v2-26Nov2025-180026-6001087389761-Straight_on-378932-179_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000395115_EA",
+     "name": "Imana Stock Cube Garlic & Herb 12ea",
+     "brand": "IMANA FOODS",
+     "price": 16.99,
+     "size": {
+      "qty": 12,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/imana-stock-cube-garlic-herb-12ea/p/000000000000395115_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb6/h99/11398462046238/silo-product-image-v2-09Apr2024-170817-6002657003094-Straight_on-38213-899_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009245611624",
+     "name": "Vegetable Stock Concentrate Tubs 4 x 24 g",
+     "price": 49.99,
+     "size": {
+      "qty": 96,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245611624",
+     "image": "https://assets.woolworthsstatic.co.za/Vegetable-Stock-Concentrate-Tubs-4-x-24-g-6009245611624.jpg?V=xTi7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTA5LzYwMDkyNDU2MTE2MjRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178233245",
+     "name": "Vegetable Liquid Stock Concentrate Stick Pack 8 x 25 g",
+     "price": 64.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178233245",
+     "image": "https://assets.woolworthsstatic.co.za/Vegetable-Liquid-Stock-Concentrate-Stick-Pack-8-x-25-g-6009178233245.jpg?V=yoe2&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA1LTA4LzYwMDkxNzgyMzMyNDVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20081126",
+     "name": "Vegetable Stock Powder 150 g",
+     "price": 59.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20081126",
+     "image": "https://assets.woolworthsstatic.co.za/Vegetable-Stock-Powder-150-g-20081126.jpg?V=Emxo&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA2LTIwLzIwMDgxMTI2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245611631",
+     "name": "Taste Hack Tomato Garlic and Herb Flavour Concentrate Tubs 4 x 24 g",
+     "price": 54.99,
+     "size": {
+      "qty": 96,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245611631",
+     "image": "https://assets.woolworthsstatic.co.za/Taste-Hack-Tomato-Garlic-and-Herb-Flavour-Concentrate-Tubs-4-x-24-g-6009245611631.jpg?V=tY51&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTA5LzYwMDkyNDU2MTE2MzFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245611655",
+     "name": "Taste Hack White Wine, Garlic And Herb Flavour Concentrate Tubs 4 x 24 g",
+     "price": 54.99,
+     "size": {
+      "qty": 96,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245611655",
+     "image": "https://assets.woolworthsstatic.co.za/Taste-Hack-White-Wine-Garlic-And-Herb-Flavour-Concentrate-Tubs-4-x-24-g-6009245611655.jpg?V=@0Wf&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTA5LzYwMDkyNDU2MTE2NTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6005000817478",
+     "name": "Organic Liquid Vegetable Stock 500 ml",
+     "price": 69.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6005000817478",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Liquid-Vegetable-Stock-500-ml-6005000817478.jpg?V=6z$w&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE2LTA1LTMxLzYwMDUwMDA4MTc0NzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245611662",
+     "name": "Chicken Stock Concentrate Tubs 4 x 24 g",
+     "price": 49.99,
+     "size": {
+      "qty": 96,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245611662",
+     "image": "https://assets.woolworthsstatic.co.za/Chicken-Stock-Concentrate-Tubs-4-x-24-g-6009245611662.jpg?V=OLF7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTA5LzYwMDkyNDU2MTE2NjJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178233269",
+     "name": "Chicken Liquid Stock Concentrate Sachets 8 x 25 g",
+     "price": 64.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178233269",
+     "image": "https://assets.woolworthsstatic.co.za/Chicken-Liquid-Stock-Concentrate-Sachets-8-x-25-g-6009178233269.jpg?V=2N2W&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA1LTE1LzYwMDkxNzgyMzMyNjlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245611648",
+     "name": "Taste Hack Red Wine Flavour Concentrate Tubs 4 x 24 g",
+     "price": 54.99,
+     "size": {
+      "qty": 96,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245611648",
+     "image": "https://assets.woolworthsstatic.co.za/Taste-Hack-Red-Wine-Flavour-Concentrate-Tubs-4-x-24-g-6009245611648.jpg?V=tX@k&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTA5LzYwMDkyNDU2MTE2NDhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178233238",
+     "name": "Beef Liquid Stock Concentrate 8 x 25 g",
+     "price": 64.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178233238",
+     "image": "https://assets.woolworthsstatic.co.za/Beef-Liquid-Stock-Concentrate-8-x-25-g-6009178233238.jpg?V=rJxP&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA1LTE1LzYwMDkxNzgyMzMyMzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184322001",
+     "name": "Demi-Glacé Concentrate Beef Stock 8 x 25 g",
+     "price": 63.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184322001",
+     "image": "https://assets.woolworthsstatic.co.za/Demi-Glace-Concentrate-Beef-Stock-8-x-25-g-6009184322001.jpg?V=Nqw9&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE0LTA4LTEyLzYwMDkxODQzMjIwMDFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189094101",
+     "name": "Mushroom Liquid Stock Concentrate Stick Pack 8 x 25 g",
+     "price": 63.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189094101",
+     "image": "https://assets.woolworthsstatic.co.za/Mushroom-Liquid-Stock-Concentrate-Stick-Pack-8-x-25-g-6009189094101.jpg?V=Rvsq&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE1LTA0LTAxLzYwMDkxODkwOTQxMDFfaGVyby5qcGcifQ&&w=310&q=85",
      "inStock": true
     }
    ]

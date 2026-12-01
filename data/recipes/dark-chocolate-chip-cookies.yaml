@@ -1,0 +1,28 @@
+name: Dark chocolate chunk cookies
+servings: 36
+tags: [baking, dessert, sweet, vegetarian]
+source: https://joyfoodsunshine.com/the-most-amazing-chocolate-chip-cookies/
+ingredients:
+  - use: { ingredient: butter-salted, amount: 226, unit: g, note: 1 cup, softened to room temperature }
+  - use: { ingredient: sugar-white, amount: 200, unit: g, note: 1 cup granulated }
+  - use: { ingredient: brown-sugar, amount: 220, unit: g, note: 1 cup light brown sugar, packed }
+  - use: { ingredient: vanilla-extract, amount: 2, unit: tsp }
+    substitutes:
+      - { ingredient: vanilla-essence, amount: 2, unit: tsp }
+  - use: { ingredient: eggs-large, amount: 2, unit: ea }
+  - use: { ingredient: bread-flour, amount: 375, unit: g, note: 3 cups all-purpose (cake) flour }
+  - use: { ingredient: bicarbonate-of-soda, amount: 1, unit: tsp, note: baking soda }
+  - use: { ingredient: baking-powder, amount: 0.5, unit: tsp }
+  - use: { ingredient: salt, amount: 0.5, unit: tsp, note: table salt (the recipe's 1 tsp is fine sea salt) }
+  - use: { ingredient: dark-chocolate, amount: 340, unit: g, note: 2 cups, chips, chunks or a chopped slab (instead of semisweet chips) }
+instructions:
+  - Preheat the oven to 190°C (175°C fan). Line three baking trays with baking paper.
+  - In a medium bowl, mix the flour, bicarb, baking powder and salt.
+  - Beat the butter, brown sugar and white sugar together on medium-high for 1 minute.
+  - Add the eggs and vanilla and beat on medium-high for another minute, until light and fluffy.
+  - Add the dry ingredients and beat on medium speed until just combined.
+  - Stir in the dark chocolate until evenly spread through the dough.
+  - Roll 2–3 tablespoons of dough at a time into balls (40–45 g each) and space them out on the trays.
+  - Bake 8–10 minutes, taking them out when they're only just starting to brown. They'll still look doughy; don't overbake.
+  - Leave them on the tray for 5 minutes, then move to a rack to cool.
+notes: Makes about 36 cookies. Unsalted butter works without changing the salt; dark brown sugar works with a stronger molasses taste. Dough balls freeze for 2 months (bake from frozen at 175°C for 15 minutes, putting them in as the oven preheats). Cookies keep 5 days in an airtight container.
