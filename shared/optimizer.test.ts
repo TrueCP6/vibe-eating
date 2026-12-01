@@ -1,0 +1,220 @@
+import highsLoader from 'highs';
+import { readFileSync } from 'node:fs';
+import { beforeAll, describe, expect, it } from 'vitest';
+import type { PlanEntry } from './optimizer';
+import { comparePurchases, optimisePurchase } from './optimizer';
+import { effectivePrice, resolveItem } from './pricing';
+import type { Recipe } from './recipes';
+import { parseRecipe } from './recipes';
+import type { DeliveryTerms, IngredientDef, PriceFile, Product, StoreId } from './types';
+import { STORES } from './types';
+
+let highs: Awaited<ReturnType<typeof highsLoader>>;
+beforeAll(async () => {
+  highs = await highsLoader();
+});
+
+const opts = { usePromos: false, pins: {} };
+const ing = (id: string): IngredientDef => ({ id, name: id, unit: 'g', search: id });
+const prod = (store: StoreId, id: string, price: number, grams: number): Product => ({ store, id: `${store}-${id}`, name: id, price, size: { qty: grams, unit: 'g' } });
+const terms = (over: Partial<Record<StoreId, Partial<DeliveryTerms>>> = {}): Record<StoreId, DeliveryTerms> =>
+  Object.fromEntries(STORES.map((s) => [s, { service: s, minOrder: 0, feeTiers: [{ minSubtotal: 0, fee: 40 }], ...over[s] }])) as Record<StoreId, DeliveryTerms>;
+
+function setup(table: Record<string, Partial<Record<StoreId, [number, number]>>>) {
+  const ingredients = new Map(Object.keys(table).map((id) => [id, ing(id)]));
+  const prices: PriceFile = {
+    generatedAt: '',
+    stores: {} as PriceFile['stores'],
+    ingredients: Object.fromEntries(
+      Object.entries(table).map(([id, per]) => [id, Object.fromEntries(Object.entries(per).map(([s, [price, grams]]) => [s, [prod(s as StoreId, id, price, grams)]]))]),
+    ),
+  };
+  return { ingredients, prices };
+}
+
+const recipeOf = (items: Record<string, number>, extra = ''): Recipe =>
+  parseRecipe(
+    'r',
+    `name: R\nservings: 1\ningredients:\n${Object.entries(items)
+      .map(([id, g]) => `  - use: { ingredient: ${id}, amount: ${g}, unit: g }`)
+      .join('\n')}\n${extra}instructions: [x]\n`,
+  );
+
+describe('optimisePurchase', () => {
+  it('buys everything at one store when splitting would cost an extra delivery fee', async () => {
+    const { ingredients, prices } = setup({ a: { pnp: [100, 100], checkers: [90, 100] }, b: { pnp: [100, 100], checkers: [120, 100] } });
+    const plan = await optimisePurchase([{ recipe: recipeOf({ a: 100, b: 100 }), servings: 1 }], ingredients, prices, opts, terms(), highs);
+    expect(plan.orders.map((o) => o.store)).toEqual(['pnp']);
+    expect(plan.total).toBeCloseTo(240);
+  });
+
+  it('splits across two stores when the savings beat the second delivery fee', async () => {
+    const { ingredients, prices } = setup({ a: { pnp: [300, 100], checkers: [100, 100] }, b: { pnp: [100, 100], checkers: [300, 100] } });
+    const plan = await optimisePurchase([{ recipe: recipeOf({ a: 100, b: 100 }), servings: 1 }], ingredients, prices, opts, terms(), highs);
+    expect(plan.orders.map((o) => o.store).sort()).toEqual(['checkers', 'pnp']);
+    expect(plan.total).toBeCloseTo(100 + 100 + 40 + 40);
+  });
+
+  it('accounts for minimum order values (top-up makes a small second order not worth it)', async () => {
+    // Splitting saves R60 on item b, but a R50 order at Checkers must be topped up to R150.
+    const { ingredients, prices } = setup({ a: { pnp: [200, 100], checkers: [400, 100] }, b: { pnp: [110, 100], checkers: [50, 100] } });
+    const t = terms({ checkers: { minOrder: 150, feeTiers: [{ minSubtotal: 0, fee: 10 }] }, pnp: { feeTiers: [{ minSubtotal: 0, fee: 10 }] } });
+    const plan = await optimisePurchase([{ recipe: recipeOf({ a: 100, b: 100 }), servings: 1 }], ingredients, prices, opts, t, highs);
+    expect(plan.orders.map((o) => o.store)).toEqual(['pnp']);
+    expect(plan.total).toBeCloseTo(320);
+  });
+
+  it('tops up a single small order to the minimum', async () => {
+    const { ingredients, prices } = setup({ a: { pnp: [50, 100] } });
+    const plan = await optimisePurchase([{ recipe: recipeOf({ a: 100 }), servings: 1 }], ingredients, prices, opts, terms({ pnp: { minOrder: 100 } }), highs);
+    expect(plan.orders[0]).toMatchObject({ store: 'pnp', subtotal: 50, topUp: 50, deliveryFee: 40, total: 140 });
+  });
+
+  it('uses free-delivery tiers', async () => {
+    const { ingredients, prices } = setup({ a: { pnp: [360, 100], woolworths: [340, 100] } });
+    const t = terms({ pnp: { feeTiers: [{ minSubtotal: 0, fee: 37 }, { minSubtotal: 350, fee: 0 }] }, woolworths: { feeTiers: [{ minSubtotal: 0, fee: 45 }] } });
+    const plan = await optimisePurchase([{ recipe: recipeOf({ a: 100 }), servings: 1 }], ingredients, prices, opts, t, highs);
+    expect(plan.orders[0]).toMatchObject({ store: 'pnp', deliveryFee: 0, total: 360 });
+  });
+
+  it('respects a maximum number of items per order', async () => {
+    const { ingredients, prices } = setup({ a: { woolworths: [10, 100], pnp: [12, 100] } });
+    const t = terms({ woolworths: { maxItems: 3 } });
+    const plan = await optimisePurchase([{ recipe: recipeOf({ a: 500 }), servings: 1 }], ingredients, prices, opts, t, highs);
+    expect(plan.orders.map((o) => o.store)).toEqual(['pnp']);
+  });
+
+  it('rounds up to whole packs and combines quantities across recipes', async () => {
+    const { ingredients, prices } = setup({ a: { pnp: [30, 1000] } });
+    const r = recipeOf({ a: 600 });
+    const plan = await optimisePurchase([{ recipe: r, servings: 1 }, { recipe: r, servings: 1 }], ingredients, prices, opts, terms(), highs);
+    expect(plan.orders[0].lines[0]).toMatchObject({ packs: 2, baseQty: 1200, cost: 60 });
+  });
+
+  it('uses each store’s best available substitution and reports items no store has', async () => {
+    const { ingredients, prices } = setup({ baharat: { pnp: [100, 100] }, cumin: { checkers: [10, 100] }, sumac: {} });
+    const recipe = recipeOf(
+      {},
+      '',
+    );
+    recipe.ingredients = parseRecipe(
+      'r',
+      `name: R\nservings: 1\ningredients:\n  - use: { ingredient: baharat, amount: 10, unit: g }\n    substitutes:\n      - { ingredient: cumin, amount: 10, unit: g }\n  - use: { ingredient: sumac, amount: 5, unit: g }\ninstructions: [x]\n`,
+    ).ingredients;
+    const plan = await optimisePurchase([{ recipe, servings: 1 }], ingredients, prices, opts, terms(), highs);
+    expect(plan.assignments).toEqual([{ recipe: 'R', item: 'baharat', store: 'checkers', optionIndex: 1 }]);
+    expect(plan.unavailable).toEqual(['sumac (R)']);
+  });
+});
+
+/** Exhaustive search over every slot→store assignment, for cross-checking the solver. */
+function bruteForce(entries: PlanEntry[], ingredients: Map<string, IngredientDef>, prices: PriceFile, t: Record<StoreId, DeliveryTerms>): number {
+  const slots = entries.flatMap(({ recipe, servings }) =>
+    recipe.ingredients.map((item) => STORES.map((s) => resolveItem(item, s, ingredients, prices, opts, servings / recipe.servings))),
+  );
+  let best = Infinity;
+  const assign = (k: number, chosen: StoreId[]) => {
+    if (k === slots.length) {
+      let total = 0;
+      for (const s of STORES) {
+        const qty = new Map<string, { q: number; pack: number; price: number }>();
+        slots.forEach((per, i) => {
+          if (chosen[i] !== s) return;
+          for (const c of per[STORES.indexOf(s)]!.components) {
+            const prev = qty.get(c.ingredient.id);
+            qty.set(c.ingredient.id, { q: (prev?.q ?? 0) + c.baseQty, pack: c.pick.pack, price: effectivePrice(c.pick.product, opts) });
+          }
+        });
+        if (!chosen.includes(s)) continue;
+        let sub = 0;
+        let items = 0;
+        for (const { q, pack, price } of qty.values()) {
+          const packs = Math.ceil(q / pack - 1e-9);
+          sub += packs * price;
+          items += packs;
+        }
+        if (t[s].maxItems && items > t[s].maxItems!) return;
+        let cost = Infinity;
+        for (const tier of t[s].feeTiers) cost = Math.min(cost, Math.max(sub, t[s].minOrder, tier.minSubtotal) + tier.fee);
+        total += cost;
+      }
+      best = Math.min(best, total);
+      return;
+    }
+    STORES.forEach((s, si) => {
+      if (slots[k][si]) assign(k + 1, [...chosen, s]);
+    });
+  };
+  assign(0, []);
+  return best;
+}
+
+describe('optimiser matches exhaustive search on random cases', () => {
+  let seed = 42;
+  const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2 ** 31) / 2 ** 31);
+  for (let n = 0; n < 25; n++) {
+    it(`case ${n}`, async () => {
+      const ids = ['a', 'b', 'c', 'd', 'e', 'f'].slice(0, 3 + Math.floor(rnd() * 4));
+      const table: Record<string, Partial<Record<StoreId, [number, number]>>> = {};
+      for (const id of ids) {
+        table[id] = {};
+        for (const s of STORES) if (rnd() < 0.85) table[id][s] = [Math.round(10 + rnd() * 120), [250, 500, 1000][Math.floor(rnd() * 3)]];
+      }
+      const { ingredients, prices } = setup(table);
+      const t = Object.fromEntries(
+        STORES.map((s) => [
+          s,
+          {
+            service: s,
+            minOrder: [0, 100, 150][Math.floor(rnd() * 3)],
+            maxItems: rnd() < 0.3 ? 4 : undefined,
+            feeTiers: rnd() < 0.5 ? [{ minSubtotal: 0, fee: 35 + Math.round(rnd() * 15) }] : [{ minSubtotal: 0, fee: 45 }, { minSubtotal: 300, fee: 0 }],
+          },
+        ]),
+      ) as Record<StoreId, DeliveryTerms>;
+      const entries = [{ recipe: recipeOf(Object.fromEntries(ids.map((id) => [id, Math.round(100 + rnd() * 900)]))), servings: 1 }];
+      const expected = bruteForce(entries, ingredients, prices, t);
+      const plan = await optimisePurchase(entries, ingredients, prices, opts, t, highs);
+      if (expected === Infinity) expect(plan.feasible && plan.unavailable.length === 0).toBe(false);
+      else expect(plan.total).toBeCloseTo(expected, 4);
+    });
+  }
+});
+
+describe('real recipes and prices', () => {
+  it('finds a plan for the repo recipes', async () => {
+    const catalogue = JSON.parse(readFileSync('data/ingredients.json', 'utf8')) as IngredientDef[];
+    const prices = JSON.parse(readFileSync('public/data/prices.json', 'utf8')) as PriceFile;
+    const storeTerms = JSON.parse(readFileSync('data/stores.json', 'utf8')) as Record<StoreId, DeliveryTerms>;
+    const recipe = parseRecipe('dhal', readFileSync('data/recipes/red-lentil-dhal.yaml', 'utf8'));
+    const cmp = await comparePurchases([{ recipe, servings: 4 }], new Map(catalogue.map((i) => [i.id, i])), prices, opts, storeTerms, highs);
+    expect(cmp.best.feasible).toBe(true);
+    for (const s of STORES) if (cmp.singleStore[s].feasible && cmp.singleStore[s].unavailable.length === 0) expect(cmp.best.total).toBeLessThanOrEqual(cmp.singleStore[s].total + 1e-6);
+  });
+});
+
+describe('pack sizes', () => {
+  it('chooses the cheapest mix of pack sizes for the quantity needed, not the cheapest per kg', async () => {
+    const ingredients = new Map([['chicken', ing('chicken')]]);
+    const prices: PriceFile = {
+      generatedAt: '',
+      stores: {} as PriceFile['stores'],
+      ingredients: { chicken: { pnp: [prod('pnp', 'c5kg', 237, 5000), prod('pnp', 'c1kg', 70, 1000), prod('pnp', 'c500', 40, 500)] } },
+    };
+    const plan = await optimisePurchase([{ recipe: recipeOf({ chicken: 1800 }), servings: 1 }], ingredients, prices, opts, terms(), highs);
+    // 1.8 kg: 2×1kg = R140 beats 1×5kg = R237 and 1kg + 2×500g = R150.
+    expect(plan.orders[0].lines.map((l) => `${l.packs}×${l.pick.product.name}`)).toEqual(['2×c1kg']);
+    expect(plan.orders[0].subtotal).toBeCloseTo(140);
+  });
+
+  it('only uses a pinned product', async () => {
+    const ingredients = new Map([['chicken', ing('chicken')]]);
+    const prices: PriceFile = {
+      generatedAt: '',
+      stores: {} as PriceFile['stores'],
+      ingredients: { chicken: { pnp: [prod('pnp', 'c5kg', 237, 5000), prod('pnp', 'c1kg', 70, 1000)] } },
+    };
+    const plan = await optimisePurchase([{ recipe: recipeOf({ chicken: 1800 }), servings: 1 }], ingredients, prices, { usePromos: false, pins: { chicken: { pnp: 'pnp-c5kg' } } }, terms(), highs);
+    expect(plan.orders[0].lines.map((l) => `${l.packs}×${l.pick.product.name}`)).toEqual(['1×c5kg']);
+  });
+});

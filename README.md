@@ -6,6 +6,7 @@ A personal meal planner that costs recipes against **Checkers**, **Pick n Pay** 
 - **Weekly price scrape**: a GitHub Action runs every Sunday morning, searches each store for every tracked ingredient, and commits `public/data/prices.json`.
 - **Compare stores**: per-ingredient price per kg / L / item, recipe cost per store, and a weekly basket total per store (rounded up to whole packs) plus a "cheapest mix" split.
 - **Recipes live in the repo** (`data/recipes/*.yaml`, see its README): instructions plus ingredients, each with an ordered list of substitutions (a substitution can be several ingredients). Each store is priced with the best option it stocks.
+- **Cheapest way to order**: an exact MILP solver (HiGHS) picks which store(s) to order from, including each delivery service's fee, minimum order and item limits (`data/stores.json`), any mix of pack sizes, and substitutions. It splits across stores only when that's cheaper overall. Try it: `npx tsx scripts/plan.ts red-lentil-dhal:4 baharat-chicken-chickpeas:2`.
 - **Your diet**: mark ingredient types or specific ingredients to avoid; clashing recipes are flagged and hidden.
 
 ## Stack
@@ -52,10 +53,14 @@ The Settings page has a helper that builds an entry for you. In the Prices tab y
 2. In the repo's **Settings → Pages**, set the source to **GitHub Actions**.
 3. **Actions → Scrape prices → Run workflow** fetches the first prices without waiting for Sunday.
 
+## Delivery terms
+
+`data/stores.json` holds each delivery service's fee tiers, minimum order and item cap, with the source and the date each was checked. Update it when a store changes its terms. If you subscribe to Pick n Pay Smart Shopper Pro (free delivery over R350), add `{ "minSubtotal": 350, "fee": 0 }` to Pick n Pay's `feeTiers`.
+
 ## Notes and limits
 
 - Scraping is for personal use, once a week, with pauses between requests. Store sites change; if a store's scrape fails, last week's prices are kept and the Prices tab shows the failure.
-- **Checkers** currently answers the scraper's requests with HTTP 403 from its firewall (the same request works from `curl`), so it has no prices yet.
+- **Checkers**' firewall (AWS WAF on CloudFront) blocks the scraper from this environment: Node's `fetch` and headless Chromium get HTTP 403 (plain `curl` gets through). Getting past it means disguising the client, which is on hold pending a decision. It may work from GitHub Actions; the first scheduled run will show.
 - Pick n Pay prices come from store `WC21`; set `PNP_STORE_CODE` to change it.
 - Loyalty-card promos (Smart Shopper, Xtra Savings) are stored separately and only used if you switch them on in Settings.
 - Loose produce sold without a pack size (e.g. "PnP Lemons") can't be priced per kg and is skipped.

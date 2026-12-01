@@ -1,0 +1,24 @@
+{
+  "checkers": {
+    "service": "Checkers Sixty60",
+    "minOrder": 150,
+    "feeTiers": [{ "minSubtotal": 0, "fee": 37 }],
+    "source": "checkers.co.za delivery-slot data (sixty-min-delivery: fee R37, minimum R150)",
+    "checked": "2026-12-01"
+  },
+  "pnp": {
+    "service": "Pick n Pay asap!",
+    "minOrder": 100,
+    "feeTiers": [{ "minSubtotal": 0, "fee": 37 }],
+    "source": "Fee R37 since 1 July 2026 (MyBroadband). Minimum R100 is from an old PnP help page; unverified. With Smart Shopper Pro, delivery is free over R350: add { \"minSubtotal\": 350, \"fee\": 0 }.",
+    "checked": "2026-12-01"
+  },
+  "woolworths": {
+    "service": "Woolies Dash",
+    "minOrder": 150,
+    "maxItems": 35,
+    "feeTiers": [{ "minSubtotal": 0, "fee": 45 }],
+    "source": "Woolworths Dash FAQ: R45 delivery, R150 minimum basket, up to 35 items",
+    "checked": "2026-12-01"
+  }
+}

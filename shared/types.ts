@@ -70,3 +70,16 @@ export interface PriceFile {
 
 /** Compact weekly history: date -> ingredientId -> store -> cheapest price per base unit. */
 export type PriceHistory = Record<string, Record<string, Partial<Record<StoreId, number>>>>;
+
+/** Delivery terms for a store's online delivery service (data/stores.json). */
+export interface DeliveryTerms {
+  service: string;
+  /** Minimum order subtotal (rand) to check out. */
+  minOrder: number;
+  /** Maximum number of items (units) per order, if limited. */
+  maxItems?: number;
+  /** Delivery fee by subtotal: the tier with the highest minSubtotal reached applies. */
+  feeTiers: { minSubtotal: number; fee: number }[];
+  source?: string;
+  checked?: string;
+}

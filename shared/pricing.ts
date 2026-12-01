@@ -41,6 +41,20 @@ export function packQty(p: Product, ing: IngredientDef): number | undefined {
   return convertBase(p.size.qty, p.size.unit, ing.unit, ing);
 }
 
+/** Every product that can supply an ingredient at a store: the pinned one only, else all matches with a known pack size. */
+export function candidateProducts(prices: PriceFile | undefined, ing: IngredientDef, store: StoreId, opts: PriceOptions): ProductPick[] {
+  const list = prices?.ingredients[ing.id]?.[store] ?? [];
+  const pinId = opts.pins[ing.id]?.[store];
+  const pinned = pinId ? list.filter((p) => p.id === pinId) : [];
+  const out: ProductPick[] = [];
+  for (const p of pinned.length ? pinned : list.filter((x) => matchesIngredient(x, ing))) {
+    const perBase = pricePerBase(p, ing, opts);
+    const pack = packQty(p, ing);
+    if (perBase !== undefined && pack) out.push({ product: p, perBase, pack, pinned: pinned.length > 0 });
+  }
+  return out;
+}
+
 export interface ProductPick {
   product: Product;
   perBase: number;

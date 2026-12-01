@@ -23,6 +23,13 @@ Personal meal app for one user (South Africa) with unusual dietary requirements 
 ## Core purpose
 - Show how much meals will cost, based on current prices.
 - Compare grocery prices across the three stores so the user can always order from the cheapest one.
+
+## Store choice (ordering)
+- The user orders online for delivery through each store's own delivery service/app.
+- Recommend the overall cheapest way to buy **all** the ingredients, **including delivery fees**.
+- Consider splitting across 2 (or 3) stores, paying each delivery fee, when that's cheaper overall; usually one store will win.
+- Use a proper optimisation solver (e.g. SAT/MILP), not ad-hoc heuristics, to find the cheapest combination.
+- Respect each service's constraints, e.g. minimum order value (Checkers ≈ R150; similar limits likely at Pick n Pay and Woolworths).
 - Support the user's dietary requirements and taste *(specifics not yet given)*.
 
 ## UI
