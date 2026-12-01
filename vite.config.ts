@@ -11,6 +11,8 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
+      // Registered from src/pwa.ts so the app can reload itself onto new versions.
+      injectRegister: false,
       includeAssets: ['icons/*.png', 'icons/*.svg'],
       manifest: {
         name: 'Vibe Eating',
@@ -28,6 +30,9 @@ export default defineConfig({
         ],
       },
       workbox: {
+        // New versions take over open pages immediately (src/pwa.ts then reloads them).
+        skipWaiting: true,
+        clientsClaim: true,
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}'],
         // Prices change weekly: try the network first, fall back to the cached copy offline.
         runtimeCaching: [

@@ -2,7 +2,7 @@
 
 A personal meal planner that costs recipes against **Checkers**, **Pick n Pay** and **Woolworths** prices, so you can see what meals cost and which store is cheapest this week.
 
-- **Web + installable PWA**: open it in a browser on your computer, or "Add to Home Screen" on your phone. Works offline with the last prices.
+- **Web + installable PWA**: open it in a browser on your computer, or "Add to Home Screen" on your phone. Works offline with the last prices. The installed app updates itself: it checks for a new version on open, when brought back to the foreground and hourly, and reloads onto it as soon as it has downloaded (`src/pwa.ts`; `node scripts/check-autoupdate.mjs` tests this).
 - **Weekly price scrape**: a GitHub Action runs every Sunday morning, searches each store for every tracked ingredient, and commits `public/data/prices.json`.
 - **Compare stores**: per-ingredient price per kg / L / item, recipe cost per store, and a weekly basket total per store (rounded up to whole packs) plus a "cheapest mix" split.
 - **Recipes live in the repo** (`data/recipes/*.yaml`, see its README): instructions plus ingredients, each with an ordered list of substitutions (a substitution can be several ingredients). Each store is priced with the best option it stocks.
