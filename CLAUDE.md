@@ -23,7 +23,8 @@ Personal meal app for one user (South Africa) with unusual dietary requirements 
 - **Indivisible ingredients**: when servings are scaled, amounts round **up** to whole items: eggs, tins (chopped tomatoes, chickpeas), garlic cloves, onions, red onions, red pepper, fresh chillies, fresh tomatoes, carrots, bananas, apples, chicken thighs/drumsticks (pieces); lemons round up to halves. Everything weighed or poured (dairy, mince, chicken breast, potatoes, grains, pasta, oils, spices, herbs, nuts, tomato paste, eggplant, baby marrow…) stays divisible.
 - **Perishable or not** is stored for every ingredient. Non-perishables: buy the **best-value pack** (lowest price per kg/L/item), not the least amount (e.g. 1 L olive oil instead of 500 ml if it's cheaper per litre). Perishables: buy the least that covers the need.
 - The optimiser **minimises the cost of what the recipes actually use** (only the used share of bulk non-perishables counts); the **displayed total includes the bulk packs** actually bought, with an extra line showing the cost of just the ingredients the meals use. *(inferred safeguards: a bulk pack is at most 10× what the basket needs; each non-perishable is bought from one store only.)*
-- **Nutrition**: every ingredient stores protein, carbs, fat and calories, taken from **USDA FoodData Central** (downloaded dataset); each recipe shows **calories and protein per serving**, on the Basket, Recipes and recipe pages (next to the recipe prices).
+- **Lactose intolerant**: every recipe uses lactose-free dairy (lactose-free milk, yoghurt, cheddar, gouda…). Exceptions: **parmesan** (no lactose-free version; leave as is) and **butter** (low in lactose; no need to replace). For **cream**, use the recipe's own substitution instead of cow's cream.
+- **Nutrition**: every ingredient stores protein, carbs, fat and calories, taken from **USDA FoodData Central** (downloaded dataset); when new ingredients are added, fetch their nutritional profile from a food database where possible; each recipe shows **calories and protein per serving**, on the Basket, Recipes and recipe pages (next to the recipe prices).
 - Across stores, pick the cheapest overall combination even if a chosen store has to use a substitution that another store wouldn't need.
 
 ## Core purpose
@@ -36,7 +37,7 @@ Personal meal app for one user (South Africa) with unusual dietary requirements 
 - Consider splitting across 2 (or 3) stores, paying each delivery fee, when that's cheaper overall; usually one store will win.
 - Use a proper optimisation solver (e.g. SAT/MILP), not ad-hoc heuristics, to find the cheapest combination.
 - Respect each service's constraints, e.g. minimum order value (Checkers ≈ R150; similar limits likely at Pick n Pay and Woolworths).
-- Support the user's dietary requirements and taste *(specifics not yet given)*.
+- Support the user's dietary requirements and taste (lactose intolerant, see Recipes; other specifics not yet given).
 
 ## UI
 - **Basket**: add several meals, set the servings of each, and run the optimiser over the **whole basket** (combined quantities across all meals), not per recipe, to get the cheapest way to order the week's ingredients.
@@ -44,5 +45,5 @@ Personal meal app for one user (South Africa) with unusual dietary requirements 
 - Everything else is not specified yet: don't build or extend other UI until the user does. The rest of `src/` is a provisional placeholder.
 
 ## Open questions
-- The user's diet is unknown. Pick n Pay's minimum order (R100) is unverified.
+- The user's diet beyond lactose intolerance is unknown. Pick n Pay's minimum order (R100) is unverified.
 - Checkers blocks the scraper (HTTP 403, incl. GitHub Actions since 2026-12-01), so its branch/stock isn't set up.

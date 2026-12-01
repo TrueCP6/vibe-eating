@@ -9,7 +9,7 @@ ingredients:
       - { ingredient: chicken-drumsticks, amount: 1.4, unit: kg, note: use a bit more }
       - { ingredient: chicken-breast, amount: 650, unit: g, note: big bite-size pieces; simmer the sauce 20 min first, then bake the chicken 15–20 min }
   # Marinade
-  - use: { ingredient: plain-yoghurt, amount: 0.5, unit: cup, note: full fat, unsweetened }
+  - use: { ingredient: lactose-free-yoghurt, amount: 0.5, unit: cup, note: full fat, unsweetened }
   - use: { ingredient: lemons, amount: 0.25, unit: ea, note: 1 tbsp juice }
     substitutes:
       - { ingredient: apple-cider-vinegar, amount: 1, unit: tbsp }
@@ -28,9 +28,7 @@ ingredients:
     substitutes:
       - { ingredient: butter-salted, amount: 30, unit: g, note: melted }
   - use: { ingredient: tomato-passata, amount: 1, unit: cup }
-  - use: { ingredient: fresh-cream, amount: 0.75, unit: cup, note: thickened or regular cream }
-    substitutes:
-      - { ingredient: coconut-milk, amount: 0.75, unit: cup }
+  - use: { ingredient: coconut-milk, amount: 0.75, unit: cup, note: the recipe's own substitute for cream (lactose-free) }
   - use: { ingredient: sugar-white, amount: 1.5, unit: tsp }
   - use: { ingredient: salt, amount: 0.75, unit: tsp }
   # To serve

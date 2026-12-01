@@ -28,7 +28,7 @@ npm install
 npm run dev          # app at http://localhost:5173
 npm test             # unit tests
 npm run scrape       # refresh prices (all stores)
-npm run scrape -- --stores=pnp --only=milk-full-cream,eggs-large
+npm run scrape -- --stores=pnp --only=lactose-free-milk,eggs-large
 npm run scrape -- --recipe-ingredients   # the daily stock check
 ```
 

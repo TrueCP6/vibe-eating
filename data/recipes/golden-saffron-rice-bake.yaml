@@ -34,7 +34,7 @@ ingredients:
   - use: { ingredient: salt, amount: 0.5, unit: tbsp }
     note: for the rice water (1 tbsp kosher salt)
   - use: { ingredient: saffron, amount: 0.5, unit: tsp, note: threads }
-  - use: { ingredient: plain-yoghurt, amount: 1.5, unit: cup, note: full fat, unsweetened }
+  - use: { ingredient: lactose-free-yoghurt, amount: 1.5, unit: cup, note: full fat, unsweetened }
   - use: { ingredient: eggs-large, amount: 2, unit: ea }
   - use: { ingredient: olive-oil, amount: 0.25, unit: cup }
   - use: { ingredient: salt, amount: 0.5, unit: tsp }
@@ -45,10 +45,10 @@ ingredients:
       - { ingredient: flaked-almonds, amount: 0.25, unit: cup }
   - use: { ingredient: olive-oil, amount: 2.5, unit: tbsp, note: to drizzle }
   # Serving
-  - use: { ingredient: plain-yoghurt, amount: 3, unit: cup }
+  - use: { ingredient: lactose-free-yoghurt, amount: 3, unit: cup }
     substitutes:
-      - { ingredient: sour-cream, amount: 3, unit: cup }
-    note: the original serves it with 3 batches of Lemon Yogurt Sauce (separate recipe on the source site); plain yoghurt also works
+      - { ingredient: lactose-free-sour-cream, amount: 3, unit: cup }
+    note: the original serves it with 3 batches of Lemon Yogurt Sauce (separate recipe on the source site); lactose-free plain yoghurt also works
   - use: { ingredient: fresh-coriander, amount: 5, unit: g, note: roughly chopped }
     optional: true
   - use: { ingredient: pine-nuts, amount: 1, unit: tbsp, note: toasted, chopped }

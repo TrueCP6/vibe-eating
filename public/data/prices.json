@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-01T14:04:47.853Z",
+ "generatedAt": "2026-12-01T14:34:43.372Z",
  "stores": {
   "pnp": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:14:12.377Z",
-   "stockCheckedAt": "2026-12-01T14:04:59.024Z",
-   "products": 48,
+   "stockCheckedAt": "2026-12-01T14:33:25.889Z",
+   "products": 59,
    "branch": "Pick n Pay Claremont"
   },
   "woolworths": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:23:10.193Z",
-   "stockCheckedAt": "2026-12-01T14:05:49.641Z",
-   "products": 48,
+   "stockCheckedAt": "2026-12-01T14:35:13.125Z",
+   "products": 12,
    "branch": "Woolworths Cavendish (store 3701)"
   },
   "checkers": {
@@ -22,532 +22,6 @@
   }
  },
  "ingredients": {
-  "milk-full-cream": {
-   "pnp": [
-    {
-     "store": "pnp",
-     "id": "000000000000203686_EA",
-     "name": "Clover Full Cream Milk Fresh 2L",
-     "brand": "CLOVER",
-     "price": 29.99,
-     "promo": "Combo For R49.99",
-     "size": {
-      "qty": 2000,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Fresh-Milk/Full-Cream/clover-full-cream-milk-fresh-2l/p/000000000000203686_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h27/heb/83979432787998/silo-product-image-v2-03Nov2026-060040-6001299000270-Straight_on-480474-7_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000357781_EA",
-     "name": "PnP Full Cream Fresh Milk 2L",
-     "brand": "PICK N PAY",
-     "price": 34.99,
-     "size": {
-      "qty": 2000,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Fresh-Milk/Full-Cream/pnp-full-cream-fresh-milk-2l/p/000000000000357781_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha6/hab/63177270558750/silo-product-image-v2-27Jun2026-060051-6001007162474-Straight_on-441005-30_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000555462_EA",
-     "name": "Clover Ultra Pasteurised Fresh Full Cream Milk 2L",
-     "brand": "CLOVER",
-     "price": 29.99,
-     "promo": "Combo For R49.99",
-     "size": {
-      "qty": 2000,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Fresh-Milk/Full-Cream/clover-ultra-pasteurised-fresh-full-cream-milk-2l/p/000000000000555462_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6b/h79/83979394088990/silo-product-image-v2-03Nov2026-060040-6001299016158-Straight_on-480482-7_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000190093_CK",
-     "name": "Parmalat Everfresh Full Cream Long Life Milk 6 x 1L",
-     "brand": "LACTALIS SA",
-     "price": 114.99,
-     "wasPrice": 124.99,
-     "size": {
-      "qty": 6000,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Full-Cream/parmalat-everfresh-full-cream-long-life-milk-6-x-1l/p/000000000000190093_CK",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5a/hb4/44524572868638/silo-product-image-v2-25Feb2026-180256-6002100140598-Straight_on-408200-597_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000441655_EA",
-     "name": "PnP Full Cream Fresh Milk 1L",
-     "brand": "PICK N PAY",
-     "price": 15.49,
-     "size": {
-      "qty": 1000,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Fresh-Milk/Full-Cream/pnp-full-cream-fresh-milk-1l/p/000000000000441655_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h20/h63/11125003517982/silo-product-image-v2-16Mar2023-184041-6001007217228-Straight_on-103149-9034_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000529288_EA",
-     "name": "Fair Cape Ecofresh Full Cream Milk 2L",
-     "brand": "FAIR CAPE DAIRIES",
-     "price": 35.99,
-     "promo": "R29.99",
-     "promoPrice": 29.99,
-     "size": {
-      "qty": 2000,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Fresh-Milk/Full-Cream/fair-cape-ecofresh-full-cream-milk-2l/p/000000000000529288_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h0e/h89/83979433508894/silo-product-image-v2-03Nov2026-060040-6007414003263-Straight_on-480500-3_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000529285_EA",
-     "name": "Fair Cape Ecofresh Full Cream Milk 1L",
-     "brand": "FAIR CAPE DAIRIES",
-     "price": 21.99,
-     "size": {
-      "qty": 1000,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Fresh-Milk/Full-Cream/fair-cape-ecofresh-full-cream-milk-1l/p/000000000000529285_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h47/ha9/10984129560606/silo-product-image-v2-19Oct2022-180159-6007414003294-Straight_on-63068-930_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000925437_EA",
-     "name": "Fair Cape Full Cream Milk 500ml",
-     "brand": "FAIR CAPE DAIRIES",
-     "price": 12.99,
-     "size": {
-      "qty": 500,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Fresh-Milk/Full-Cream/fair-cape-full-cream-milk-500ml/p/000000000000925437_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h98/h0d/11276875530270/silo-product-image-v2-03Oct2023-180309-6007414003324-Straight_on-179588-497_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000357779_EA",
-     "name": "PnP Full Cream Fresh Milk 1L",
-     "brand": "PICK N PAY",
-     "price": 19.99,
-     "size": {
-      "qty": 1000,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Fresh-Milk/Full-Cream/pnp-full-cream-fresh-milk-1l/p/000000000000357779_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc5/h5a/50514267963422/silo-product-image-v2-09May2026-180103-6001007162467-Straight_on-429811-344_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000247704_EA",
-     "name": "Clover Full Cream Fresh Milk 1L",
-     "brand": "CLOVER",
-     "price": 21.99,
-     "size": {
-      "qty": 1000,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Fresh-Milk/Full-Cream/clover-full-cream-fresh-milk-1l/p/000000000000247704_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h4f/h08/11570645893150/silo-product-image-v2-05Feb2025-180041-6001299025402-Straight_on-288804-5_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000979906_EA",
-     "name": "PnP Fresh Jersey Milk 2L",
-     "brand": "PICK N PAY",
-     "price": 35.99,
-     "size": {
-      "qty": 2000,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Fresh-Milk/Full-Cream/pnp-fresh-jersey-milk-2l/p/000000000000979906_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9c/h80/11704171397150/silo-product-image-v2-12Apr2025-180131-6009242002111-Straight_on-311453-969_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000397579_EA",
-     "name": "Fair Cape Full Cream Milk Sachet 1L",
-     "brand": "FAIR CAPE DAIRIES",
-     "price": 15.99,
-     "size": {
-      "qty": 1000,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Fresh-Milk/Full-Cream/fair-cape-full-cream-milk-sachet-1l/p/000000000000397579_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h84/h6a/10773322661918/silo-product-image-v2-15Mar2022-180825-6007414000019-Straight_on-8554-23265_400Wx400H",
-     "inStock": true
-    }
-   ],
-   "woolworths": [
-    {
-     "store": "woolworths",
-     "id": "20011697",
-     "name": "Fresh Full Cream Milk 2 L",
-     "price": 38.99,
-     "size": {
-      "qty": 2000,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20011697",
-     "image": "https://assets.woolworthsstatic.co.za/Fresh-Full-Cream-Milk-2-L-20011697.jpg?V=Q83t&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTIwLzIwMDExNjk3X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20026875",
-     "name": "Fresh Full Cream Ayrshire Milk 2 L",
-     "brand": "Ayrshire",
-     "price": 47.99,
-     "size": {
-      "qty": 2000,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20026875",
-     "image": "https://assets.woolworthsstatic.co.za/Fresh-Full-Cream-Ayrshire-Milk-2-L-20026875.jpg?V=Vewa&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTI3LzIwMDI2ODc1X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20049706",
-     "name": "Fresh Full Cream Ayrshire Milk 1 L",
-     "brand": "Ayrshire",
-     "price": 29.99,
-     "size": {
-      "qty": 1000,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20049706",
-     "image": "https://assets.woolworthsstatic.co.za/Fresh-Full-Cream-Ayrshire-Milk-1-L-20049706.jpg?V=n3TR&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTI3LzIwMDQ5NzA2X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6001009001733",
-     "name": "Fresh Full Cream Ayrshire Milk 3 L",
-     "brand": "Ayrshire",
-     "price": 66.99,
-     "size": {
-      "qty": 3000,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6001009001733",
-     "image": "https://assets.woolworthsstatic.co.za/Fresh-Full-Cream-Ayrshire-Milk-3-L-6001009001733.jpg?V=3m4L&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTI3LzYwMDEwMDkwMDE3MzNfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009184605500",
-     "name": "Full Cream Smooth Blueberry, Coconut & Granadilla Flavoured Yoghurt 6 x 100 g",
-     "price": 28.99,
-     "size": {
-      "qty": 600,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009184605500",
-     "image": "https://assets.woolworthsstatic.co.za/Full-Cream-Smooth-Blueberry-Coconut-Granadilla-Flavoured-Yoghurt-6-x-100-g-6009184605500.jpg?V=s03S&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTExLzYwMDkxODQ2MDU1MDBfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009249174811",
-     "name": "Organic Full Cream Fresh Milk 1.5 L",
-     "price": 42.99,
-     "size": {
-      "qty": 1500,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009249174811",
-     "image": "https://assets.woolworthsstatic.co.za/Organic-Full-Cream-Fresh-Milk-1-5-L-6009249174811.jpg?V=avyA&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTEwLTAxLzYwMDkyNDkxNzQ4MTFfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009207869117",
-     "name": "Ayrshire Full Cream Lactose Free Milk 2 L",
-     "brand": "Ayrshire",
-     "price": 47.99,
-     "size": {
-      "qty": 2000,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009207869117",
-     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Full-Cream-Lactose-Free-Milk-2-L-6009207869117.jpg?V=bx1u&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTAyLTIwLzYwMDkyMDc4NjkxMTdfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009184733746",
-     "name": "Organic Full Cream Plain Chunky Cottage Cheese 250 g",
-     "price": 54.99,
-     "promo": "Buy any 2 for R100 Cottage Cheese",
-     "size": {
-      "qty": 250,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009184733746",
-     "image": "https://assets.woolworthsstatic.co.za/Organic-Full-Cream-Plain-Chunky-Cottage-Cheese-250-g-6009184733746.jpg?V=p52f&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA1LTE3LzYwMDkxODQ3MzM3NDZfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6001009039842",
-     "name": "Paw Patrol™ Full Cream Smooth Ayrshire Flavoured Yoghurts 6 x 100 g",
-     "brand": "Ayrshire",
-     "price": 36.99,
-     "size": {
-      "qty": 600,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6001009039842",
-     "image": "https://assets.woolworthsstatic.co.za/Paw-Patrol-Full-Cream-Smooth-Ayrshire-Flavoured-Yoghurts-6-x-100-g-6001009039842.jpg?V=ksfp&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTI3LzYwMDEwMDkwMzk4NDJfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009189248115",
-     "name": "Ayrshire Full Cream Lactose Free Milk 1 L",
-     "brand": "Ayrshire",
-     "price": 31.99,
-     "size": {
-      "qty": 1000,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009189248115",
-     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Full-Cream-Lactose-Free-Milk-1-L-6009189248115.jpg?V=xk@1&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTI3LzYwMDkxODkyNDgxMTVfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009245710891",
-     "name": "Lactose Free Full Cream Ayrshire Plain Yoghurt with Mixed Fruit 150 g",
-     "brand": "Ayrshire",
-     "price": 23.99,
-     "promo": "Mydifference: Buy Any 3 Save 15% Plant Love & Free From Lactose Yoghurt",
-     "size": {
-      "qty": 150,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009245710891",
-     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Full-Cream-Ayrshire-Plain-Yoghurt-with-Mixed-Fruit-150-g-6009245710891.jpg?V=sk@q&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTI4LzYwMDkyNDU3MTA4OTFfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009245710907",
-     "name": "Lactose Free Full Cream Ayrshire Yoghurt with Black Cherry & Chocolate 150 g",
-     "brand": "Ayrshire",
-     "price": 23.99,
-     "promo": "Mydifference: Buy Any 3 Save 15% Plant Love & Free From Lactose Yoghurt",
-     "size": {
-      "qty": 150,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009245710907",
-     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Full-Cream-Ayrshire-Yoghurt-with-Black-Cherry-Chocolate-150-g-6009245710907.jpg?V=Myn8&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTI4LzYwMDkyNDU3MTA5MDdfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    }
-   ],
-   "checkers": [
-    {
-     "store": "checkers",
-     "id": "5db2b6a9280e5b57ebe9a222",
-     "name": "Darling Fresh Full Cream Milk Bottle 2L",
-     "brand": "Darling",
-     "price": 37.99,
-     "wasPrice": 3799,
-     "size": {
-      "qty": 2000,
-      "unit": "ml"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Darling%20Fresh%20Full%20Cream%20Milk%20Bottle%202L",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5972bc1b43ff82245762e5?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af63bf434cf8420737dd9",
-     "name": "Crystal Valley Fresh Full Cream Milk 2L",
-     "brand": "Crystal Valley",
-     "price": 34.99,
-     "wasPrice": 3499,
-     "promo": "Now R28.99",
-     "promoPrice": 28.99,
-     "size": {
-      "qty": 2000,
-      "unit": "ml"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Crystal%20Valley%20Fresh%20Full%20Cream%20Milk%202L",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a59746af3d18ccfc1844759?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5fc8fcc2743de0d328d3accd",
-     "name": "Darling Fresh Full Cream Milk 3L",
-     "brand": "Darling",
-     "price": 49.99,
-     "wasPrice": 4999,
-     "size": {
-      "qty": 3000,
-      "unit": "ml"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Darling%20Fresh%20Full%20Cream%20Milk%203L",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a597292783b22c984a49e78?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "610d52ba331af62d8b0fd58a",
-     "name": "Darling Fresh Full Cream Milk 500ml",
-     "brand": "Darling",
-     "price": 14.99,
-     "wasPrice": 1499,
-     "size": {
-      "qty": 500,
-      "unit": "ml"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Darling%20Fresh%20Full%20Cream%20Milk%20500ml",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5977a5783b22c984a4a48b?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5fc8fcc2743de0d328d3accb",
-     "name": "Darling Fresh Full Cream Milk Sachet 1L",
-     "brand": "Darling",
-     "price": 14.99,
-     "wasPrice": 1499,
-     "promo": "Now R13.99",
-     "promoPrice": 13.99,
-     "size": {
-      "qty": 1000,
-      "unit": "ml"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Darling%20Fresh%20Full%20Cream%20Milk%20Sachet%201L",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a59719550dd11c9a9ff82c7?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "642e9b01ecbdba1d2b7b0374",
-     "name": "Darling Lactose Free Fresh Full Cream Milk 1L",
-     "brand": "Darling",
-     "price": 24.99,
-     "wasPrice": 2499,
-     "size": {
-      "qty": 1000,
-      "unit": "ml"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Darling%20Lactose%20Free%20Fresh%20Full%20Cream%20Milk%201L",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a597c7b41bc0fc5e211635f?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5fc8fcc2743de0d328d3acd7",
-     "name": "Clover Full Cream Fresh Milk 500ml",
-     "brand": "Clover",
-     "price": 18.99,
-     "wasPrice": 1899,
-     "size": {
-      "qty": 500,
-      "unit": "ml"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Clover%20Full%20Cream%20Fresh%20Milk%20500ml",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5f1cf5fc61f24aa91fdb2e?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af63bf434cf8420737dd8",
-     "name": "Fair Cape Dairies Ecofresh Full Cream Milk 2L",
-     "brand": "Fair Cape Dairies",
-     "price": 37.99,
-     "wasPrice": 3799,
-     "promo": "Now R32.99",
-     "promoPrice": 32.99,
-     "size": {
-      "qty": 2000,
-      "unit": "ml"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Fair%20Cape%20Dairies%20Ecofresh%20Full%20Cream%20Milk%202L",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5971eb1b43ff8224576210?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5fc8fcc2743de0d328d3acd4",
-     "name": "Crystal Valley Full Cream Milk 1L",
-     "brand": "Crystal Valley",
-     "price": 15.49,
-     "wasPrice": 1549,
-     "promo": "Now R13.99",
-     "promoPrice": 13.99,
-     "size": {
-      "qty": 1000,
-      "unit": "ml"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Crystal%20Valley%20Full%20Cream%20Milk%201L",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a60fae92f4593c37f9b7221?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5fc8fcc2743de0d328d3acd3",
-     "name": "Clover Full Cream Fresh Milk 250ml",
-     "brand": "Clover",
-     "price": 12.99,
-     "wasPrice": 1299,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Clover%20Full%20Cream%20Fresh%20Milk%20250ml",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5f1d28e63fb9b6a784f31d?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af672f434cf84207388ca",
-     "name": "Clover Full Cream Milk 1L",
-     "brand": "Clover",
-     "price": 21.99,
-     "wasPrice": 2199,
-     "size": {
-      "qty": 1000,
-      "unit": "ml"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Clover%20Full%20Cream%20Milk%201L",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a59726b33548cb379c3161e?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af63cf434cf8420737e3f",
-     "name": "Clover Fresh Full Cream Milk 2L",
-     "brand": "Clover",
-     "price": 37.99,
-     "wasPrice": 3799,
-     "promo": "Now R29.99",
-     "promoPrice": 29.99,
-     "size": {
-      "qty": 2000,
-      "unit": "ml"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Clover%20Fresh%20Full%20Cream%20Milk%202L",
-     "image": "https://catalog.sixty60.co.za/v2/files/6af2d6bade695a2989529ebd?width=600&height=600"
-    }
-   ]
-  },
   "eggs-large": {
    "pnp": [
     {
@@ -1554,1055 +1028,6 @@
      },
      "url": "https://www.checkers.co.za/search?Search=Lurpak%20Salted%20Cultured%20Butter%20200g",
      "image": "https://catalog.sixty60.co.za/v2/files/6a598a58f76689d8c79e43b4?width=600&height=600"
-    }
-   ]
-  },
-  "cheddar": {
-   "pnp": [
-    {
-     "store": "pnp",
-     "id": "000000000000744015_KGM",
-     "name": "PnP Cheddar Cheese",
-     "brand": "PICK N PAY",
-     "price": 149.99,
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cheddar/pnp-cheddar-cheese/p/000000000000744015_KGM",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6f/h42/81649056251934/silo-product-image-v2-13Oct2026-060041-2097610000000-Straight_on-474460-528_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000786428_EA",
-     "name": "Lancewood Cheddar Cheese 600g",
-     "brand": "VECTOR LOGISTICS/LANCEWOOD",
-     "price": 99.99,
-     "wasPrice": 136.99,
-     "promo": "R84.99",
-     "promoPrice": 84.99,
-     "size": {
-      "qty": 600,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cheddar/lancewood-cheddar-cheese-600g/p/000000000000786428_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2d/ha9/11376103161886/silo-product-image-v2-01Mar2024-180525-6009617222786-Straight_on-209529-3891_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000677982_EA",
-     "name": "PnP Full Fat Medium Cheddar Cheese 300g",
-     "brand": "PICK N PAY",
-     "price": 67.99,
-     "wasPrice": 74.99,
-     "size": {
-      "qty": 300,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cheddar/pnp-full-fat-medium-cheddar-cheese-300g/p/000000000000677982_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc8/h09/64613309284382/silo-product-image-v2-14Jul2026-060104-6001007299309-Straight_on-445639-128_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000541732_EA",
-     "name": "Clover Cheddar Cheese 800g",
-     "brand": "CLOVER",
-     "price": 154.99,
-     "promo": "R124.99",
-     "promoPrice": 124.99,
-     "size": {
-      "qty": 800,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cheddar/clover-cheddar-cheese-800g/p/000000000000541732_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h68/h52/82489889882142/silo-product-image-v2-23Oct2026-060054-6001299015007-Straight_on-477046-177_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000777805_EA",
-     "name": "PnP Full Fat White Cheddar Cheese 700g",
-     "brand": "PICK N PAY",
-     "price": 119.99,
-     "wasPrice": 129.99,
-     "size": {
-      "qty": 700,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cheddar/pnp-full-fat-white-cheddar-cheese-700g/p/000000000000777805_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf5/hf2/68430092599326/silo-product-image-v2-27Aug2026-060033-6001000014398-Straight_on-461386-152_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000367897_KGM",
-     "name": "PnP Cheddar Cheese Sealed Cuts",
-     "brand": "CHEESE PNP",
-     "price": 189.99,
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cheddar/pnp-cheddar-cheese-sealed-cuts/p/000000000000367897_KGM",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/ha6/69704433827870/silo-product-image-v2-09Sep2026-060039-2007991000000-Straight_on-464805-61_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000678648_EA",
-     "name": "PnP 6 Months Mature Cheddar Cheese 300g",
-     "brand": "PICK N PAY",
-     "price": 67.99,
-     "wasPrice": 74.99,
-     "size": {
-      "qty": 300,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cheddar/pnp-6-months-mature-cheddar-cheese-300g/p/000000000000678648_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc3/hda/11270981877790/silo-product-image-v2-27Sep2023-180155-6001007307103-Straight_on-175932-89_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000903492_EA",
-     "name": "Lancewood Grated Cheddar Cheese 200g",
-     "brand": "VECTOR LOGISTICS/LANCEWOOD",
-     "price": 56.99,
-     "size": {
-      "qty": 200,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cheddar/lancewood-grated-cheddar-cheese-200g/p/000000000000903492_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h46/h08/11125382709278/silo-product-image-v2-16Mar2023-184300-6009617220935-Straight_on-89184-9643_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000540255_EA",
-     "name": "Parmalat Cheddar Full Fat Hard Cheese 850g",
-     "brand": "LACTALIS SA",
-     "price": 159.99,
-     "wasPrice": 179.99,
-     "size": {
-      "qty": 850,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cheddar/parmalat-cheddar-full-fat-hard-cheese-850g/p/000000000000540255_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6d/hdb/44524578537502/silo-product-image-v2-25Feb2026-180257-6001049023405-Straight_on-407866-602_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000975876_EA",
-     "name": "Clover Cheddar Processed Cheese 100g",
-     "brand": "CLOVER",
-     "price": 22.99,
-     "size": {
-      "qty": 100,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cheddar/clover-cheddar-processed-cheese-100g/p/000000000000975876_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h66/h34/11704086200350/silo-product-image-v2-12Apr2025-180113-6001299030161-Straight_on-310585-833_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000206801_EA",
-     "name": "Parmalat Sliced Processed Cheddar Cheese 400g",
-     "brand": "LACTALIS SA",
-     "price": 69.99,
-     "wasPrice": 87.99,
-     "promo": "R59.99",
-     "promoPrice": 59.99,
-     "size": {
-      "qty": 400,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Grated-%26-Sliced-Cheese/parmalat-sliced-processed-cheddar-cheese-400g/p/000000000000206801_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha7/h69/44524319899678/silo-product-image-v2-25Feb2026-180117-6001049038188-Straight_on-407880-581_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000940764_EA",
-     "name": "Parmalat Full Fat Cheddar Cheese 600g",
-     "brand": "LACTALIS SA",
-     "price": 124.99,
-     "wasPrice": 134.99,
-     "size": {
-      "qty": 600,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cheddar/parmalat-full-fat-cheddar-cheese-600g/p/000000000000940764_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h70/h44/11400506572830/silo-product-image-v2-10Apr2024-180204-6001049069304-Straight_on-219516-2450_400Wx400H",
-     "inStock": true
-    }
-   ],
-   "woolworths": [
-    {
-     "store": "woolworths",
-     "id": "6009214211725",
-     "name": "Cheddar Cheese 600 g",
-     "price": 129.99,
-     "size": {
-      "qty": 600,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009214211725",
-     "image": "https://assets.woolworthsstatic.co.za/Cheddar-Cheese-600-g-6009214211725.jpg?V=iW3s&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTA2LTI1LzYwMDkyMTQyMTE3MjVfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20173586",
-     "name": "Cheddar Cheese 240 g",
-     "price": 74.99,
-     "size": {
-      "qty": 240,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20173586",
-     "image": "https://assets.woolworthsstatic.co.za/Cheddar-Cheese-240-g-20173586.jpg?V=eQPl&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTA0LTEzLzIwMTczNTg2X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009223142850",
-     "name": "Mature Cheddar Cheese 600 g",
-     "price": 129.99,
-     "size": {
-      "qty": 600,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009223142850",
-     "image": "https://assets.woolworthsstatic.co.za/Mature-Cheddar-Cheese-600-g-6009223142850.jpg?V=Vifv&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA0LTE0LzYwMDkyMjMxNDI4NTBfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009101877447",
-     "name": "White Mature Cheddar Cheese 240 g",
-     "price": 74.99,
-     "size": {
-      "qty": 240,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009101877447",
-     "image": "https://assets.woolworthsstatic.co.za/White-Mature-Cheddar-Cheese-240-g-6009101877447.jpg?V=yqtB&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA3LTE1LzYwMDkxMDE4Nzc0NDdfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009223142843",
-     "name": "Mature Cheddar Cheese 600 g",
-     "price": 129.99,
-     "size": {
-      "qty": 600,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009223142843",
-     "image": "https://assets.woolworthsstatic.co.za/Mature-Cheddar-Cheese-600-g-6009223142843.jpg?V=bHqL&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA0LTE0LzYwMDkyMjMxNDI4NDNfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20100209",
-     "name": "Grated Mature Cheddar Cheese 250 g",
-     "price": 74.99,
-     "promo": "Buy any 2 for R120 Grated CheeseMydifference: Buy any 2 for R110 Grated Cheese",
-     "size": {
-      "qty": 250,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20100209",
-     "image": "https://assets.woolworthsstatic.co.za/Grated-Mature-Cheddar-Cheese-250-g-20100209.jpg?V=b2qT&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTA3LTAxLzIwMTAwMjA5X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009226476433",
-     "name": "Bulk Cheddar Cheese 850 g",
-     "price": 154.99,
-     "wasPrice": 174.99,
-     "size": {
-      "qty": 850,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009226476433",
-     "image": "https://assets.woolworthsstatic.co.za/Bulk-Cheddar-Cheese-850-g-6009226476433.jpg?V=Et51&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTExLzYwMDkyMjY0NzY0MzNfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009171787707",
-     "name": "Sliced Cheddar 150 g",
-     "price": 58.99,
-     "size": {
-      "qty": 150,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009171787707",
-     "image": "https://assets.woolworthsstatic.co.za/Sliced-Cheddar-150-g-6009171787707.jpg?V=xE8y&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTEyLTExLzYwMDkxNzE3ODc3MDdfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20143268",
-     "name": "Mild Cheddar Cheese 400 g",
-     "price": 99.99,
-     "promo": "Buy Any 2 Save 20% Taco Tuesday",
-     "size": {
-      "qty": 400,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20143268",
-     "image": "https://assets.woolworthsstatic.co.za/Mild-Cheddar-Cheese-400-g-20143268.jpg?V=x32x&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTA0LTA2LzIwMTQzMjY4X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009101877430",
-     "name": "Cheddar Cheese 400 g",
-     "price": 99.99,
-     "promo": "Buy Any 2 Save 20% Taco Tuesday",
-     "size": {
-      "qty": 400,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009101877430",
-     "image": "https://assets.woolworthsstatic.co.za/Cheddar-Cheese-400-g-6009101877430.jpg?V=kCfR&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA1LTEwLzYwMDkxMDE4Nzc0MzBfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009204207226",
-     "name": "Mature Cheddar Cheese 200 g",
-     "price": 99.99,
-     "promo": "Buy Any 3 Save 20% Speciality Cheese",
-     "size": {
-      "qty": 200,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009204207226",
-     "image": "https://assets.woolworthsstatic.co.za/Mature-Cheddar-Cheese-200-g-6009204207226.jpg?V=A9Tx&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTEyLTI0LzYwMDkyMDQyMDcyMjZfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "2027240000001",
-     "name": "18 Months Mature Cheddar Cheese Avg 300 g",
-     "brand": "18 Months Mature Cheddar Cheese Avg 350 g",
-     "price": 105,
-     "promo": "Buy Any 3 Save 20% Speciality Cheese",
-     "size": {
-      "qty": 300,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-2027240000001",
-     "image": "https://assets.woolworthsstatic.co.za/18-Months-Mature-Cheddar-Cheese-Avg-350-g-2027240000001.jpg?V=Uu68&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTA2LzIwMjcyNDAwMDAwMDFfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    }
-   ],
-   "checkers": [
-    {
-     "store": "checkers",
-     "id": "5f355699cfec80b3c7280da1",
-     "name": "LANCEWOOD Cheddar Cheese Per KG",
-     "brand": "LANCEWOOD",
-     "price": 169.99,
-     "wasPrice": 16999,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=LANCEWOOD%20Cheddar%20Cheese%20Per%20KG",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a59771ff3d18ccfc1844aa1?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5fc8fbc1743de0d328d3a864",
-     "name": "Parmalat Cheddar Cheese Pack 230g",
-     "brand": "Parmalat",
-     "price": 74.99,
-     "wasPrice": 7499,
-     "size": {
-      "qty": 230,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Parmalat%20Cheddar%20Cheese%20Pack%20230g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5972d841bc0fc5e2115821?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af63df434cf8420737e91",
-     "name": "Parmalat Cheddar Cheese Pack 850g",
-     "brand": "Parmalat",
-     "price": 174.99,
-     "wasPrice": 17499,
-     "size": {
-      "qty": 850,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Parmalat%20Cheddar%20Cheese%20Pack%20850g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a59731f1b43ff822457634d?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af63df434cf8420737ebd",
-     "name": "LANCEWOOD Cheddar Cheese 900g",
-     "brand": "LANCEWOOD",
-     "price": 169.99,
-     "wasPrice": 16999,
-     "promo": "Now R139.99",
-     "promoPrice": 139.99,
-     "size": {
-      "qty": 900,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=LANCEWOOD%20Cheddar%20Cheese%20900g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5976cf1b43ff8224576798?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5fc8fbc1743de0d328d3a877",
-     "name": "LANCEWOOD Cheddar Cheese 500g",
-     "brand": "LANCEWOOD",
-     "price": 129.99,
-     "wasPrice": 12999,
-     "promo": "Now R89.99",
-     "promoPrice": 89.99,
-     "size": {
-      "qty": 500,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=LANCEWOOD%20Cheddar%20Cheese%20500g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6adf7cc6cda06e650afab8a4?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af63df434cf8420737e9e",
-     "name": "Clover Full Cream Cheddar Cheese 800g",
-     "brand": "Clover",
-     "price": 154.99,
-     "wasPrice": 15499,
-     "size": {
-      "qty": 800,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Clover%20Full%20Cream%20Cheddar%20Cheese%20800g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a59712f783b22c984a49c86?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af63df434cf8420737ea0",
-     "name": "Ladismith Cheddar Cheese 800g",
-     "brand": "Ladismith",
-     "price": 159.99,
-     "wasPrice": 15999,
-     "promo": "Now R129.99",
-     "promoPrice": 129.99,
-     "size": {
-      "qty": 800,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Ladismith%20Cheddar%20Cheese%20800g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a597112783b22c984a49c5e?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af63df434cf8420737e99",
-     "name": "LANCEWOOD White Cheddar Cheese 900g",
-     "brand": "LANCEWOOD",
-     "price": 169.99,
-     "wasPrice": 16999,
-     "promo": "Now R139.99",
-     "promoPrice": 139.99,
-     "size": {
-      "qty": 900,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=LANCEWOOD%20White%20Cheddar%20Cheese%20900g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5975b11b43ff8224576692?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af63df434cf8420737eb1",
-     "name": "Crystal Valley Cheddar Cheese 750g",
-     "brand": "Crystal Valley",
-     "price": 129.99,
-     "wasPrice": 12999,
-     "promo": "Now R109.99",
-     "promoPrice": 109.99,
-     "size": {
-      "qty": 750,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Crystal%20Valley%20Cheddar%20Cheese%20750g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5971e0783b22c984a49d79?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af63df434cf8420737eb5",
-     "name": "Parmalat White Cheddar Cheese 850g",
-     "brand": "Parmalat",
-     "price": 174.99,
-     "wasPrice": 17499,
-     "size": {
-      "qty": 850,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Parmalat%20White%20Cheddar%20Cheese%20850g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a59739ff3d18ccfc1844636?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "65f91112feb4f461b93ce0e9",
-     "name": "LANCEWOOD Grated White Cheddar Cheese 200g",
-     "brand": "LANCEWOOD",
-     "price": 54.99,
-     "wasPrice": 5499,
-     "size": {
-      "qty": 200,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=LANCEWOOD%20Grated%20White%20Cheddar%20Cheese%20200g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a597f3c1b43ff8224577267?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5fc8fbc1743de0d328d3a867",
-     "name": "Parmalat Cheddar Cheese Pack 400g",
-     "brand": "Parmalat",
-     "price": 104.99,
-     "wasPrice": 10499,
-     "size": {
-      "qty": 400,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Parmalat%20Cheddar%20Cheese%20Pack%20400g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a59748c50dd11c9a9ff862a?width=600&height=600"
-    }
-   ]
-  },
-  "plain-yoghurt": {
-   "pnp": [
-    {
-     "store": "pnp",
-     "id": "000000000000157183_EA",
-     "name": "PnP Double Cream Plain Yoghurt 1kg",
-     "brand": "PICK N PAY",
-     "price": 42.99,
-     "promo": "R37.99",
-     "promoPrice": 37.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Double-Cream/pnp-double-cream-plain-yoghurt-1kg/p/000000000000157183_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he3/hf1/83979432591390/silo-product-image-v2-03Nov2026-060039-6001007304201-Straight_on-480460-1_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000943004_EA",
-     "name": "Clover Double Cream Plain Yoghurt 1kg",
-     "brand": "CLOVER",
-     "price": 44.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Double-Cream/clover-double-cream-plain-yoghurt-1kg/p/000000000000943004_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hed/he0/79600479633438/silo-product-image-v2-22Sep2026-060048-6001299027321-Straight_on-468341-23_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000648428_EA",
-     "name": "PnP Double Cream Plain Yoghurt 500g",
-     "brand": "PICK N PAY",
-     "price": 26.99,
-     "size": {
-      "qty": 500,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Double-Cream/pnp-double-cream-plain-yoghurt-500g/p/000000000000648428_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h36/h05/81230361853982/silo-product-image-v2-08Oct2026-060032-6001007293680-Straight_on-472410-142_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000922060_EA",
-     "name": "Danone Nutriday Double Cream Plain Yoghurt 900g",
-     "brand": "DANONE SOUTHERN AFRICA",
-     "price": 49.99,
-     "promo": "R34.99",
-     "promoPrice": 34.99,
-     "size": {
-      "qty": 900,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Double-Cream/danone-nutriday-double-cream-plain-yoghurt-900g/p/000000000000922060_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb4/ha1/44524854738974/silo-product-image-v2-25Feb2026-180308-6009708462954-Straight_on-408362-722_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000783150_EA",
-     "name": "PnP Double Cream Plain Yoghurt 6 x 100g",
-     "brand": "PICK N PAY",
-     "price": 32.99,
-     "size": {
-      "qty": 600,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Dessert-Yoghurts/pnp-double-cream-plain-yoghurt-6-x-100g/p/000000000000783150_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/haa/h1d/81230361100318/silo-product-image-v2-08Oct2026-060031-6001000018846-Straight_on-472406-138_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000738385_EA",
-     "name": "PnP Full Cream Smooth Plain Yoghurt 1kg",
-     "brand": "PICK N PAY",
-     "price": 39.99,
-     "promo": "R32.99",
-     "promoPrice": 32.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Plain-Yoghurts/pnp-full-cream-smooth-plain-yoghurt-1kg/p/000000000000738385_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd4/hc8/11398295257118/silo-product-image-v2-09Apr2024-170241-6001007304683-Straight_on-215950-640_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000734516_EA",
-     "name": "PnP Double Cream Plain Yoghurt 175g",
-     "brand": "PICK N PAY",
-     "price": 13.99,
-     "size": {
-      "qty": 175,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Double-Cream/pnp-double-cream-plain-yoghurt-175g/p/000000000000734516_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h91/h79/81649059430430/silo-product-image-v2-13Oct2026-060040-6001007496418-Straight_on-474464-521_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000943009_EA",
-     "name": "Clover Double Cream Plain Yoghurt 6 Pack",
-     "brand": "CLOVER",
-     "price": 36.99,
-     "promo": "2 For R50.00",
-     "size": {
-      "qty": 6,
-      "unit": "ea"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Double-Cream/clover-double-cream-plain-yoghurt-6-pack/p/000000000000943009_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h90/h8f/79600575152158/silo-product-image-v2-22Sep2026-060048-6001299027369-Straight_on-468353-31_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000170638_EA",
-     "name": "PnP Live Well Low Fat Plain Yoghurt 1kg",
-     "brand": "PICK N PAY",
-     "price": 38.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Low-Fat-%26-Medium-Fat-Yoghurts/pnp-live-well-low-fat-plain-yoghurt-1kg/p/000000000000170638_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hde/he4/11398287982622/silo-product-image-v2-09Apr2024-170240-6001007301019-Straight_on-215942-630_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000922067_EA",
-     "name": "Danone Nutriday Low Fat Plain Yoghurt 900g",
-     "brand": "DANONE SOUTHERN AFRICA",
-     "price": 39.99,
-     "promo": "R34.99",
-     "promoPrice": 34.99,
-     "size": {
-      "qty": 900,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Low-Fat-%26-Medium-Fat-Yoghurts/danone-nutriday-low-fat-plain-yoghurt-900g/p/000000000000922067_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf0/h47/44524542918686/silo-product-image-v2-25Feb2026-180227-6009708463098-Straight_on-408368-664_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000943007_EA",
-     "name": "Clover Low Fat Plain Yoghurt 1kg",
-     "brand": "CLOVER",
-     "price": 39.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Low-Fat-%26-Medium-Fat-Yoghurts/clover-low-fat-plain-yoghurt-1kg/p/000000000000943007_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h16/h1d/79600545071134/silo-product-image-v2-22Sep2026-060048-6001299027284-Straight_on-468339-35_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000677146_EA",
-     "name": "Lancewood Double Cream Plain Yoghurt 1kg",
-     "brand": "VECTOR LOGISTICS/LANCEWOOD",
-     "price": 59.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Dessert-Yoghurts/lancewood-double-cream-plain-yoghurt-1kg/p/000000000000677146_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6a/h84/44523692130334/silo-product-image-v2-25Feb2026-180101-6009617221628-Straight_on-408316-523_400Wx400H",
-     "inStock": true
-    }
-   ],
-   "woolworths": [
-    {
-     "store": "woolworths",
-     "id": "6009184342825",
-     "name": "Full Cream Ayrshire Plain Yoghurt 1 kg",
-     "brand": "Ayrshire",
-     "price": 55.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009184342825",
-     "image": "https://assets.woolworthsstatic.co.za/Full-Cream-Ayrshire-Plain-Yoghurt-1-kg-6009184342825.jpg?V=TmKL&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTAzLTEwLzYwMDkxODQzNDI4MjVfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20185589",
-     "name": "Double Cream Plain Yoghurt 1 kg",
-     "price": 59.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20185589",
-     "image": "https://assets.woolworthsstatic.co.za/Double-Cream-Plain-Yoghurt-1-kg-20185589.jpg?V=Kqh$&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA1LTA5LzIwMTg1NTg5X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009184342832",
-     "name": "Double Cream Plain Yoghurt 6 x 100 g",
-     "price": 43.99,
-     "size": {
-      "qty": 600,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009184342832",
-     "image": "https://assets.woolworthsstatic.co.za/Double-Cream-Plain-Yoghurt-6-x-100-g-6009184342832.jpg?V=C$x9&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTAzLTE1LzYwMDkxODQzNDI4MzJfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20069117",
-     "name": "Double Cream Plain Yoghurt 500 g",
-     "price": 39.99,
-     "size": {
-      "qty": 500,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20069117",
-     "image": "https://assets.woolworthsstatic.co.za/Double-Cream-Plain-Yoghurt-500-g-20069117.jpg?V=NesP&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTAzLTEwLzIwMDY5MTE3X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20125301",
-     "name": "Fat Free Ayrshire Plain Yoghurt 1 kg",
-     "brand": "Ayrshire",
-     "price": 55.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20125301",
-     "image": "https://assets.woolworthsstatic.co.za/Fat-Free-Ayrshire-Plain-Yoghurt-1-kg-20125301.jpg?V=Gb$p&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTE1LzIwMTI1MzAxX2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009211593411",
-     "name": "Ayrshire Full Cream Plain Yoghurt 6 x 100 g",
-     "brand": "Ayrshire",
-     "price": 36.99,
-     "size": {
-      "qty": 600,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009211593411",
-     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Full-Cream-Plain-Yoghurt-6-x-100-g-6009211593411.jpg?V=5MLr&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTEwLTMwLzYwMDkyMTE1OTM0MTFfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20123994",
-     "name": "Low Fat Ayrshire Plain Yoghurt 1 kg",
-     "brand": "Ayrshire",
-     "price": 55.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20123994",
-     "image": "https://assets.woolworthsstatic.co.za/Low-Fat-Ayrshire-Plain-Yoghurt-1-kg-20123994.jpg?V=uMOd&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTAzLTEwLzIwMTIzOTk0X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009211593435",
-     "name": "Ayrshire Full Cream Plain Yoghurt 500 g",
-     "brand": "Ayrshire",
-     "price": 39.99,
-     "size": {
-      "qty": 500,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009211593435",
-     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Full-Cream-Plain-Yoghurt-500-g-6009211593435.jpg?V=i1ZI&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTEwLTI0LzYwMDkyMTE1OTM0MzVfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6001009664570",
-     "name": "Greek Style Double Cream Plain Yoghurt 1 kg",
-     "price": 79.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6001009664570",
-     "image": "https://assets.woolworthsstatic.co.za/Greek-Style-Double-Cream-Plain-Yoghurt-1-kg-6001009664570.jpg?V=VpGR&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA4LTMxLzYwMDEwMDk2NjQ1NzBfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009211593312",
-     "name": "Double Cream Plain Yoghurt 150 g",
-     "price": 17.99,
-     "size": {
-      "qty": 150,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009211593312",
-     "image": "https://assets.woolworthsstatic.co.za/Double-Cream-Plain-Yoghurt-150-g-6009211593312.jpg?V=7hL1&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTE4LzYwMDkyMTE1OTMzMTJfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009101173129",
-     "name": "Greek Style Full Cream Plain Yoghurt 150 g",
-     "brand": "GUT CLUB™",
-     "price": 17.99,
-     "size": {
-      "qty": 150,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009101173129",
-     "image": "https://assets.woolworthsstatic.co.za/Greek-Style-Full-Cream-Plain-Yoghurt-150-g-6009101173129.jpg?V=rC8R&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTA0LzYwMDkxMDExNzMxMjlfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009175653770",
-     "name": "Lactose Free Low Fat Ayrshire Plain Yoghurt 500 g",
-     "brand": "Ayrshire",
-     "price": 41.99,
-     "size": {
-      "qty": 500,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009175653770",
-     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Low-Fat-Ayrshire-Plain-Yoghurt-500-g-6009175653770.jpg?V=ZYNP&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA4LTAxLzYwMDkxNzU2NTM3NzBfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    }
-   ],
-   "checkers": [
-    {
-     "store": "checkers",
-     "id": "5d3af656f434cf842073858e",
-     "name": "Crystal Valley Double Cream Plain Yoghurt 1kg",
-     "brand": "Crystal Valley",
-     "price": 39.99,
-     "wasPrice": 3999,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Crystal%20Valley%20Double%20Cream%20Plain%20Yoghurt%201kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5f8d731face9712f2618c2?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af656f434cf8420738590",
-     "name": "Crystal Valley Low Fat Plain Yoghurt 1kg",
-     "brand": "Crystal Valley",
-     "price": 34.99,
-     "wasPrice": 3499,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Crystal%20Valley%20Low%20Fat%20Plain%20Yoghurt%201kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a600bd91ff69132c54c00ed?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af65af434cf8420738623",
-     "name": "LANCEWOOD Plain Double Cream Yoghurt 1kg",
-     "brand": "LANCEWOOD",
-     "price": 59.99,
-     "wasPrice": 5999,
-     "promo": "Now R44.99",
-     "promoPrice": 44.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=LANCEWOOD%20Plain%20Double%20Cream%20Yoghurt%201kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5f7c2a74fc8960841df5ba?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "65d07742ab1ebf54dc53ac71",
-     "name": "LANCEWOOD Greek Delight Double Cream Plain Yoghurt 700g",
-     "brand": "LANCEWOOD",
-     "price": 59.99,
-     "wasPrice": 5999,
-     "promo": "Now R44.99",
-     "promoPrice": 44.99,
-     "size": {
-      "qty": 700,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=LANCEWOOD%20Greek%20Delight%20Double%20Cream%20Plain%20Yoghurt%20700g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5f8ee48dd3f75d1e227489?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5fc8fbeb743de0d328d3ab9a",
-     "name": "Royale Double Cream Plain Yoghurt 1kg",
-     "brand": "Royale",
-     "price": 39.99,
-     "wasPrice": 3999,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Royale%20Double%20Cream%20Plain%20Yoghurt%201kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5afe3bd5288edb7e2f86fd?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af643f434cf84207380e0",
-     "name": "LANCEWOOD Plain Low Fat Yoghurt 1kg",
-     "brand": "LANCEWOOD",
-     "price": 44.99,
-     "wasPrice": 4499,
-     "promo": "Now R39.99",
-     "promoPrice": 39.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=LANCEWOOD%20Plain%20Low%20Fat%20Yoghurt%201kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a748b4f01d4fe426d2ba40e?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "65322868c09f563b5c94646f",
-     "name": "Clover Plain Low Fat Yoghurt 1kg",
-     "brand": "Clover",
-     "price": 42.99,
-     "wasPrice": 4299,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Clover%20Plain%20Low%20Fat%20Yoghurt%201kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a600f818c5778fb0e0f815c?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "66e804fffd1eae4d7cc8237b",
-     "name": "LANCEWOOD Greek Delight Double Cream Plain Yoghurt 150g",
-     "brand": "LANCEWOOD",
-     "price": 15.99,
-     "wasPrice": 1599,
-     "promo": "Buy 2 For R26",
-     "size": {
-      "qty": 150,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=LANCEWOOD%20Greek%20Delight%20Double%20Cream%20Plain%20Yoghurt%20150g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a600ffaf9b0decb32fc308b?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5fc8fbe7743de0d328d3aa50",
-     "name": "Fair Cape Dairies Unsweetened Double Cream Plain Yoghurt 1kg",
-     "brand": "Fair Cape Dairies",
-     "price": 49.99,
-     "wasPrice": 4999,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Fair%20Cape%20Dairies%20Unsweetened%20Double%20Cream%20Plain%20Yoghurt%201kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a600bcbcd48d5c37910c549?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "649a6b8e31b785c06598f2b4",
-     "name": "LANCEWOOD Lactose Free Double Cream Plain Yoghurt 1kg",
-     "brand": "LANCEWOOD",
-     "price": 59.99,
-     "wasPrice": 5999,
-     "promo": "Now R44.99",
-     "promoPrice": 44.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=LANCEWOOD%20Lactose%20Free%20Double%20Cream%20Plain%20Yoghurt%201kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5f82bf84c9006bff14f846?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "69d6617c607870c7f926ef37",
-     "name": "LANCEWOOD Greek Delight Double Cream Plain Yoghurt 6 x 100g",
-     "brand": "LANCEWOOD",
-     "price": 44.99,
-     "wasPrice": 4499,
-     "size": {
-      "qty": 600,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=LANCEWOOD%20Greek%20Delight%20Double%20Cream%20Plain%20Yoghurt%206%20x%20100g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a6011308b1145b07bde00d3?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "6532287bfa5755e0ad726ca5",
-     "name": "Clover Plain Double Cream Yoghurt 1kg",
-     "brand": "Clover",
-     "price": 44.99,
-     "wasPrice": 4499,
-     "promo": "Now R34.99",
-     "promoPrice": 34.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Clover%20Plain%20Double%20Cream%20Yoghurt%201kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6af2d6ce3f67bee968365668?width=600&height=600"
     }
    ]
   },
@@ -27624,517 +26049,6 @@
     }
    ]
   },
-  "sour-cream": {
-   "pnp": [
-    {
-     "store": "pnp",
-     "id": "000000000000193768_EA",
-     "name": "PnP Sour Cream 250ml",
-     "brand": "PICK N PAY",
-     "price": 31.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/pnp-sour-cream-250ml/p/000000000000193768_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9b/hee/10939187265566/silo-product-image-v2-03Mar2022-122351-6001007091750-Straight_on-7493-3809_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000496644_EA",
-     "name": "Lancewood Sour Cream 250g",
-     "brand": "VECTOR LOGISTICS/LANCEWOOD",
-     "price": 39.99,
-     "size": {
-      "qty": 250,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/lancewood-sour-cream-250g/p/000000000000496644_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8b/h93/44523919605790/silo-product-image-v2-25Feb2026-180114-6009617222373-Straight_on-408482-553_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000845929_EA",
-     "name": "Clover Medium Fat Sour Cream 250ml",
-     "brand": "CLOVER",
-     "price": 36.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/clover-medium-fat-sour-cream-250ml/p/000000000000845929_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd3/hcd/83979392843806/silo-product-image-v2-03Nov2026-060040-6001299019821-Straight_on-480488-6_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000468085_EA",
-     "name": "Lancewood Sour Cream & Chives Dip 175g",
-     "brand": "VECTOR LOGISTICS/LANCEWOOD",
-     "price": 37.99,
-     "size": {
-      "qty": 175,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Deli-%26-Party/Dips-%26-Pates/Dips/lancewood-sour-cream-chives-dip-175g/p/000000000000468085_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5f/h70/11578596032542/silo-product-image-v2-14Feb2025-180044-6009617222304-Straight_on-291242-17_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000001003453_EA",
-     "name": "Lancewood Lactose Free Sour Cream 250ml",
-     "brand": "VECTOR LOGISTICS/LANCEWOOD",
-     "price": 39.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/lancewood-lactose-free-sour-cream-250ml/p/000000000001003453_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd8/h06/86002155814942/silo-product-image-v2-24Nov2026-060041-6009617226777-Straight_on-487203-594_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000864310_EA",
-     "name": "Doritos Sour Cream & Mild Chilli 145g",
-     "brand": "PEPSICO SNACK BRANDS",
-     "price": 25.99,
-     "promo": "3 For R57.00",
-     "size": {
-      "qty": 145,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chips-%26-Dip/Chips/Corn-Chips/doritos-sour-cream-mild-chilli-145g/p/000000000000864310_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h30/hef/70302485020702/silo-product-image-v2-16Sep2026-060043-6009710721551-Straight_on-466803-475_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000989615_EA",
-     "name": "Lay's Sour Cream & Onion Flavoured Potato Chips 120g",
-     "brand": "PEPSICO SNACK BRANDS",
-     "price": 25.99,
-     "size": {
-      "qty": 120,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chips-%26-Dip/Chips/Potato-Chips/lay-s-sour-cream-onion-flavoured-potato-chips-120g/p/000000000000989615_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h74/hb6/80756534607902/silo-product-image-v2-03Oct2026-060026-6009710724347-Straight_on-471598-356_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000206957_EA",
-     "name": "Epic Sour Cream & Chives Dip 125g",
-     "brand": "CLOVER SA (PTY) LTD - EPIC",
-     "price": 19.99,
-     "promo": "Combo For R49.99",
-     "size": {
-      "qty": 125,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chips-%26-Dip/Dips/epic-sour-cream-chives-dip-125g/p/000000000000206957_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hba/hb2/11120626827294/silo-product-image-v2-16Mar2023-181002-6001114001437-Straight_on-115647-1909_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000001019092_EA",
-     "name": "PnP Sour Cream & Chives Flavoured Potato Chips 100g",
-     "brand": "PICK N PAY",
-     "price": 19.99,
-     "promo": "2 For R36.00",
-     "size": {
-      "qty": 100,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chips-%26-Dip/Chips/Potato-Chips/pnp-sour-cream-chives-flavoured-potato-chips-100g/p/000000000001019092_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc9/h58/45917630005278/silo-product-image-v2-14Mar2026-180039-6009242285156-Straight_on-413936-250_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000459553_EA",
-     "name": "Knorr Sour Cream & Chives Potato Bake 43g",
-     "brand": "UNILEVER S.A.",
-     "price": 21.99,
-     "size": {
-      "qty": 43,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Cook-In-Sauces/knorr-sour-cream-chives-potato-bake-43g/p/000000000000459553_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h29/h86/10869811839006/silo-product-image-v2-08Jun2022-180442-6001087007382-Straight_on-41098-40679_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000958296_EA",
-     "name": "Pringles Sour Cream & Onion Potato Chips 165g",
-     "brand": "KELLOGG COMPANY OF SA",
-     "price": 69.99,
-     "promo": "R49.99",
-     "promoPrice": 49.99,
-     "size": {
-      "qty": 165,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chips-%26-Dip/Chips/Potato-Chips/pringles-sour-cream-onion-potato-chips-165g/p/000000000000958296_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hed/hf0/62135042474014/silo-product-image-v2-13Jun2026-180054-5053990101597-Straight_on-438278-313_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000989616_EA",
-     "name": "Lay's Sour Cream & Onion Flavoured Potato Chips 36g",
-     "brand": "PEPSICO SNACK BRANDS",
-     "price": 12.99,
-     "promo": "2 For R22.00",
-     "size": {
-      "qty": 36,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chips-%26-Dip/Chips/Potato-Chips/lay-s-sour-cream-onion-flavoured-potato-chips-36g/p/000000000000989616_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h67/hf0/80756473495582/silo-product-image-v2-03Oct2026-060027-6009710724309-Straight_on-471594-437_400Wx400H",
-     "inStock": true
-    }
-   ],
-   "woolworths": [
-    {
-     "store": "woolworths",
-     "id": "6009189922855",
-     "name": "Sour Cream 250 ml",
-     "price": 38.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009189922855",
-     "image": "https://assets.woolworthsstatic.co.za/Sour-Cream-250-ml-6009189922855.jpg?V=UsAv&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTE1LzYwMDkxODk5MjI4NTVfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009171121143",
-     "name": "Sour Cream Flavoured Rice Crackers 100 g",
-     "price": 39.99,
-     "size": {
-      "qty": 100,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009171121143",
-     "image": "https://assets.woolworthsstatic.co.za/Sour-Cream-Flavoured-Rice-Crackers-100-g-6009171121143.jpg?V=eddA&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA4LTE0LzYwMDkxNzExMjExNDNfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6005000439977",
-     "name": "WCUT™ Sour Cream and Chives Potato Crisps Large 125 g",
-     "price": 23.99,
-     "size": {
-      "qty": 125,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6005000439977",
-     "image": "https://assets.woolworthsstatic.co.za/WCUT-Sour-Cream-and-Chives-Potato-Crisps-Large-125-g-6005000439977.jpg?V=oT45&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTI2LzYwMDUwMDA0Mzk5NzdfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009245971933",
-     "name": "Sour Cream and Chive Fish Shaped Crackers 30 g",
-     "price": 14.99,
-     "size": {
-      "qty": 30,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009245971933",
-     "image": "https://assets.woolworthsstatic.co.za/Sour-Cream-and-Chive-Fish-Shaped-Crackers-30-g-6009245971933.jpg?V=C2g8&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA4LTE0LzYwMDkyNDU5NzE5MzNfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20103187",
-     "name": "Our Deli Sour Cream & Chives Dip 160 g",
-     "price": 54.99,
-     "promo": "Buy any 4 pay for 3 Food For Entertaining",
-     "size": {
-      "qty": 160,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20103187",
-     "image": "https://assets.woolworthsstatic.co.za/Our-Deli-Sour-Cream-Chives-Dip-160-g-20103187.jpg?V=RNZ0&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTEwLTMwLzIwMTAzMTg3X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009189862694",
-     "name": "Sour Cream and Chives Flavoured Air Popped Corn 90 g",
-     "price": 27.99,
-     "size": {
-      "qty": 90,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009189862694",
-     "image": "https://assets.woolworthsstatic.co.za/Sour-Cream-and-Chives-Flavoured-Air-Popped-Corn-90-g-6009189862694.jpg?V=cqan&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTExLTExLzYwMDkxODk4NjI2OTRfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009233082320",
-     "name": "Sour Cream and Chives Pretzel Knots 6 x 22 g",
-     "price": 59.99,
-     "size": {
-      "qty": 132,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009233082320",
-     "image": "https://assets.woolworthsstatic.co.za/Sour-Cream-and-Chives-Pretzel-Knots-6-x-22-g-6009233082320.jpg?V=5iYM&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAxLTIzLzYwMDkyMzMwODIzMjBfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009245971872",
-     "name": "Sour Cream and Chives Flavoured Mini Fish Shaped Crackers 30 g",
-     "price": 84.99,
-     "size": {
-      "qty": 30,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009245971872",
-     "image": "https://assets.woolworthsstatic.co.za/Sour-Cream-and-Chives-Flavoured-Mini-Fish-Shaped-Crackers-30-g-6009245971872.jpg?V=LRMs&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTIxLzYwMDkyNDU5NzE4NzJfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009171329655",
-     "name": "Mini Sour Cream and Chives Flavoured Rice Crackers 15 g",
-     "price": 13.99,
-     "size": {
-      "qty": 15,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009171329655",
-     "image": "https://assets.woolworthsstatic.co.za/Mini-Sour-Cream-and-Chives-Flavoured-Rice-Crackers-15-g-6009171329655.jpg?V=nJh7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA2LTA5LzYwMDkxNzEzMjk2NTVfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009217494231",
-     "name": "Sour Cream and Chives Flavoured Pretzel Knots Snack 150 g",
-     "price": 44.99,
-     "size": {
-      "qty": 150,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009217494231",
-     "image": "https://assets.woolworthsstatic.co.za/Sour-Cream-and-Chives-Flavoured-Pretzel-Knots-Snack-150-g-6009217494231.jpg?V=fNKr&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA2LTA1LzYwMDkyMTc0OTQyMzFfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009214098258",
-     "name": "Sour Cream and Chives Flavoured Lentil Chips 100 g",
-     "price": 41.99,
-     "size": {
-      "qty": 100,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009214098258",
-     "image": "https://assets.woolworthsstatic.co.za/Sour-Cream-and-Chives-Flavoured-Lentil-Chips-100-g-6009214098258.jpg?V=Wtzc&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA4LTE5LzYwMDkyMTQwOTgyNThfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009214098241",
-     "name": "Sour Cream and Chives Flavoured Lentil Chips 40 g",
-     "price": 19.99,
-     "size": {
-      "qty": 40,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009214098241",
-     "image": "https://assets.woolworthsstatic.co.za/Sour-Cream-and-Chives-Flavoured-Lentil-Chips-40-g-6009214098241.jpg?V=jU@u&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA4LTE5LzYwMDkyMTQwOTgyNDFfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    }
-   ],
-   "checkers": [
-    {
-     "store": "checkers",
-     "id": "610d52a4331af62d8b0fd521",
-     "name": "Clover Medium Fat Sour Cream 250ml",
-     "brand": "Clover",
-     "price": 36.99,
-     "wasPrice": 3699,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Clover%20Medium%20Fat%20Sour%20Cream%20250ml",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5977a30ce01d73a4540baa?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5eac16f557361e6d86c7d14f",
-     "name": "LANCEWOOD Fresh Sour Cream 250g",
-     "brand": "LANCEWOOD",
-     "price": 38.99,
-     "wasPrice": 3899,
-     "size": {
-      "qty": 250,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=LANCEWOOD%20Fresh%20Sour%20Cream%20250g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a59736050dd11c9a9ff84e2?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "689216ff1b7c2176593e8d15",
-     "name": "LANCEWOOD Lactose-Free Sour Cream 250ml",
-     "brand": "LANCEWOOD",
-     "price": 36.99,
-     "wasPrice": 3699,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.checkers.co.za/search?Search=LANCEWOOD%20Lactose-Free%20Sour%20Cream%20250ml",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a59875df76689d8c79e3c6f?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af6a2f434cf8420738b99",
-     "name": "LANCEWOOD DIP&TOP Sour Cream & Chives Dip 175g",
-     "brand": "LANCEWOOD",
-     "price": 42.99,
-     "wasPrice": 4299,
-     "promo": "Buy 2 & Save 20%",
-     "size": {
-      "qty": 175,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=LANCEWOOD%20DIP%26TOP%20Sour%20Cream%20%26%20Chives%20Dip%20175g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5f7b8ef7988085b9db02c7?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af660f434cf8420738734",
-     "name": "Epic Fresh Sour Cream & Chives Dip 125g",
-     "brand": "Epic",
-     "price": 19.99,
-     "wasPrice": 1999,
-     "promo": "Buy 2 For R30",
-     "size": {
-      "qty": 125,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Epic%20Fresh%20Sour%20Cream%20%26%20Chives%20Dip%20125g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5f7b9469ca11798f7ac01e?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "676297fe690b749234b57ae9",
-     "name": "Président Sour Cream & Chives Flavoured Dip 150g",
-     "brand": "Président",
-     "price": 35.99,
-     "wasPrice": 3599,
-     "size": {
-      "qty": 150,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Pr%C3%A9sident%20Sour%20Cream%20%26%20Chives%20Flavoured%20Dip%20150g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5f863521dd1ce0b2bf95a8?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af650f434cf8420738450",
-     "name": "Clover Cream 250ml",
-     "brand": "Clover",
-     "price": 36.99,
-     "wasPrice": 3699,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Clover%20Cream%20250ml",
-     "image": "https://catalog.sixty60.co.za/v2/files/6af2d6c42d428867de254faf?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5fc8fc8e743de0d328d3ac2d",
-     "name": "LANCEWOOD Cultured Cream Crème Fraîche 250g",
-     "brand": "LANCEWOOD",
-     "price": 54.99,
-     "wasPrice": 5499,
-     "size": {
-      "qty": 250,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=LANCEWOOD%20Cultured%20Cream%20Cr%C3%A8me%20Fra%C3%AEche%20250g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5973c70ce01d73a4540716?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "5d3af650f434cf842073844f",
-     "name": "Clover Cream 500ml",
-     "brand": "Clover",
-     "price": 64.99,
-     "wasPrice": 6499,
-     "size": {
-      "qty": 500,
-      "unit": "ml"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Clover%20Cream%20500ml",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5971570ce01d73a45403f3?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "693142fbebf2b1aec1e8957e",
-     "name": "Tait's Sour Cream & Onion Flavoured Dip 125g",
-     "brand": "Tait's",
-     "price": 22.99,
-     "wasPrice": 2299,
-     "size": {
-      "qty": 125,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Tait's%20Sour%20Cream%20%26%20Onion%20Flavoured%20Dip%20125g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a7adc26efe7197b58b75bc4?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "688c92ec2877004dde0800fa",
-     "name": "LANCEWOOD Plain Medium Fat Cream Cheese 500g",
-     "brand": "LANCEWOOD",
-     "price": 89.99,
-     "wasPrice": 8999,
-     "size": {
-      "qty": 500,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=LANCEWOOD%20Plain%20Medium%20Fat%20Cream%20Cheese%20500g",
-     "image": "https://catalog.sixty60.co.za/v2/files/6a5987681b43ff8224577c39?width=600&height=600"
-    },
-    {
-     "store": "checkers",
-     "id": "6532287bfa5755e0ad726ca5",
-     "name": "Clover Plain Double Cream Yoghurt 1kg",
-     "brand": "Clover",
-     "price": 44.99,
-     "wasPrice": 4499,
-     "promo": "Now R34.99",
-     "promoPrice": 34.99,
-     "size": {
-      "qty": 1000,
-      "unit": "g"
-     },
-     "url": "https://www.checkers.co.za/search?Search=Clover%20Plain%20Double%20Cream%20Yoghurt%201kg",
-     "image": "https://catalog.sixty60.co.za/v2/files/6af2d6ce3f67bee968365668?width=600&height=600"
-    }
-   ]
-  },
   "fresh-coriander": {
    "pnp": [
     {
@@ -31858,348 +29772,6 @@
     }
    ]
   },
-  "fresh-cream": {
-   "pnp": [
-    {
-     "store": "pnp",
-     "id": "000000000000351116_EA",
-     "name": "PnP Fresh Cream 500ml",
-     "brand": "PICK N PAY",
-     "price": 49.99,
-     "promo": "R44.99",
-     "promoPrice": 44.99,
-     "size": {
-      "qty": 500,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/pnp-fresh-cream-500ml/p/000000000000351116_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hbc/h53/81649056776222/silo-product-image-v2-13Oct2026-060040-6001007159764-Straight_on-474486-525_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000225456_EA",
-     "name": "PnP Fresh Cream 250ml",
-     "brand": "PICK N PAY",
-     "price": 29.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/pnp-fresh-cream-250ml/p/000000000000225456_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h94/h8f/64314589151262/silo-product-image-v2-10Jul2026-060042-6001007091743-Straight_on-444915-20_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000264064_EA",
-     "name": "Fair Cape Fresh Cream 250ml",
-     "brand": "FAIR CAPE DAIRIES",
-     "price": 31.99,
-     "promo": "R29.99",
-     "promoPrice": 29.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/fair-cape-fresh-cream-250ml/p/000000000000264064_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2c/h38/14520462671902/silo-product-image-v2-13Aug2025-180056-6007414000088-Straight_on-343534-1198_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000381919_EA",
-     "name": "Clover Fresh Cream 500ml",
-     "brand": "CLOVER",
-     "price": 59.99,
-     "size": {
-      "qty": 500,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/clover-fresh-cream-500ml/p/000000000000381919_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h84/h1f/11572772765726/silo-product-image-v2-07Feb2025-180151-6001299011917-Straight_on-289372-851_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000566494_EA",
-     "name": "First Choice UHT Dessert Cream 250ml",
-     "brand": "WOODLANDS DAIRY",
-     "price": 32.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/first-choice-uht-dessert-cream-250ml/p/000000000000566494_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hda/hf1/10772383563806/silo-product-image-v2-15Mar2022-180450-6007251001996-Straight_on-11929-21306_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000381918_EA",
-     "name": "Clover Ultra Pasteurised Cream 250ml",
-     "brand": "CLOVER",
-     "price": 36.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/clover-ultra-pasteurised-cream-250ml/p/000000000000381918_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb2/he0/83979393105950/silo-product-image-v2-03Nov2026-060040-6001299012082-Straight_on-480478-5_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000781578_EA",
-     "name": "Fair Cape Pouring Cream 250ml",
-     "brand": "FAIR CAPE DAIRIES",
-     "price": 29.99,
-     "promo": "R26.99",
-     "promoPrice": 26.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Buttermilk/fair-cape-pouring-cream-250ml/p/000000000000781578_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha5/h93/10855753383966/silo-product-image-v2-31May2022-180216-6007414004611-Straight_on-38131-29056_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000909834_EA",
-     "name": "First Choice Uht Process Whipped Cream 250ml",
-     "brand": "WOODLANDS DAIRY",
-     "price": 32.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/first-choice-uht-process-whipped-cream-250ml/p/000000000000909834_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h72/h59/11187814367262/silo-product-image-v2-01Jun2023-182214-6007251006045-Straight_on-141586-4715_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000193768_EA",
-     "name": "PnP Sour Cream 250ml",
-     "brand": "PICK N PAY",
-     "price": 31.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/pnp-sour-cream-250ml/p/000000000000193768_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9b/hee/10939187265566/silo-product-image-v2-03Mar2022-122351-6001007091750-Straight_on-7493-3809_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000201085_EA",
-     "name": "Clover Whipped Cream 250g",
-     "brand": "CLOVER",
-     "price": 86.99,
-     "promo": "R79.99",
-     "promoPrice": 79.99,
-     "size": {
-      "qty": 250,
-      "unit": "g"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/clover-whipped-cream-250g/p/000000000000201085_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h67/h8c/11572781973534/silo-product-image-v2-07Feb2025-180155-6001299845000-Straight_on-289382-861_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000357781_EA",
-     "name": "PnP Full Cream Fresh Milk 2L",
-     "brand": "PICK N PAY",
-     "price": 34.99,
-     "size": {
-      "qty": 2000,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Fresh-Milk/Full-Cream/pnp-full-cream-fresh-milk-2l/p/000000000000357781_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha6/hab/63177270558750/silo-product-image-v2-27Jun2026-060051-6001007162474-Straight_on-441005-30_400Wx400H",
-     "inStock": true
-    },
-    {
-     "store": "pnp",
-     "id": "000000000000310004_EA",
-     "name": "Clover UHT Dairy Cream 500ml",
-     "brand": "CLOVER",
-     "price": 59.99,
-     "size": {
-      "qty": 500,
-      "unit": "ml"
-     },
-     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/clover-uht-dairy-cream-500ml/p/000000000000310004_EA",
-     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf6/h11/11572772372510/silo-product-image-v2-07Feb2025-180152-6001299026430-Straight_on-289380-853_400Wx400H",
-     "inStock": true
-    }
-   ],
-   "woolworths": [
-    {
-     "store": "woolworths",
-     "id": "20123253",
-     "name": "Ayrshire Pouring Cream 250 ml",
-     "brand": "Ayrshire",
-     "price": 37.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20123253",
-     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Pouring-Cream-250-ml-20123253.jpg?V=CAiK&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTExLzIwMTIzMjUzX2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009189991974",
-     "name": "Whipping Cream 500 ml",
-     "price": 59.99,
-     "size": {
-      "qty": 500,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009189991974",
-     "image": "https://assets.woolworthsstatic.co.za/Whipping-Cream-500-ml-6009189991974.jpg?V=bs4b&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA1LTAzLzYwMDkxODk5OTE5NzRfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20077983",
-     "name": "Ayrshire Whipping Cream 250 ml",
-     "brand": "Ayrshire",
-     "price": 37.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20077983",
-     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Whipping-Cream-250-ml-20077983.jpg?V=$kgE&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTExLzIwMDc3OTgzX2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20067090",
-     "name": "Ayrshire Double Thick Cream 250 ml",
-     "brand": "Ayrshire",
-     "price": 47.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20067090",
-     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Double-Thick-Cream-250-ml-20067090.jpg?V=tgAT&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTE1LzIwMDY3MDkwX2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6001009017666",
-     "name": "Organic Cream 250 ml",
-     "price": 44.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6001009017666",
-     "image": "https://assets.woolworthsstatic.co.za/Organic-Cream-250-ml-6001009017666.jpg?V=si4c&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEyLTE4LzYwMDEwMDkwMTc2NjZfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009226676888",
-     "name": "Pouring Cream 250 ml",
-     "price": 36.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009226676888",
-     "image": "https://assets.woolworthsstatic.co.za/Pouring-Cream-250-ml-6009226676888.jpg?V=ax0f&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTEwLzYwMDkyMjY2NzY4ODhfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009226676895",
-     "name": "Whipping Cream 250 ml",
-     "price": 36.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009226676895",
-     "image": "https://assets.woolworthsstatic.co.za/Whipping-Cream-250-ml-6009226676895.jpg?V=CcI7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTEwLzYwMDkyMjY2NzY4OTVfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20093877",
-     "name": "UHT Whipping Cream 250 g",
-     "price": 84.99,
-     "size": {
-      "qty": 250,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20093877",
-     "image": "https://assets.woolworthsstatic.co.za/UHT-Whipping-Cream-250-g-20093877.jpg?V=IX4D&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA4LTIzLzIwMDkzODc3X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009189991950",
-     "name": "Jersey Double Thick Cream 250 ml",
-     "price": 44.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009189991950",
-     "image": "https://assets.woolworthsstatic.co.za/Jersey-Double-Thick-Cream-250-ml-6009189991950.jpg?V=MDTy&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE1LTEyLTE3LzYwMDkxODk5OTE5NTBfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20011826",
-     "name": "Salted Butter 500 g",
-     "price": 99.99,
-     "promo": "Buy 2 for R140 Salted Butter 500g",
-     "size": {
-      "qty": 500,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20011826",
-     "image": "https://assets.woolworthsstatic.co.za/Salted-Butter-500-g-20011826.jpg?V=NXUa&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA5LTExLzIwMDExODI2X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20011758",
-     "name": "Fresh Custard with Vanilla Bean Seeds 500 ml",
-     "price": 44.99,
-     "size": {
-      "qty": 500,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20011758",
-     "image": "https://assets.woolworthsstatic.co.za/Fresh-Custard-with-Vanilla-Bean-Seeds-500-ml-20011758.jpg?V=Mdau&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTE4LzIwMDExNzU4X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009189922855",
-     "name": "Sour Cream 250 ml",
-     "price": 38.99,
-     "size": {
-      "qty": 250,
-      "unit": "ml"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009189922855",
-     "image": "https://assets.woolworthsstatic.co.za/Sour-Cream-250-ml-6009189922855.jpg?V=UsAv&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTE1LzYwMDkxODk5MjI4NTVfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    }
-   ]
-  },
   "coconut-milk": {
    "pnp": [
     {
@@ -35403,6 +32975,1686 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-6009189094101",
      "image": "https://assets.woolworthsstatic.co.za/Mushroom-Liquid-Stock-Concentrate-Stick-Pack-8-x-25-g-6009189094101.jpg?V=Rvsq&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE1LTA0LTAxLzYwMDkxODkwOTQxMDFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "lactose-free-milk": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000716749_CS",
+     "name": "Clover Nolac UHT Lactose Free Milk 6 x 1L",
+     "brand": "CLOVER",
+     "price": 127.99,
+     "size": {
+      "qty": 6000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Lactose-Free/clover-nolac-uht-lactose-free-milk-6-x-1l/p/000000000000716749_CS",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hec/h2a/11120166961182/silo-product-image-v2-16Mar2023-180711-6001299006814-Straight_on-114473-1174_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000716749_EA",
+     "name": "Clover Nolac UHT Lactose Free Milk 1L",
+     "brand": "CLOVER",
+     "price": 21.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Lactose-Free/clover-nolac-uht-lactose-free-milk-1l/p/000000000000716749_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h35/h9d/69840037380126/silo-product-image-v2-11Sep2026-060049-6001299006791-Straight_on-465987-348_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000560109_EA",
+     "name": "Parmalat EasyGest Lactose Free Full Cream Milk 1L",
+     "brand": "LACTALIS SA",
+     "price": 26.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Full-Cream/parmalat-easygest-lactose-free-full-cream-milk-1l/p/000000000000560109_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h88/ha0/12459420975134/silo-product-image-v2-10Jun2025-180037-6001049062701-Straight_on-329082-643_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000560109_CS",
+     "name": "Parmalat EasyGest Lactose Free Full Cream Milk 6 x 1L",
+     "brand": "LACTALIS SA",
+     "price": 154.99,
+     "size": {
+      "qty": 6000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Full-Cream/parmalat-easygest-lactose-free-full-cream-milk-6-x-1l/p/000000000000560109_CS",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc8/h3e/12459461640222/silo-product-image-v2-10Jun2025-180036-6001049062718-Straight_on-329088-606_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000336787_EA",
+     "name": "Parmalat Everfresh EasyGest Lactose Free Low Fat Milk 1L",
+     "brand": "LACTALIS SA",
+     "price": 26.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Low-Fat/parmalat-everfresh-easygest-lactose-free-low-fat-milk-1l/p/000000000000336787_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h18/h8a/12459464491038/silo-product-image-v2-10Jun2025-180036-6001049060226-Straight_on-329074-615_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000336787_CS",
+     "name": "Parmalat Everfresh EasyGest Lactose Free Low Fat Milk 6 x 1L",
+     "brand": "LACTALIS SA",
+     "price": 154.99,
+     "size": {
+      "qty": 6000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Low-Fat/parmalat-everfresh-easygest-lactose-free-low-fat-milk-6-x-1l/p/000000000000336787_CS",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf3/h7f/12459464785950/silo-product-image-v2-10Jun2025-180036-6001049060233-Straight_on-329080-607_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000969579_EA",
+     "name": "Parmalat EasyGest Lactose Free Full Cream Milk 500ml",
+     "brand": "LACTALIS SA",
+     "price": 16.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Full-Cream/parmalat-easygest-lactose-free-full-cream-milk-500ml/p/000000000000969579_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h94/hdd/11481959497758/silo-product-image-v2-10Sep2024-180051-6001049061353-Straight_on-247578-17_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000953119_EA",
+     "name": "Clover Nolac Lactose Free Strawberry Dairy Snack 6 Pack",
+     "brand": "CLOVER",
+     "price": 25.99,
+     "promo": "2 For R35.00",
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Low-Fat-%26-Medium-Fat-Yoghurts/clover-nolac-lactose-free-strawberry-dairy-snack-6-pack/p/000000000000953119_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb0/h95/79600577380382/silo-product-image-v2-22Sep2026-060048-6001299028298-Straight_on-468359-32_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000970037_EA",
+     "name": "Parmalat EasyGest Lactose Free Low Fat Milk 500ml",
+     "brand": "LACTALIS SA",
+     "price": 16.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Low-Fat/parmalat-easygest-lactose-free-low-fat-milk-500ml/p/000000000000970037_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha6/h73/11481958481950/silo-product-image-v2-10Sep2024-180051-6001049061339-Straight_on-247574-16_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000973504_EA",
+     "name": "Lancewood lactose-free Double Cream Strawberry & Apple Smooth Yoghurt 6 x 100g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 39.99,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Double-Cream/lancewood-lactose-free-double-cream-strawberry-apple-smooth-yoghurt-6-x-100g/p/000000000000973504_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/had/had/86001950883870/silo-product-image-v2-24Nov2026-060042-6009617226500-Straight_on-487185-110_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000925886_EA",
+     "name": "Lancewood Lactose Free Plain Double Cream Yoghurt 1kg",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 59.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Double-Cream/lancewood-lactose-free-plain-double-cream-yoghurt-1kg/p/000000000000925886_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h45/h1d/86111005769758/silo-product-image-v2-25Nov2026-060035-6009617226111-Straight_on-488077-193_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000884038_EA",
+     "name": "Lancewood Lactose Free Plain Yoghurt 1kg",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 46.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Low-Fat-%26-Medium-Fat-Yoghurts/lancewood-lactose-free-plain-yoghurt-1kg/p/000000000000884038_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h20/h9a/86001879056414/silo-product-image-v2-24Nov2026-060042-6009617225718-Straight_on-487161-634_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009223479307",
+     "name": "Lactose Free Full Cream Milk 1 L",
+     "price": 29.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223479307",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Full-Cream-Milk-1-L-6009223479307.jpg?V=V6wp&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTMxLzYwMDkyMjM0NzkzMDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223781332",
+     "name": "Lactose Free Full Cream Milk 6 x 1 L",
+     "price": 155.99,
+     "size": {
+      "qty": 6000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223781332",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Full-Cream-Milk-6-x-1-L-6009223781332.jpg?V=K$9u&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTMxLzYwMDkyMjM3ODEzMzJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009207869117",
+     "name": "Ayrshire Full Cream Lactose Free Milk 2 L",
+     "brand": "Ayrshire",
+     "price": 47.99,
+     "size": {
+      "qty": 2000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009207869117",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Full-Cream-Lactose-Free-Milk-2-L-6009207869117.jpg?V=bx1u&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTAyLTIwLzYwMDkyMDc4NjkxMTdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189248115",
+     "name": "Ayrshire Full Cream Lactose Free Milk 1 L",
+     "brand": "Ayrshire",
+     "price": 31.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189248115",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Full-Cream-Lactose-Free-Milk-1-L-6009189248115.jpg?V=xk@1&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTI3LzYwMDkxODkyNDgxMTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875957013",
+     "name": "Low Fat Lactose Free Milk 1 L",
+     "price": 29.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875957013",
+     "image": "https://assets.woolworthsstatic.co.za/Low-Fat-Lactose-Free-Milk-1-L-6007875957013.jpg?V=JSvA&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA0LTA2LzYwMDc4NzU5NTcwMTNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226123573",
+     "name": "Low Fat Lactose Free Milk 6 x 1 L",
+     "price": 155.99,
+     "size": {
+      "qty": 6000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226123573",
+     "image": "https://assets.woolworthsstatic.co.za/Low-Fat-Lactose-Free-Milk-6-x-1-L-6009226123573.jpg?V=RQMb&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA2LTEyLzYwMDkyMjYxMjM1NzNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178242933",
+     "name": "Ayrshire Low Fat Lactose Free Milk 1 L",
+     "brand": "Ayrshire",
+     "price": 31.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178242933",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Low-Fat-Lactose-Free-Milk-1-L-6009178242933.jpg?V=L6nU&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTEwLTE5LzYwMDkxNzgyNDI5MzNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009207869124",
+     "name": "Ayrshire Low Fat Lactose Free Milk 2 L",
+     "brand": "Ayrshire",
+     "price": 47.99,
+     "size": {
+      "qty": 2000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009207869124",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Low-Fat-Lactose-Free-Milk-2-L-6009207869124.jpg?V=uM7E&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTAyLTIwLzYwMDkyMDc4NjkxMjRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875522242",
+     "name": "Lactose Free Cheddar Cheese 240 g",
+     "price": 74.99,
+     "size": {
+      "qty": 240,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875522242",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Cheddar-Cheese-240-g-6007875522242.jpg?V=Gh86&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA2LTI4LzYwMDc4NzU1MjIyNDJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226670107",
+     "name": "Lactose Free Low Fat Ayrshire Plain Yoghurt 1 kg",
+     "price": 64.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226670107",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Low-Fat-Ayrshire-Plain-Yoghurt-1-kg-6009226670107.jpg?V=5eeR&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA4LTAxLzYwMDkyMjY2NzAxMDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875522235",
+     "name": "Lactose Free Gouda Cheese 240 g",
+     "price": 74.99,
+     "size": {
+      "qty": 240,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875522235",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Gouda-Cheese-240-g-6007875522235.jpg?V=Kfp9&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA2LTI4LzYwMDc4NzU1MjIyMzVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875493054",
+     "name": "Lactose Free Ayrshire Full Cream Plain Yoghurt 1 kg",
+     "brand": "Ayrshire",
+     "price": 64.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875493054",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Ayrshire-Full-Cream-Plain-Yoghurt-1-kg-6007875493054.jpg?V=v3PK&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTEzLzYwMDc4NzU0OTMwNTRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "lactose-free-cheddar": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000786428_EA",
+     "name": "Lancewood Cheddar Cheese 600g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 99.99,
+     "wasPrice": 136.99,
+     "promo": "R84.99",
+     "promoPrice": 84.99,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cheddar/lancewood-cheddar-cheese-600g/p/000000000000786428_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2d/ha9/11376103161886/silo-product-image-v2-01Mar2024-180525-6009617222786-Straight_on-209529-3891_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000678648_EA",
+     "name": "PnP 6 Months Mature Cheddar Cheese 300g",
+     "brand": "PICK N PAY",
+     "price": 67.99,
+     "wasPrice": 74.99,
+     "size": {
+      "qty": 300,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cheddar/pnp-6-months-mature-cheddar-cheese-300g/p/000000000000678648_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc3/hda/11270981877790/silo-product-image-v2-27Sep2023-180155-6001007307103-Straight_on-175932-89_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000953119_EA",
+     "name": "Clover Nolac Lactose Free Strawberry Dairy Snack 6 Pack",
+     "brand": "CLOVER",
+     "price": 25.99,
+     "promo": "2 For R35.00",
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Low-Fat-%26-Medium-Fat-Yoghurts/clover-nolac-lactose-free-strawberry-dairy-snack-6-pack/p/000000000000953119_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb0/h95/79600577380382/silo-product-image-v2-22Sep2026-060048-6001299028298-Straight_on-468359-32_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000926359_EA",
+     "name": "Lancewood Lactose Free Medium Fat Plain Cream Cheese 230g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 59.99,
+     "size": {
+      "qty": 230,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cottage-%26-Soft-Cheese/lancewood-lactose-free-medium-fat-plain-cream-cheese-230g/p/000000000000926359_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2c/h60/86002188288030/silo-product-image-v2-24Nov2026-060042-6009617226258-Straight_on-487179-76_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000716749_EA",
+     "name": "Clover Nolac UHT Lactose Free Milk 1L",
+     "brand": "CLOVER",
+     "price": 21.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Lactose-Free/clover-nolac-uht-lactose-free-milk-1l/p/000000000000716749_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h35/h9d/69840037380126/silo-product-image-v2-11Sep2026-060049-6001299006791-Straight_on-465987-348_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000560109_EA",
+     "name": "Parmalat EasyGest Lactose Free Full Cream Milk 1L",
+     "brand": "LACTALIS SA",
+     "price": 26.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Full-Cream/parmalat-easygest-lactose-free-full-cream-milk-1l/p/000000000000560109_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h88/ha0/12459420975134/silo-product-image-v2-10Jun2025-180037-6001049062701-Straight_on-329082-643_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000422830_EA",
+     "name": "Lancewood Cheddar 900g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 169.99,
+     "wasPrice": 179.99,
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cheddar/lancewood-cheddar-900g/p/000000000000422830_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h96/h3b/44524534497310/silo-product-image-v2-25Feb2026-180215-6009617222717-Straight_on-408318-655_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000744015_KGM",
+     "name": "PnP Cheddar Cheese",
+     "brand": "PICK N PAY",
+     "price": 149.99,
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cheddar/pnp-cheddar-cheese/p/000000000000744015_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6f/h42/81649056251934/silo-product-image-v2-13Oct2026-060041-2097610000000-Straight_on-474460-528_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000716749_CS",
+     "name": "Clover Nolac UHT Lactose Free Milk 6 x 1L",
+     "brand": "CLOVER",
+     "price": 127.99,
+     "size": {
+      "qty": 6000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Lactose-Free/clover-nolac-uht-lactose-free-milk-6-x-1l/p/000000000000716749_CS",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hec/h2a/11120166961182/silo-product-image-v2-16Mar2023-180711-6001299006814-Straight_on-114473-1174_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000367897_KGM",
+     "name": "PnP Cheddar Cheese Sealed Cuts",
+     "brand": "CHEESE PNP",
+     "price": 189.99,
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cheddar/pnp-cheddar-cheese-sealed-cuts/p/000000000000367897_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h13/ha6/69704433827870/silo-product-image-v2-09Sep2026-060039-2007991000000-Straight_on-464805-61_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000560109_CS",
+     "name": "Parmalat EasyGest Lactose Free Full Cream Milk 6 x 1L",
+     "brand": "LACTALIS SA",
+     "price": 154.99,
+     "size": {
+      "qty": 6000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Full-Cream/parmalat-easygest-lactose-free-full-cream-milk-6-x-1l/p/000000000000560109_CS",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc8/h3e/12459461640222/silo-product-image-v2-10Jun2025-180036-6001049062718-Straight_on-329088-606_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000336787_EA",
+     "name": "Parmalat Everfresh EasyGest Lactose Free Low Fat Milk 1L",
+     "brand": "LACTALIS SA",
+     "price": 26.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Low-Fat/parmalat-everfresh-easygest-lactose-free-low-fat-milk-1l/p/000000000000336787_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h18/h8a/12459464491038/silo-product-image-v2-10Jun2025-180036-6001049060226-Straight_on-329074-615_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6007875522242",
+     "name": "Lactose Free Cheddar Cheese 240 g",
+     "price": 74.99,
+     "size": {
+      "qty": 240,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875522242",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Cheddar-Cheese-240-g-6007875522242.jpg?V=Gh86&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA2LTI4LzYwMDc4NzU1MjIyNDJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875522235",
+     "name": "Lactose Free Gouda Cheese 240 g",
+     "price": 74.99,
+     "size": {
+      "qty": 240,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875522235",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Gouda-Cheese-240-g-6007875522235.jpg?V=Kfp9&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA2LTI4LzYwMDc4NzU1MjIyMzVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875522228",
+     "name": "Lactose Free Mozzarella Cheese 240 g",
+     "price": 74.99,
+     "size": {
+      "qty": 240,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875522228",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Mozzarella-Cheese-240-g-6007875522228.jpg?V=6X9v&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA2LTI4LzYwMDc4NzU1MjIyMjhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226670107",
+     "name": "Lactose Free Low Fat Ayrshire Plain Yoghurt 1 kg",
+     "price": 64.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226670107",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Low-Fat-Ayrshire-Plain-Yoghurt-1-kg-6009226670107.jpg?V=5eeR&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA4LTAxLzYwMDkyMjY2NzAxMDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226003455",
+     "name": "Lactose Free Medium Fat Cream Cheese 175 g",
+     "price": 49.99,
+     "size": {
+      "qty": 175,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226003455",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Medium-Fat-Cream-Cheese-175-g-6009226003455.jpg?V=KtTf&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTEwLzYwMDkyMjYwMDM0NTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223479307",
+     "name": "Lactose Free Full Cream Milk 1 L",
+     "price": 29.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223479307",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Full-Cream-Milk-1-L-6009223479307.jpg?V=V6wp&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTMxLzYwMDkyMjM0NzkzMDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217629657",
+     "name": "PlantLove™ Dairy Free Cheese with Coconut Oil 300 g",
+     "brand": "PlantLove™",
+     "price": 74.99,
+     "size": {
+      "qty": 300,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217629657",
+     "image": "https://assets.woolworthsstatic.co.za/PlantLove-Dairy-Free-Cheese-with-Coconut-Oil-300-g-6009217629657.jpg?V=m7f3&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTEwLTI4LzYwMDkyMTc2Mjk2NTdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875493054",
+     "name": "Lactose Free Ayrshire Full Cream Plain Yoghurt 1 kg",
+     "brand": "Ayrshire",
+     "price": 64.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875493054",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Ayrshire-Full-Cream-Plain-Yoghurt-1-kg-6007875493054.jpg?V=v3PK&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTEzLzYwMDc4NzU0OTMwNTRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009207869117",
+     "name": "Ayrshire Full Cream Lactose Free Milk 2 L",
+     "brand": "Ayrshire",
+     "price": 47.99,
+     "size": {
+      "qty": 2000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009207869117",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Full-Cream-Lactose-Free-Milk-2-L-6009207869117.jpg?V=bx1u&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTAyLTIwLzYwMDkyMDc4NjkxMTdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189248115",
+     "name": "Ayrshire Full Cream Lactose Free Milk 1 L",
+     "brand": "Ayrshire",
+     "price": 31.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189248115",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Full-Cream-Lactose-Free-Milk-1-L-6009189248115.jpg?V=xk@1&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTI3LzYwMDkxODkyNDgxMTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233086908",
+     "name": "PlantLove™ Dairy Free Cheddar Flavoured Cheese Portions 6 x 15 g",
+     "brand": "PlantLove™",
+     "price": 42.99,
+     "size": {
+      "qty": 90,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233086908",
+     "image": "https://assets.woolworthsstatic.co.za/PlantLove-Dairy-Free-Cheddar-Flavoured-Cheese-Portions-6-x-15-g-6009233086908.jpg?V=Mp$Q&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA1LTA3LzYwMDkyMzMwODY5MDhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875957013",
+     "name": "Low Fat Lactose Free Milk 1 L",
+     "price": 29.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875957013",
+     "image": "https://assets.woolworthsstatic.co.za/Low-Fat-Lactose-Free-Milk-1-L-6007875957013.jpg?V=JSvA&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA0LTA2LzYwMDc4NzU5NTcwMTNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "lactose-free-yoghurt": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000925886_EA",
+     "name": "Lancewood Lactose Free Plain Double Cream Yoghurt 1kg",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 59.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Double-Cream/lancewood-lactose-free-plain-double-cream-yoghurt-1kg/p/000000000000925886_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h45/h1d/86111005769758/silo-product-image-v2-25Nov2026-060035-6009617226111-Straight_on-488077-193_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000884038_EA",
+     "name": "Lancewood Lactose Free Plain Yoghurt 1kg",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 46.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Low-Fat-%26-Medium-Fat-Yoghurts/lancewood-lactose-free-plain-yoghurt-1kg/p/000000000000884038_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h20/h9a/86001879056414/silo-product-image-v2-24Nov2026-060042-6009617225718-Straight_on-487161-634_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000953119_EA",
+     "name": "Clover Nolac Lactose Free Strawberry Dairy Snack 6 Pack",
+     "brand": "CLOVER",
+     "price": 25.99,
+     "promo": "2 For R35.00",
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Low-Fat-%26-Medium-Fat-Yoghurts/clover-nolac-lactose-free-strawberry-dairy-snack-6-pack/p/000000000000953119_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb0/h95/79600577380382/silo-product-image-v2-22Sep2026-060048-6001299028298-Straight_on-468359-32_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001003460_EA",
+     "name": "Lancewood Double Cream Plain Yoghurt 6 Pack",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 39.99,
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Double-Cream/lancewood-double-cream-plain-yoghurt-6-pack/p/000000000001003460_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h28/h07/15274423287838/silo-product-image-v2-27Aug2025-180110-6009617226579-Straight_on-348339-621_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000926359_EA",
+     "name": "Lancewood Lactose Free Medium Fat Plain Cream Cheese 230g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 59.99,
+     "size": {
+      "qty": 230,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cottage-%26-Soft-Cheese/lancewood-lactose-free-medium-fat-plain-cream-cheese-230g/p/000000000000926359_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2c/h60/86002188288030/silo-product-image-v2-24Nov2026-060042-6009617226258-Straight_on-487179-76_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000882680_EA",
+     "name": "Lancewood Lactose Free Tropical Fruit Yoghurt 1kg",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 59.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Dessert-Yoghurts/lancewood-lactose-free-tropical-fruit-yoghurt-1kg/p/000000000000882680_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h58/h56/86110878302238/silo-product-image-v2-25Nov2026-060035-6009617225732-Straight_on-488071-688_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000973504_EA",
+     "name": "Lancewood lactose-free Double Cream Strawberry & Apple Smooth Yoghurt 6 x 100g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 39.99,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Double-Cream/lancewood-lactose-free-double-cream-strawberry-apple-smooth-yoghurt-6-x-100g/p/000000000000973504_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/had/had/86001950883870/silo-product-image-v2-24Nov2026-060042-6009617226500-Straight_on-487185-110_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000716749_EA",
+     "name": "Clover Nolac UHT Lactose Free Milk 1L",
+     "brand": "CLOVER",
+     "price": 21.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Lactose-Free/clover-nolac-uht-lactose-free-milk-1l/p/000000000000716749_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h35/h9d/69840037380126/silo-product-image-v2-11Sep2026-060049-6001299006791-Straight_on-465987-348_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000560109_EA",
+     "name": "Parmalat EasyGest Lactose Free Full Cream Milk 1L",
+     "brand": "LACTALIS SA",
+     "price": 26.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Full-Cream/parmalat-easygest-lactose-free-full-cream-milk-1l/p/000000000000560109_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h88/ha0/12459420975134/silo-product-image-v2-10Jun2025-180037-6001049062701-Straight_on-329082-643_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000716749_CS",
+     "name": "Clover Nolac UHT Lactose Free Milk 6 x 1L",
+     "brand": "CLOVER",
+     "price": 127.99,
+     "size": {
+      "qty": 6000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Lactose-Free/clover-nolac-uht-lactose-free-milk-6-x-1l/p/000000000000716749_CS",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hec/h2a/11120166961182/silo-product-image-v2-16Mar2023-180711-6001299006814-Straight_on-114473-1174_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000946657_EA",
+     "name": "Lancewood Lactose Free Topical Fruit Flavoured Yoghurt 150g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 16.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Lactose-Free-Yoghurts/lancewood-lactose-free-topical-fruit-flavoured-yoghurt-150g/p/000000000000946657_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he9/h66/86002188091422/silo-product-image-v2-24Nov2026-060042-6009617226166-Straight_on-487173-77_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000778127_EA",
+     "name": "Lancewood Lactose Free Low Fat Smooth Plain Cottage Cheese 250g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 49.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Deli-%26-Party/Dips-%26-Pates/Dips/lancewood-lactose-free-low-fat-smooth-plain-cottage-cheese-250g/p/000000000000778127_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfc/hea/86001881186334/silo-product-image-v2-24Nov2026-060042-6009617224896-Straight_on-487155-633_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6007875493054",
+     "name": "Lactose Free Ayrshire Full Cream Plain Yoghurt 1 kg",
+     "brand": "Ayrshire",
+     "price": 64.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875493054",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Ayrshire-Full-Cream-Plain-Yoghurt-1-kg-6007875493054.jpg?V=v3PK&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTEzLzYwMDc4NzU0OTMwNTRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009175653770",
+     "name": "Lactose Free Low Fat Ayrshire Plain Yoghurt 500 g",
+     "brand": "Ayrshire",
+     "price": 41.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009175653770",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Low-Fat-Ayrshire-Plain-Yoghurt-500-g-6009175653770.jpg?V=ZYNP&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA4LTAxLzYwMDkxNzU2NTM3NzBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245710891",
+     "name": "Lactose Free Full Cream Ayrshire Plain Yoghurt with Mixed Fruit 150 g",
+     "brand": "Ayrshire",
+     "price": 23.99,
+     "promo": "Mydifference: Buy Any 3 Save 15% Plant Love & Free From Lactose Yoghurt",
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245710891",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Full-Cream-Ayrshire-Plain-Yoghurt-with-Mixed-Fruit-150-g-6009245710891.jpg?V=sk@q&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTI4LzYwMDkyNDU3MTA4OTFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226670107",
+     "name": "Lactose Free Low Fat Ayrshire Plain Yoghurt 1 kg",
+     "price": 64.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226670107",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Low-Fat-Ayrshire-Plain-Yoghurt-1-kg-6009226670107.jpg?V=5eeR&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA4LTAxLzYwMDkyMjY2NzAxMDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245710884",
+     "name": "Lactose Free Full Cream Ayrshire Plain Yoghurt with Salted Caramel 150 g",
+     "brand": "Ayrshire",
+     "price": 23.99,
+     "promo": "Mydifference: Buy Any 3 Save 15% Plant Love & Free From Lactose Yoghurt",
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245710884",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Full-Cream-Ayrshire-Plain-Yoghurt-with-Salted-Caramel-150-g-6009245710884.jpg?V=OkSC&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTI4LzYwMDkyNDU3MTA4ODRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226003455",
+     "name": "Lactose Free Medium Fat Cream Cheese 175 g",
+     "price": 49.99,
+     "size": {
+      "qty": 175,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226003455",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Medium-Fat-Cream-Cheese-175-g-6009226003455.jpg?V=KtTf&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTEwLzYwMDkyMjYwMDM0NTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217664825",
+     "name": "Lactose Free Ayrshire Full Cream Plain Yoghurt 500 g",
+     "brand": "Ayrshire",
+     "price": 41.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217664825",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Ayrshire-Full-Cream-Plain-Yoghurt-500-g-6009217664825.jpg?V=oZ$I&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTEzLzYwMDkyMTc2NjQ4MjVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": false
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182008044",
+     "name": "High Protein Lactose Free Low Fat Plain Yoghurt 200 g",
+     "brand": "GUT CLUB™",
+     "price": 46.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182008044",
+     "image": "https://assets.woolworthsstatic.co.za/High-Protein-Lactose-Free-Low-Fat-Plain-Yoghurt-200-g-6009182008044.jpg?V=3Xm3&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTE2LzYwMDkxODIwMDgwNDRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6008000866255",
+     "name": "High Protein Lactose Free Low Fat Plain Yoghurt 500 g",
+     "brand": "GUT CLUB™",
+     "price": 99.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6008000866255",
+     "image": "https://assets.woolworthsstatic.co.za/High-Protein-Lactose-Free-Low-Fat-Plain-Yoghurt-500-g-6008000866255.jpg?V=$e1f&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTE2LzYwMDgwMDA4NjYyNTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009211672116",
+     "name": "PlantLove™ Plain Cultured Coconut 150 g",
+     "brand": "PlantLove™",
+     "price": 34.99,
+     "promo": "Mydifference: Buy Any 3 Save 15% Plant Love & Free From Lactose Yoghurt",
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009211672116",
+     "image": "https://assets.woolworthsstatic.co.za/PlantLove-Plain-Cultured-Coconut-150-g-6009211672116.jpg?V=k4Lf&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTAyLTA3LzYwMDkyMTE2NzIxMTZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233588044",
+     "name": "Ayrshire Low Fat Lactose Free Blueberry Yoghurt 500 g",
+     "brand": "Low Fat",
+     "price": 48.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233588044",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Low-Fat-Lactose-Free-Blueberry-Yoghurt-500-g-6009233588044.jpg?V=VRKg&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEwLTI4LzYwMDkyMzM1ODgwNDRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223479307",
+     "name": "Lactose Free Full Cream Milk 1 L",
+     "price": 29.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223479307",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Full-Cream-Milk-1-L-6009223479307.jpg?V=V6wp&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTMxLzYwMDkyMjM0NzkzMDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "lactose-free-gouda": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000367896_KGM",
+     "name": "Parmalat Gouda Cheese",
+     "brand": "CHEESE PNP",
+     "price": 189.99,
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Gouda/parmalat-gouda-cheese/p/000000000000367896_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he8/hbd/51285423521822/silo-product-image-v2-20May2026-180047-2008077000000-Straight_on-431876-59_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000953119_EA",
+     "name": "Clover Nolac Lactose Free Strawberry Dairy Snack 6 Pack",
+     "brand": "CLOVER",
+     "price": 25.99,
+     "promo": "2 For R35.00",
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Low-Fat-%26-Medium-Fat-Yoghurts/clover-nolac-lactose-free-strawberry-dairy-snack-6-pack/p/000000000000953119_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb0/h95/79600577380382/silo-product-image-v2-22Sep2026-060048-6001299028298-Straight_on-468359-32_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000560109_EA",
+     "name": "Parmalat EasyGest Lactose Free Full Cream Milk 1L",
+     "brand": "LACTALIS SA",
+     "price": 26.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Full-Cream/parmalat-easygest-lactose-free-full-cream-milk-1l/p/000000000000560109_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h88/ha0/12459420975134/silo-product-image-v2-10Jun2025-180037-6001049062701-Straight_on-329082-643_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000784717_EA",
+     "name": "Lancewood Gouda Cheese 600g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 99.99,
+     "wasPrice": 136.99,
+     "promo": "R84.99",
+     "promoPrice": 84.99,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Gouda/lancewood-gouda-cheese-600g/p/000000000000784717_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1a/hc7/11042312388638/silo-product-image-v2-07Dec2022-180131-6009617222793-Straight_on-80148-3469_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000926359_EA",
+     "name": "Lancewood Lactose Free Medium Fat Plain Cream Cheese 230g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 59.99,
+     "size": {
+      "qty": 230,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cottage-%26-Soft-Cheese/lancewood-lactose-free-medium-fat-plain-cream-cheese-230g/p/000000000000926359_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2c/h60/86002188288030/silo-product-image-v2-24Nov2026-060042-6009617226258-Straight_on-487179-76_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000716749_EA",
+     "name": "Clover Nolac UHT Lactose Free Milk 1L",
+     "brand": "CLOVER",
+     "price": 21.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Lactose-Free/clover-nolac-uht-lactose-free-milk-1l/p/000000000000716749_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h35/h9d/69840037380126/silo-product-image-v2-11Sep2026-060049-6001299006791-Straight_on-465987-348_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000925886_EA",
+     "name": "Lancewood Lactose Free Plain Double Cream Yoghurt 1kg",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 59.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Double-Cream/lancewood-lactose-free-plain-double-cream-yoghurt-1kg/p/000000000000925886_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h45/h1d/86111005769758/silo-product-image-v2-25Nov2026-060035-6009617226111-Straight_on-488077-193_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000716749_CS",
+     "name": "Clover Nolac UHT Lactose Free Milk 6 x 1L",
+     "brand": "CLOVER",
+     "price": 127.99,
+     "size": {
+      "qty": 6000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/UHT-Milk/Lactose-Free/clover-nolac-uht-lactose-free-milk-6-x-1l/p/000000000000716749_CS",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hec/h2a/11120166961182/silo-product-image-v2-16Mar2023-180711-6001299006814-Straight_on-114473-1174_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000884038_EA",
+     "name": "Lancewood Lactose Free Plain Yoghurt 1kg",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 46.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Low-Fat-%26-Medium-Fat-Yoghurts/lancewood-lactose-free-plain-yoghurt-1kg/p/000000000000884038_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h20/h9a/86001879056414/silo-product-image-v2-24Nov2026-060042-6009617225718-Straight_on-487161-634_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000744014_KGM",
+     "name": "PnP Gouda Cheese",
+     "brand": "PICK N PAY",
+     "price": 149.99,
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Gouda/pnp-gouda-cheese/p/000000000000744014_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/haf/hab/81649057202206/silo-product-image-v2-13Oct2026-060040-2097611000000-Straight_on-474462-520_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000882680_EA",
+     "name": "Lancewood Lactose Free Tropical Fruit Yoghurt 1kg",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 59.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Dessert-Yoghurts/lancewood-lactose-free-tropical-fruit-yoghurt-1kg/p/000000000000882680_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h58/h56/86110878302238/silo-product-image-v2-25Nov2026-060035-6009617225732-Straight_on-488071-688_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000417244_EA",
+     "name": "Lancewood Gouda Cheese 900g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 169.99,
+     "wasPrice": 179.99,
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Gouda/lancewood-gouda-cheese-900g/p/000000000000417244_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h98/h53/44524495208478/silo-product-image-v2-25Feb2026-180216-6009617220829-Straight_on-409310-500_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6007875522235",
+     "name": "Lactose Free Gouda Cheese 240 g",
+     "price": 74.99,
+     "size": {
+      "qty": 240,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875522235",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Gouda-Cheese-240-g-6007875522235.jpg?V=Kfp9&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA2LTI4LzYwMDc4NzU1MjIyMzVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875522242",
+     "name": "Lactose Free Cheddar Cheese 240 g",
+     "price": 74.99,
+     "size": {
+      "qty": 240,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875522242",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Cheddar-Cheese-240-g-6007875522242.jpg?V=Gh86&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA2LTI4LzYwMDc4NzU1MjIyNDJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875522228",
+     "name": "Lactose Free Mozzarella Cheese 240 g",
+     "price": 74.99,
+     "size": {
+      "qty": 240,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875522228",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Mozzarella-Cheese-240-g-6007875522228.jpg?V=6X9v&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA2LTI4LzYwMDc4NzU1MjIyMjhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226003455",
+     "name": "Lactose Free Medium Fat Cream Cheese 175 g",
+     "price": 49.99,
+     "size": {
+      "qty": 175,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226003455",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Medium-Fat-Cream-Cheese-175-g-6009226003455.jpg?V=KtTf&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTEwLzYwMDkyMjYwMDM0NTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223479307",
+     "name": "Lactose Free Full Cream Milk 1 L",
+     "price": 29.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223479307",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Full-Cream-Milk-1-L-6009223479307.jpg?V=V6wp&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTMxLzYwMDkyMjM0NzkzMDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875957013",
+     "name": "Low Fat Lactose Free Milk 1 L",
+     "price": 29.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875957013",
+     "image": "https://assets.woolworthsstatic.co.za/Low-Fat-Lactose-Free-Milk-1-L-6007875957013.jpg?V=JSvA&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA0LTA2LzYwMDc4NzU5NTcwMTNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226670107",
+     "name": "Lactose Free Low Fat Ayrshire Plain Yoghurt 1 kg",
+     "price": 64.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226670107",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Low-Fat-Ayrshire-Plain-Yoghurt-1-kg-6009226670107.jpg?V=5eeR&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA4LTAxLzYwMDkyMjY2NzAxMDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875493054",
+     "name": "Lactose Free Ayrshire Full Cream Plain Yoghurt 1 kg",
+     "brand": "Ayrshire",
+     "price": 64.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875493054",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Ayrshire-Full-Cream-Plain-Yoghurt-1-kg-6007875493054.jpg?V=v3PK&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTEzLzYwMDc4NzU0OTMwNTRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178242933",
+     "name": "Ayrshire Low Fat Lactose Free Milk 1 L",
+     "brand": "Ayrshire",
+     "price": 31.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178242933",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Low-Fat-Lactose-Free-Milk-1-L-6009178242933.jpg?V=L6nU&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTEwLTE5LzYwMDkxNzgyNDI5MzNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009207869117",
+     "name": "Ayrshire Full Cream Lactose Free Milk 2 L",
+     "brand": "Ayrshire",
+     "price": 47.99,
+     "size": {
+      "qty": 2000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009207869117",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Full-Cream-Lactose-Free-Milk-2-L-6009207869117.jpg?V=bx1u&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTAyLTIwLzYwMDkyMDc4NjkxMTdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009175653770",
+     "name": "Lactose Free Low Fat Ayrshire Plain Yoghurt 500 g",
+     "brand": "Ayrshire",
+     "price": 41.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009175653770",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Low-Fat-Ayrshire-Plain-Yoghurt-500-g-6009175653770.jpg?V=ZYNP&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA4LTAxLzYwMDkxNzU2NTM3NzBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226123573",
+     "name": "Low Fat Lactose Free Milk 6 x 1 L",
+     "price": 155.99,
+     "size": {
+      "qty": 6000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226123573",
+     "image": "https://assets.woolworthsstatic.co.za/Low-Fat-Lactose-Free-Milk-6-x-1-L-6009226123573.jpg?V=RQMb&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA2LTEyLzYwMDkyMjYxMjM1NzNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "lactose-free-sour-cream": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000001003453_EA",
+     "name": "Lancewood Lactose Free Sour Cream 250ml",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 39.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/lancewood-lactose-free-sour-cream-250ml/p/000000000001003453_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd8/h06/86002155814942/silo-product-image-v2-24Nov2026-060041-6009617226777-Straight_on-487203-594_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000496644_EA",
+     "name": "Lancewood Sour Cream 250g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 39.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/lancewood-sour-cream-250g/p/000000000000496644_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8b/h93/44523919605790/silo-product-image-v2-25Feb2026-180114-6009617222373-Straight_on-408482-553_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000845929_EA",
+     "name": "Clover Medium Fat Sour Cream 250ml",
+     "brand": "CLOVER",
+     "price": 36.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/clover-medium-fat-sour-cream-250ml/p/000000000000845929_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd3/hcd/83979392843806/silo-product-image-v2-03Nov2026-060040-6001299019821-Straight_on-480488-6_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000884038_EA",
+     "name": "Lancewood Lactose Free Plain Yoghurt 1kg",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 46.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Low-Fat-%26-Medium-Fat-Yoghurts/lancewood-lactose-free-plain-yoghurt-1kg/p/000000000000884038_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h20/h9a/86001879056414/silo-product-image-v2-24Nov2026-060042-6009617225718-Straight_on-487161-634_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000193768_EA",
+     "name": "PnP Sour Cream 250ml",
+     "brand": "PICK N PAY",
+     "price": 31.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/pnp-sour-cream-250ml/p/000000000000193768_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9b/hee/10939187265566/silo-product-image-v2-03Mar2022-122351-6001007091750-Straight_on-7493-3809_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000926359_EA",
+     "name": "Lancewood Lactose Free Medium Fat Plain Cream Cheese 230g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 59.99,
+     "size": {
+      "qty": 230,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Cottage-%26-Soft-Cheese/lancewood-lactose-free-medium-fat-plain-cream-cheese-230g/p/000000000000926359_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2c/h60/86002188288030/silo-product-image-v2-24Nov2026-060042-6009617226258-Straight_on-487179-76_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000206957_EA",
+     "name": "Epic Sour Cream & Chives Dip 125g",
+     "brand": "CLOVER SA (PTY) LTD - EPIC",
+     "price": 19.99,
+     "promo": "Combo For R49.99",
+     "size": {
+      "qty": 125,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chips-%26-Dip/Dips/epic-sour-cream-chives-dip-125g/p/000000000000206957_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hba/hb2/11120626827294/silo-product-image-v2-16Mar2023-181002-6001114001437-Straight_on-115647-1909_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000778127_EA",
+     "name": "Lancewood Lactose Free Low Fat Smooth Plain Cottage Cheese 250g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 49.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Deli-%26-Party/Dips-%26-Pates/Dips/lancewood-lactose-free-low-fat-smooth-plain-cottage-cheese-250g/p/000000000000778127_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfc/hea/86001881186334/silo-product-image-v2-24Nov2026-060042-6009617224896-Straight_on-487155-633_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000468085_EA",
+     "name": "Lancewood Sour Cream & Chives Dip 175g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 37.99,
+     "size": {
+      "qty": 175,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Deli-%26-Party/Dips-%26-Pates/Dips/lancewood-sour-cream-chives-dip-175g/p/000000000000468085_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5f/h70/11578596032542/silo-product-image-v2-14Feb2025-180044-6009617222304-Straight_on-291242-17_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000953119_EA",
+     "name": "Clover Nolac Lactose Free Strawberry Dairy Snack 6 Pack",
+     "brand": "CLOVER",
+     "price": 25.99,
+     "promo": "2 For R35.00",
+     "size": {
+      "qty": 6,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Low-Fat-%26-Medium-Fat-Yoghurts/clover-nolac-lactose-free-strawberry-dairy-snack-6-pack/p/000000000000953119_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb0/h95/79600577380382/silo-product-image-v2-22Sep2026-060048-6001299028298-Straight_on-468359-32_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001038786_EA",
+     "name": "Marcel's English Toffee Flavoured Lactose Free Frozen Yoghurt 1L",
+     "brand": "MARCEL'S",
+     "price": 84.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Frozen-Food/Frozen-Desserts%2C-Ice-Cream-%26-Ice/Frozen-Yoghurt/marcel-s-english-toffee-flavoured-lactose-free-frozen-yoghurt-1l/p/000000000001038786_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf6/h77/66816888602654/silo-product-image-v2-08Aug2026-060057-6009613962426-Straight_on-453571-649_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000973504_EA",
+     "name": "Lancewood lactose-free Double Cream Strawberry & Apple Smooth Yoghurt 6 x 100g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 39.99,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Yoghurt/Double-Cream/lancewood-lactose-free-double-cream-strawberry-apple-smooth-yoghurt-6-x-100g/p/000000000000973504_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/had/had/86001950883870/silo-product-image-v2-24Nov2026-060042-6009617226500-Straight_on-487185-110_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009189922855",
+     "name": "Sour Cream 250 ml",
+     "price": 38.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189922855",
+     "image": "https://assets.woolworthsstatic.co.za/Sour-Cream-250-ml-6009189922855.jpg?V=UsAv&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTE1LzYwMDkxODk5MjI4NTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226003455",
+     "name": "Lactose Free Medium Fat Cream Cheese 175 g",
+     "price": 49.99,
+     "size": {
+      "qty": 175,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226003455",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Medium-Fat-Cream-Cheese-175-g-6009226003455.jpg?V=KtTf&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTEwLzYwMDkyMjYwMDM0NTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875493054",
+     "name": "Lactose Free Ayrshire Full Cream Plain Yoghurt 1 kg",
+     "brand": "Ayrshire",
+     "price": 64.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875493054",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Ayrshire-Full-Cream-Plain-Yoghurt-1-kg-6007875493054.jpg?V=v3PK&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTEzLzYwMDc4NzU0OTMwNTRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223479307",
+     "name": "Lactose Free Full Cream Milk 1 L",
+     "price": 29.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223479307",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Full-Cream-Milk-1-L-6009223479307.jpg?V=V6wp&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTMxLzYwMDkyMjM0NzkzMDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009207869117",
+     "name": "Ayrshire Full Cream Lactose Free Milk 2 L",
+     "brand": "Ayrshire",
+     "price": 47.99,
+     "size": {
+      "qty": 2000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009207869117",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Full-Cream-Lactose-Free-Milk-2-L-6009207869117.jpg?V=bx1u&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTAyLTIwLzYwMDkyMDc4NjkxMTdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189248115",
+     "name": "Ayrshire Full Cream Lactose Free Milk 1 L",
+     "brand": "Ayrshire",
+     "price": 31.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189248115",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Full-Cream-Lactose-Free-Milk-1-L-6009189248115.jpg?V=xk@1&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTI3LzYwMDkxODkyNDgxMTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875522242",
+     "name": "Lactose Free Cheddar Cheese 240 g",
+     "price": 74.99,
+     "size": {
+      "qty": 240,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875522242",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Cheddar-Cheese-240-g-6007875522242.jpg?V=Gh86&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA2LTI4LzYwMDc4NzU1MjIyNDJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245710884",
+     "name": "Lactose Free Full Cream Ayrshire Plain Yoghurt with Salted Caramel 150 g",
+     "brand": "Ayrshire",
+     "price": 23.99,
+     "promo": "Mydifference: Buy Any 3 Save 15% Plant Love & Free From Lactose Yoghurt",
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245710884",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Full-Cream-Ayrshire-Plain-Yoghurt-with-Salted-Caramel-150-g-6009245710884.jpg?V=OkSC&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTI4LzYwMDkyNDU3MTA4ODRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875522228",
+     "name": "Lactose Free Mozzarella Cheese 240 g",
+     "price": 74.99,
+     "size": {
+      "qty": 240,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875522228",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Mozzarella-Cheese-240-g-6007875522228.jpg?V=6X9v&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA2LTI4LzYwMDc4NzU1MjIyMjhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009207425252",
+     "name": "Sour Cream & Chives Dip 175 g",
+     "price": 37.99,
+     "size": {
+      "qty": 175,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009207425252",
+     "image": "https://assets.woolworthsstatic.co.za/Sour-Cream-Chives-Dip-175-g-6009207425252.jpg?V=0$9r&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA4LTE2LzYwMDkyMDc0MjUyNTJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226670107",
+     "name": "Lactose Free Low Fat Ayrshire Plain Yoghurt 1 kg",
+     "price": 64.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226670107",
+     "image": "https://assets.woolworthsstatic.co.za/Lactose-Free-Low-Fat-Ayrshire-Plain-Yoghurt-1-kg-6009226670107.jpg?V=5eeR&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA4LTAxLzYwMDkyMjY2NzAxMDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "9300650438620",
+     "name": "Philadelphia Cream Cheese 250 g",
+     "price": 104.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-9300650438620",
+     "image": "https://assets.woolworthsstatic.co.za/Philadelphia-Cream-Cheese-250-g-9300650438620.jpg?V=Rt8u&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA3LTMwLzkzMDA2NTA0Mzg2MjBfaGVyby5qcGcifQ&&w=310&q=85",
      "inStock": true
     }
    ]
