@@ -2,8 +2,9 @@ name: Scrape prices
 
 on:
   schedule:
-    # Sundays 04:17 UTC (06:17 SAST)
-    - cron: '17 4 * * 0'
+    # Daily 04:17 UTC (06:17 SAST): full price scrape on Sundays, stock check
+    # (ingredients the recipes use) on other days.
+    - cron: '17 4 * * *'
   workflow_dispatch:
 
 permissions:
@@ -25,12 +26,18 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - run: npm run scrape
+      - name: Scrape
+        run: |
+          if [ "$(date -u +%u)" = 7 ] || [ "${{ github.event_name }}" = workflow_dispatch ]; then
+            npm run scrape
+          else
+            npm run scrape -- --recipe-ingredients
+          fi
       - name: Commit updated prices
         run: |
           git config user.name "price-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/data
           git diff --cached --quiet && exit 0
-          git commit -m "Weekly price update $(date -u +%F)"
+          git commit -m "Price and stock update $(date -u +%F)"
           git push

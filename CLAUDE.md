@@ -11,6 +11,7 @@ Personal meal app for one user (South Africa) with unusual dietary requirements 
 ## Grocery prices
 - Scrape ingredient/grocery prices from **Checkers, Pick n Pay and Woolworths**.
 - Scrape **periodically, about once a week** (not continuously) to refresh prices in the app.
+- **Stock**: use the user's local branches (user is in **Newlands, Cape Town**; Pick n Pay = **Claremont**). Check stock **daily** for the ingredients recipes use (prices still fully refreshed weekly). Out-of-stock products count as unavailable at that store.
 - Scraping is for personal use; the user considers it acceptable.
 
 ## Recipes
@@ -40,4 +41,5 @@ Personal meal app for one user (South Africa) with unusual dietary requirements 
 - Everything else is not specified yet: don't build or extend other UI until the user does. The rest of `src/` is a provisional placeholder.
 
 ## Open questions
-- The user's diet and Pick n Pay store/region are unknown. Pick n Pay's minimum order (R100) is unverified.
+- The user's diet is unknown. Pick n Pay's minimum order (R100) is unverified.
+- Checkers blocks the scraper (HTTP 403, incl. GitHub Actions since 2026-12-01), so its branch/stock isn't set up.

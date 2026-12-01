@@ -2,8 +2,11 @@ import type { Product } from '../../shared/types';
 import { parseSize } from '../../shared/units';
 import { parsePromoPrice, postJson } from '../http';
 
-/** Pick n Pay store whose prices to use. Override with PNP_STORE_CODE. */
-const STORE_CODE = process.env.PNP_STORE_CODE || 'WC21';
+import location from '../../data/location.json' with { type: 'json' };
+
+/** Pick n Pay branch whose prices and stock to use (data/location.json; override with PNP_STORE_CODE). */
+export const PNP_STORE_CODE = process.env.PNP_STORE_CODE || location.pnp.storeCode;
+const STORE_CODE = PNP_STORE_CODE;
 
 interface PnpProduct {
   code: string;
@@ -13,6 +16,7 @@ interface PnpProduct {
   price?: { value: number; oldPrice?: number };
   potentialPromotions?: { promotionTextMessage?: string }[];
   images?: { format: string; url: string }[];
+  stock?: { stockLevelStatus?: string };
 }
 
 export async function searchPnp(query: string, limit: number): Promise<Product[]> {
@@ -35,6 +39,7 @@ export async function searchPnp(query: string, limit: number): Promise<Product[]
         size: parseSize(p.name),
         url: p.url ? `https://www.pnp.co.za${p.url}` : undefined,
         image: p.images?.find((i) => i.format === 'product')?.url,
+        inStock: p.stock?.stockLevelStatus ? p.stock.stockLevelStatus !== 'outOfStock' : undefined,
       };
     });
 }

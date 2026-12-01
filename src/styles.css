@@ -313,6 +313,11 @@ button:focus-visible {
   background: var(--warn-soft);
   color: var(--warn);
 }
+.chip.oos {
+  background: transparent;
+  border: 1px solid var(--danger);
+  color: var(--danger);
+}
 .chips {
   display: flex;
   flex-wrap: wrap;

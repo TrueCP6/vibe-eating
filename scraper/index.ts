@@ -6,18 +6,23 @@
  *   npm run scrape                       # everything
  *   npm run scrape -- --stores=pnp       # one store
  *   npm run scrape -- --only=milk,eggs   # some ingredients
+ *   npm run scrape -- --recipe-ingredients   # only what recipes use (the daily stock check)
+ *
+ * Stock is for the branches in data/location.json.
  */
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import location from '../data/location.json' with { type: 'json' };
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { ProductOverrides } from '../shared/overrides';
 import { applyOverride } from '../shared/overrides';
 import { pickProduct } from '../shared/pricing';
+import { parseRecipe } from '../shared/recipes';
 import type { IngredientDef, PriceFile, PriceHistory, Product, StoreId } from '../shared/types';
 import { STORES } from '../shared/types';
 import { pause } from './http';
 import { searchCheckers } from './stores/checkers';
-import { searchPnp } from './stores/pnp';
+import { PNP_STORE_CODE, searchPnp } from './stores/pnp';
 import { WoolworthsScraper } from './stores/woolworths';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -27,7 +32,20 @@ const HISTORY = resolve(root, 'public/data/history.json');
 const OVERRIDES = resolve(root, 'data/product-overrides.json');
 const RESULTS_PER_SEARCH = 12;
 
+const RECIPES = resolve(root, 'data/recipes');
+
 const arg = (name: string) => process.argv.find((a) => a.startsWith(`--${name}=`))?.split('=')[1];
+const flag = (name: string) => process.argv.includes(`--${name}`);
+
+/** Every ingredient any recipe could use (first choices and substitutes). */
+function recipeIngredientIds(): Set<string> {
+  const ids = new Set<string>();
+  for (const f of readdirSync(RECIPES).filter((f) => f.endsWith('.yaml'))) {
+    const r = parseRecipe(f.replace(/\.yaml$/, ''), readFileSync(resolve(RECIPES, f), 'utf8'));
+    for (const item of r.ingredients) for (const o of item.options) for (const c of o) ids.add(c.ingredient);
+  }
+  return ids;
+}
 
 function readJson<T>(path: string, fallback: T): T {
   try {
@@ -40,7 +58,9 @@ function readJson<T>(path: string, fallback: T): T {
 async function main() {
   const all = readJson<IngredientDef[]>(INGREDIENTS, []);
   const only = arg('only')?.split(',');
-  const ingredients = only ? all.filter((i) => only.includes(i.id)) : all;
+  const inRecipes = flag('recipe-ingredients') ? recipeIngredientIds() : undefined;
+  const ingredients = all.filter((i) => (!only || only.includes(i.id)) && (!inRecipes || inRecipes.has(i.id)));
+  console.log(`Searching ${ingredients.length} ingredients${inRecipes ? ' (used by recipes)' : ''}`);
   const stores = (arg('stores')?.split(',') as StoreId[] | undefined) ?? [...STORES];
 
   const overrides = readJson<ProductOverrides>(OVERRIDES, {});
@@ -81,9 +101,21 @@ async function main() {
         await pause();
       }
       const ok = failures < ingredients.length;
+      const now = new Date().toISOString();
+      const branch =
+        store === 'pnp' ? (PNP_STORE_CODE === location.pnp.storeCode ? location.pnp.name : `Pick n Pay ${PNP_STORE_CODE}`) : store === 'woolworths' && ww?.storeId ? location.woolworths.name : undefined;
+      const prevStatus = out.stores[store];
       out.stores[store] = ok
-        ? { ok: true, scrapedAt: new Date().toISOString(), products: found, ...(failures ? { error: `${failures} searches failed: ${lastError}` } : {}) }
-        : { ...(out.stores[store] ?? { products: 0 }), ok: false, error: lastError };
+        ? {
+            ok: true,
+            // A partial (recipe-ingredients) run refreshes stock but isn't a full price scrape.
+            scrapedAt: inRecipes || only ? (prevStatus?.scrapedAt ?? now) : now,
+            stockCheckedAt: now,
+            products: found,
+            ...(branch ? { branch } : {}),
+            ...(failures ? { error: `${failures} searches failed: ${lastError}` } : {}),
+          }
+        : { ...(prevStatus ?? { products: 0 }), ok: false, error: lastError };
     }),
   );
   await ww?.close();

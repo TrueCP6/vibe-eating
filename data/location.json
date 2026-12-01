@@ -1,0 +1,13 @@
+{
+  "area": "Newlands, Cape Town",
+  "pnp": { "storeCode": "WC18", "name": "Pick n Pay Claremont" },
+  "woolworths": {
+    "address": "Kildare Road, Newlands",
+    "name": "Woolworths Cavendish (store 3701)",
+    "note": "A street in Newlands typed into the site's delivery-address box (it needs a street, not just a suburb); the site then picks the delivering store."
+  },
+  "checkers": {
+    "name": null,
+    "note": "Store selection not implemented: checkers.co.za blocks the scraper (HTTP 403) since 2026-12-01, so the store-context format couldn't be found. Stock uses the site's default store."
+  }
+}

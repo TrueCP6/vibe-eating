@@ -8,7 +8,7 @@ import type { IngredientDef } from '../../shared/types';
 import { formatQty, recipeQtyToBase, roundUpBase } from '../../shared/units';
 import { Empty } from '../components';
 import { INGREDIENT_MAP, RECIPE_MAP, RECIPES, usePriceOptions, usePrices } from '../lib/data';
-import { rand } from '../lib/format';
+import { ago, rand } from '../lib/format';
 import { getHighs, STORE_TERMS } from '../lib/solver';
 import { setState, useAppState } from '../lib/store';
 
@@ -182,6 +182,14 @@ export default function BasketPage() {
           ) : (
             <p className="warn">No combination of stores can take this order (check minimum orders and item limits).</p>
           )}
+
+          <p className="muted small">
+            Out-of-stock products are skipped. Stock:{' '}
+            {STORES.map((s) => {
+              const st = prices?.stores[s];
+              return `${STORE_NAMES[s]} ${st?.branch ? `(${st.branch}${st.stockCheckedAt ? `, ${ago(st.stockCheckedAt)}` : ''})` : '(not checked)'}`;
+            }).join(' · ')}
+          </p>
 
           <h3>Compared with one store only</h3>
           <div className="store-totals">

@@ -47,6 +47,7 @@ export default function PricesPage() {
             <div key={s} className={`status store-${s} ${st?.ok ? '' : 'bad'}`}>
               <strong>{STORE_NAMES[s]}</strong>
               <span className="small">{st?.ok ? `updated ${ago(st.scrapedAt)}` : st?.scrapedAt ? `failed; data from ${ago(st.scrapedAt)}` : 'no data'}</span>
+              <span className="small muted">{st?.branch ? `stock: ${st.branch}${st.stockCheckedAt ? `, ${ago(st.stockCheckedAt)}` : ''}` : 'stock: not checked'}</span>
               <span className="small muted">cheapest on {wins[s] ?? 0} items</span>
             </div>
           );
@@ -97,7 +98,7 @@ export default function PricesPage() {
                           const per = pricePerBase(p, ing, opts);
                           const ok = matchesIngredient(p, ing);
                           return (
-                            <li key={p.id} className={`${p.id === chosen ? 'chosen' : ''} ${ok ? '' : 'nomatch'}`}>
+                            <li key={p.id} className={`${p.id === chosen ? 'chosen' : ''} ${ok && p.inStock !== false ? '' : 'nomatch'}`}>
                               <button className="link" onClick={() => pin(ing, s, p.id)} disabled={per === undefined} title={per === undefined ? 'Pack size unknown' : 'Use this product'}>
                                 {p.id === chosen ? '●' : '○'}
                               </button>
@@ -110,6 +111,7 @@ export default function PricesPage() {
                                   p.name
                                 )}
                                 {p.promo && <span className="chip promo">{p.promo}</span>}
+                                {p.inStock === false && <span className="chip oos">out of stock</span>}
                               </span>
                               <span className="num">
                                 {rand(effectivePrice(p, opts))}

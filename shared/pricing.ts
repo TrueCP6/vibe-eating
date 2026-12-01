@@ -46,9 +46,10 @@ export function packQty(p: Product, ing: IngredientDef): number | undefined {
 export function candidateProducts(prices: PriceFile | undefined, ing: IngredientDef, store: StoreId, opts: PriceOptions): ProductPick[] {
   const list = prices?.ingredients[ing.id]?.[store] ?? [];
   const pinId = opts.pins[ing.id]?.[store];
-  const pinned = pinId ? list.filter((p) => p.id === pinId) : [];
+  const pinned = pinId ? list.filter((p) => p.id === pinId && p.inStock !== false) : []; // out of stock: fall back to other matches
   const out: ProductPick[] = [];
   for (const p of pinned.length ? pinned : list.filter((x) => matchesIngredient(x, ing))) {
+    if (p.inStock === false) continue;
     const perBase = pricePerBase(p, ing, opts);
     const pack = packQty(p, ing);
     if (perBase !== undefined && pack) out.push({ product: p, perBase, pack, pinned: pinned.length > 0 });
@@ -69,7 +70,7 @@ export function pickProduct(prices: PriceFile | undefined, ing: IngredientDef, s
   const pinId = opts.pins[ing.id]?.[store];
   if (pinId) {
     const p = list.find((x) => x.id === pinId);
-    if (p) {
+    if (p && p.inStock !== false) {
       const perBase = pricePerBase(p, ing, opts);
       const pack = packQty(p, ing);
       if (perBase !== undefined && pack) return { product: p, perBase, pack, pinned: true };
@@ -77,7 +78,7 @@ export function pickProduct(prices: PriceFile | undefined, ing: IngredientDef, s
   }
   let best: ProductPick | undefined;
   for (const p of list) {
-    if (!matchesIngredient(p, ing)) continue;
+    if (!matchesIngredient(p, ing) || p.inStock === false) continue;
     const perBase = pricePerBase(p, ing, opts);
     const pack = packQty(p, ing);
     if (perBase === undefined || !pack) continue;

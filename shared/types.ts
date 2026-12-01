@@ -57,6 +57,8 @@ export interface Product {
   size?: Size;
   url?: string;
   image?: string;
+  /** Stock at the configured branch (data/location.json): false = out of stock, undefined = unknown. */
+  inStock?: boolean;
 }
 
 export interface StoreRunStatus {
@@ -64,6 +66,10 @@ export interface StoreRunStatus {
   scrapedAt?: string;
   error?: string;
   products: number;
+  /** Branch whose stock (and prices) this is, e.g. "Pick n Pay Claremont". */
+  branch?: string;
+  /** Last stock check (the daily run), if different from scrapedAt. */
+  stockCheckedAt?: string;
 }
 
 export interface PriceFile {

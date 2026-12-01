@@ -50,6 +50,7 @@ export async function searchCheckers(query: string, limit: number): Promise<Prod
         size,
         url: `https://www.checkers.co.za/search?Search=${encodeURIComponent(name)}`,
         image: p.imageProductCardURL,
+        inStock: p.isStockAvailable,
       };
     });
 }

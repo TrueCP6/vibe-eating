@@ -266,3 +266,31 @@ describe('already at home', () => {
     expect(plan.orders[0].lines.map((l) => l.ingredient.id)).toEqual(['y']);
   });
 });
+
+describe('stock', () => {
+  it('skips out-of-stock products, falling back to another product, then a substitute or another store', async () => {
+    const { ingredients, prices } = setup({ a: { pnp: [50, 100], checkers: [90, 100] }, b: { pnp: [10, 100] } });
+    const entries = [{ recipe: recipeOf({ a: 100 }), servings: 1 }];
+    // Another in-stock pack of "a" at PnP: used instead.
+    prices.ingredients.a.pnp!.push({ ...prod('pnp', 'a2', 70, 100), inStock: true });
+    prices.ingredients.a.pnp![0].inStock = false;
+    let plan = await optimisePurchase(entries, ingredients, prices, opts, terms(), highs);
+    expect(plan.orders[0].lines[0].pick.product.id).toBe('pnp-a2');
+    // Nothing of "a" in stock at PnP: Checkers.
+    prices.ingredients.a.pnp![1].inStock = false;
+    plan = await optimisePurchase(entries, ingredients, prices, opts, terms(), highs);
+    expect(plan.orders.map((o) => o.store)).toEqual(['checkers']);
+    // Unknown stock (undefined) counts as available.
+    delete prices.ingredients.a.pnp![1].inStock;
+    plan = await optimisePurchase(entries, ingredients, prices, opts, terms(), highs);
+    expect(plan.orders[0].lines[0].pick.product.id).toBe('pnp-a2');
+  });
+
+  it('an out-of-stock pinned product falls back to the other matches', async () => {
+    const { ingredients, prices } = setup({ a: { pnp: [50, 100] } });
+    prices.ingredients.a.pnp!.push(prod('pnp', 'a2', 70, 100));
+    prices.ingredients.a.pnp![0].inStock = false;
+    const plan = await optimisePurchase([{ recipe: recipeOf({ a: 100 }), servings: 1 }], ingredients, prices, { usePromos: false, pins: { a: { pnp: 'pnp-a' } } }, terms(), highs);
+    expect(plan.orders[0].lines[0].pick.product.id).toBe('pnp-a2');
+  });
+});
