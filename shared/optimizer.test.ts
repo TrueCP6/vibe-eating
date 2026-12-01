@@ -220,3 +220,18 @@ describe('pack sizes', () => {
     expect(plan.orders[0].lines.map((l) => `${l.packs}×${l.pick.product.name}`)).toEqual(['1×c5kg']);
   });
 });
+
+describe('substitution rule', () => {
+  it('never uses a cheaper substitution when the store stocks the first choice', async () => {
+    const ingredients = new Map(['lamb', 'beef'].map((id) => [id, ing(id)]));
+    const prices: PriceFile = {
+      generatedAt: '',
+      stores: {} as PriceFile['stores'],
+      ingredients: { lamb: { pnp: [prod('pnp', 'lamb', 200, 500)] }, beef: { pnp: [prod('pnp', 'beef', 50, 500)] } },
+    };
+    const recipe = parseRecipe('r', `name: R\nservings: 1\ningredients:\n  - use: { ingredient: lamb, amount: 500, unit: g }\n    substitutes:\n      - { ingredient: beef, amount: 500, unit: g }\ninstructions: [x]\n`);
+    const plan = await optimisePurchase([{ recipe, servings: 1 }], ingredients, prices, opts, terms(), highs);
+    expect(plan.assignments).toEqual([{ recipe: 'R', item: 'lamb', store: 'pnp', optionIndex: 0 }]);
+    expect(plan.orders[0].lines.map((l) => l.ingredient.id)).toEqual(['lamb']);
+  });
+});

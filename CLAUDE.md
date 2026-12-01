@@ -18,7 +18,8 @@ Personal meal app for one user (South Africa) with unusual dietary requirements 
 - Each recipe has instructions and ingredients; ingredients link to the scraped prices.
 - Each ingredient has an **ordered list of substitutions, best first** (e.g. Chinese cooking wine → dry sherry → …).
 - A substitution can be **several ingredients together** (e.g. Baharat → its component spices when a shop doesn't stock it).
-- *(inferred)* When pricing at a store, use the best option that store can supply; fall back down the list only when a better option isn't available there.
+- Always use the first choice; switch to a substitution **only when the better option isn't available at that store**, never because the substitution is cheaper (applies to costing and the optimiser).
+- Across stores, pick the cheapest overall combination even if a chosen store has to use a substitution that another store wouldn't need.
 
 ## Core purpose
 - Show how much meals will cost, based on current prices.
