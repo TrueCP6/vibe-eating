@@ -1,6 +1,6 @@
 /**
  * Cheapest way to buy a week's recipes, including delivery fees.
- *   npx tsx scripts/plan.ts red-lentil-dhal:4 baharat-chicken-chickpeas:4
+ *   npx tsx scripts/plan.ts penne-arrabbiata:4 golden-saffron-rice-bake:10
  * (recipe id[:servings]; defaults to every recipe at its own servings)
  */
 import highsLoader from 'highs';

@@ -24,7 +24,7 @@ export interface IngredientDef {
   /** Search term sent to every store (override per store with `searches`). */
   search: string;
   searches?: Partial<Record<StoreId, string>>;
-  /** Every word/phrase here must appear in a product name for it to count. */
+  /** Every word/phrase here must appear in a product name for it to count ("a|b" = either). */
   include?: string[];
   /** A product is ignored if its name contains any of these. */
   exclude?: string[];

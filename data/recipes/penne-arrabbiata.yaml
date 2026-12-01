@@ -1,0 +1,39 @@
+name: Penne all'arrabbiata
+servings: 4
+tags: [pasta, vegetarian, quick]
+source: https://www.recipetineats.com/penne-all-arrabbiata-spicy-tomato-pasta/
+ingredients:
+  - use: { ingredient: penne, amount: 400, unit: g }
+    substitutes:
+      - { ingredient: pasta-spaghetti, amount: 400, unit: g }
+    note: any short or long pasta works
+  - use: { ingredient: salt, amount: 0.5, unit: tbsp }
+    note: for the pasta water (1 tbsp kosher salt)
+  - use: { ingredient: olive-oil, amount: 4, unit: tbsp }
+  - use: { ingredient: garlic, amount: 3, unit: ea, note: cloves, finely minced }
+  - use: { ingredient: red-chilli, amount: 1, unit: ea, note: red cayenne chilli, finely chopped with seeds }
+    substitutes:
+      - { ingredient: chilli-flakes, amount: 0.5, unit: tsp, note: extra, on top of the flakes below }
+    note: de-seed for less heat
+  - use: { ingredient: chilli-flakes, amount: 0.5, unit: tsp }
+    note: start small and add to taste
+  - use: { ingredient: chopped-tomatoes, amount: 800, unit: g }
+    note: canned crushed tomatoes (or whole peeled, mashed)
+  - use: { ingredient: salt, amount: 0.6, unit: tsp }
+    note: 1¼ tsp kosher salt
+  - use: { ingredient: black-pepper, amount: 0.25, unit: tsp }
+  - use: { ingredient: sugar-white, amount: 0.5, unit: tsp }
+    optional: true
+    note: only if the tomatoes taste sour
+  - use: { ingredient: parmesan, amount: 40, unit: g, note: finely grated, to serve }
+  - use: { ingredient: parsley, amount: 2, unit: g, note: finely chopped, to serve }
+    optional: true
+instructions:
+  - Finely chop the chilli, seeds and all.
+  - Heat the oil in a large pot over medium heat. Fry the garlic for about 10 seconds, then add the chilli and chilli flakes and cook about a minute, until the garlic is light golden.
+  - Add the tomatoes, salt and pepper, plus a splash of water swirled round the tins. Bring to a simmer on high, then simmer on medium for 15 minutes. Taste at 10 minutes and add the sugar only if it's sour.
+  - Meanwhile cook the pasta in a large pot of salted boiling water as per the packet.
+  - Just before draining, stir the pasta and scoop out a cup of the starchy water. Drain.
+  - Toss the pasta through the sauce on the heat with ½ cup of the pasta water, adding more if it needs loosening.
+  - Serve straight away with parmesan and parsley.
+notes: Medium-hot. For milder, de-seed or leave out the fresh chilli. Keeps 3–4 days in the fridge.

@@ -1,5 +1,5 @@
 import highsLoader from 'highs';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it } from 'vitest';
 import type { PlanEntry } from './optimizer';
 import { comparePurchases, optimisePurchase } from './optimizer';
@@ -186,8 +186,10 @@ describe('real recipes and prices', () => {
     const catalogue = JSON.parse(readFileSync('data/ingredients.json', 'utf8')) as IngredientDef[];
     const prices = JSON.parse(readFileSync('public/data/prices.json', 'utf8')) as PriceFile;
     const storeTerms = JSON.parse(readFileSync('data/stores.json', 'utf8')) as Record<StoreId, DeliveryTerms>;
-    const recipe = parseRecipe('dhal', readFileSync('data/recipes/red-lentil-dhal.yaml', 'utf8'));
-    const cmp = await comparePurchases([{ recipe, servings: 4 }], new Map(catalogue.map((i) => [i.id, i])), prices, opts, storeTerms, highs);
+    const entries = readdirSync('data/recipes')
+      .filter((f) => f.endsWith('.yaml'))
+      .map((f) => ({ recipe: parseRecipe(f, readFileSync(`data/recipes/${f}`, 'utf8')), servings: 4 }));
+    const cmp = await comparePurchases(entries, new Map(catalogue.map((i) => [i.id, i])), prices, opts, storeTerms, highs);
     expect(cmp.best.feasible).toBe(true);
     for (const s of STORES) if (cmp.singleStore[s].feasible && cmp.singleStore[s].unavailable.length === 0) expect(cmp.best.total).toBeLessThanOrEqual(cmp.singleStore[s].total + 1e-6);
   });

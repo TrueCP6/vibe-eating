@@ -1,0 +1,68 @@
+name: Golden saffron rice bake with baharat-spiced meat
+servings: 10
+tags: [lamb, bake, middle-eastern, batch-cook]
+source: https://www.recipetineats.com/golden-saffron-rice-bake-with-baharat-spiced-meat/
+ingredients:
+  # Spiced meat filling
+  - use: { ingredient: olive-oil, amount: 1.5, unit: tbsp }
+  - use: { ingredient: garlic, amount: 4, unit: ea, note: cloves, finely minced }
+  - use: { ingredient: onions, amount: 1, unit: ea, note: finely diced }
+  - use: { ingredient: lamb-mince, amount: 750, unit: g }
+    substitutes:
+      - { ingredient: beef-mince, amount: 750, unit: g }
+  - use: { ingredient: baharat, amount: 2.5, unit: tbsp }
+    substitutes:
+      # Approximate Lebanese seven-spice blend (allspice- and cinnamon-led), 2½ tbsp total
+      - - { ingredient: allspice, amount: 2, unit: tsp }
+        - { ingredient: black-pepper, amount: 1.5, unit: tsp }
+        - { ingredient: ground-cinnamon, amount: 1.5, unit: tsp }
+        - { ingredient: ground-cumin, amount: 1, unit: tsp }
+        - { ingredient: ground-coriander, amount: 1, unit: tsp }
+        - { ingredient: ground-nutmeg, amount: 0.5, unit: tsp }
+  - use: { ingredient: ground-cumin, amount: 2, unit: tsp }
+  - use: { ingredient: salt, amount: 1, unit: tsp }
+    note: 2 tsp kosher salt
+  - use: { ingredient: cayenne-pepper, amount: 0.5, unit: tsp }
+    optional: true
+    note: for subtle warmth
+  - use: { ingredient: tomato-paste, amount: 3, unit: tbsp }
+  - use: { ingredient: eggplant, amount: 250, unit: g, note: 1 small, skin on, 1 cm cubes }
+    substitutes:
+      - { ingredient: baby-marrow, amount: 250, unit: g }
+  # Golden rice
+  - use: { ingredient: basmati-rice, amount: 3, unit: cup }
+  - use: { ingredient: salt, amount: 0.5, unit: tbsp }
+    note: for the rice water (1 tbsp kosher salt)
+  - use: { ingredient: saffron, amount: 0.5, unit: tsp, note: threads }
+  - use: { ingredient: plain-yoghurt, amount: 1.5, unit: cup, note: full fat, unsweetened }
+  - use: { ingredient: eggs-large, amount: 2, unit: ea }
+  - use: { ingredient: olive-oil, amount: 0.25, unit: cup }
+  - use: { ingredient: salt, amount: 0.5, unit: tsp }
+    note: 1 tsp kosher salt
+  # Layering
+  - use: { ingredient: pine-nuts, amount: 0.25, unit: cup }
+    substitutes:
+      - { ingredient: flaked-almonds, amount: 0.25, unit: cup }
+  - use: { ingredient: olive-oil, amount: 2.5, unit: tbsp, note: to drizzle }
+  # Serving
+  - use: { ingredient: plain-yoghurt, amount: 3, unit: cup }
+    substitutes:
+      - { ingredient: sour-cream, amount: 3, unit: cup }
+    note: the original serves it with 3 batches of Lemon Yogurt Sauce (separate recipe on the source site); plain yoghurt also works
+  - use: { ingredient: fresh-coriander, amount: 5, unit: g, note: roughly chopped }
+    optional: true
+  - use: { ingredient: pine-nuts, amount: 1, unit: tbsp, note: toasted, chopped }
+    optional: true
+instructions:
+  - Heat the oven to 200 °C (180 °C fan).
+  - Toast the pine nuts in a large non-stick pan over medium heat for about a minute until golden in spots. Set aside.
+  - In the same pan, heat the oil on high. Cook the onion and garlic 1½ minutes, add the lamb and cook about 5 minutes, breaking it up, until no longer red.
+  - Add the baharat, cumin and salt (and cayenne) for a minute, then the tomato paste, then the eggplant.
+  - Add 1½ cups water, bring to a rapid simmer, then simmer on medium-high about 8 minutes, stirring often, until thick and the eggplant is mostly cooked.
+  - Grind the saffron to a powder, add 2 tbsp boiling water and leave at least 5 minutes.
+  - Boil the rice in plenty of salted water for 5 minutes only, then drain well — it will be part-cooked.
+  - Whisk the yoghurt, saffron water, olive oil, eggs and salt in a large bowl, then mix the rice through.
+  - In a 23 × 33 cm dish, spread half the rice, then all the meat, the pine nuts, and the rest of the rice on top.
+  - Drizzle with oil and bake 50 minutes until golden and crisp at the edges.
+  - Rest 10 minutes, then cut and serve with the yoghurt sauce.
+notes: Serves 8–10. Can be assembled the day before (don't drizzle or bake); refrigerate, then drizzle and bake as normal. Leftovers keep 3 days. The baharat substitute is an approximate seven-spice blend, not the source's own mix.

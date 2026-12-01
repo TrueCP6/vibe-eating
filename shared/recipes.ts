@@ -17,6 +17,8 @@ export type IngredientOption = Component[];
 export interface RecipeItem {
   options: IngredientOption[];
   note?: string;
+  /** Optional ingredient (e.g. a garnish): shown, but not costed or bought. */
+  optional?: boolean;
 }
 
 export interface Recipe {
@@ -27,6 +29,8 @@ export interface Recipe {
   ingredients: RecipeItem[];
   instructions: string[];
   notes?: string;
+  /** Where the recipe came from. */
+  source?: string;
 }
 
 type RawComponent = Component | Component[];
@@ -34,6 +38,7 @@ interface RawItem {
   use: RawComponent;
   substitutes?: RawComponent[];
   note?: string;
+  optional?: boolean;
 }
 
 const asList = (c: RawComponent): Component[] => (Array.isArray(c) ? c : [c]);
@@ -47,6 +52,7 @@ export function parseRecipe(id: string, text: string): Recipe {
     ingredients: RawItem[];
     instructions: string[] | string;
     notes?: string;
+    source?: string;
   };
   return {
     id,
@@ -56,9 +62,11 @@ export function parseRecipe(id: string, text: string): Recipe {
     ingredients: (raw.ingredients ?? []).map((i) => ({
       options: [asList(i.use), ...(i.substitutes ?? []).map(asList)],
       ...(i.note ? { note: i.note } : {}),
+      ...(i.optional ? { optional: true } : {}),
     })),
     instructions: Array.isArray(raw.instructions) ? raw.instructions : [raw.instructions],
     ...(raw.notes ? { notes: raw.notes } : {}),
+    ...(raw.source ? { source: raw.source } : {}),
   };
 }
 

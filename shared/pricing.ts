@@ -14,7 +14,8 @@ const lc = (s: string) => s.toLowerCase();
 
 export function matchesIngredient(p: Product, ing: IngredientDef): boolean {
   const name = lc(p.name);
-  if (ing.include?.some((w) => !name.includes(lc(w)))) return false;
+  // Each include term must match; "a|b" means either word will do (e.g. "oregano|origanum").
+  if (ing.include?.some((w) => !lc(w).split('|').some((alt) => name.includes(alt)))) return false;
   if (ing.exclude?.some((w) => name.includes(lc(w)))) return false;
   // A liquid can't stand in for a solid (lemon juice vs lemons) unless the
   // ingredient explicitly gives a density to convert between them.
@@ -145,12 +146,12 @@ export function itemLabel(item: RecipeItem, ingredients: Map<string, IngredientD
 export function costRecipe(recipe: Recipe, ingredients: Map<string, IngredientDef>, prices: PriceFile | undefined, opts: PriceOptions, servings = recipe.servings): RecipeStoreCost[] {
   const scale = servings / recipe.servings;
   return STORES.map((store) => {
-    const items = recipe.ingredients.map((item) => resolveItem(item, store, ingredients, prices, opts, scale));
+    const items = recipe.ingredients.map((item) => (item.optional ? undefined : resolveItem(item, store, ingredients, prices, opts, scale)));
     return {
       store,
       items,
       total: items.reduce((a, r) => a + (r?.cost ?? 0), 0),
-      missing: recipe.ingredients.filter((_, i) => !items[i]).map((item) => itemLabel(item, ingredients)),
+      missing: recipe.ingredients.filter((item, i) => !item.optional && !items[i]).map((item) => itemLabel(item, ingredients)),
       substituted: items.filter((r) => r && r.optionIndex > 0).length,
     };
   });
@@ -185,6 +186,7 @@ export function buildBaskets(entries: { recipe: Recipe; servings: number }[], in
     for (const { recipe, servings } of entries) {
       const scale = servings / recipe.servings;
       for (const item of recipe.ingredients) {
+        if (item.optional) continue;
         const r = resolveItem(item, store, ingredients, prices, opts, scale);
         if (!r) {
           missing.push(`${itemLabel(item, ingredients)} (${recipe.name})`);

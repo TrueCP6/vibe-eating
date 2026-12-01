@@ -86,6 +86,7 @@ export async function optimisePurchase(
   for (const { recipe, servings } of entries) {
     const scale = servings / recipe.servings;
     for (const item of recipe.ingredients) {
+      if (item.optional) continue; // garnishes etc. aren't bought
       const per: Slot['per'] = {};
       for (const s of stores) {
         const r = resolveItem(item, s, ingredients, prices, opts, scale);

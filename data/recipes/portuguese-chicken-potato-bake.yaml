@@ -1,0 +1,46 @@
+name: One-pan Portuguese chicken & potatoes
+servings: 5
+tags: [chicken, traybake, gluten-free]
+source: https://www.recipetineats.com/one-pan-portuguese-chicken-and-potato-bake/
+ingredients:
+  - use: { ingredient: chicken-thighs, amount: 5, unit: ea, note: bone-in, skin-on, about 1.2 kg }
+    substitutes:
+      - { ingredient: chicken-drumsticks, amount: 1.2, unit: kg, note: use a bit more seasoning }
+      - { ingredient: chicken-breast, amount: 1, unit: kg, note: add for the last 15 min, then grill to colour }
+  # Portuguese seasoning (for the chicken)
+  - use: { ingredient: paprika, amount: 3.5, unit: tsp }
+    note: sweet or smoked
+  - use: { ingredient: garlic-powder, amount: 1.5, unit: tsp }
+    substitutes:
+      - { ingredient: garlic, amount: 3, unit: ea, note: cloves, crushed }
+  - use: { ingredient: dried-oregano, amount: 1.5, unit: tsp }
+  - use: { ingredient: ground-coriander, amount: 0.5, unit: tsp }
+  - use: { ingredient: cayenne-pepper, amount: 0.25, unit: tsp }
+    optional: true
+    note: for faint heat
+  - use: { ingredient: brown-sugar, amount: 1, unit: tbsp, note: packed }
+  - use: { ingredient: salt, amount: 0.4, unit: tsp }
+    note: ¾ tsp kosher salt
+  - use: { ingredient: olive-oil, amount: 1.5, unit: tbsp }
+  - use: { ingredient: lemons, amount: 0.5, unit: ea, note: 1½ tbsp juice }
+    substitutes:
+      - { ingredient: apple-cider-vinegar, amount: 1.5, unit: tbsp, note: or white/red wine vinegar }
+  # Potato bake
+  - use: { ingredient: potatoes, amount: 700, unit: g, note: waxy, skin on, 5 mm slices }
+  - use: { ingredient: red-onion, amount: 1, unit: ea, note: large, in wedges }
+  - use: { ingredient: red-pepper, amount: 1, unit: ea, note: large, in 3.5 cm squares }
+  - use: { ingredient: garlic, amount: 6, unit: ea, note: cloves, crushed }
+  - use: { ingredient: dried-oregano, amount: 2, unit: tsp }
+  - use: { ingredient: salt, amount: 0.5, unit: tsp }
+    note: 1 tsp kosher salt
+  - use: { ingredient: black-pepper, amount: 0.25, unit: tsp }
+  - use: { ingredient: olive-oil, amount: 2.5, unit: tbsp }
+  - use: { ingredient: lemons, amount: 1, unit: ea, note: 3 tbsp juice }
+instructions:
+  - Heat the oven to 200 °C (180 °C fan).
+  - Toss all the potato-bake ingredients in a large baking dish, separating the potato slices. Bake 25 minutes.
+  - Meanwhile mix the seasoning ingredients in a bowl and coat the chicken in it.
+  - Sit the chicken on the potatoes, tucking loose skin underneath.
+  - Bake 40 minutes more, until the chicken is golden and cooked through (76 °C inside).
+  - Serve with the lemony, garlicky pan juices — bread for mopping is a good idea.
+notes: If the potatoes need longer, cover the chicken loosely with foil and return the dish to the oven. Leftovers keep 3 days in the fridge or 3 months frozen.

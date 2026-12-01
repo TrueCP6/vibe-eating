@@ -53,3 +53,7 @@ describe('pricing', () => {
     expect(pickProduct(prices, milk, 'checkers', { usePromos: true, pins: {} })?.perBase).toBeCloseTo(0.0125);
   });
 });
+
+describe('naming quirks', () => {
+  it('reads "Single Red Pepper" as one item', () => expect(parseSize('Single Red Pepper')).toEqual({ qty: 1, unit: 'ea' }));
+});

@@ -39,6 +39,7 @@ export function parseSize(name: string): Size | undefined {
 
   const each = n.match(/(\d+)\s*(?:'s|s\b|pack|pk|pc|pcs|piece|pieces|eggs|ea|each|units?|bags|sachets|rolls)\b/i);
   if (each) return { qty: num(each[1]), unit: 'ea' };
+  if (/\bsingle\b/i.test(n)) return { qty: 1, unit: 'ea' };
   const xEach = n.match(/\bx\s*(\d+)\b/i);
   if (xEach) return { qty: num(xEach[1]), unit: 'ea' };
 
