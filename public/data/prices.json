@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-01T14:34:43.372Z",
+ "generatedAt": "2026-12-01T14:41:44.157Z",
  "stores": {
   "pnp": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:14:12.377Z",
-   "stockCheckedAt": "2026-12-01T14:33:25.889Z",
-   "products": 59,
+   "stockCheckedAt": "2026-12-01T14:45:11.082Z",
+   "products": 720,
    "branch": "Pick n Pay Claremont"
   },
   "woolworths": {
@@ -1040,8 +1040,8 @@
      "brand": "PICK N PAY",
      "price": 50.99399999999999,
      "size": {
-      "qty": 4,
-      "unit": "ea"
+      "qty": 600,
+      "unit": "g"
      },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-live-well-skinless-chicken-breast-4-pack/p/000000000000375846_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h73/hc1/62801195008030/silo-product-image-v2-23Jun2026-060033-6001007170806-Straight_on-440601-623_400Wx400H",
@@ -1054,8 +1054,8 @@
      "brand": "PICK N PAY",
      "price": 169.98,
      "size": {
-      "qty": 12,
-      "unit": "ea"
+      "qty": 2000,
+      "unit": "g"
      },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-skinless-chicken-fillet-breast-12-pack/p/000000000000270445_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2c/h4d/62801225547806/silo-product-image-v2-23Jun2026-060033-6001000800397-Straight_on-440589-736_400Wx400H",
@@ -1068,8 +1068,8 @@
      "brand": "PICK N PAY",
      "price": 47.99399999999999,
      "size": {
-      "qty": 4,
-      "unit": "ea"
+      "qty": 600,
+      "unit": "g"
      },
      "url": "https://www.pnp.co.za/All-Products/Frozen-Food/Frozen-Chicken/Frozen-Chicken-Portions/pnp-breast-fillet-frozen-chicken-4-pack/p/000000000001047577_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha3/h1c/83309672529950/silo-product-image-v2-29Oct2026-060022-6009242280953-Straight_on-480092-104_400Wx400H",
@@ -1082,8 +1082,8 @@
      "brand": "PICK N PAY",
      "price": 53.27112,
      "size": {
-      "qty": 4,
-      "unit": "ea"
+      "qty": 888,
+      "unit": "g"
      },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-chicken-breasts-4-pack/p/000000000000270430_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h46/h6b/12142382612510/silo-product-image-v2-23May2025-180031-6001000800243-Straight_on-326707-15_400Wx400H",
@@ -1096,12 +1096,12 @@
      "brand": "PICK N PAY",
      "price": 47.8716,
      "size": {
-      "qty": 3,
-      "unit": "ea"
+      "qty": 840,
+      "unit": "g"
      },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/no-name-chicken-breasts-3-pack/p/000000000000270449_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h50/h3b/12509215653918/silo-product-image-v2-13Jun2025-180040-6001000800434-Straight_on-330234-108_400Wx400H",
-     "inStock": true
+     "inStock": false
     },
     {
      "store": "pnp",
@@ -1110,8 +1110,8 @@
      "brand": "PICK N PAY",
      "price": 87.09330000000001,
      "size": {
-      "qty": 4,
-      "unit": "ea"
+      "qty": 670,
+      "unit": "g"
      },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-live-well-free-range-skinless-breast-fillets-4-pack/p/000000000000661834_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h87/h7b/12142065057822/silo-product-image-v2-23May2025-180028-6001007295172-Straight_on-326747-5_400Wx400H",
@@ -1463,6 +1463,10 @@
      "name": "PnP Chicken 4 Thighs & 4 Drumsticks",
      "brand": "PICK N PAY",
      "price": 71.71565999999999,
+     "size": {
+      "qty": 834,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-chicken-4-thighs-4-drumsticks/p/000000000000270438_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h0a/h45/68310796173342/silo-product-image-v2-26Aug2026-060044-6001000800328-Straight_on-460530-56_400Wx400H",
      "inStock": true
@@ -1474,8 +1478,8 @@
      "brand": "PICK N PAY",
      "price": 43.995,
      "size": {
-      "qty": 4,
-      "unit": "ea"
+      "qty": 500,
+      "unit": "g"
      },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-chicken-thighs-4-pack/p/000000000000270485_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h74/h16/12142030848030/silo-product-image-v2-23May2025-180028-6001000800793-Straight_on-326779-1_400Wx400H",
@@ -1503,8 +1507,8 @@
      "brand": "PICK N PAY",
      "price": 69.83417999999999,
      "size": {
-      "qty": 10,
-      "unit": "ea"
+      "qty": 582,
+      "unit": "g"
      },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-live-well-deboned-skinless-chicken-thighs-10-pack/p/000000000000270513_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd6/hbf/62801196646430/silo-product-image-v2-23Jun2026-060033-6001000801073-Straight_on-440593-622_400Wx400H",
@@ -1544,6 +1548,10 @@
      "name": "PnP 4 Drum & 4 Thighs Frozen Chicken",
      "brand": "PICK N PAY",
      "price": 69.59129999999999,
+     "size": {
+      "qty": 870,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Frozen-Food/Frozen-Chicken/Frozen-Chicken-Portions/pnp-4-drum-4-thighs-frozen-chicken/p/000000000001047580_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h0e/h39/83309689241630/silo-product-image-v2-29Oct2026-060027-6009242280526-Straight_on-480234-130_400Wx400H",
      "inStock": true
@@ -1554,6 +1562,10 @@
      "name": "PnP Free Range Chicken 4 Drumsticks & 4 Thighs",
      "brand": "PICK N PAY",
      "price": 86.67212,
+     "size": {
+      "qty": 788,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-free-range-chicken-4-drumsticks-4-thighs/p/000000000000584518_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5d/hb6/12142566211614/silo-product-image-v2-23May2025-180031-6001007280437-Straight_on-326739-16_400Wx400H",
      "inStock": true
@@ -1564,6 +1576,10 @@
      "name": "PnP Live Well 4 Drumsticks & 4 Thighs Skinless Chicken",
      "brand": "PICK N PAY",
      "price": 73.47332,
+     "size": {
+      "qty": 668,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-live-well-4-drumsticks-4-thighs-skinless-chicken/p/000000000000545056_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1f/h83/11128368463902/silo-product-image-v2-16Mar2023-190155-6001007267223-Straight_on-111710-14402_400Wx400H",
      "inStock": true
@@ -5018,7 +5034,7 @@
      },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Onions%2C-Celery-%26-Leeks/pnp-onions-2kg/p/000000000000149694_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc7/h5a/52595325763614/silo-product-image-v2-03Jun2026-180116-6001007022044-Straight_on-434750-312_400Wx400H",
-     "inStock": true
+     "inStock": false
     },
     {
      "store": "pnp",
@@ -5411,7 +5427,7 @@
      },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Onions%2C-Celery-%26-Leeks/pnp-onions-2kg/p/000000000000149694_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc7/h5a/52595325763614/silo-product-image-v2-03Jun2026-180116-6001007022044-Straight_on-434750-312_400Wx400H",
-     "inStock": true
+     "inStock": false
     },
     {
      "store": "pnp",
@@ -27392,8 +27408,8 @@
      "brand": "PICK N PAY",
      "price": 59.56923,
      "size": {
-      "qty": 6,
-      "unit": "ea"
+      "qty": 677,
+      "unit": "g"
      },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-chicken-drumsticks-6-pack/p/000000000000270413_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h0d/h9d/68310996385822/silo-product-image-v2-26Aug2026-060103-6001000800076-Straight_on-460528-128_400Wx400H",
@@ -27405,6 +27421,10 @@
      "name": "PnP Chicken 4 Thighs & 4 Drumsticks",
      "brand": "PICK N PAY",
      "price": 71.71565999999999,
+     "size": {
+      "qty": 834,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-chicken-4-thighs-4-drumsticks/p/000000000000270438_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h0a/h45/68310796173342/silo-product-image-v2-26Aug2026-060044-6001000800328-Straight_on-460530-56_400Wx400H",
      "inStock": true
@@ -27430,8 +27450,8 @@
      "brand": "PICK N PAY",
      "price": 48.869249999999994,
      "size": {
-      "qty": 6,
-      "unit": "ea"
+      "qty": 575,
+      "unit": "g"
      },
      "url": "https://www.pnp.co.za/All-Products/Frozen-Food/Frozen-Chicken/Frozen-Chicken-Portions/pnp-drumstick-frozen-chicken-6-pack/p/000000000001047579_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf0/h4f/83309671481374/silo-product-image-v2-29Oct2026-060022-6009242280519-Straight_on-480088-108_400Wx400H",
@@ -27481,6 +27501,10 @@
      "name": "PnP Free Range Chicken 4 Drumsticks & 4 Thighs",
      "brand": "PICK N PAY",
      "price": 86.67212,
+     "size": {
+      "qty": 788,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-free-range-chicken-4-drumsticks-4-thighs/p/000000000000584518_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5d/hb6/12142566211614/silo-product-image-v2-23May2025-180031-6001007280437-Straight_on-326739-16_400Wx400H",
      "inStock": true
@@ -27491,6 +27515,10 @@
      "name": "PnP Live Well 4 Drumsticks & 4 Thighs Skinless Chicken",
      "brand": "PICK N PAY",
      "price": 73.47332,
+     "size": {
+      "qty": 668,
+      "unit": "g"
+     },
      "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Poultry/Fresh-Chicken-Portions/pnp-live-well-4-drumsticks-4-thighs-skinless-chicken/p/000000000000545056_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1f/h83/11128368463902/silo-product-image-v2-16Mar2023-190155-6001007267223-Straight_on-111710-14402_400Wx400H",
      "inStock": true

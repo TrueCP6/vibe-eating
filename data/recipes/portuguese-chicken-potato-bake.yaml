@@ -3,7 +3,7 @@ servings: 5
 tags: [chicken, traybake, gluten-free]
 source: https://www.recipetineats.com/one-pan-portuguese-chicken-and-potato-bake/
 ingredients:
-  - use: { ingredient: chicken-thighs, amount: 5, unit: ea, note: bone-in, skin-on, about 1.2 kg }
+  - use: { ingredient: chicken-thighs, amount: 1.2, unit: kg, note: bone-in, skin-on (5 large or about 9 average SA thighs) }
     substitutes:
       - { ingredient: chicken-drumsticks, amount: 1.2, unit: kg, note: use a bit more seasoning }
       - { ingredient: chicken-breast, amount: 1, unit: kg, note: add for the last 15 min, then grill to colour }

@@ -17,6 +17,8 @@ interface PnpProduct {
   potentialPromotions?: { promotionTextMessage?: string }[];
   images?: { format: string; url: string }[];
   stock?: { stockLevelStatus?: string };
+  /** Sold by average weight (fresh meat etc.): value in kg, e.g. 0.5 for "avg weight: 500g". */
+  averageWeight?: { value?: number };
 }
 
 export async function searchPnp(query: string, limit: number): Promise<Product[]> {
@@ -36,7 +38,8 @@ export async function searchPnp(query: string, limit: number): Promise<Product[]
         wasPrice: old && old > p.price!.value ? old : undefined,
         promo,
         promoPrice: parsePromoPrice(promo),
-        size: parseSize(p.name),
+        // "4 Pack" of chicken thighs is priced for its average weight, not per piece.
+        size: p.averageWeight?.value ? { qty: Math.round(p.averageWeight.value * 1000), unit: 'g' as const } : parseSize(p.name),
         url: p.url ? `https://www.pnp.co.za${p.url}` : undefined,
         image: p.images?.find((i) => i.format === 'product')?.url,
         inStock: p.stock?.stockLevelStatus ? p.stock.stockLevelStatus !== 'outOfStock' : undefined,
