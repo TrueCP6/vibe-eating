@@ -5,7 +5,8 @@
  * Decisions
  *   y[s]     1 if we place an order with store s
  *   x[k,s]   1 if recipe slot k is bought at store s (using the best option s stocks)
- *   n[s,p]   whole packs of product p bought at store s (any mix of pack sizes that match)
+ *   n[s,p]   whole packs of product p bought at store s (any mix of pack sizes for perishables;
+ *            only the best-value pack per kg/L/item for non-perishables, which keep)
  *   t[s,j]   1 if store s's order falls in delivery-fee tier j
  *   u[s]     rand of other groceries added to reach store s's minimum order / fee tier
  *
@@ -16,7 +17,7 @@
  */
 import type { Highs } from 'highs';
 import type { PriceOptions, ProductPick, ResolvedItem } from './pricing';
-import { candidateProducts, effectivePrice, itemLabel, resolveItem } from './pricing';
+import { effectivePrice, itemLabel, purchaseOptions, resolveItem } from './pricing';
 import type { Recipe } from './recipes';
 import type { DeliveryTerms, IngredientDef, PriceFile, StoreId } from './types';
 import { STORES } from './types';
@@ -115,7 +116,7 @@ export async function optimisePurchase(
   for (const slot of slots)
     for (const [s, r] of Object.entries(slot.per) as [StoreId, ResolvedItem][])
       for (const c of r.components)
-        if (!packInfo.get(s)!.has(c.ingredient.id)) packInfo.get(s)!.set(c.ingredient.id, { ingredient: c.ingredient, picks: candidateProducts(prices, c.ingredient, s, opts) });
+        if (!packInfo.get(s)!.has(c.ingredient.id)) packInfo.get(s)!.set(c.ingredient.id, { ingredient: c.ingredient, picks: purchaseOptions(prices, c.ingredient, s, opts) });
 
   const ingIndex = new Map<string, number>();
   for (const m of packInfo.values()) for (const id of m.keys()) if (!ingIndex.has(id)) ingIndex.set(id, ingIndex.size);

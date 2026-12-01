@@ -42,6 +42,7 @@ export default function SettingsPage() {
     name: newIng.name,
     unit: newIng.unit,
     search: newIng.search || newIng.name,
+    perishable: true,
     ...(newIng.include ? { include: split(newIng.include) } : {}),
     ...(newIng.exclude ? { exclude: split(newIng.exclude) } : {}),
     ...(newIng.tags ? { tags: split(newIng.tags) } : {}),

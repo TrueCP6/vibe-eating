@@ -16,7 +16,7 @@ describe('recipes in data/recipes', () => {
   });
 });
 
-const ing = (id: string): IngredientDef => ({ id, name: id, unit: 'g', search: id });
+const ing = (id: string): IngredientDef => ({ id, name: id, unit: 'g', search: id, perishable: true });
 const ingredients = new Map(['baharat', 'cumin', 'coriander', 'wine', 'sherry', 'mirin'].map((id) => [id, ing(id)]));
 const prod = (store: StoreId, id: string, price: number, grams: number): Product => ({ store, id, name: id, price, size: { qty: grams, unit: 'g' } });
 

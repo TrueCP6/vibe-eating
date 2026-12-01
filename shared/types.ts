@@ -37,6 +37,11 @@ export interface IngredientDef {
    * items (1 = whole eggs/tins/onions, 0.5 = halves). Needs perEach unless unit is 'ea'.
    */
   roundUp?: number;
+  /**
+   * false = keeps for months (oil, rice, spices, tins…): buy the best-value pack
+   * (lowest price per kg/L/item) rather than the cheapest way to cover the amount.
+   */
+  perishable: boolean;
   tags?: string[];
 }
 

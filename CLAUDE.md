@@ -21,6 +21,7 @@ Personal meal app for one user (South Africa) with unusual dietary requirements 
 - A substitution can be **several ingredients together** (e.g. Baharat → its component spices when a shop doesn't stock it).
 - Always use the first choice; switch to a substitution **only when the better option isn't available at that store**, never because the substitution is cheaper (applies to costing and the optimiser).
 - **Indivisible ingredients**: when servings are scaled, amounts round **up** to whole items: eggs, tins (chopped tomatoes, chickpeas), garlic cloves, onions, red onions, red pepper, fresh chillies, fresh tomatoes, carrots, bananas, apples, chicken thighs/drumsticks (pieces); lemons round up to halves. Everything weighed or poured (dairy, mince, chicken breast, potatoes, grains, pasta, oils, spices, herbs, nuts, tomato paste, eggplant, baby marrow…) stays divisible.
+- **Perishable or not** is stored for every ingredient. Non-perishables: buy the **best-value pack** (lowest price per kg/L/item), not the least amount (e.g. 1 L olive oil instead of 500 ml if it's cheaper per litre). Perishables: buy the least that covers the need.
 - Across stores, pick the cheapest overall combination even if a chosen store has to use a substitution that another store wouldn't need.
 
 ## Core purpose

@@ -64,6 +64,18 @@ export interface ProductPick {
   pinned: boolean;
 }
 
+/**
+ * Products the optimiser may buy for an ingredient: every candidate for
+ * perishables (buy as little as possible), only the best value per unit for
+ * non-perishables (the rest keeps). Ties go to the smaller pack.
+ */
+export function purchaseOptions(prices: PriceFile | undefined, ing: IngredientDef, store: StoreId, opts: PriceOptions): ProductPick[] {
+  const all = candidateProducts(prices, ing, store, opts);
+  if (ing.perishable !== false || all.length < 2) return all;
+  const best = all.reduce((a, b) => (b.perBase < a.perBase - 1e-12 || (Math.abs(b.perBase - a.perBase) <= 1e-12 && b.pack < a.pack) ? b : a));
+  return [best];
+}
+
 /** Best product for an ingredient at one store: pinned, else cheapest per unit among matches. */
 export function pickProduct(prices: PriceFile | undefined, ing: IngredientDef, store: StoreId, opts: PriceOptions): ProductPick | undefined {
   const list = prices?.ingredients[ing.id]?.[store] ?? [];

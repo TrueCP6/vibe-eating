@@ -15,7 +15,7 @@ beforeAll(async () => {
 });
 
 const opts = { usePromos: false, pins: {} };
-const ing = (id: string): IngredientDef => ({ id, name: id, unit: 'g', search: id });
+const ing = (id: string): IngredientDef => ({ id, name: id, unit: 'g', search: id, perishable: true });
 const prod = (store: StoreId, id: string, price: number, grams: number): Product => ({ store, id: `${store}-${id}`, name: id, price, size: { qty: grams, unit: 'g' } });
 const terms = (over: Partial<Record<StoreId, Partial<DeliveryTerms>>> = {}): Record<StoreId, DeliveryTerms> =>
   Object.fromEntries(STORES.map((s) => [s, { service: s, minOrder: 0, feeTiers: [{ minSubtotal: 0, fee: 40 }], ...over[s] }])) as Record<StoreId, DeliveryTerms>;
@@ -292,5 +292,29 @@ describe('stock', () => {
     prices.ingredients.a.pnp![0].inStock = false;
     const plan = await optimisePurchase([{ recipe: recipeOf({ a: 100 }), servings: 1 }], ingredients, prices, { usePromos: false, pins: { a: { pnp: 'pnp-a' } } }, terms(), highs);
     expect(plan.orders[0].lines[0].pick.product.id).toBe('pnp-a2');
+  });
+});
+
+describe('perishables', () => {
+  it('buys the best-value pack of a non-perishable, the cheapest cover of a perishable', async () => {
+    // Need 500 g. Packs: 500 g for R60 (R120/kg) or 1 kg for R100 (R100/kg).
+    const build = (perishable: boolean) => {
+      const { ingredients, prices } = setup({ a: { pnp: [60, 500] } });
+      prices.ingredients.a.pnp!.push(prod('pnp', 'a-1kg', 100, 1000));
+      ingredients.set('a', { ...ingredients.get('a')!, perishable });
+      return { ingredients, prices };
+    };
+    const entries = [{ recipe: recipeOf({ a: 500 }), servings: 1 }];
+    const p1 = build(true);
+    const fresh = await optimisePurchase(entries, p1.ingredients, p1.prices, opts, terms(), highs);
+    expect(fresh.orders[0].lines.map((l) => [l.pick.product.id, l.packs])).toEqual([['pnp-a', 1]]);
+    const p2 = build(false);
+    const keeps = await optimisePurchase(entries, p2.ingredients, p2.prices, opts, terms(), highs);
+    expect(keeps.orders[0].lines.map((l) => [l.pick.product.id, l.packs])).toEqual([['pnp-a-1kg', 1]]);
+  });
+
+  it('every catalogue ingredient says whether it is perishable', () => {
+    const all: IngredientDef[] = JSON.parse(readFileSync('data/ingredients.json', 'utf8'));
+    for (const i of all) expect(typeof i.perishable, i.id).toBe('boolean');
   });
 });

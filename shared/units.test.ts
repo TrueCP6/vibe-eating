@@ -22,8 +22,8 @@ describe('parseSize', () => {
   it('returns undefined with no size', () => expect(parseSize('Fresh Basil')).toBeUndefined());
 });
 
-const milk: IngredientDef = { id: 'milk', name: 'Milk', unit: 'ml', search: 'milk', include: ['milk'], exclude: ['choc'], density: 1.03 };
-const eggs: IngredientDef = { id: 'eggs', name: 'Eggs', unit: 'ea', search: 'eggs', perEach: 55 };
+const milk: IngredientDef = { id: 'milk', name: 'Milk', unit: 'ml', search: 'milk', include: ['milk'], exclude: ['choc'], density: 1.03, perishable: true };
+const eggs: IngredientDef = { id: 'eggs', name: 'Eggs', unit: 'ea', search: 'eggs', perEach: 55, perishable: true };
 
 describe('conversions', () => {
   it('cups to ml', () => expect(recipeQtyToBase(2, 'cup', milk)).toBe(500));
@@ -78,9 +78,9 @@ describe('product overrides', () => {
 });
 
 describe('indivisible ingredients', () => {
-  const egg: IngredientDef = { id: 'egg', name: 'Egg', unit: 'ea', search: 'egg', perEach: 55, roundUp: 1 };
-  const tin: IngredientDef = { id: 'tin', name: 'Tin', unit: 'g', search: 'tin', perEach: 400, roundUp: 1 };
-  const lemon: IngredientDef = { id: 'lemon', name: 'Lemon', unit: 'g', search: 'lemon', perEach: 110, roundUp: 0.5 };
+  const egg: IngredientDef = { id: 'egg', name: 'Egg', unit: 'ea', search: 'egg', perEach: 55, roundUp: 1, perishable: true };
+  const tin: IngredientDef = { id: 'tin', name: 'Tin', unit: 'g', search: 'tin', perEach: 400, roundUp: 1, perishable: true };
+  const lemon: IngredientDef = { id: 'lemon', name: 'Lemon', unit: 'g', search: 'lemon', perEach: 110, roundUp: 0.5, perishable: true };
 
   it('rounds scaled amounts up to whole items', () => {
     expect(scaledAmount(2, 'ea', 0.6, egg)).toBe(2); // 1.2 eggs -> 2
