@@ -362,7 +362,6 @@
      "name": "Nulaid Extra Large Eggs 18-Pack",
      "brand": "Nulaid",
      "price": 69.99,
-     "wasPrice": 6999,
      "promo": "Now R49.99",
      "promoPrice": 49.99,
      "url": "https://www.checkers.co.za/search?Search=Nulaid%20Extra%20Large%20Eggs%2018-Pack",
@@ -375,7 +374,6 @@
      "name": "Nulaid Large Eggs 18 Pack",
      "brand": "Nulaid",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 18,
       "unit": "ea"
@@ -390,7 +388,6 @@
      "name": "Nulaid Extra Large Eggs 30-Pack",
      "brand": "Nulaid",
      "price": 114.99,
-     "wasPrice": 11499,
      "promo": "Now R104.99",
      "promoPrice": 104.99,
      "url": "https://www.checkers.co.za/search?Search=Nulaid%20Extra%20Large%20Eggs%2030-Pack",
@@ -403,7 +400,6 @@
      "name": "Nulaid Extra Large Eggs 6-Pack",
      "brand": "Nulaid",
      "price": 27.99,
-     "wasPrice": 2799,
      "url": "https://www.checkers.co.za/search?Search=Nulaid%20Extra%20Large%20Eggs%206-Pack",
      "image": "https://catalog.sixty60.co.za/v2/files/6a597149f76689d8c79e2251?width=600&height=600",
      "inStock": true
@@ -414,7 +410,6 @@
      "name": "Nulaid Large Eggs 6 x >51g",
      "brand": "Nulaid",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 6,
       "unit": "ea"
@@ -429,7 +424,6 @@
      "name": "Simple Truth Free-Range Large Eggs 18-Pack",
      "brand": "Simple Truth",
      "price": 79.99,
-     "wasPrice": 7999,
      "promo": "Now R69.99",
      "promoPrice": 69.99,
      "url": "https://www.checkers.co.za/search?Search=Simple%20Truth%20Free-Range%20Large%20Eggs%2018-Pack",
@@ -442,7 +436,6 @@
      "name": "Checkers Housebrand Large Eggs 30 Pack",
      "brand": "Checkers Housebrand",
      "price": 109.99,
-     "wasPrice": 10999,
      "promo": "Now R79.99",
      "promoPrice": 79.99,
      "size": {
@@ -459,7 +452,6 @@
      "name": "Nulaid Grade 1 Large Eggs 30 x >51g",
      "brand": "Nulaid",
      "price": 109.99,
-     "wasPrice": 10999,
      "promo": "Now R99.99",
      "promoPrice": 99.99,
      "size": {
@@ -476,7 +468,6 @@
      "name": "Simple Truth Extra Large Free-Range Eggs 18 Pack",
      "brand": "Simple Truth",
      "price": 89.99,
-     "wasPrice": 8999,
      "promo": "Buy 2 For R149",
      "size": {
       "qty": 18,
@@ -492,7 +483,6 @@
      "name": "Simple Truth Free-Range Extra Large Eggs 6 Pack",
      "brand": "Simple Truth",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 6,
       "unit": "ea"
@@ -507,7 +497,6 @@
      "name": "Nulaid Jumbo Eggs 6 Pack",
      "brand": "Nulaid",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 6,
       "unit": "ea"
@@ -522,7 +511,6 @@
      "name": "Checkers Housebrand Extra Large Eggs 18 Pack",
      "brand": "Checkers Housebrand",
      "price": 69.99,
-     "wasPrice": 6999,
      "promo": "Now R59.99",
      "promoPrice": 59.99,
      "size": {
@@ -874,7 +862,6 @@
      "name": "Parmalat Salted Butter 500g",
      "brand": "Parmalat",
      "price": 99.99,
-     "wasPrice": 9999,
      "promo": "Buy 2 For R139",
      "size": {
       "qty": 500,
@@ -890,7 +877,6 @@
      "name": "Crystal Valley Salted Butter Brick 500g",
      "brand": "Crystal Valley",
      "price": 89.99,
-     "wasPrice": 8999,
      "promo": "Now R79.99",
      "promoPrice": 79.99,
      "size": {
@@ -907,7 +893,6 @@
      "name": "Darling Salted Butter 500g",
      "brand": "Darling",
      "price": 84.99,
-     "wasPrice": 8499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -922,7 +907,6 @@
      "name": "Clover Mooi River Salted Butter 500g",
      "brand": "Clover",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -937,7 +921,6 @@
      "name": "Bonnita Salted Butter 500g",
      "brand": "Bonnita",
      "price": 99.99,
-     "wasPrice": 9999,
      "promo": "Buy 2 For R139",
      "size": {
       "qty": 500,
@@ -953,7 +936,6 @@
      "name": "Fair Cape Dairies Salted Butter 500g",
      "brand": "Fair Cape Dairies",
      "price": 84.99,
-     "wasPrice": 8499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -968,7 +950,6 @@
      "name": "First Choice Traditional Style Salted Butter Brick 500g",
      "brand": "First Choice",
      "price": 89.99,
-     "wasPrice": 8999,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -983,7 +964,6 @@
      "name": "Clover Mooi River Salted Butter 200g",
      "brand": "Clover",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -998,7 +978,6 @@
      "name": "Clover Mini Salted Butter Tubs 72 x 7g",
      "brand": "Clover",
      "price": 214.99,
-     "wasPrice": 21499,
      "size": {
       "qty": 504,
       "unit": "g"
@@ -1013,7 +992,6 @@
      "name": "Lurpak Salted Modified Cultured Butter Spread 500g",
      "brand": "Lurpak",
      "price": 179.99,
-     "wasPrice": 17999,
      "promo": "Now R159.99",
      "promoPrice": 159.99,
      "size": {
@@ -1030,7 +1008,6 @@
      "name": "Lurpak Salted Cultured Butter 100g",
      "brand": "Lurpak",
      "price": 49.99,
-     "wasPrice": 4999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -1045,7 +1022,6 @@
      "name": "Lurpak Salted Cultured Butter 200g",
      "brand": "Lurpak",
      "price": 89.99,
-     "wasPrice": 8999,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -1312,7 +1288,6 @@
      "name": "County Fair Fresh Chicken Breasts Fillets Per kg",
      "brand": "County Fair",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1327,7 +1302,6 @@
      "name": "Farmer's Choice Fresh 12-Piece Chicken Fillets",
      "brand": "Farmer's Choice",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1342,7 +1316,6 @@
      "name": "Farmer's Choice Fresh 6 Piece Chicken Fillets (700g - 1000g)",
      "brand": "Farmer's Choice",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1357,7 +1330,6 @@
      "name": "County Fair Fresh Chicken Breasts Per kg",
      "brand": "County Fair",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1372,7 +1344,6 @@
      "name": "Farmer's Choice Fresh Chicken 12 Piece Mini Fillets Per kg",
      "brand": "Farmer's Choice",
      "price": 109.99,
-     "wasPrice": 10999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1387,7 +1358,6 @@
      "name": "Mom's Food Plain Smoked Chicken Breast Fillets Per KG",
      "brand": "Mom's Food",
      "price": 229.9,
-     "wasPrice": 22990,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1402,7 +1372,6 @@
      "name": "Farmer Brown Naked Frozen Chicken Breast Fillets with Brine-Based Mixture 1kg",
      "brand": "Farmer Brown",
      "price": 99.99,
-     "wasPrice": 9999,
      "promo": "Now R79.99",
      "promoPrice": 79.99,
      "size": {
@@ -1419,7 +1388,6 @@
      "name": "Farmer's Choice Chicken 8 Piece Wings Per Kg",
      "brand": "Farmer's Choice",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1434,7 +1402,6 @@
      "name": "Farmer's Choice Fresh Skinless Chicken Drumsticks & Thighs Per KG",
      "brand": "Farmer's Choice",
      "price": 89.99,
-     "wasPrice": 8999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1449,7 +1416,6 @@
      "name": "Farmer's Choice Fresh Chicken 16 Piece Drumsticks & Wings Per kg",
      "brand": "Farmer's Choice",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1464,7 +1430,6 @@
      "name": "Farmer Brown Nourish Lightly Dusted Crumbed Chicken Breast Fillets 360g",
      "brand": "Farmer Brown",
      "price": 74.99,
-     "wasPrice": 7499,
      "promo": "Now R59.99",
      "promoPrice": 59.99,
      "size": {
@@ -1481,7 +1446,6 @@
      "name": "Simple Truth Free-Range Fresh Chicken Breast Fillets Per KG",
      "brand": "Simple Truth",
      "price": 139.99,
-     "wasPrice": 13999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1788,7 +1752,6 @@
      "name": "Farmer's Choice Fresh Skinless Chicken Drumsticks & Thighs Per KG",
      "brand": "Farmer's Choice",
      "price": 89.99,
-     "wasPrice": 8999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1803,7 +1766,6 @@
      "name": "Farmer's Choice Chicken 8 Piece Thighs Per kg",
      "brand": "Farmer's Choice",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1818,7 +1780,6 @@
      "name": "Simple Truth Free-Range Chicken Thighs Per kg",
      "brand": "Simple Truth",
      "price": 134.99,
-     "wasPrice": 13499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1833,7 +1794,6 @@
      "name": "Farmer's Choice Fresh Drum & Thigh Chicken Individually Wrapped 16-Piece",
      "brand": "Farmer's Choice",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1848,7 +1808,6 @@
      "name": "Farmer's Choice Fresh Chicken 8 Piece Thighs & Drumsticks Per KG (800g - 1000g)",
      "brand": "Farmer's Choice",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1863,7 +1822,6 @@
      "name": "Farmer's Choice Fresh Deboned & Skinless Chicken Thighs Per Kg",
      "brand": "Farmer's Choice",
      "price": 124.99,
-     "wasPrice": 12499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1878,7 +1836,6 @@
      "name": "Farmer's Choice Fresh Chicken 16 Piece Drumsticks & Wings Per kg",
      "brand": "Farmer's Choice",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1893,7 +1850,6 @@
      "name": "Simple Truth Free-Range Skinless Chicken Thighs & Drumsticks Per kg",
      "brand": "Simple Truth",
      "price": 124.99,
-     "wasPrice": 12499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1908,7 +1864,6 @@
      "name": "Simple Truth Free-Range Chicken 4 Drumsticks & 4 Thighs Per kg",
      "brand": "Simple Truth",
      "price": 124.99,
-     "wasPrice": 12499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1923,7 +1878,6 @@
      "name": "Farmer's Choice Chicken Drumsticks 8 Piece Per Kg",
      "brand": "Farmer's Choice",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1938,7 +1892,6 @@
      "name": "Farmer's Choice Chicken 8 Piece Wings Per Kg",
      "brand": "Farmer's Choice",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -1953,7 +1906,6 @@
      "name": "Farmer's Choice Fresh Skinless Chicken Drumsticks & Thighs Per KG",
      "brand": "Farmer's Choice",
      "price": 89.99,
-     "wasPrice": 8999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -3235,7 +3187,6 @@
      "name": "Lean Beef Mince Per KG",
      "brand": "Butchery",
      "price": 154.99,
-     "wasPrice": 15499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -3250,7 +3201,6 @@
      "name": "Lean Beef Mince (300g - 500g)",
      "brand": "Butchery",
      "price": 159.99,
-     "wasPrice": 15999,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -3265,7 +3215,6 @@
      "name": "Extra Lean Beef Mince (450g - 650g)",
      "brand": "Butchery",
      "price": 169.99,
-     "wasPrice": 16999,
      "size": {
       "qty": 650,
       "unit": "g"
@@ -3280,7 +3229,6 @@
      "name": "Beef Bangers Per Kg",
      "brand": "Butchery",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -3295,7 +3243,6 @@
      "name": "Homeburger Beef Burger Patties Per KG (4 Patties)",
      "brand": "Homeburger",
      "price": 139.99,
-     "wasPrice": 13999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -3310,7 +3257,6 @@
      "name": "Beef Goulash Per KG",
      "brand": "Butchery",
      "price": 169.99,
-     "wasPrice": 16999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -3325,7 +3271,6 @@
      "name": "Beef Rump Per kg",
      "brand": "Butchery",
      "price": 236.99,
-     "wasPrice": 23699,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -3340,7 +3285,6 @@
      "name": "Beef Steak Pack Per KG",
      "brand": "Butchery",
      "price": 129.99,
-     "wasPrice": 12999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -3355,7 +3299,6 @@
      "name": "Cattleman Beef Rump Per kg",
      "brand": "Cattleman",
      "price": 189.99,
-     "wasPrice": 18999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -3370,7 +3313,6 @@
      "name": "Tenderised Beef Steak Per kg",
      "brand": "Butchery",
      "price": 149.99,
-     "wasPrice": 14999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -3385,7 +3327,6 @@
      "name": "Beef Potjiekos (600g - 800g)",
      "brand": "Butchery",
      "price": 119.99,
-     "wasPrice": 11999,
      "size": {
       "qty": 800,
       "unit": "g"
@@ -3400,7 +3341,6 @@
      "name": "Beef Sosaties Per kg",
      "brand": "Butchery",
      "price": 119.99,
-     "wasPrice": 11999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -3752,7 +3692,6 @@
      "name": "Tastic Long Grain Parboiled White Rice 2kg",
      "brand": "Tastic",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 2000,
       "unit": "g"
@@ -3767,7 +3706,6 @@
      "name": "Spekko Long Grain Parboiled White Rice 5kg",
      "brand": "Spekko",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 5000,
       "unit": "g"
@@ -3782,7 +3720,6 @@
      "name": "Spekko Long Grain Parboiled White Rice 2kg",
      "brand": "Spekko",
      "price": 42.99,
-     "wasPrice": 4299,
      "promo": "Now R29.99",
      "promoPrice": 29.99,
      "size": {
@@ -3799,7 +3736,6 @@
      "name": "Tastic Long Grain Parboiled White Rice 10kg",
      "brand": "Tastic",
      "price": 199.99,
-     "wasPrice": 19999,
      "size": {
       "qty": 10000,
       "unit": "g"
@@ -3814,7 +3750,6 @@
      "name": "Tastic Long Grain Parboiled White Rice 5kg",
      "brand": "Tastic",
      "price": 104.99,
-     "wasPrice": 10499,
      "size": {
       "qty": 5000,
       "unit": "g"
@@ -3829,7 +3764,6 @@
      "name": "Tastic Long Grain Parboiled White Rice 500g",
      "brand": "Tastic",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -3844,7 +3778,6 @@
      "name": "Tastic Long Grain Bonnet White Rice 1kg",
      "brand": "Tastic",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -3859,7 +3792,6 @@
      "name": "Spekko Long Grain Parboiled White Rice 10kg",
      "brand": "Spekko",
      "price": 189.99,
-     "wasPrice": 18999,
      "size": {
       "qty": 10000,
       "unit": "g"
@@ -3874,7 +3806,6 @@
      "name": "Spekko Long Grain White Rice 2kg",
      "brand": "Spekko",
      "price": 42.99,
-     "wasPrice": 4299,
      "promo": "Now R29.99",
      "promoPrice": 29.99,
      "size": {
@@ -3891,7 +3822,6 @@
      "name": "Tastic Jasmine Long Grain White Rice 1kg",
      "brand": "Tastic",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -3906,7 +3836,6 @@
      "name": "Tastic Soft & Absorbing Long Grain White Rice 2kg",
      "brand": "Tastic",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 2000,
       "unit": "g"
@@ -3921,7 +3850,6 @@
      "name": "Spekko Long Grain Parboiled White Rice 1kg",
      "brand": "Spekko",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -4278,7 +4206,6 @@
      "name": "Fatti's & Moni's Spaghetti Pasta 500g",
      "brand": "Fatti's & Moni's",
      "price": 19.99,
-     "wasPrice": 1999,
      "promo": "Buy 2 For R30",
      "size": {
       "qty": 500,
@@ -4294,7 +4221,6 @@
      "name": "Mr. Pasta Spaghetti 500g",
      "brand": "Mr. Pasta",
      "price": 16.99,
-     "wasPrice": 1699,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -4309,7 +4235,6 @@
      "name": "Monteverde Spaghetti Pasta 500g",
      "brand": "Monteverde",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -4324,7 +4249,6 @@
      "name": "Toscana Spaghetti Pasta 500g",
      "brand": "Toscana",
      "price": 19.99,
-     "wasPrice": 1999,
      "promo": "Buy 3 For R49",
      "size": {
       "qty": 500,
@@ -4340,7 +4264,6 @@
      "name": "Barilla Pasta Spaghetti 500g",
      "brand": "Barilla",
      "price": 49.99,
-     "wasPrice": 4999,
      "promo": "Now R39.99",
      "promoPrice": 39.99,
      "size": {
@@ -4357,7 +4280,6 @@
      "name": "Toscana Spaghetti 1kg",
      "brand": "Toscana",
      "price": 38.99,
-     "wasPrice": 3899,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -4372,7 +4294,6 @@
      "name": "Barilla Classic No.5 Spaghetti 1kg",
      "brand": "Barilla",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -4387,7 +4308,6 @@
      "name": "Rhodes Quality Spaghetti in Tomato Sauce 410g",
      "brand": "Rhodes Quality",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 410,
       "unit": "g"
@@ -4402,7 +4322,6 @@
      "name": "Toscana Macaroni Pasta 500g",
      "brand": "Toscana",
      "price": 19.99,
-     "wasPrice": 1999,
      "promo": "Buy 3 For R49",
      "size": {
       "qty": 500,
@@ -4418,7 +4337,6 @@
      "name": "Mr. Pasta Macaroni 500g",
      "brand": "Mr. Pasta",
      "price": 16.99,
-     "wasPrice": 1699,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -4433,7 +4351,6 @@
      "name": "Fatti's & Moni's Macaroni Pasta 500g",
      "brand": "Fatti's & Moni's",
      "price": 19.99,
-     "wasPrice": 1999,
      "promo": "Buy 2 For R30",
      "size": {
       "qty": 500,
@@ -4449,7 +4366,6 @@
      "name": "Monteverde Macaroni Pasta 500g",
      "brand": "Monteverde",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -4793,7 +4709,6 @@
      "name": "Bokomo Traditional Wholegrain Rolled Oats 1kg",
      "brand": "Bokomo",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -4808,7 +4723,6 @@
      "name": "Health Connection Wholefoods Rolled Oats 500g",
      "brand": "Health Connection",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -4823,7 +4737,6 @@
      "name": "Jungle Oats 1kg",
      "brand": "Jungle",
      "price": 46.99,
-     "wasPrice": 4699,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -4838,7 +4751,6 @@
      "name": "Simple Truth Gluten-Free Wholegrain Rolled Oats 350g",
      "brand": "Simple Truth",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 350,
       "unit": "g"
@@ -4853,7 +4765,6 @@
      "name": "Checkers Housebrand Wholegrain Rolled Oat Flakes 1kg",
      "brand": "Checkers Housebrand",
      "price": 36.99,
-     "wasPrice": 3699,
      "promo": "Now R29.99",
      "promoPrice": 29.99,
      "size": {
@@ -4870,7 +4781,6 @@
      "name": "Jungle Oats 500g",
      "brand": "Jungle",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -4885,7 +4795,6 @@
      "name": "Hyper Value Wholegrain Rolled Oat Flakes 2.1kg",
      "brand": "Hyper Value",
      "price": 69.99,
-     "wasPrice": 6999,
      "size": {
       "qty": 2100,
       "unit": "g"
@@ -4900,7 +4809,6 @@
      "name": "Jungle Oats 2kg",
      "brand": "Jungle",
      "price": 94.99,
-     "wasPrice": 9499,
      "size": {
       "qty": 2000,
       "unit": "g"
@@ -4915,7 +4823,6 @@
      "name": "Jungle Oats Large Tiger Oat Flakes Porridge 1kg",
      "brand": "Jungle",
      "price": 69.99,
-     "wasPrice": 6999,
      "promo": "Now R64.99",
      "promoPrice": 64.99,
      "size": {
@@ -4932,7 +4839,6 @@
      "name": "Jungle Oats Oat Bran Porridge 500g",
      "brand": "Jungle",
      "price": 79.99,
-     "wasPrice": 7999,
      "promo": "Now R69.99",
      "promoPrice": 69.99,
      "size": {
@@ -4949,7 +4855,6 @@
      "name": "Jungle Oats Original Instant Porridge 750g",
      "brand": "Jungle",
      "price": 49.99,
-     "wasPrice": 4999,
      "size": {
       "qty": 750,
       "unit": "g"
@@ -4964,7 +4869,6 @@
      "name": "Health Connection Wholefoods Gluten Free Oats 500g",
      "brand": "Health Connection",
      "price": 104.99,
-     "wasPrice": 10499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -5317,7 +5221,6 @@
      "name": "Snowflake Cake Wheat Flour 10kg",
      "brand": "Snowflake",
      "price": 154.99,
-     "wasPrice": 15499,
      "size": {
       "qty": 10000,
       "unit": "g"
@@ -5332,7 +5235,6 @@
      "name": "Snowflake Cake Wheat Flour 2.5kg",
      "brand": "Snowflake",
      "price": 42.99,
-     "wasPrice": 4299,
      "promo": "Now R32.99",
      "promoPrice": 32.99,
      "size": {
@@ -5349,7 +5251,6 @@
      "name": "Snowflake Cake Wheat Flour 1kg",
      "brand": "Snowflake",
      "price": 21.99,
-     "wasPrice": 2199,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -5364,7 +5265,6 @@
      "name": "Golden Cloud Cake Wheat Flour 2.5kg",
      "brand": "Golden Cloud",
      "price": 41.99,
-     "wasPrice": 4199,
      "size": {
       "qty": 2500,
       "unit": "g"
@@ -5379,7 +5279,6 @@
      "name": "Gideon Milling Cake Flour 2.5kg",
      "brand": "Gideon Milling",
      "price": 49.99,
-     "wasPrice": 4999,
      "size": {
       "qty": 2500,
       "unit": "g"
@@ -5394,7 +5293,6 @@
      "name": "Snowflake Cake Cake Wheat Flour 5kg",
      "brand": "Snowflake",
      "price": 82.99,
-     "wasPrice": 8299,
      "size": {
       "qty": 5000,
       "unit": "g"
@@ -5409,7 +5307,6 @@
      "name": "Golden Cloud Cake Wheat Flour 1kg",
      "brand": "Golden Cloud",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -5424,7 +5321,6 @@
      "name": "SASKO Cake Wheat Flour Bag 2.5kg",
      "brand": "SASKO",
      "price": 41.99,
-     "wasPrice": 4199,
      "size": {
       "qty": 2500,
       "unit": "g"
@@ -5439,7 +5335,6 @@
      "name": "SASKO Cake Wheat Flour 1kg",
      "brand": "SASKO",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -5454,7 +5349,6 @@
      "name": "Eureka Mills Cake Wheat Flour 1kg",
      "brand": "Eureka Mills",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -5469,7 +5363,6 @@
      "name": "Eureka Mills Cake Wheat Flour 2.5kg",
      "brand": "Eureka Mills",
      "price": 64.99,
-     "wasPrice": 6499,
      "size": {
       "qty": 2500,
       "unit": "g"
@@ -5484,7 +5377,6 @@
      "name": "Snowflake Self Raising Wheat Flour 1kg",
      "brand": "Snowflake",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -5794,7 +5686,6 @@
      "name": "The Bakery Brown Bread 700g",
      "brand": "The Bakery",
      "price": 15.99,
-     "wasPrice": 1599,
      "size": {
       "qty": 700,
       "unit": "g"
@@ -5809,7 +5700,6 @@
      "name": "Albany Everyday Brown Bread 700g",
      "brand": "Albany",
      "price": 15.99,
-     "wasPrice": 1599,
      "size": {
       "qty": 700,
       "unit": "g"
@@ -5824,7 +5714,6 @@
      "name": "SASKO More Slices Brown Bread 700g",
      "brand": "SASKO",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 700,
       "unit": "g"
@@ -5839,7 +5728,6 @@
      "name": "SASKO Premium Slices Brown Bread 700g",
      "brand": "SASKO",
      "price": 18.99,
-     "wasPrice": 1899,
      "promo": "Now R16.99",
      "promoPrice": 16.99,
      "size": {
@@ -5856,7 +5744,6 @@
      "name": "Albany Everyday Toaster Brown Bread 700g",
      "brand": "Albany",
      "price": 15.99,
-     "wasPrice": 1599,
      "size": {
       "qty": 700,
       "unit": "g"
@@ -5871,7 +5758,6 @@
      "name": "Albany Low GI Seeded Brown Bread 700g",
      "brand": "Albany",
      "price": 25.99,
-     "wasPrice": 2599,
      "size": {
       "qty": 700,
       "unit": "g"
@@ -5886,7 +5772,6 @@
      "name": "Blue Ribbon Classic Brown Bread 700g",
      "brand": "Blue Ribbon",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 700,
       "unit": "g"
@@ -5901,7 +5786,6 @@
      "name": "Blue Ribbon Sliced Brown Bread 700g",
      "brand": "Blue Ribbon",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 700,
       "unit": "g"
@@ -5916,7 +5800,6 @@
      "name": "Blue Ribbon Toaster Brown Bread 700g",
      "brand": "Blue Ribbon",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 700,
       "unit": "g"
@@ -5931,7 +5814,6 @@
      "name": "SASKO Low G.I Wholewheat Brown Bread 800g",
      "brand": "SASKO",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 800,
       "unit": "g"
@@ -5946,7 +5828,6 @@
      "name": "SASKO Low G.I Wholewheat Brown Bread 800g",
      "brand": "SASKO",
      "price": 22.99,
-     "wasPrice": 2299,
      "promo": "Now R19.99",
      "promoPrice": 19.99,
      "size": {
@@ -5963,7 +5844,6 @@
      "name": "Albany Superior Brown Bread 700g",
      "brand": "Albany",
      "price": 15.99,
-     "wasPrice": 1599,
      "size": {
       "qty": 700,
       "unit": "g"
@@ -6314,7 +6194,6 @@
      "name": "Potatoes 7kg",
      "brand": "Freshmark",
      "price": 69.99,
-     "wasPrice": 6999,
      "size": {
       "qty": 7000,
       "unit": "g"
@@ -6329,7 +6208,6 @@
      "name": "Boil & Roast Potatoes 2kg",
      "brand": "Freshmark",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 2000,
       "unit": "g"
@@ -6344,7 +6222,6 @@
      "name": "Mash & Bake Potatoes 2kg",
      "brand": "Freshmark",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 2000,
       "unit": "g"
@@ -6359,7 +6236,6 @@
      "name": "Hyper Value Potatoes 4kg",
      "brand": "Hyper Value",
      "price": 64.99,
-     "wasPrice": 6499,
      "promo": "Buy 3 & Save 15%",
      "size": {
       "qty": 4000,
@@ -6375,7 +6251,6 @@
      "name": "Baby Potatoes 1kg",
      "brand": "Freshmark",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -6390,7 +6265,6 @@
      "name": "Chips Potatoes 2kg",
      "brand": "Freshmark",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 2000,
       "unit": "g"
@@ -6405,7 +6279,6 @@
      "name": "Sweet Potatoes 1kg",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -6420,7 +6293,6 @@
      "name": "Ready To Roast Baby Potatoes 800g",
      "brand": "Freshmark",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 800,
       "unit": "g"
@@ -6435,7 +6307,6 @@
      "name": "West Coast Frozen Chunky Potato Wedges 1kg",
      "brand": "West Coast",
      "price": 59.99,
-     "wasPrice": 5999,
      "promo": "Buy 2 For R99",
      "size": {
       "qty": 1000,
@@ -6451,7 +6322,6 @@
      "name": "Pot O' Gold Frozen Skinny French Fries 1kg",
      "brand": "Pot O' Gold",
      "price": 49.99,
-     "wasPrice": 4999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -6466,7 +6336,6 @@
      "name": "McCain Gluten Free Frozen Traditional Style Straight Cut Slap Chips 1kg",
      "brand": "McCain",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -6481,7 +6350,6 @@
      "name": "Jewel Sweet Potatoes 1kg",
      "brand": "Freshmark",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -6823,7 +6691,6 @@
      "name": "Onions 2kg",
      "brand": "Freshmark",
      "price": 49.99,
-     "wasPrice": 4999,
      "size": {
       "qty": 2000,
       "unit": "g"
@@ -6838,7 +6705,6 @@
      "name": "Onions 1kg",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -6853,7 +6719,6 @@
      "name": "Peeled Onions 1kg",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -6868,7 +6733,6 @@
      "name": "Hyper Value Onions 4kg",
      "brand": "Hyper Value",
      "price": 94.99,
-     "wasPrice": 9499,
      "promo": "Buy 3 & Save 15%",
      "size": {
       "qty": 4000,
@@ -6884,7 +6748,6 @@
      "name": "Spring Onions 75g",
      "brand": "Freshmark",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 75,
       "unit": "g"
@@ -6899,7 +6762,6 @@
      "name": "Pickle Onions 1kg",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -6914,7 +6776,6 @@
      "name": "White Salad Onions 50g",
      "brand": "Freshmark",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -6929,7 +6790,6 @@
      "name": "Knorr Brown Onion Soup 50g",
      "brand": "Knorr",
      "price": 6.99,
-     "wasPrice": 699,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -6944,7 +6804,6 @@
      "name": "Baked Dried Onions 80g",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 80,
       "unit": "g"
@@ -6959,7 +6818,6 @@
      "name": "Checkers Housebrand Tomato & Onion Mix 410g",
      "brand": "Checkers Housebrand",
      "price": 17.99,
-     "wasPrice": 1799,
      "promo": "Buy 2 For R34",
      "size": {
       "qty": 410,
@@ -6975,7 +6833,6 @@
      "name": "Judy's Strong Pickled Onions 410g",
      "brand": "Judy's",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 410,
       "unit": "g"
@@ -6990,7 +6847,6 @@
      "name": "Onion Sock",
      "brand": "Freshmark",
      "price": 24.99,
-     "wasPrice": 2499,
      "url": "https://www.checkers.co.za/search?Search=Onion%20Sock",
      "image": "https://catalog.sixty60.co.za/v2/files/6a5a16ea50dd11c9a90041ef?width=600&height=600",
      "inStock": false
@@ -7332,7 +7188,6 @@
      "name": "Garlic 150g",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 150,
       "unit": "g"
@@ -7347,7 +7202,6 @@
      "name": "Crushed Garlic 100g",
      "brand": "Freshmark",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -7362,7 +7216,6 @@
      "name": "Crushed Garlic 270g",
      "brand": "Freshmark",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 270,
       "unit": "g"
@@ -7377,7 +7230,6 @@
      "name": "Crushed Garlic & Herbs 100g",
      "brand": "Freshmark",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -7392,7 +7244,6 @@
      "name": "Qualifresh Crushed Garlic 250g",
      "brand": "Qualifresh",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 250,
       "unit": "g"
@@ -7407,7 +7258,6 @@
      "name": "Qualifresh Crushed Garlic 500g",
      "brand": "Qualifresh",
      "price": 44.99,
-     "wasPrice": 4499,
      "promo": "Buy 2 For R69",
      "size": {
       "qty": 500,
@@ -7423,7 +7273,6 @@
      "name": "Crushed Garlic & Ginger 100g",
      "brand": "Freshmark",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -7438,7 +7287,6 @@
      "name": "Qualifresh Crushed Garlic 125g",
      "brand": "Qualifresh",
      "price": 16.99,
-     "wasPrice": 1699,
      "size": {
       "qty": 125,
       "unit": "g"
@@ -7453,7 +7301,6 @@
      "name": "Crushed Garlic & Ginger 300g",
      "brand": "Freshmark",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 300,
       "unit": "g"
@@ -7468,7 +7315,6 @@
      "name": "I Love Spice Crushed Garlic 125g",
      "brand": "I Love Spice",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 125,
       "unit": "g"
@@ -7483,7 +7329,6 @@
      "name": "Robertsons Crushed Garlic Seasoning 70g",
      "brand": "Robertsons",
      "price": 46.99,
-     "wasPrice": 4699,
      "size": {
       "qty": 70,
       "unit": "g"
@@ -7498,7 +7343,6 @@
      "name": "Peeled Garlic Cloves 50g",
      "brand": "Freshmark",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -7850,7 +7694,6 @@
      "name": "Tomatoes 1kg",
      "brand": "Freshmark",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -7865,7 +7708,6 @@
      "name": "ALL GOLD Tomato Sauce Bottle 700ml",
      "brand": "ALL GOLD",
      "price": 41.99,
-     "wasPrice": 4199,
      "size": {
       "qty": 700,
       "unit": "ml"
@@ -7880,7 +7722,6 @@
      "name": "Baby Plum Tomatoes 250g",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 250,
       "unit": "g"
@@ -7895,7 +7736,6 @@
      "name": "Roma Tomatoes 1kg",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -7910,7 +7750,6 @@
      "name": "Sundried Tomatoes 100g",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -7925,7 +7764,6 @@
      "name": "Rhodes Quality Tomato Paste 50g",
      "brand": "Rhodes Quality",
      "price": 7.99,
-     "wasPrice": 799,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -7940,7 +7778,6 @@
      "name": "Checkers Housebrand Tomato & Onion Mix 410g",
      "brand": "Checkers Housebrand",
      "price": 17.99,
-     "wasPrice": 1799,
      "promo": "Buy 2 For R34",
      "size": {
       "qty": 410,
@@ -7956,7 +7793,6 @@
      "name": "Pot O' Gold Tomato Paste 50g",
      "brand": "Pot O' Gold",
      "price": 6.99,
-     "wasPrice": 699,
      "promo": "Buy 3 For R18",
      "size": {
       "qty": 50,
@@ -7972,7 +7808,6 @@
      "name": "KOO Original Tomato Paste 50g",
      "brand": "KOO",
      "price": 7.99,
-     "wasPrice": 799,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -7987,7 +7822,6 @@
      "name": "Wellington's Full Flavour Tomato Sauce 700ml",
      "brand": "Wellington's",
      "price": 39.99,
-     "wasPrice": 3999,
      "promo": "Now R31.99",
      "promoPrice": 31.99,
      "size": {
@@ -8004,7 +7838,6 @@
      "name": "Monteverde Passata Sauce 700g",
      "brand": "Monteverde",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 700,
       "unit": "g"
@@ -8019,7 +7852,6 @@
      "name": "Tomatoes 4 Pack",
      "brand": "Freshmark",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 4,
       "unit": "ea"
@@ -8369,7 +8201,6 @@
      "name": "Rhodes Quality Chopped & Peeled Tomatoes 410g",
      "brand": "Rhodes Quality",
      "price": 26.99,
-     "wasPrice": 2699,
      "promo": "Buy 2 For R40",
      "size": {
       "qty": 410,
@@ -8385,7 +8216,6 @@
      "name": "Miami Chopped Peeled Tomatoes 410g",
      "brand": "Miami",
      "price": 25.99,
-     "wasPrice": 2599,
      "promo": "Buy 4 For R89",
      "size": {
       "qty": 410,
@@ -8401,7 +8231,6 @@
      "name": "Rhodes Quality Chopped & Peeled Tomatoes with Garlic 410g",
      "brand": "Rhodes Quality",
      "price": 26.99,
-     "wasPrice": 2699,
      "promo": "Buy 2 For R40",
      "size": {
       "qty": 410,
@@ -8417,7 +8246,6 @@
      "name": "Rhodes Quality Chopped & Peeled Tomatoes with Mixed Herbs 410g",
      "brand": "Rhodes Quality",
      "price": 26.99,
-     "wasPrice": 2699,
      "promo": "Buy 2 For R40",
      "size": {
       "qty": 410,
@@ -8433,7 +8261,6 @@
      "name": "Rhodes Quality Italian Style Tomatoes 410g",
      "brand": "Rhodes Quality",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 410,
       "unit": "g"
@@ -8448,7 +8275,6 @@
      "name": "Miami Italian Style Italian Style Diced Tomatoes 410g",
      "brand": "Miami",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 410,
       "unit": "g"
@@ -8463,7 +8289,6 @@
      "name": "Pot O' Gold Whole Italian Peeled Tomatoes in Tomato Juice 400g",
      "brand": "Pot O' Gold",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -8478,7 +8303,6 @@
      "name": "Pot O' Gold Diced Italian Tomatoes In Juice 400g",
      "brand": "Pot O' Gold",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -8493,7 +8317,6 @@
      "name": "Miami Indian Style Diced Tomatoes 410g",
      "brand": "Miami",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 410,
       "unit": "g"
@@ -8508,7 +8331,6 @@
      "name": "Miami Diced Tomato, Basil, Garlic & Origanum Can 410g",
      "brand": "Miami",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 410,
       "unit": "g"
@@ -8523,7 +8345,6 @@
      "name": "Pot O' Gold Whole Italian Peeled Tomatoes in Tomato Juice 4 x 400g",
      "brand": "Pot O' Gold",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 1600,
       "unit": "g"
@@ -8538,7 +8359,6 @@
      "name": "Rhodes Quality Mild Indian Style Tomatoes 410g",
      "brand": "Rhodes Quality",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 410,
       "unit": "g"
@@ -8880,7 +8700,6 @@
      "name": "Large Carrots 1kg",
      "brand": "Freshmark",
      "price": 16.99,
-     "wasPrice": 1699,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -8895,7 +8714,6 @@
      "name": "Medium Carrots 500g",
      "brand": "Freshmark",
      "price": 10.99,
-     "wasPrice": 1099,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -8910,7 +8728,6 @@
      "name": "Freshmark Peeled Carrots 300g",
      "brand": "Freshmark",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 300,
       "unit": "g"
@@ -8925,7 +8742,6 @@
      "name": "Mixed Baby Carrots",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "url": "https://www.checkers.co.za/search?Search=Mixed%20Baby%20Carrots",
      "image": "https://catalog.sixty60.co.za/v2/files/6a84854ab8d2ed2715103f71?width=600&height=600",
      "inStock": true
@@ -8936,7 +8752,6 @@
      "name": "Julienne Carrots 100g",
      "brand": "Freshmark",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -8951,7 +8766,6 @@
      "name": "Carrot Batons 300g",
      "brand": "Freshmark",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 300,
       "unit": "g"
@@ -8966,7 +8780,6 @@
      "name": "Harvestime Frozen Gourmet Baby Carrots 500g",
      "brand": "Harvestime",
      "price": 49.99,
-     "wasPrice": 4999,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -8981,7 +8794,6 @@
      "name": "Harvestime Frozen Gourmet Carrots Julienne 750g",
      "brand": "Harvestime",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 750,
       "unit": "g"
@@ -8996,7 +8808,6 @@
      "name": "Broccoli, Cauliflower & Carrot Mix 400g",
      "brand": "Freshmark",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -9011,7 +8822,6 @@
      "name": "Harvestime Frozen Gourmet Peas, Carrots & Corn 750g",
      "brand": "Harvestime",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 750,
       "unit": "g"
@@ -9026,7 +8836,6 @@
      "name": "Curry Carrot Salad 400g",
      "brand": "Freshmark",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -9041,7 +8850,6 @@
      "name": "Peeled Carrots 120g",
      "brand": "Freshmark",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 120,
       "unit": "g"
@@ -9344,7 +9152,6 @@
      "name": "Baby Spinach 400g",
      "brand": "Freshmark",
      "price": 49.99,
-     "wasPrice": 4999,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -9359,7 +9166,6 @@
      "name": "Spinach Leaf 300g",
      "brand": "Freshmark",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 300,
       "unit": "g"
@@ -9374,7 +9180,6 @@
      "name": "Cut Spinach 250g",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 250,
       "unit": "g"
@@ -9389,7 +9194,6 @@
      "name": "Cut Spinach 400g",
      "brand": "Freshmark",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -9404,7 +9208,6 @@
      "name": "Baby Plum Tomatoes 250g",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 250,
       "unit": "g"
@@ -9419,7 +9222,6 @@
      "name": "Sweet Baby Broccoli 250g",
      "brand": "Freshmark",
      "price": 46.99,
-     "wasPrice": 4699,
      "size": {
       "qty": 250,
       "unit": "g"
@@ -9434,7 +9236,6 @@
      "name": "Asian Salad Mix 200g",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -9449,7 +9250,6 @@
      "name": "Sweet Baby Broccoli 400g",
      "brand": "Freshmark",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -9464,7 +9264,6 @@
      "name": "Sweet Baby Peppers 250g",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 250,
       "unit": "g"
@@ -9479,7 +9278,6 @@
      "name": "Green Baby Cabbages 2-Pack",
      "brand": "Freshmark",
      "price": 24.99,
-     "wasPrice": 2499,
      "url": "https://www.checkers.co.za/search?Search=Green%20Baby%20Cabbages%202-Pack",
      "image": "https://catalog.sixty60.co.za/v2/files/6ad890e8211f85daf8f59421?width=600&height=600",
      "inStock": true
@@ -9490,7 +9288,6 @@
      "name": "Baby Butter & Rocket Mix 90g",
      "brand": "Freshmark",
      "price": 22.99,
-     "wasPrice": 2299,
      "size": {
       "qty": 90,
       "unit": "g"
@@ -9505,7 +9302,6 @@
      "name": "Baby Spinach 200g",
      "brand": "Freshmark",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -9846,7 +9642,6 @@
      "name": "Bananas 1.2kg",
      "brand": "Freshmark",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 1200,
       "unit": "g"
@@ -9861,7 +9656,6 @@
      "name": "Banana Loaf 450g",
      "brand": "Bakery",
      "price": 29.99,
-     "wasPrice": 2999,
      "promo": "Now R19.99",
      "promoPrice": 19.99,
      "size": {
@@ -9878,7 +9672,6 @@
      "name": "Simple Truth Raw Banana & Peanut Date Balls 3 x 15g",
      "brand": "Simple Truth",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 45,
       "unit": "g"
@@ -9893,7 +9686,6 @@
      "name": "Banana Energy Bar Peanut Butter & Banana Milk Choc Coated 40g",
      "brand": "Banana Energy Bar",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 40,
       "unit": "g"
@@ -9908,7 +9700,6 @@
      "name": "Amos Gummy Banana Peelerz 80g",
      "brand": "Amos",
      "price": 34.99,
-     "wasPrice": 3499,
      "promo": "Buy 2 For R50",
      "size": {
       "qty": 80,
@@ -9924,7 +9715,6 @@
      "name": "Banana Energy Bar Peanut Butter & Banana Dark Choc Coated 40g",
      "brand": "Banana Energy Bar",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 40,
       "unit": "g"
@@ -9939,7 +9729,6 @@
      "name": "PURITY From 6 Months Banana Fruiti 125ml",
      "brand": "PURITY",
      "price": 16.99,
-     "wasPrice": 1699,
      "size": {
       "qty": 125,
       "unit": "ml"
@@ -9954,7 +9743,6 @@
      "name": "Cerelac Banana Baby Cereal with Milk 1kg",
      "brand": "Cerelac",
      "price": 144.99,
-     "wasPrice": 14499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -9969,7 +9757,6 @@
      "name": "Banana Energy Bar Cocoa Crunch & Banana Milk Choc Coated 40g",
      "brand": "Banana Energy Bar",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 40,
       "unit": "g"
@@ -9984,7 +9771,6 @@
      "name": "Oh My Goodness! Banana Fruit Gums 30g",
      "brand": "Oh My Goodness!",
      "price": 16.99,
-     "wasPrice": 1699,
      "promo": "Buy 3 & Save 20%",
      "size": {
       "qty": 30,
@@ -10000,7 +9786,6 @@
      "name": "FUTURELIFE Smart Food Banana Flavoured Cereal 500g",
      "brand": "FUTURELIFE",
      "price": 58.99,
-     "wasPrice": 5899,
      "promo": "Now R44.99",
      "promoPrice": 44.99,
      "size": {
@@ -10017,7 +9802,6 @@
      "name": "Bananas 650g",
      "brand": "Freshmark",
      "price": 18.99,
-     "wasPrice": 1899,
      "size": {
       "qty": 650,
       "unit": "g"
@@ -10250,7 +10034,6 @@
      "name": "Lemons 1.5kg",
      "brand": "Freshmark",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 1500,
       "unit": "g"
@@ -10265,7 +10048,6 @@
      "name": "Lemons 7 Pack",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 7,
       "unit": "ea"
@@ -10280,7 +10062,6 @@
      "name": "Brookes Tru-Lem Lemon Juice 500ml",
      "brand": "Brookes",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -10295,7 +10076,6 @@
      "name": "Checkers Housebrand Lemon Juice 750ml",
      "brand": "Checkers Housebrand",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 750,
       "unit": "ml"
@@ -10310,7 +10090,6 @@
      "name": "Twist Lemon Flavoured Soft Drink Bottle 2L",
      "brand": "Twist",
      "price": 17.99,
-     "wasPrice": 1799,
      "promo": "Bundle Deal",
      "size": {
       "qty": 2000,
@@ -10326,7 +10105,6 @@
      "name": "Brookes Tru-Lem Lemon Juice 250ml",
      "brand": "Brookes",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 250,
       "unit": "ml"
@@ -10341,7 +10119,6 @@
      "name": "Checkers Housebrand Lemon Juice 500ml",
      "brand": "Checkers Housebrand",
      "price": 24.99,
-     "wasPrice": 2499,
      "promo": "Buy 2 For R44",
      "size": {
       "qty": 500,
@@ -10357,7 +10134,6 @@
      "name": "Freshly Squeezed 100% Lemon Juice Bottle 350ml",
      "brand": "Freshmark",
      "price": 22.99,
-     "wasPrice": 2299,
      "size": {
       "qty": 350,
       "unit": "ml"
@@ -10372,7 +10148,6 @@
      "name": "aQuellé Lemon Flavoured Sparkling Water 500ml",
      "brand": "aQuellé",
      "price": 10.99,
-     "wasPrice": 1099,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -10387,7 +10162,6 @@
      "name": "Schweppes Lemonade Flavoured Drink 200ml",
      "brand": "Schweppes",
      "price": 12.99,
-     "wasPrice": 1299,
      "size": {
       "qty": 200,
       "unit": "ml"
@@ -10402,7 +10176,6 @@
      "name": "Twist Lemon Flavoured Soft Drink Can 300ml",
      "brand": "Twist",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 300,
       "unit": "ml"
@@ -10417,7 +10190,6 @@
      "name": "Fitch & Leedes Lemonade Sparkling Drink 1L",
      "brand": "Fitch & Leedes",
      "price": 21.99,
-     "wasPrice": 2199,
      "promo": "Buy 2 For R33.99",
      "size": {
       "qty": 1000,
@@ -10770,7 +10542,6 @@
      "name": "Santa Bianca Extra Virgin Olive Oil 500ml",
      "brand": "Santa Bianca",
      "price": 129.99,
-     "wasPrice": 12999,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -10785,7 +10556,6 @@
      "name": "Santa Bianca Extra Virgin Olive Oil 1L",
      "brand": "Santa Bianca",
      "price": 239.99,
-     "wasPrice": 23999,
      "promo": "Buy 2 For R350",
      "size": {
       "qty": 1000,
@@ -10801,7 +10571,6 @@
      "name": "Santa Bianca Extra Virgin Olive Oil 250ml",
      "brand": "Santa Bianca",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 250,
       "unit": "ml"
@@ -10816,7 +10585,6 @@
      "name": "Greenleaf Extra Virgin Olive Oil 500ml",
      "brand": "Greenleaf",
      "price": 149.99,
-     "wasPrice": 14999,
      "promo": "Now R129.99",
      "promoPrice": 129.99,
      "size": {
@@ -10833,7 +10601,6 @@
      "name": "Soleoliva Extra Virgin Olive Oil 750ml",
      "brand": "Soleoliva",
      "price": 219.99,
-     "wasPrice": 21999,
      "size": {
       "qty": 750,
       "unit": "ml"
@@ -10848,7 +10615,6 @@
      "name": "Vesuvio Extra Virgin Olive Oil 500ml",
      "brand": "Vesuvio",
      "price": 159.99,
-     "wasPrice": 15999,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -10863,7 +10629,6 @@
      "name": "Darling Extra Virgin Olive Oil 500ml",
      "brand": "Darling",
      "price": 169.99,
-     "wasPrice": 16999,
      "promo": "Now R149.99",
      "promoPrice": 149.99,
      "size": {
@@ -10880,7 +10645,6 @@
      "name": "Darling Extra Virgin Olive Oil 1L",
      "brand": "Darling",
      "price": 329.99,
-     "wasPrice": 32999,
      "size": {
       "qty": 1000,
       "unit": "ml"
@@ -10895,7 +10659,6 @@
      "name": "B-well Pure Extra Virgin Olive Oil 1L",
      "brand": "B-well",
      "price": 289.99,
-     "wasPrice": 28999,
      "size": {
       "qty": 1000,
       "unit": "ml"
@@ -10910,7 +10673,6 @@
      "name": "Bertolli Extra Virgin Olive Oil 500ml",
      "brand": "Bertolli",
      "price": 169.99,
-     "wasPrice": 16999,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -10925,7 +10687,6 @@
      "name": "African Gold Extra Virgin Olive Oil 500ml",
      "brand": "African Gold",
      "price": 159.99,
-     "wasPrice": 15999,
      "promo": "Now R139.99",
      "promoPrice": 139.99,
      "size": {
@@ -10942,7 +10703,6 @@
      "name": "IONIS Extra Virgin Olive Oil 500ml",
      "brand": "IONIS",
      "price": 199.99,
-     "wasPrice": 19999,
      "promo": "Now R149.99",
      "promoPrice": 149.99,
      "size": {
@@ -11296,7 +11056,6 @@
      "name": "Sunfoil Pure Sunflower Seed Oil 2L",
      "brand": "Sunfoil",
      "price": 84.99,
-     "wasPrice": 8499,
      "promo": "Now R74.99",
      "promoPrice": 74.99,
      "size": {
@@ -11313,7 +11072,6 @@
      "name": "Checkers Housebrand Sunflower Seed Oil 750ml",
      "brand": "Checkers Housebrand",
      "price": 36.99,
-     "wasPrice": 3699,
      "size": {
       "qty": 750,
       "unit": "ml"
@@ -11328,7 +11086,6 @@
      "name": "Checkers Housebrand Sunflower Seed Oil 2L",
      "brand": "Checkers Housebrand",
      "price": 84.99,
-     "wasPrice": 8499,
      "size": {
       "qty": 2000,
       "unit": "ml"
@@ -11343,7 +11100,6 @@
      "name": "Checkers Housebrand Sunflower Seed Oil 4L",
      "brand": "Checkers Housebrand",
      "price": 159.99,
-     "wasPrice": 15999,
      "size": {
       "qty": 4000,
       "unit": "ml"
@@ -11358,7 +11114,6 @@
      "name": "Carbsmart Extra Virgin Sunflower Oil 500ml",
      "brand": "Carbsmart",
      "price": 144.99,
-     "wasPrice": 14499,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -11373,7 +11128,6 @@
      "name": "Sunfoil Canola Oil 2L",
      "brand": "Sunfoil",
      "price": 84.99,
-     "wasPrice": 8499,
      "promo": "Now R69.99",
      "promoPrice": 69.99,
      "size": {
@@ -11390,7 +11144,6 @@
      "name": "Sunfoil Canola Oil 750ml",
      "brand": "Sunfoil",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 750,
       "unit": "ml"
@@ -11405,7 +11158,6 @@
      "name": "Flowergold Pure Canola Oil 750ml",
      "brand": "Flowergold",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 750,
       "unit": "ml"
@@ -11420,7 +11172,6 @@
      "name": "Flowergold Pure Canola Oil 2L",
      "brand": "Flowergold",
      "price": 89.99,
-     "wasPrice": 8999,
      "size": {
       "qty": 2000,
       "unit": "ml"
@@ -11435,7 +11186,6 @@
      "name": "B-well Canola Oil 2L",
      "brand": "B-well",
      "price": 89.99,
-     "wasPrice": 8999,
      "size": {
       "qty": 2000,
       "unit": "ml"
@@ -11450,7 +11200,6 @@
      "name": "Flowergold Pure Canola Oil 4L",
      "brand": "Flowergold",
      "price": 169.99,
-     "wasPrice": 16999,
      "size": {
       "qty": 4000,
       "unit": "ml"
@@ -11465,7 +11214,6 @@
      "name": "Crown Blended Cooking Oil 2L",
      "brand": "Crown",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 2000,
       "unit": "ml"
@@ -11815,7 +11563,6 @@
      "name": "Huletts White Sugar 500g",
      "brand": "Huletts",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -11830,7 +11577,6 @@
      "name": "Huletts White Sugar 2.5kg",
      "brand": "Huletts",
      "price": 65.99,
-     "wasPrice": 6599,
      "size": {
       "qty": 2500,
       "unit": "g"
@@ -11845,7 +11591,6 @@
      "name": "Huletts White Sugar 10kg",
      "brand": "Huletts",
      "price": 269.99,
-     "wasPrice": 26999,
      "size": {
       "qty": 10000,
       "unit": "g"
@@ -11860,7 +11605,6 @@
      "name": "Selati White Sugar 1kg",
      "brand": "Selati",
      "price": 38.99,
-     "wasPrice": 3899,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -11875,7 +11619,6 @@
      "name": "Huletts White Sugar 1kg",
      "brand": "Huletts",
      "price": 38.99,
-     "wasPrice": 3899,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -11890,7 +11633,6 @@
      "name": "Selati Pure White Sugar Bag 2.5kg",
      "brand": "Selati",
      "price": 61.99,
-     "wasPrice": 6199,
      "size": {
       "qty": 2500,
       "unit": "g"
@@ -11905,7 +11647,6 @@
      "name": "Sugarfields White Sugar 2kg",
      "brand": "Sugarfields",
      "price": 49.99,
-     "wasPrice": 4999,
      "size": {
       "qty": 2000,
       "unit": "g"
@@ -11920,7 +11661,6 @@
      "name": "Selati Pure White Sugar 10 x 2.5kg",
      "brand": "Selati",
      "price": 659.99,
-     "wasPrice": 65999,
      "size": {
       "qty": 25000,
       "unit": "g"
@@ -11935,7 +11675,6 @@
      "name": "Selati White Sugar Sticks 500g",
      "brand": "Selati",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -11950,7 +11689,6 @@
      "name": "Huletts White Sugar 8 x 2.5kg",
      "brand": "Huletts",
      "price": 499.99,
-     "wasPrice": 49999,
      "size": {
       "qty": 20000,
       "unit": "g"
@@ -11965,7 +11703,6 @@
      "name": "Selati Golden Brown Sugar 2kg",
      "brand": "Selati",
      "price": 63.99,
-     "wasPrice": 6399,
      "size": {
       "qty": 2000,
       "unit": "g"
@@ -11980,7 +11717,6 @@
      "name": "Selati White Sugar 500g",
      "brand": "Selati",
      "price": 23.99,
-     "wasPrice": 2399,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -12299,7 +12035,6 @@
      "name": "Checkers Housebrand Table Salt 1kg",
      "brand": "Checkers Housebrand",
      "price": 13.99,
-     "wasPrice": 1399,
      "promo": "Buy 2 For R25",
      "size": {
       "qty": 1000,
@@ -12315,7 +12050,6 @@
      "name": "Checkers Housebrand Table Salt 500g",
      "brand": "Checkers Housebrand",
      "price": 7.99,
-     "wasPrice": 799,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -12330,7 +12064,6 @@
      "name": "Cerebos Iodated Table Salt 500g",
      "brand": "Cerebos",
      "price": 32.99,
-     "wasPrice": 3299,
      "promo": "Save R5",
      "size": {
       "qty": 500,
@@ -12346,7 +12079,6 @@
      "name": "Cerebos Iodated Table Salt 500g",
      "brand": "Cerebos",
      "price": 12.99,
-     "wasPrice": 1299,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -12361,7 +12093,6 @@
      "name": "Cerebos Iodated Table Salt Pack 1kg",
      "brand": "Cerebos",
      "price": 24.99,
-     "wasPrice": 2499,
      "promo": "Buy 2 For R44",
      "size": {
       "qty": 1000,
@@ -12377,7 +12108,6 @@
      "name": "Cerebos Iodated Table Salt 125g",
      "brand": "Cerebos",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 125,
       "unit": "g"
@@ -12392,7 +12122,6 @@
      "name": "Cerebos Iodated Table Salt 500g",
      "brand": "Cerebos",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -12407,7 +12136,6 @@
      "name": "Cerebos Iodated Table Salt 20 x 1kg",
      "brand": "Cerebos",
      "price": 469.99,
-     "wasPrice": 46999,
      "size": {
       "qty": 20000,
       "unit": "g"
@@ -12422,7 +12150,6 @@
      "name": "Cerebos Iodated Sea Salt Pack 1kg",
      "brand": "Cerebos",
      "price": 24.99,
-     "wasPrice": 2499,
      "promo": "Buy 2 For R44",
      "size": {
       "qty": 1000,
@@ -12438,7 +12165,6 @@
      "name": "Suchet's Iodated Salt 1kg",
      "brand": "Suchet's",
      "price": 21.99,
-     "wasPrice": 2199,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -12453,7 +12179,6 @@
      "name": "Cerebos Coarse Sea Salt 500g",
      "brand": "Cerebos",
      "price": 28.99,
-     "wasPrice": 2899,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -12468,7 +12193,6 @@
      "name": "Checkers Housebrand Iodated Coarse Salt 1kg",
      "brand": "Checkers Housebrand",
      "price": 13.99,
-     "wasPrice": 1399,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -12825,7 +12549,6 @@
      "name": "Pot O' Gold Chickpeas in Brine 400g",
      "brand": "Pot O' Gold",
      "price": 21.99,
-     "wasPrice": 2199,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -12840,7 +12563,6 @@
      "name": "Rhodes Quality Chickpeas in Brine 410g",
      "brand": "Rhodes Quality",
      "price": 28.99,
-     "wasPrice": 2899,
      "promo": "Buy 2 For R40",
      "size": {
       "qty": 410,
@@ -12856,7 +12578,6 @@
      "name": "KOO Chickpeas in Flavoured Brine 400g",
      "brand": "KOO",
      "price": 29.99,
-     "wasPrice": 2999,
      "promo": "Buy 2 & Save R5",
      "size": {
       "qty": 400,
@@ -12872,7 +12593,6 @@
      "name": "Simple Truth Organic Chickpeas in Water 400g",
      "brand": "Simple Truth",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -12887,7 +12607,6 @@
      "name": "Simple Truth Chickpeas 400g",
      "brand": "Simple Truth",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -12902,7 +12621,6 @@
      "name": "Health Connection Wholefoods Chickpeas 500g",
      "brand": "Health Connection",
      "price": 74.99,
-     "wasPrice": 7499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -12917,7 +12635,6 @@
      "name": "Pot O' Gold Garden Peas in Brine 400g",
      "brand": "Pot O' Gold",
      "price": 21.99,
-     "wasPrice": 2199,
      "promo": "Buy 2 For R35",
      "size": {
       "qty": 400,
@@ -12933,7 +12650,6 @@
      "name": "Pot O' Gold Processed Peas In Brine 400g",
      "brand": "Pot O' Gold",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -12948,7 +12664,6 @@
      "name": "Pot O' Gold Four Bean Mix in Brine 400g",
      "brand": "Pot O' Gold",
      "price": 23.99,
-     "wasPrice": 2399,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -12963,7 +12678,6 @@
      "name": "Rhodes Quality Chickpea & Lentil Casserole Veggie Bowl Can 400g",
      "brand": "Rhodes Quality",
      "price": 32.99,
-     "wasPrice": 3299,
      "promo": "Buy 2 For R55",
      "size": {
       "qty": 400,
@@ -12979,7 +12693,6 @@
      "name": "Pot O' Gold Whole Mushrooms In Brine 410g",
      "brand": "Pot O' Gold",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 410,
       "unit": "g"
@@ -12994,7 +12707,6 @@
      "name": "Pot O' Gold Cannellini Beans in Brine 400g",
      "brand": "Pot O' Gold",
      "price": 23.99,
-     "wasPrice": 2399,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -13263,7 +12975,6 @@
      "name": "Lion Red Split Lentils 500g",
      "brand": "Lion",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -13278,7 +12989,6 @@
      "name": "Imbo Red Split Lentils 500g",
      "brand": "Imbo",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -13293,7 +13003,6 @@
      "name": "Lion Whole Brown Lentils 500g",
      "brand": "Lion",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -13308,7 +13017,6 @@
      "name": "Imbo Red Speckled Beans 500g",
      "brand": "Imbo",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -13323,7 +13031,6 @@
      "name": "Beanfields Whole Brown Lentils 500g",
      "brand": "Beanfields",
      "price": 29.99,
-     "wasPrice": 2999,
      "promo": "Now R24.99",
      "promoPrice": 24.99,
      "size": {
@@ -13340,7 +13047,6 @@
      "name": "Lion Red Speckled Beans 500g",
      "brand": "Lion",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -13355,7 +13061,6 @@
      "name": "Imbo Brown Lentils 500g",
      "brand": "Archived",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -13370,7 +13075,6 @@
      "name": "Beanfields Whole Black Lentils 500g",
      "brand": "Beanfields",
      "price": 29.99,
-     "wasPrice": 2999,
      "promo": "Now R24.99",
      "promoPrice": 24.99,
      "size": {
@@ -13387,7 +13091,6 @@
      "name": "Imbo Whole Black Lentils 500g",
      "brand": "Imbo",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -13402,7 +13105,6 @@
      "name": "Beanfields Red Speckled Beans 500g",
      "brand": "Beanfields",
      "price": 29.99,
-     "wasPrice": 2999,
      "promo": "Now R24.99",
      "promoPrice": 24.99,
      "size": {
@@ -13419,7 +13121,6 @@
      "name": "Imbo Red Speckled Beans Pack 1kg",
      "brand": "Imbo",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -13434,7 +13135,6 @@
      "name": "Pot O' Gold Lentils in Tomato Flavoured Brine 400g",
      "brand": "Pot O' Gold",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -13783,7 +13483,6 @@
      "name": "Yum Yum Smooth Peanut Butter 400g",
      "brand": "Yum Yum",
      "price": 52.99,
-     "wasPrice": 5299,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -13798,7 +13497,6 @@
      "name": "Yum Yum Smooth Peanut Butter 800g",
      "brand": "Yum Yum",
      "price": 89.99,
-     "wasPrice": 8999,
      "promo": "Now R69.99",
      "promoPrice": 69.99,
      "size": {
@@ -13815,7 +13513,6 @@
      "name": "Black Cat Smooth Peanut Butter 400g",
      "brand": "Black Cat",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -13830,7 +13527,6 @@
      "name": "Black Cat Smooth Peanut Butter 800g",
      "brand": "Black Cat",
      "price": 89.99,
-     "wasPrice": 8999,
      "size": {
       "qty": 800,
       "unit": "g"
@@ -13845,7 +13541,6 @@
      "name": "Thokoman Smooth Peanut Butter 400g",
      "brand": "Thokoman",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -13860,7 +13555,6 @@
      "name": "Checkers Housebrand Smooth Peanut Butter 400g",
      "brand": "Checkers Housebrand",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -13875,7 +13569,6 @@
      "name": "Pot O' Gold Smooth Peanut Butter 400g",
      "brand": "Pot O' Gold",
      "price": 42.99,
-     "wasPrice": 4299,
      "promo": "Now R32.99",
      "promoPrice": 32.99,
      "size": {
@@ -13892,7 +13585,6 @@
      "name": "Checkers Housebrand Smooth Peanut Butter 800g",
      "brand": "Checkers Housebrand",
      "price": 69.99,
-     "wasPrice": 6999,
      "size": {
       "qty": 800,
       "unit": "g"
@@ -13907,7 +13599,6 @@
      "name": "Pot O' Gold Smooth Peanut Butter 800g",
      "brand": "Pot O' Gold",
      "price": 74.99,
-     "wasPrice": 7499,
      "size": {
       "qty": 800,
       "unit": "g"
@@ -13922,7 +13613,6 @@
      "name": "Thokoman Smooth Peanut Butter 1kg",
      "brand": "Thokoman",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -13937,7 +13627,6 @@
      "name": "Yum Yum Smooth Peanut Butter 1kg",
      "brand": "Yum Yum",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -13952,7 +13641,6 @@
      "name": "Simple Truth 100% Roasted Smooth Peanut Butter 400g",
      "brand": "Simple Truth",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -14127,7 +13815,6 @@
      "name": "Robertsons Braai & Grill Spicy BBQ Spice 200g",
      "brand": "Robertsons",
      "price": 24.99,
-     "wasPrice": 2499,
      "promo": "Buy 2 For R40",
      "size": {
       "qty": 200,
@@ -14143,7 +13830,6 @@
      "name": "Osman's Taj Mahal Extra Special Breyani Masala Spice 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -14158,7 +13844,6 @@
      "name": "Osman's Taj Mahal Durban Masala Spice 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -14173,7 +13858,6 @@
      "name": "Osman's Taj Mahal Paprika Spice 100g",
      "brand": "Osman's Taj Mahal",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -14188,7 +13872,6 @@
      "name": "Osman's Taj Mahal Extra Special Garum Masala 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -14203,7 +13886,6 @@
      "name": "Robertsons Portuguese Chicken Spice 72g",
      "brand": "Robertsons",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 72,
       "unit": "g"
@@ -14218,7 +13900,6 @@
      "name": "Robertsons Spicy Barbecue Spice Envelope 7g",
      "brand": "Robertsons",
      "price": 3.99,
-     "wasPrice": 399,
      "size": {
       "qty": 7,
       "unit": "g"
@@ -14233,7 +13914,6 @@
      "name": "Robertsons Barbecue Spice 60g",
      "brand": "Robertsons",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 60,
       "unit": "g"
@@ -14248,7 +13928,6 @@
      "name": "Osman's Taj Mahal Extra Special A1 Mix Masala 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -14263,7 +13942,6 @@
      "name": "Robertsons Spicy Chicken Spice Envelope 7g",
      "brand": "Robertsons",
      "price": 3.99,
-     "wasPrice": 399,
      "size": {
       "qty": 7,
       "unit": "g"
@@ -14278,7 +13956,6 @@
      "name": "Osman's Taj Mahal Extra Special Hot Curry Powder 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -14293,7 +13970,6 @@
      "name": "Robertsons Paprika Spice 44g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 44,
       "unit": "g"
@@ -14626,7 +14302,6 @@
      "name": "Robertsons Ground Cumin 39g",
      "brand": "Robertsons",
      "price": 46.99,
-     "wasPrice": 4699,
      "size": {
       "qty": 39,
       "unit": "g"
@@ -14641,7 +14316,6 @@
      "name": "Spice Mecca Cumin Powder (Jeera) 50g",
      "brand": "Spice Mecca",
      "price": 37.99,
-     "wasPrice": 3799,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -14656,7 +14330,6 @@
      "name": "Robertsons Ground Cinnamon Spice 42g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 42,
       "unit": "g"
@@ -14671,7 +14344,6 @@
      "name": "Robertsons Ground Coriander Spice 38g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 38,
       "unit": "g"
@@ -14686,7 +14358,6 @@
      "name": "Robertsons Ground Cinnamon Baking Spice Refill 40g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 40,
       "unit": "g"
@@ -14701,7 +14372,6 @@
      "name": "Spice Mecca Ground Cinnamon 50g",
      "brand": "Spice Mecca",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -14716,7 +14386,6 @@
      "name": "Robertsons Ground Ginger Spice 39g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 39,
       "unit": "g"
@@ -14731,7 +14400,6 @@
      "name": "Robertsons Ground Black Pepper Seasoning Refill 50g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -14746,7 +14414,6 @@
      "name": "Robertsons Ground Cloves Spice 45g",
      "brand": "Robertsons",
      "price": 46.99,
-     "wasPrice": 4699,
      "size": {
       "qty": 45,
       "unit": "g"
@@ -14761,7 +14428,6 @@
      "name": "Spice Season Ground Coriander Shaker 40g",
      "brand": "Spice Season",
      "price": 24.99,
-     "wasPrice": 2499,
      "promo": "Buy 2 & Save 20%",
      "size": {
       "qty": 40,
@@ -14777,7 +14443,6 @@
      "name": "Spice Mecca Coriander Powder (Dhania) 100g",
      "brand": "Spice Mecca",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -14792,7 +14457,6 @@
      "name": "Spice Mecca Fine Ground Ginger 50g",
      "brand": "Spice Mecca",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -15125,7 +14789,6 @@
      "name": "Robertsons Ground Coriander Spice 38g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 38,
       "unit": "g"
@@ -15140,7 +14803,6 @@
      "name": "Spice Season Ground Coriander Shaker 40g",
      "brand": "Spice Season",
      "price": 24.99,
-     "wasPrice": 2499,
      "promo": "Buy 2 & Save 20%",
      "size": {
       "qty": 40,
@@ -15156,7 +14818,6 @@
      "name": "Spice Mecca Coriander Powder (Dhania) 100g",
      "brand": "Spice Mecca",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -15171,7 +14832,6 @@
      "name": "Robertsons Ground Cumin 39g",
      "brand": "Robertsons",
      "price": 46.99,
-     "wasPrice": 4699,
      "size": {
       "qty": 39,
       "unit": "g"
@@ -15186,7 +14846,6 @@
      "name": "Walker Bay Spice Dried Coriander Leaves 11g",
      "brand": "Walker Bay Spice",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 11,
       "unit": "g"
@@ -15201,7 +14860,6 @@
      "name": "Robertsons Ground Cinnamon Baking Spice Refill 40g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 40,
       "unit": "g"
@@ -15216,7 +14874,6 @@
      "name": "Spice Mecca Ground Cinnamon 50g",
      "brand": "Spice Mecca",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -15231,7 +14888,6 @@
      "name": "Robertsons Ground Cinnamon Spice 42g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 42,
       "unit": "g"
@@ -15246,7 +14902,6 @@
      "name": "Robertsons Ground Ginger Spice 39g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 39,
       "unit": "g"
@@ -15261,7 +14916,6 @@
      "name": "Robertsons Ground Black Pepper Seasoning Refill 50g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -15276,7 +14930,6 @@
      "name": "Robertsons Ground Origanum 12g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 12,
       "unit": "g"
@@ -15291,7 +14944,6 @@
      "name": "Coriander 20g",
      "brand": "Freshmark",
      "price": 15.99,
-     "wasPrice": 1599,
      "size": {
       "qty": 20,
       "unit": "g"
@@ -15632,7 +15284,6 @@
      "name": "Robertsons Paprika Spice Refill 55g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 55,
       "unit": "g"
@@ -15647,7 +15298,6 @@
      "name": "Robertsons Paprika Spice 44g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 44,
       "unit": "g"
@@ -15662,7 +15312,6 @@
      "name": "Hinds Spices Paprika 55g",
      "brand": "Hinds Spices",
      "price": 16.99,
-     "wasPrice": 1699,
      "size": {
       "qty": 55,
       "unit": "g"
@@ -15677,7 +15326,6 @@
      "name": "Osman's Taj Mahal Paprika Spice 100g",
      "brand": "Osman's Taj Mahal",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -15692,7 +15340,6 @@
      "name": "Spice Season Paprika Refill Spice 45g",
      "brand": "Spice Season",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 45,
       "unit": "g"
@@ -15707,7 +15354,6 @@
      "name": "Spice Season Paprika Spice Shaker 45g",
      "brand": "Spice Season",
      "price": 24.99,
-     "wasPrice": 2499,
      "promo": "Buy 2 & Save 20%",
      "size": {
       "qty": 45,
@@ -15723,7 +15369,6 @@
      "name": "Cape Herb & Spice Smoked Paprika 50g",
      "brand": "Cape Herb & Spice",
      "price": 42.99,
-     "wasPrice": 4299,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -15738,7 +15383,6 @@
      "name": "Robertsons Cayenne Pepper Spice 40g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 40,
       "unit": "g"
@@ -15753,7 +15397,6 @@
      "name": "Robertsons Cayenne Pepper Spice Envelope 7g",
      "brand": "Robertsons",
      "price": 3.99,
-     "wasPrice": 399,
      "size": {
       "qty": 7,
       "unit": "g"
@@ -15768,7 +15411,6 @@
      "name": "Robertsons Spicy Chicken Spice Envelope 7g",
      "brand": "Robertsons",
      "price": 3.99,
-     "wasPrice": 399,
      "size": {
       "qty": 7,
       "unit": "g"
@@ -15783,7 +15425,6 @@
      "name": "Robertsons Portuguese Chicken Spice 72g",
      "brand": "Robertsons",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 72,
       "unit": "g"
@@ -15798,7 +15439,6 @@
      "name": "Robertsons Peri-Peri Spice Envelope 7g",
      "brand": "Robertsons",
      "price": 3.99,
-     "wasPrice": 399,
      "size": {
       "qty": 7,
       "unit": "g"
@@ -16075,7 +15715,6 @@
      "name": "Robertsons Ground Cinnamon Spice 42g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 42,
       "unit": "g"
@@ -16090,7 +15729,6 @@
      "name": "Robertsons Ground Cinnamon Baking Spice Refill 40g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 40,
       "unit": "g"
@@ -16105,7 +15743,6 @@
      "name": "Spice Mecca Ground Cinnamon 50g",
      "brand": "Spice Mecca",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -16120,7 +15757,6 @@
      "name": "Walker Bay Spice Ground Cinnamon 45g",
      "brand": "Walker Bay Spice",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 45,
       "unit": "g"
@@ -16135,7 +15771,6 @@
      "name": "Spice Season Ground Cinnamon Refill 55g",
      "brand": "Spice Season",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 55,
       "unit": "g"
@@ -16150,7 +15785,6 @@
      "name": "Hinds Spices Cinnamon 40g",
      "brand": "Hinds Spices",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 40,
       "unit": "g"
@@ -16165,7 +15799,6 @@
      "name": "Spice Mecca Cinnamon Sticks 50g",
      "brand": "Spice Mecca",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -16180,7 +15813,6 @@
      "name": "Robertsons Ground Ginger Spice 39g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 39,
       "unit": "g"
@@ -16195,7 +15827,6 @@
      "name": "Robertsons Ground Cloves Spice 45g",
      "brand": "Robertsons",
      "price": 46.99,
-     "wasPrice": 4699,
      "size": {
       "qty": 45,
       "unit": "g"
@@ -16210,7 +15841,6 @@
      "name": "Walker Bay Spice True Cinnamon Quills 16g",
      "brand": "Walker Bay Spice",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 16,
       "unit": "g"
@@ -16225,7 +15855,6 @@
      "name": "Robertsons Ground Coriander Spice 38g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 38,
       "unit": "g"
@@ -16240,7 +15869,6 @@
      "name": "Spice Season Ground Cinnamon Shaker 42g",
      "brand": "Spice Season",
      "price": 24.99,
-     "wasPrice": 2499,
      "promo": "Buy 2 & Save 20%",
      "size": {
       "qty": 42,
@@ -16539,7 +16167,6 @@
      "name": "Mr. Pasta Penne Rigate Pasta 500g",
      "brand": "Mr. Pasta",
      "price": 18.99,
-     "wasPrice": 1899,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -16554,7 +16181,6 @@
      "name": "Toscana Penne Rigate Pasta 500g",
      "brand": "Toscana",
      "price": 19.99,
-     "wasPrice": 1999,
      "promo": "Buy 3 For R49",
      "size": {
       "qty": 500,
@@ -16570,7 +16196,6 @@
      "name": "Toscana Penne Rigate Pasta 1kg",
      "brand": "Toscana",
      "price": 38.99,
-     "wasPrice": 3899,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -16585,7 +16210,6 @@
      "name": "Monteverde The Italian Pasta Penne Rigate 500g",
      "brand": "Monteverde",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -16600,7 +16224,6 @@
      "name": "Barilla Pasta Penne Rigate 500g",
      "brand": "Barilla",
      "price": 49.99,
-     "wasPrice": 4999,
      "promo": "Now R39.99",
      "promoPrice": 39.99,
      "size": {
@@ -16617,7 +16240,6 @@
      "name": "Fatti's & Moni's Macaroni Pasta 500g",
      "brand": "Fatti's & Moni's",
      "price": 19.99,
-     "wasPrice": 1999,
      "promo": "Buy 2 For R30",
      "size": {
       "qty": 500,
@@ -16633,7 +16255,6 @@
      "name": "Barilla Classic No.73 Penne Rigate Pasta 1kg",
      "brand": "Barilla",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -16648,7 +16269,6 @@
      "name": "Fatti's & Moni's Spaghetti Pasta 500g",
      "brand": "Fatti's & Moni's",
      "price": 19.99,
-     "wasPrice": 1999,
      "promo": "Buy 2 For R30",
      "size": {
       "qty": 500,
@@ -16664,7 +16284,6 @@
      "name": "Mr. Pasta Macaroni 500g",
      "brand": "Mr. Pasta",
      "price": 16.99,
-     "wasPrice": 1699,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -16679,7 +16298,6 @@
      "name": "Mr. Pasta Pipe Rigate Pasta 500g",
      "brand": "Mr. Pasta",
      "price": 18.99,
-     "wasPrice": 1899,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -16694,7 +16312,6 @@
      "name": "Monteverde Whole Wheat Penne Rigate 500g",
      "brand": "Monteverde",
      "price": 30,
-     "wasPrice": 3000,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -16709,7 +16326,6 @@
      "name": "Serena Penne Rigate Pasta Quills 500g",
      "brand": "Serena",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -17049,7 +16665,6 @@
      "name": "Spice Mecca Crushed Chillies 50g",
      "brand": "Spice Mecca",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -17064,7 +16679,6 @@
      "name": "Bullet Chillies 60g",
      "brand": "Freshmark",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 60,
       "unit": "g"
@@ -17079,7 +16693,6 @@
      "name": "Mixed Chillies 150g",
      "brand": "Freshmark",
      "price": 16.99,
-     "wasPrice": 1699,
      "size": {
       "qty": 150,
       "unit": "g"
@@ -17094,7 +16707,6 @@
      "name": "Robertsons Crushed Chilli Spice 38g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 38,
       "unit": "g"
@@ -17109,7 +16721,6 @@
      "name": "Doritos Sweet Chilli Pepper Flavoured Corn Chips 145g",
      "brand": "Doritos",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 145,
       "unit": "g"
@@ -17124,7 +16735,6 @@
      "name": "Birds Eye Chillies 30g",
      "brand": "Freshmark",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 30,
       "unit": "g"
@@ -17139,7 +16749,6 @@
      "name": "Simba Mexican Chilli Flavoured Potato Chips 120g",
      "brand": "Simba",
      "price": 21.99,
-     "wasPrice": 2199,
      "size": {
       "qty": 120,
       "unit": "g"
@@ -17154,7 +16763,6 @@
      "name": "Wellington's Sweet Chilli Sauce 700ml",
      "brand": "Wellington's",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 700,
       "unit": "ml"
@@ -17169,7 +16777,6 @@
      "name": "Fritos Sweet Chilli Flavoured Corn Chips 120g",
      "brand": "Fritos",
      "price": 18.99,
-     "wasPrice": 1899,
      "promo": "Buy 2 For R32",
      "size": {
       "qty": 120,
@@ -17185,7 +16792,6 @@
      "name": "Spice Mecca Chilli Powder 100g",
      "brand": "Spice Mecca",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -17200,7 +16806,6 @@
      "name": "Thai-Choice Red Chilli Relish Paste 110g",
      "brand": "Thai-Choice",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 110,
       "unit": "g"
@@ -17215,7 +16820,6 @@
      "name": "Cayenne Chillies 60g",
      "brand": "Freshmark",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 60,
       "unit": "g"
@@ -17565,7 +17169,6 @@
      "name": "Robertsons Crushed Chilli Spice 38g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 38,
       "unit": "g"
@@ -17580,7 +17183,6 @@
      "name": "Spice Mecca Crushed Chillies 50g",
      "brand": "Spice Mecca",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -17595,7 +17197,6 @@
      "name": "Spice Mecca Chilli Powder 100g",
      "brand": "Spice Mecca",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -17610,7 +17211,6 @@
      "name": "Aromat Chilli Beef Seasoning 7g",
      "brand": "Aromat",
      "price": 3.99,
-     "wasPrice": 399,
      "size": {
       "qty": 7,
       "unit": "g"
@@ -17625,7 +17225,6 @@
      "name": "Doritos Sweet Chilli Pepper Flavoured Corn Chips 145g",
      "brand": "Doritos",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 145,
       "unit": "g"
@@ -17640,7 +17239,6 @@
      "name": "Bullet Chillies 60g",
      "brand": "Freshmark",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 60,
       "unit": "g"
@@ -17655,7 +17253,6 @@
      "name": "Fritos Sweet Chilli Flavoured Corn Chips 120g",
      "brand": "Fritos",
      "price": 18.99,
-     "wasPrice": 1899,
      "promo": "Buy 2 For R32",
      "size": {
       "qty": 120,
@@ -17671,7 +17268,6 @@
      "name": "Simba Mexican Chilli Flavoured Potato Chips 120g",
      "brand": "Simba",
      "price": 21.99,
-     "wasPrice": 2199,
      "size": {
       "qty": 120,
       "unit": "g"
@@ -17686,7 +17282,6 @@
      "name": "Mixed Chillies 150g",
      "brand": "Freshmark",
      "price": 16.99,
-     "wasPrice": 1699,
      "size": {
       "qty": 150,
       "unit": "g"
@@ -17701,7 +17296,6 @@
      "name": "Oryx Desert Salt Chilli Salt Grinder 100ml",
      "brand": "Oryx Desert Salt",
      "price": 59.99,
-     "wasPrice": 5999,
      "promo": "Buy 2 & Save 15%",
      "size": {
       "qty": 100,
@@ -17717,7 +17311,6 @@
      "name": "Robertsons Garlic Flakes 70g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 70,
       "unit": "g"
@@ -17732,7 +17325,6 @@
      "name": "Tait's Mexican Chilli Chips 125g",
      "brand": "Tait's",
      "price": 18.99,
-     "wasPrice": 1899,
      "promo": "Buy 3 For R49",
      "size": {
       "qty": 125,
@@ -18076,7 +17668,6 @@
      "name": "Robertsons Ground Black Pepper Seasoning Refill 50g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -18091,7 +17682,6 @@
      "name": "Spice Season Ground Black Pepper 50g",
      "brand": "Spice Season",
      "price": 39.99,
-     "wasPrice": 3999,
      "promo": "Buy 2 & Save 20%",
      "size": {
       "qty": 50,
@@ -18107,7 +17697,6 @@
      "name": "Spice Season Refill Ground Black Pepper Spice 50g",
      "brand": "Spice Season",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -18122,7 +17711,6 @@
      "name": "Spice Season Black Pepper Grinder Spice 50g",
      "brand": "Spice Season",
      "price": 39.99,
-     "wasPrice": 3999,
      "promo": "Buy 2 & Save 20%",
      "size": {
       "qty": 50,
@@ -18138,7 +17726,6 @@
      "name": "Cape Herb & Spice Black Pepper Grinder 50g",
      "brand": "Cape Herb & Spice",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -18153,7 +17740,6 @@
      "name": "Robertsons Black Pepper 50g",
      "brand": "Robertsons",
      "price": 46.99,
-     "wasPrice": 4699,
      "promo": "Buy 2 For R79",
      "size": {
       "qty": 50,
@@ -18169,7 +17755,6 @@
      "name": "Robertsons Coarse Black Pepper Compound Envelope 7g",
      "brand": "Robertsons",
      "price": 3.99,
-     "wasPrice": 399,
      "size": {
       "qty": 7,
       "unit": "g"
@@ -18184,7 +17769,6 @@
      "name": "Cerebos Black Pepper Refill 200g",
      "brand": "Cerebos",
      "price": 109.99,
-     "wasPrice": 10999,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -18199,7 +17783,6 @@
      "name": "Cerebos Pepper Grinder 50g",
      "brand": "Cerebos",
      "price": 64.99,
-     "wasPrice": 6499,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -18214,7 +17797,6 @@
      "name": "Cape Herb & Spice Black Pepper Grinder 185g",
      "brand": "Cape Herb & Spice",
      "price": 119.99,
-     "wasPrice": 11999,
      "size": {
       "qty": 185,
       "unit": "g"
@@ -18229,7 +17811,6 @@
      "name": "Robertsons Black Peppercorns Seasoning Refill 45g",
      "brand": "Robertsons",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 45,
       "unit": "g"
@@ -18244,7 +17825,6 @@
      "name": "Spice Mecca Black Pepper Blend 100g",
      "brand": "Spice Mecca",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -18595,7 +18175,6 @@
      "name": "Zandam Cheese Parmesan Cheese 60g",
      "brand": "Zandam Cheese",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 60,
       "unit": "g"
@@ -18610,7 +18189,6 @@
      "name": "La Mont Grated Parmesan Cheese with Oregano 200g",
      "brand": "La Mont",
      "price": 74.99,
-     "wasPrice": 7499,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -18625,7 +18203,6 @@
      "name": "La Mont Parmesan Hard Medium Fat Cheese 200g",
      "brand": "La Mont",
      "price": 74.99,
-     "wasPrice": 7499,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -18640,7 +18217,6 @@
      "name": "Mezé Foods Grated Parmesan Grated Hard Cheese Sachet 40g",
      "brand": "Mezé Foods",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 40,
       "unit": "g"
@@ -18655,7 +18231,6 @@
      "name": "Parmalat Grated Cheddar Cheese Pack 250g",
      "brand": "Parmalat",
      "price": 69.99,
-     "wasPrice": 6999,
      "size": {
       "qty": 250,
       "unit": "g"
@@ -18670,7 +18245,6 @@
      "name": "Zandam Cheese Parmesan with Herbs and Spices 60g",
      "brand": "Zandam Cheese",
      "price": 36.99,
-     "wasPrice": 3699,
      "size": {
       "qty": 60,
       "unit": "g"
@@ -18685,7 +18259,6 @@
      "name": "Parmalat Cheddar Cheese Pack 850g",
      "brand": "Parmalat",
      "price": 174.99,
-     "wasPrice": 17499,
      "size": {
       "qty": 850,
       "unit": "g"
@@ -18700,7 +18273,6 @@
      "name": "Parmalat White Gouda Cheese Pack 850g",
      "brand": "Parmalat",
      "price": 174.99,
-     "wasPrice": 17499,
      "size": {
       "qty": 850,
       "unit": "g"
@@ -18715,7 +18287,6 @@
      "name": "Parmalat White Cheddar Cheese 850g",
      "brand": "Parmalat",
      "price": 174.99,
-     "wasPrice": 17499,
      "size": {
       "qty": 850,
       "unit": "g"
@@ -18730,7 +18301,6 @@
      "name": "Parmalat Cheddar Cheese Pack 230g",
      "brand": "Parmalat",
      "price": 74.99,
-     "wasPrice": 7499,
      "size": {
       "qty": 230,
       "unit": "g"
@@ -18745,7 +18315,6 @@
      "name": "Parmalat Gouda Cheese Pack 400g",
      "brand": "Parmalat",
      "price": 104.99,
-     "wasPrice": 10499,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -18760,7 +18329,6 @@
      "name": "Forage And Feast Parmigiano Reggiano 150g",
      "brand": "Forage And Feast",
      "price": 159.99,
-     "wasPrice": 15999,
      "promo": "Now R144.99",
      "promoPrice": 144.99,
      "size": {
@@ -19108,7 +18676,6 @@
      "name": "Parsley 20g",
      "brand": "Freshmark",
      "price": 15.99,
-     "wasPrice": 1599,
      "size": {
       "qty": 20,
       "unit": "g"
@@ -19123,7 +18690,6 @@
      "name": "Robertsons Parsley Dry Herbs Refill 12g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 12,
       "unit": "g"
@@ -19138,7 +18704,6 @@
      "name": "Parsley 40g",
      "brand": "Freshmark",
      "price": 19.99,
-     "wasPrice": 1999,
      "promo": "Bundle Deal",
      "size": {
       "qty": 40,
@@ -19154,7 +18719,6 @@
      "name": "Robertsons Dried Parsley 14g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 14,
       "unit": "g"
@@ -19169,7 +18733,6 @@
      "name": "Spice Mecca Parsley 25g",
      "brand": "Spice Mecca",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 25,
       "unit": "g"
@@ -19184,7 +18747,6 @@
      "name": "Spice Season Parsley Refill Spice 13g",
      "brand": "Spice Season",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 13,
       "unit": "g"
@@ -19199,7 +18761,6 @@
      "name": "Living Herbs Parsley",
      "brand": "Living Herbs",
      "price": 32.99,
-     "wasPrice": 3299,
      "url": "https://www.checkers.co.za/search?Search=Living%20Herbs%20Parsley",
      "image": "https://catalog.sixty60.co.za/v2/files/6a737e8eaba2e8783090246c?width=600&height=600",
      "inStock": true
@@ -19210,7 +18771,6 @@
      "name": "Spice Season Parsley Seasoning 13g",
      "brand": "Spice Season",
      "price": 24.99,
-     "wasPrice": 2499,
      "promo": "Buy 2 & Save 20%",
      "size": {
       "qty": 13,
@@ -19226,7 +18786,6 @@
      "name": "Robertsons Italian Herbs 17g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 17,
       "unit": "g"
@@ -19241,7 +18800,6 @@
      "name": "Basil 20g",
      "brand": "Freshmark",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 20,
       "unit": "g"
@@ -19256,7 +18814,6 @@
      "name": "Robertsons Mixed Herbs Dry Herbs Refill 18g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 18,
       "unit": "g"
@@ -19271,7 +18828,6 @@
      "name": "Hinds Spices Parsley 12g",
      "brand": "Hinds Spices",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 12,
       "unit": "g"
@@ -19620,7 +19176,6 @@
      "name": "Robertsons Dried Parsley 14g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 14,
       "unit": "g"
@@ -19635,7 +19190,6 @@
      "name": "Robertsons Parsley Dry Herbs Refill 12g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 12,
       "unit": "g"
@@ -19650,7 +19204,6 @@
      "name": "Spice Mecca Parsley 25g",
      "brand": "Spice Mecca",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 25,
       "unit": "g"
@@ -19665,7 +19218,6 @@
      "name": "Spice Season Parsley Seasoning 13g",
      "brand": "Spice Season",
      "price": 24.99,
-     "wasPrice": 2499,
      "promo": "Buy 2 & Save 20%",
      "size": {
       "qty": 13,
@@ -19681,7 +19233,6 @@
      "name": "Spice Season Parsley Refill Spice 13g",
      "brand": "Spice Season",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 13,
       "unit": "g"
@@ -19696,7 +19247,6 @@
      "name": "Parsley 20g",
      "brand": "Freshmark",
      "price": 15.99,
-     "wasPrice": 1599,
      "size": {
       "qty": 20,
       "unit": "g"
@@ -19711,7 +19261,6 @@
      "name": "Parsley 40g",
      "brand": "Freshmark",
      "price": 19.99,
-     "wasPrice": 1999,
      "promo": "Bundle Deal",
      "size": {
       "qty": 40,
@@ -19727,7 +19276,6 @@
      "name": "Robertsons Mixed Herbs Dry Herbs Refill 18g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 18,
       "unit": "g"
@@ -19742,7 +19290,6 @@
      "name": "Robertsons Italian Herbs 17g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 17,
       "unit": "g"
@@ -19757,7 +19304,6 @@
      "name": "Robertsons Dried Thyme 22g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 22,
       "unit": "g"
@@ -19772,7 +19318,6 @@
      "name": "Robertsons Italian Herbs Dry Herbs Refill 15g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 15,
       "unit": "g"
@@ -19787,7 +19332,6 @@
      "name": "Hinds Spices Parsley 12g",
      "brand": "Hinds Spices",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 12,
       "unit": "g"
@@ -20138,7 +19682,6 @@
      "name": "Walker Bay Spice Garlic Powder 60g",
      "brand": "Walker Bay Spice",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 60,
       "unit": "g"
@@ -20153,7 +19696,6 @@
      "name": "Robertsons Crushed Garlic Seasoning 70g",
      "brand": "Robertsons",
      "price": 46.99,
-     "wasPrice": 4699,
      "size": {
       "qty": 70,
       "unit": "g"
@@ -20168,7 +19710,6 @@
      "name": "Robertsons Garlic Salt 99g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 99,
       "unit": "g"
@@ -20183,7 +19724,6 @@
      "name": "Robertsons Garlic Salt Seasoning Refill 100g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -20198,7 +19738,6 @@
      "name": "Knorrox Garlic & Onion Flavoured Stock Powder 100g",
      "brand": "Knorrox",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -20213,7 +19752,6 @@
      "name": "Qualifresh Crushed Garlic 500g",
      "brand": "Qualifresh",
      "price": 44.99,
-     "wasPrice": 4499,
      "promo": "Buy 2 For R69",
      "size": {
       "qty": 500,
@@ -20229,7 +19767,6 @@
      "name": "Robertsons Garlic Flakes 70g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 70,
       "unit": "g"
@@ -20244,7 +19781,6 @@
      "name": "Pot O' Gold Tomato Paste WIth Garlic 50g",
      "brand": "Pot O' Gold",
      "price": 6.99,
-     "wasPrice": 699,
      "promo": "Buy 3 For R18",
      "size": {
       "qty": 50,
@@ -20260,7 +19796,6 @@
      "name": "Spice Season Garlic Flakes 65g",
      "brand": "Spice Season",
      "price": 36.99,
-     "wasPrice": 3699,
      "promo": "Buy 2 & Save 20%",
      "size": {
       "qty": 65,
@@ -20276,7 +19811,6 @@
      "name": "Qualifresh Crushed Garlic 250g",
      "brand": "Qualifresh",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 250,
       "unit": "g"
@@ -20291,7 +19825,6 @@
      "name": "Crushed Garlic 100g",
      "brand": "Freshmark",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -20306,7 +19839,6 @@
      "name": "Rajah All-In-One Curry Powder With Garlic 50g",
      "brand": "Rajah",
      "price": 17.99,
-     "wasPrice": 1799,
      "promo": "Buy 2 For R30",
      "size": {
       "qty": 50,
@@ -20654,7 +20186,6 @@
      "name": "Origanum 10g",
      "brand": "Freshmark",
      "price": 12.99,
-     "wasPrice": 1299,
      "size": {
       "qty": 10,
       "unit": "g"
@@ -20669,7 +20200,6 @@
      "name": "Robertsons Ground Origanum 12g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 12,
       "unit": "g"
@@ -20684,7 +20214,6 @@
      "name": "Spice Season Oregano Shaker 22g",
      "brand": "Spice Season",
      "price": 26.99,
-     "wasPrice": 2699,
      "promo": "Buy 2 & Save 20%",
      "size": {
       "qty": 22,
@@ -20700,7 +20229,6 @@
      "name": "Robertsons Italian Herbs Dry Herbs Refill 15g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 15,
       "unit": "g"
@@ -20715,7 +20243,6 @@
      "name": "Robertsons Italian Herbs 17g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 17,
       "unit": "g"
@@ -20730,7 +20257,6 @@
      "name": "Basil 20g",
      "brand": "Freshmark",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 20,
       "unit": "g"
@@ -20745,7 +20271,6 @@
      "name": "Robertsons Dried Rosemary 23g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 23,
       "unit": "g"
@@ -20760,7 +20285,6 @@
      "name": "Buffet Olives Mixed Olives In Thyme, Oreganum & Rosemary Oil 80g",
      "brand": "Buffet Olives",
      "price": 21.99,
-     "wasPrice": 2199,
      "size": {
       "qty": 80,
       "unit": "g"
@@ -20775,7 +20299,6 @@
      "name": "Robertsons Dried Thyme 22g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 22,
       "unit": "g"
@@ -20790,7 +20313,6 @@
      "name": "La Mont Grated Parmesan Cheese with Oregano 200g",
      "brand": "La Mont",
      "price": 74.99,
-     "wasPrice": 7499,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -20805,7 +20327,6 @@
      "name": "Spice Mecca Mixed Herbs 25g",
      "brand": "Spice Mecca",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 25,
       "unit": "g"
@@ -20820,7 +20341,6 @@
      "name": "Italian Parsley 20g",
      "brand": "Freshmark",
      "price": 15.99,
-     "wasPrice": 1599,
      "size": {
       "qty": 20,
       "unit": "g"
@@ -21084,7 +20604,6 @@
      "name": "Robertsons Cayenne Pepper Spice 40g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 40,
       "unit": "g"
@@ -21099,7 +20618,6 @@
      "name": "Robertsons Cayenne Pepper Spice Envelope 7g",
      "brand": "Robertsons",
      "price": 3.99,
-     "wasPrice": 399,
      "size": {
       "qty": 7,
       "unit": "g"
@@ -21114,7 +20632,6 @@
      "name": "Hinds Spices Cayenne Pepper 55g",
      "brand": "Hinds Spices",
      "price": 16.99,
-     "wasPrice": 1699,
      "size": {
       "qty": 55,
       "unit": "g"
@@ -21129,7 +20646,6 @@
      "name": "Spice Season Cayenne Pepper Spice 45g",
      "brand": "Spice Season",
      "price": 24.99,
-     "wasPrice": 2499,
      "promo": "Buy 2 & Save 20%",
      "size": {
       "qty": 45,
@@ -21145,7 +20661,6 @@
      "name": "Medirite Cayenne Pepper 60 Capsules",
      "brand": "Medirite",
      "price": 109.99,
-     "wasPrice": 10999,
      "url": "https://www.checkers.co.za/search?Search=Medirite%20Cayenne%20Pepper%2060%20Capsules",
      "image": "https://catalog.sixty60.co.za/v2/files/6a597a8d0b6e78588e31664d?width=600&height=600",
      "inStock": true
@@ -21156,7 +20671,6 @@
      "name": "Robertsons Crushed Chilli Spice 38g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 38,
       "unit": "g"
@@ -21171,7 +20685,6 @@
      "name": "Spice Mecca Chilli Powder 100g",
      "brand": "Spice Mecca",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -21186,7 +20699,6 @@
      "name": "Spice Mecca Crushed Chillies 50g",
      "brand": "Spice Mecca",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -21201,7 +20713,6 @@
      "name": "Wellvita Cayenne 60-Capsules",
      "brand": "Wellvita",
      "price": 139.99,
-     "wasPrice": 13999,
      "url": "https://www.checkers.co.za/search?Search=Wellvita%20Cayenne%2060-Capsules",
      "image": "https://catalog.sixty60.co.za/v2/files/6a597897f76689d8c79e2b46?width=600&height=600",
      "inStock": true
@@ -21212,7 +20723,6 @@
      "name": "Robertsons Paprika Spice 44g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 44,
       "unit": "g"
@@ -21227,7 +20737,6 @@
      "name": "Cape Herb & Spice Black Pepper Grinder 50g",
      "brand": "Cape Herb & Spice",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -21242,7 +20751,6 @@
      "name": "Cayenne Chillies 60g",
      "brand": "Freshmark",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 60,
       "unit": "g"
@@ -21592,7 +21100,6 @@
      "name": "Selati Golden Brown Sugar 500g",
      "brand": "Selati",
      "price": 21.99,
-     "wasPrice": 2199,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -21607,7 +21114,6 @@
      "name": "Selati Golden Brown Sugar 2kg",
      "brand": "Selati",
      "price": 63.99,
-     "wasPrice": 6399,
      "size": {
       "qty": 2000,
       "unit": "g"
@@ -21622,7 +21128,6 @@
      "name": "Huletts SunSweet Brown Sugar 2kg",
      "brand": "Huletts",
      "price": 62.99,
-     "wasPrice": 6299,
      "size": {
       "qty": 2000,
       "unit": "g"
@@ -21637,7 +21142,6 @@
      "name": "Selati Golden Brown Sugar 1kg",
      "brand": "Selati",
      "price": 37.99,
-     "wasPrice": 3799,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -21652,7 +21156,6 @@
      "name": "Huletts SunSweet Brown Sugar 500g",
      "brand": "Huletts",
      "price": 21.99,
-     "wasPrice": 2199,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -21667,7 +21170,6 @@
      "name": "Sugarfields Brown Sugar 2kg",
      "brand": "Sugarfields",
      "price": 52.99,
-     "wasPrice": 5299,
      "size": {
       "qty": 2000,
       "unit": "g"
@@ -21682,7 +21184,6 @@
      "name": "Huletts SunSweet Brown Sugar 3kg",
      "brand": "Huletts",
      "price": 94.99,
-     "wasPrice": 9499,
      "promo": "Now R65.99",
      "promoPrice": 65.99,
      "size": {
@@ -21699,7 +21200,6 @@
      "name": "Huletts SunSweet Brown Sugar 1kg",
      "brand": "Huletts",
      "price": 37.99,
-     "wasPrice": 3799,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -21714,7 +21214,6 @@
      "name": "Selati Golden Brown Sugar 10 x 2kg",
      "brand": "Selati",
      "price": 599.99,
-     "wasPrice": 59999,
      "size": {
       "qty": 20000,
       "unit": "g"
@@ -21729,7 +21228,6 @@
      "name": "Sugarfields Brown Sugar 10 x 2kg",
      "brand": "Sugarfields",
      "price": 499.99,
-     "wasPrice": 49999,
      "size": {
       "qty": 20000,
       "unit": "g"
@@ -21744,7 +21242,6 @@
      "name": "Demerara Unrefined Brown Sugar 750g",
      "brand": "Demerara",
      "price": 47.99,
-     "wasPrice": 4799,
      "size": {
       "qty": 750,
       "unit": "g"
@@ -21759,7 +21256,6 @@
      "name": "Huletts Caramel Sugar 750g",
      "brand": "Huletts",
      "price": 52.99,
-     "wasPrice": 5299,
      "size": {
       "qty": 750,
       "unit": "g"
@@ -22095,7 +21591,6 @@
      "name": "Sliced Red Onion 70g",
      "brand": "Freshmark",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 70,
       "unit": "g"
@@ -22110,7 +21605,6 @@
      "name": "Onions 1kg",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -22125,7 +21619,6 @@
      "name": "Peeled Onions 1kg",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -22140,7 +21633,6 @@
      "name": "Onions 2kg",
      "brand": "Freshmark",
      "price": 49.99,
-     "wasPrice": 4999,
      "size": {
       "qty": 2000,
       "unit": "g"
@@ -22155,7 +21647,6 @@
      "name": "Santa Anna's Pickled Red Onions 400g",
      "brand": "Santa Anna's",
      "price": 64.99,
-     "wasPrice": 6499,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -22170,7 +21661,6 @@
      "name": "Red Pickled Onion 200g",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -22185,7 +21675,6 @@
      "name": "Pickle Onions 1kg",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -22200,7 +21689,6 @@
      "name": "Mixed Onion Sock",
      "brand": "Freshmark",
      "price": 34.99,
-     "wasPrice": 3499,
      "url": "https://www.checkers.co.za/search?Search=Mixed%20Onion%20Sock",
      "image": "https://catalog.sixty60.co.za/v2/files/6a5a1c677a6e7572afa59ca6?width=600&height=600",
      "inStock": true
@@ -22211,7 +21699,6 @@
      "name": "Wildeklawer Sweet Peeled Onions 1kg",
      "brand": "Wildeklawer",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -22226,7 +21713,6 @@
      "name": "White Salad Onions 50g",
      "brand": "Freshmark",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -22241,7 +21727,6 @@
      "name": "Hyper Value Onions 4kg",
      "brand": "Hyper Value",
      "price": 94.99,
-     "wasPrice": 9499,
      "promo": "Buy 3 & Save 15%",
      "size": {
       "qty": 4000,
@@ -22257,7 +21742,6 @@
      "name": "Red Salad Onions 50g",
      "brand": "Freshmark",
      "price": 25.99,
-     "wasPrice": 2599,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -22528,7 +22012,6 @@
      "name": "Red & Yellow Peppers 2's",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 2,
       "unit": "ea"
@@ -22543,7 +22026,6 @@
      "name": "Ina Paarman's Kitchen Roasted Red Pepper Pesto 125g",
      "brand": "Ina Paarman's Kitchen",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 125,
       "unit": "g"
@@ -22558,7 +22040,6 @@
      "name": "Santa Anna's Mild Tomato & Red Pepper Salsa 375g",
      "brand": "Santa Anna's",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 375,
       "unit": "g"
@@ -22573,7 +22054,6 @@
      "name": "Robertsons Cayenne Pepper Spice Envelope 7g",
      "brand": "Robertsons",
      "price": 3.99,
-     "wasPrice": 399,
      "size": {
       "qty": 7,
       "unit": "g"
@@ -22588,7 +22068,6 @@
      "name": "Mezé Foods Roasted Red Pepper Houmous 110g",
      "brand": "Mezé Foods",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 110,
       "unit": "g"
@@ -22603,7 +22082,6 @@
      "name": "Sweet Baby Peppers 250g",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 250,
       "unit": "g"
@@ -22618,7 +22096,6 @@
      "name": "Forage And Feast Red Pepper Stuffed Halkidiki Green Olives 300g",
      "brand": "Forage And Feast",
      "price": 74.99,
-     "wasPrice": 7499,
      "size": {
       "qty": 300,
       "unit": "g"
@@ -22633,7 +22110,6 @@
      "name": "LANCEWOOD DIP&TOP Sweet Red Pepper Dip 175g",
      "brand": "LANCEWOOD",
      "price": 42.99,
-     "wasPrice": 4299,
      "promo": "Buy 2 & Save 20%",
      "size": {
       "qty": 175,
@@ -22649,7 +22125,6 @@
      "name": "PEPPADEW Hot Piquante Peppers 400g",
      "brand": "PEPPADEW",
      "price": 74.99,
-     "wasPrice": 7499,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -22664,7 +22139,6 @@
      "name": "PEPPADEW Mild Sweet Piquanté Whole Peppers 260g",
      "brand": "PEPPADEW",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 260,
       "unit": "g"
@@ -22679,7 +22153,6 @@
      "name": "PEPPADEW Mild Chopped Sweet Piquanté Peppers 280g",
      "brand": "PEPPADEW",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 280,
       "unit": "g"
@@ -22694,7 +22167,6 @@
      "name": "Pot O' Gold Pickled Red Peppers 680g",
      "brand": "Pot O' Gold",
      "price": 69.99,
-     "wasPrice": 6999,
      "size": {
       "qty": 680,
       "unit": "g"
@@ -23041,7 +22513,6 @@
      "name": "Simple Truth Organic Apple Cider Vinegar 500ml",
      "brand": "Simple Truth",
      "price": 89.99,
-     "wasPrice": 8999,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -23056,7 +22527,6 @@
      "name": "SAFARI Apple Cider Vinegar 375ml",
      "brand": "SAFARI",
      "price": 36.99,
-     "wasPrice": 3699,
      "size": {
       "qty": 375,
       "unit": "ml"
@@ -23071,7 +22541,6 @@
      "name": "Checkers Housebrand Apple Cider Vinegar 375ml",
      "brand": "Checkers Housebrand",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 375,
       "unit": "ml"
@@ -23086,7 +22555,6 @@
      "name": "Health Connection Wholefoods Unfiltered Apple Cider Vinegar Bottle 500ml",
      "brand": "Health Connection",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -23101,7 +22569,6 @@
      "name": "Health Connection Wholefoods Apple Cider Vinegar Bottle 500ml",
      "brand": "Health Connection",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -23116,7 +22583,6 @@
      "name": "Nature's Choice Filtered Apple Cider Vinegar 500ml",
      "brand": "Nature's Choice",
      "price": 37.99,
-     "wasPrice": 3799,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -23131,7 +22597,6 @@
      "name": "Simple Truth Apple Cider Vinegar with Honey 500ml",
      "brand": "Simple Truth",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -23146,7 +22611,6 @@
      "name": "Nature's Choice Raw Unfiltered Apple Cider Vinegar Bottle 500ml",
      "brand": "Nature's Choice",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -23161,7 +22625,6 @@
      "name": "Bragg Organic Apple Cider Vinegar 473ml",
      "brand": "Bragg",
      "price": 149.99,
-     "wasPrice": 14999,
      "promo": "Save 15%",
      "size": {
       "qty": 473,
@@ -23177,7 +22640,6 @@
      "name": "Simple Truth Apple Cider Vinegar with Honey & Tumeric 500ml",
      "brand": "Simple Truth",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -23192,7 +22654,6 @@
      "name": "Nature's Choice Honey & Ginger Apple Cider Vinegar Bottle 500ml",
      "brand": "Nature's Choice",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -23207,7 +22668,6 @@
      "name": "Medirite Apple Cider Vinegar 60-Capsules",
      "brand": "Medirite",
      "price": 79.99,
-     "wasPrice": 7999,
      "url": "https://www.checkers.co.za/search?Search=Medirite%20Apple%20Cider%20Vinegar%2060-Capsules",
      "image": "https://catalog.sixty60.co.za/v2/files/6a5f80a4183a683564e21131?width=600&height=600",
      "inStock": true
@@ -24355,7 +23815,6 @@
      "name": "Lean Beef Mince Per KG",
      "brand": "Butchery",
      "price": 154.99,
-     "wasPrice": 15499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -24370,7 +23829,6 @@
      "name": "Lamb Pack Per KG",
      "brand": "Butchery",
      "price": 189.99,
-     "wasPrice": 18999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -24385,7 +23843,6 @@
      "name": "Lean Beef Mince (300g - 500g)",
      "brand": "Butchery",
      "price": 159.99,
-     "wasPrice": 15999,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -24400,7 +23857,6 @@
      "name": "Potjiekos Lamb Per kg",
      "brand": "Butchery",
      "price": 189.99,
-     "wasPrice": 18999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -24415,7 +23871,6 @@
      "name": "Lamb Braai Chops Per kg",
      "brand": "Butchery",
      "price": 169.99,
-     "wasPrice": 16999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -24430,7 +23885,6 @@
      "name": "Extra Lean Beef Mince (450g - 650g)",
      "brand": "Butchery",
      "price": 169.99,
-     "wasPrice": 16999,
      "size": {
       "qty": 650,
       "unit": "g"
@@ -24445,7 +23899,6 @@
      "name": "Lamb Leg Per kg",
      "brand": "Butchery",
      "price": 219.99,
-     "wasPrice": 21999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -24460,7 +23913,6 @@
      "name": "Lamb Loin Chops Per kg",
      "brand": "Butchery",
      "price": 239.99,
-     "wasPrice": 23999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -24475,7 +23927,6 @@
      "name": "Lamb Rib Chops Per kg",
      "brand": "Butchery",
      "price": 239.99,
-     "wasPrice": 23999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -24490,7 +23941,6 @@
      "name": "Thick Lamb Rib Chops Per KG",
      "brand": "Butchery",
      "price": 209.99,
-     "wasPrice": 20999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -24505,7 +23955,6 @@
      "name": "Simple Truth Free Range Certified Natural Lamb Leg Of Lamb Per kg",
      "brand": "Simple Truth",
      "price": 229.99,
-     "wasPrice": 22999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -24520,7 +23969,6 @@
      "name": "Sliced Lamb Neck Per KG",
      "brand": "Butchery",
      "price": 199.99,
-     "wasPrice": 19999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -24869,7 +24317,6 @@
      "name": "Pot O' Gold Tomato Paste 50g",
      "brand": "Pot O' Gold",
      "price": 6.99,
-     "wasPrice": 699,
      "promo": "Buy 3 For R18",
      "size": {
       "qty": 50,
@@ -24885,7 +24332,6 @@
      "name": "KOO Original Tomato Paste 50g",
      "brand": "KOO",
      "price": 7.99,
-     "wasPrice": 799,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -24900,7 +24346,6 @@
      "name": "ALL GOLD Tomato Paste 100g",
      "brand": "ALL GOLD",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -24915,7 +24360,6 @@
      "name": "Rhodes Quality Tomato Paste 50g",
      "brand": "Rhodes Quality",
      "price": 7.99,
-     "wasPrice": 799,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -24930,7 +24374,6 @@
      "name": "ALL GOLD Original Tomato Paste 50g",
      "brand": "ALL GOLD",
      "price": 7.99,
-     "wasPrice": 799,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -24945,7 +24388,6 @@
      "name": "Pot O' Gold Tomato Paste WIth Garlic 50g",
      "brand": "Pot O' Gold",
      "price": 6.99,
-     "wasPrice": 699,
      "promo": "Buy 3 For R18",
      "size": {
       "qty": 50,
@@ -24961,7 +24403,6 @@
      "name": "KOO Tomato Paste 100g",
      "brand": "KOO",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -24976,7 +24417,6 @@
      "name": "Rhodes Quality Tomato Paste 115g",
      "brand": "Rhodes Quality",
      "price": 14.99,
-     "wasPrice": 1499,
      "promo": "Buy 2 For R25",
      "size": {
       "qty": 115,
@@ -24992,7 +24432,6 @@
      "name": "Checkers Housebrand Tomato Puree 410g",
      "brand": "Checkers Housebrand",
      "price": 23.99,
-     "wasPrice": 2399,
      "size": {
       "qty": 410,
       "unit": "g"
@@ -25007,7 +24446,6 @@
      "name": "ALL GOLD Tomato Sauce Bottle 500ml",
      "brand": "ALL GOLD",
      "price": 39.99,
-     "wasPrice": 3999,
      "promo": "Buy 2 For R69",
      "size": {
       "qty": 500,
@@ -25023,7 +24461,6 @@
      "name": "Miami Tomato Puree Can 410g",
      "brand": "Miami",
      "price": 25.99,
-     "wasPrice": 2599,
      "promo": "Buy 2 For R49",
      "size": {
       "qty": 410,
@@ -25039,7 +24476,6 @@
      "name": "Miami Tomato Paste 50g",
      "brand": "Miami",
      "price": 7.99,
-     "wasPrice": 799,
      "promo": "Buy 5 For R35",
      "size": {
       "qty": 50,
@@ -25381,7 +24817,6 @@
      "name": "KOO Mixed Vegetables In Brine 410g",
      "brand": "KOO",
      "price": 22.99,
-     "wasPrice": 2299,
      "promo": "Buy 2 For R35",
      "size": {
       "qty": 410,
@@ -25397,7 +24832,6 @@
      "name": "Rhodes Quality Mediterranean Style Tomatoes 400g",
      "brand": "Rhodes Quality",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -25412,7 +24846,6 @@
      "name": "Miami Cocktail Gherkins 265g",
      "brand": "Miami",
      "price": 42.99,
-     "wasPrice": 4299,
      "size": {
       "qty": 265,
       "unit": "g"
@@ -25427,7 +24860,6 @@
      "name": "Rhodes Quality Mixed Vegetables in Brine 410g",
      "brand": "Rhodes Quality",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 410,
       "unit": "g"
@@ -25442,7 +24874,6 @@
      "name": "Brussel Sprouts 300g",
      "brand": "Freshmark",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 300,
       "unit": "g"
@@ -25457,7 +24888,6 @@
      "name": "Starke Ayres Egg Plant Seeds 15g (Type May Vary)",
      "brand": "Starke Ayres",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 15,
       "unit": "g"
@@ -25472,7 +24902,6 @@
      "name": "Pot O' Gold Whole Mushrooms In Brine 410g",
      "brand": "Pot O' Gold",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 410,
       "unit": "g"
@@ -25487,7 +24916,6 @@
      "name": "Cooked Baby Beetroot Infused with Vinegar 400g",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -25502,7 +24930,6 @@
      "name": "Sweet Baby Peppers 250g",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 250,
       "unit": "g"
@@ -25517,7 +24944,6 @@
      "name": "By den Weg Marinated Peppers 280g",
      "brand": "By den Weg",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 280,
       "unit": "g"
@@ -25532,7 +24958,6 @@
      "name": "PEPPADEW Hot Piquante Peppers 400g",
      "brand": "PEPPADEW",
      "price": 74.99,
-     "wasPrice": 7499,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -25547,7 +24972,6 @@
      "name": "Baby Brinjal",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "url": "https://www.checkers.co.za/search?Search=Baby%20Brinjal",
      "image": "https://catalog.sixty60.co.za/v2/files/6ac789bef173b416dd886449?width=600&height=600",
      "inStock": false
@@ -25884,7 +25308,6 @@
      "name": "Sweet Baby Peppers 250g",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 250,
       "unit": "g"
@@ -25899,7 +25322,6 @@
      "name": "Baby Corn 200g",
      "brand": "Freshmark",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -25914,7 +25336,6 @@
      "name": "Sweet Baby Broccoli 400g",
      "brand": "Freshmark",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -25929,7 +25350,6 @@
      "name": "Sweet Baby Broccoli 250g",
      "brand": "Freshmark",
      "price": 46.99,
-     "wasPrice": 4699,
      "size": {
       "qty": 250,
       "unit": "g"
@@ -25944,7 +25364,6 @@
      "name": "Baby Corn 100g",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -25959,7 +25378,6 @@
      "name": "Baby Potatoes 1kg",
      "brand": "Freshmark",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -25974,7 +25392,6 @@
      "name": "Baby Plum Tomatoes 250g",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 250,
       "unit": "g"
@@ -25989,7 +25406,6 @@
      "name": "Green Baby Cabbages 2-Pack",
      "brand": "Freshmark",
      "price": 24.99,
-     "wasPrice": 2499,
      "url": "https://www.checkers.co.za/search?Search=Green%20Baby%20Cabbages%202-Pack",
      "image": "https://catalog.sixty60.co.za/v2/files/6ad890e8211f85daf8f59421?width=600&height=600",
      "inStock": true
@@ -26000,7 +25416,6 @@
      "name": "Mixed Baby Carrots",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "url": "https://www.checkers.co.za/search?Search=Mixed%20Baby%20Carrots",
      "image": "https://catalog.sixty60.co.za/v2/files/6a84854ab8d2ed2715103f71?width=600&height=600",
      "inStock": true
@@ -26011,7 +25426,6 @@
      "name": "Baby Sweet Potatoes 650g",
      "brand": "Freshmark",
      "price": 28.99,
-     "wasPrice": 2899,
      "size": {
       "qty": 650,
       "unit": "g"
@@ -26026,7 +25440,6 @@
      "name": "Baby Corn & Sugar Snap Peas 100g",
      "brand": "Freshmark",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -26041,7 +25454,6 @@
      "name": "Baby Marrows 400g",
      "brand": "Freshmark",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -26379,7 +25791,6 @@
      "name": "Tastic Long Grain White Basmati Rice 1kg",
      "brand": "Tastic",
      "price": 89.99,
-     "wasPrice": 8999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -26394,7 +25805,6 @@
      "name": "Tilda Basmati Rice 1kg",
      "brand": "Tilda",
      "price": 79.99,
-     "wasPrice": 7999,
      "promo": "Buy 2 For R99",
      "size": {
       "qty": 1000,
@@ -26410,7 +25820,6 @@
      "name": "Sela Long Grain Parboiled Basmati Rice 2kg",
      "brand": "Sela",
      "price": 89.99,
-     "wasPrice": 8999,
      "size": {
       "qty": 2000,
       "unit": "g"
@@ -26425,7 +25834,6 @@
      "name": "Tastic Long Grain Parboiled White Rice 2kg",
      "brand": "Tastic",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 2000,
       "unit": "g"
@@ -26440,7 +25848,6 @@
      "name": "Tilda Wholegrain Basmati Rice 1kg",
      "brand": "Tilda",
      "price": 79.99,
-     "wasPrice": 7999,
      "promo": "Buy 2 For R99",
      "size": {
       "qty": 1000,
@@ -26456,7 +25863,6 @@
      "name": "Deliso Basmati Rice 250g",
      "brand": "Deliso",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 250,
       "unit": "g"
@@ -26471,7 +25877,6 @@
      "name": "Spice And All Things Nice Basmati Rice 750g",
      "brand": "Spice and All Things Nice",
      "price": 74.99,
-     "wasPrice": 7499,
      "size": {
       "qty": 750,
       "unit": "g"
@@ -26486,7 +25891,6 @@
      "name": "Tastic Long Grain Parboiled White Rice 10kg",
      "brand": "Tastic",
      "price": 199.99,
-     "wasPrice": 19999,
      "size": {
       "qty": 10000,
       "unit": "g"
@@ -26501,7 +25905,6 @@
      "name": "Tilda Grand Extra Long Basmati Rice 1kg",
      "brand": "Tilda",
      "price": 79.99,
-     "wasPrice": 7999,
      "promo": "Buy 2 For R99",
      "size": {
       "qty": 1000,
@@ -26517,7 +25920,6 @@
      "name": "Tastic Long Grain Parboiled Rice 1kg",
      "brand": "Tastic",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -26532,7 +25934,6 @@
      "name": "Tastic Long Grain Parboiled White Rice 5kg",
      "brand": "Tastic",
      "price": 104.99,
-     "wasPrice": 10499,
      "size": {
       "qty": 5000,
       "unit": "g"
@@ -26547,7 +25948,6 @@
      "name": "Spekko India Gate Basmati Long Grain White Rice 1kg",
      "brand": "Spekko",
      "price": 69.99,
-     "wasPrice": 6999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -26893,7 +26293,6 @@
      "name": "Spice Mecca Pure Saffron Spice 0.5g",
      "brand": "Spice Mecca",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 0.5,
       "unit": "g"
@@ -26908,7 +26307,6 @@
      "name": "Osman's Taj Mahal Paprika Spice 100g",
      "brand": "Osman's Taj Mahal",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -26923,7 +26321,6 @@
      "name": "Robertsons Turmeric Spice Refill 57g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 57,
       "unit": "g"
@@ -26938,7 +26335,6 @@
      "name": "Osman's Taj Mahal Whole Cloves 12g",
      "brand": "Osman's Taj Mahal",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 12,
       "unit": "g"
@@ -26953,7 +26349,6 @@
      "name": "Robertsons Turmeric Spice 58g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 58,
       "unit": "g"
@@ -26968,7 +26363,6 @@
      "name": "Spice Mecca Spice for Rice 100g",
      "brand": "Spice Mecca",
      "price": 26.99,
-     "wasPrice": 2699,
      "promo": "Buy 2 & Save 15%",
      "size": {
       "qty": 100,
@@ -26984,7 +26378,6 @@
      "name": "Osman's Taj Mahal Extra Special Garum Masala 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -26999,7 +26392,6 @@
      "name": "Robertsons Spice for Rice Seasoning Refill 89g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 89,
       "unit": "g"
@@ -27014,7 +26406,6 @@
      "name": "Robertsons Spice For Rice 85g",
      "brand": "Robertsons",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 85,
       "unit": "g"
@@ -27029,7 +26420,6 @@
      "name": "Osman's Taj Mahal Extra Special Breyani Masala Spice 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -27044,7 +26434,6 @@
      "name": "Spice Mecca Breyani Masala 100g",
      "brand": "Spice Mecca",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -27059,7 +26448,6 @@
      "name": "Osman's Taj Mahal Extra Special Kashmiri Masalla Spice 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -27402,7 +26790,6 @@
      "name": "Padkos Raw Pine Kernels 40g",
      "brand": "Padkos",
      "price": 49.99,
-     "wasPrice": 4999,
      "size": {
       "qty": 40,
       "unit": "g"
@@ -27417,7 +26804,6 @@
      "name": "Padkos Raw Cashew Nuts 100g",
      "brand": "Padkos",
      "price": 42.99,
-     "wasPrice": 4299,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -27432,7 +26818,6 @@
      "name": "Padkos Roasted & Salted Cashew Nuts 100g",
      "brand": "Padkos",
      "price": 42.99,
-     "wasPrice": 4299,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -27447,7 +26832,6 @@
      "name": "Padkos Raw Pistachio Nuts 100g",
      "brand": "Padkos",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -27462,7 +26846,6 @@
      "name": "Padkos Raw Cashew Nuts 30g",
      "brand": "Padkos",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 30,
       "unit": "g"
@@ -27477,7 +26860,6 @@
      "name": "Padkos Raw Pecan Nuts 100g",
      "brand": "Freshmark",
      "price": 52.99,
-     "wasPrice": 5299,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -27492,7 +26874,6 @@
      "name": "Padkos Raw Macadamia Nuts 100g",
      "brand": "Padkos",
      "price": 36.99,
-     "wasPrice": 3699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -27507,7 +26888,6 @@
      "name": "Padkos Roasted & Salted Mixed Nuts 100g",
      "brand": "Padkos",
      "price": 42.99,
-     "wasPrice": 4299,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -27522,7 +26902,6 @@
      "name": "Padkos Raw Mixed Nuts 30g",
      "brand": "Padkos",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 30,
       "unit": "g"
@@ -27537,7 +26916,6 @@
      "name": "Padkos Roasted & Salted Cashew Nuts 30g",
      "brand": "Padkos",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 30,
       "unit": "g"
@@ -27552,7 +26930,6 @@
      "name": "Padkos Roasted & Salted Mixed Nuts 30g",
      "brand": "Padkos",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 30,
       "unit": "g"
@@ -27567,7 +26944,6 @@
      "name": "Padkos Salted Pistachio Nuts 100g",
      "brand": "Padkos",
      "price": 49.99,
-     "wasPrice": 4999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -27921,7 +27297,6 @@
      "name": "Padkos Raw Almonds 100g",
      "brand": "Padkos",
      "price": 36.99,
-     "wasPrice": 3699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -27936,7 +27311,6 @@
      "name": "Padkos Raw Almonds 30g",
      "brand": "Padkos",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 30,
       "unit": "g"
@@ -27951,7 +27325,6 @@
      "name": "Padkos Roasted & Salted Almonds 100g",
      "brand": "Padkos",
      "price": 36.99,
-     "wasPrice": 3699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -27966,7 +27339,6 @@
      "name": "Padkos Honey Roasted Almonds 100g",
      "brand": "Padkos",
      "price": 46.99,
-     "wasPrice": 4699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -27981,7 +27353,6 @@
      "name": "Padkos Raw Almonds 300g",
      "brand": "Padkos",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 300,
       "unit": "g"
@@ -27996,7 +27367,6 @@
      "name": "Padkos Chocolate Coated Almonds 100g",
      "brand": "Padkos",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -28011,7 +27381,6 @@
      "name": "Padkos Raw Coconut Flakes 100g",
      "brand": "Padkos",
      "price": 22.99,
-     "wasPrice": 2299,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -28026,7 +27395,6 @@
      "name": "Padkos Roasted & Salted Almonds 300g",
      "brand": "Padkos",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 300,
       "unit": "g"
@@ -28041,7 +27409,6 @@
      "name": "Padkos Hyper Value Raw Almonds 825g",
      "brand": "Padkos",
      "price": 184.99,
-     "wasPrice": 18499,
      "size": {
       "qty": 825,
       "unit": "g"
@@ -28056,7 +27423,6 @@
      "name": "Padkos Raw Almonds 750g",
      "brand": "Freshmark",
      "price": 184.99,
-     "wasPrice": 18499,
      "size": {
       "qty": 750,
       "unit": "g"
@@ -28071,7 +27437,6 @@
      "name": "Messaris Slivered Almonds 100g",
      "brand": "Messaris",
      "price": 49.99,
-     "wasPrice": 4999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -28086,7 +27451,6 @@
      "name": "Messaris Flaked Almonds 100g",
      "brand": "Messaris",
      "price": 49.99,
-     "wasPrice": 4999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -28401,7 +27765,6 @@
      "name": "Living Herbs Coriander",
      "brand": "Living Herbs",
      "price": 32.99,
-     "wasPrice": 3299,
      "url": "https://www.checkers.co.za/search?Search=Living%20Herbs%20Coriander",
      "image": "https://catalog.sixty60.co.za/v2/files/6a737e9be11755801bb397d8?width=600&height=600",
      "inStock": true
@@ -28412,7 +27775,6 @@
      "name": "Walker Bay Spice Dried Coriander Leaves 11g",
      "brand": "Walker Bay Spice",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 11,
       "unit": "g"
@@ -28427,7 +27789,6 @@
      "name": "Robertsons Ground Coriander Spice 38g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 38,
       "unit": "g"
@@ -28442,7 +27803,6 @@
      "name": "Spice Mecca Coriander Powder (Dhania) 100g",
      "brand": "Spice Mecca",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -28457,7 +27817,6 @@
      "name": "Spice Season Ground Coriander Shaker 40g",
      "brand": "Spice Season",
      "price": 24.99,
-     "wasPrice": 2499,
      "promo": "Buy 2 & Save 20%",
      "size": {
       "qty": 40,
@@ -28473,7 +27832,6 @@
      "name": "Forage And Feast Coriander Pesto Dressing 125ml",
      "brand": "Forage And Feast",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 125,
       "unit": "ml"
@@ -28488,7 +27846,6 @@
      "name": "Parsley 20g",
      "brand": "Freshmark",
      "price": 15.99,
-     "wasPrice": 1599,
      "size": {
       "qty": 20,
       "unit": "g"
@@ -28503,7 +27860,6 @@
      "name": "Ina Paarman's Kitchen Coriander Pesto 125g",
      "brand": "Ina Paarman's Kitchen",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 125,
       "unit": "g"
@@ -28518,7 +27874,6 @@
      "name": "Parsley 40g",
      "brand": "Freshmark",
      "price": 19.99,
-     "wasPrice": 1999,
      "promo": "Bundle Deal",
      "size": {
       "qty": 40,
@@ -28534,7 +27889,6 @@
      "name": "Dill 20g",
      "brand": "Freshmark",
      "price": 15.99,
-     "wasPrice": 1599,
      "size": {
       "qty": 20,
       "unit": "g"
@@ -28549,7 +27903,6 @@
      "name": "Spice Mecca Parsley 25g",
      "brand": "Spice Mecca",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 25,
       "unit": "g"
@@ -28564,7 +27917,6 @@
      "name": "Coriander 20g",
      "brand": "Freshmark",
      "price": 15.99,
-     "wasPrice": 1599,
      "size": {
       "qty": 20,
       "unit": "g"
@@ -28761,7 +28113,6 @@
      "name": "Robertsons Chicken Spice Refill 35g",
      "brand": "Robertsons",
      "price": 13.99,
-     "wasPrice": 1399,
      "size": {
       "qty": 35,
       "unit": "g"
@@ -28776,7 +28127,6 @@
      "name": "Robertsons Ground Cinnamon Spice 42g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 42,
       "unit": "g"
@@ -28791,7 +28141,6 @@
      "name": "Robertsons Ground Cinnamon Baking Spice Refill 40g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 40,
       "unit": "g"
@@ -28806,7 +28155,6 @@
      "name": "Robertsons All-in-One Braai & Grill Spice 7g",
      "brand": "Robertsons",
      "price": 3.99,
-     "wasPrice": 399,
      "size": {
       "qty": 7,
       "unit": "g"
@@ -28821,7 +28169,6 @@
      "name": "Robertsons Chicken Spice 85g",
      "brand": "Robertsons",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 85,
       "unit": "g"
@@ -28836,7 +28183,6 @@
      "name": "Hinds Spices Chicken Spice 170g",
      "brand": "Hinds Spices",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 170,
       "unit": "g"
@@ -28851,7 +28197,6 @@
      "name": "Robertsons Portuguese Chicken Spice 72g",
      "brand": "Robertsons",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 72,
       "unit": "g"
@@ -28866,7 +28211,6 @@
      "name": "Robertsons Brown Onion Spice Refill 80g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 80,
       "unit": "g"
@@ -28881,7 +28225,6 @@
      "name": "Robertsons Ground Ginger Spice 39g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 39,
       "unit": "g"
@@ -28896,7 +28239,6 @@
      "name": "Robertsons Ground Cloves Spice 45g",
      "brand": "Robertsons",
      "price": 46.99,
-     "wasPrice": 4699,
      "size": {
       "qty": 45,
       "unit": "g"
@@ -28911,7 +28253,6 @@
      "name": "Robertsons Barbecue Spice Refill 35g",
      "brand": "Robertsons",
      "price": 13.99,
-     "wasPrice": 1399,
      "size": {
       "qty": 35,
       "unit": "g"
@@ -28926,7 +28267,6 @@
      "name": "Hinds Spices Chicken Spice 85g",
      "brand": "Hinds Spices",
      "price": 16.99,
-     "wasPrice": 1699,
      "size": {
       "qty": 85,
       "unit": "g"
@@ -29273,7 +28613,6 @@
      "name": "Walker Bay Spice Ground Nutmeg 55g",
      "brand": "Walker Bay Spice",
      "price": 49.99,
-     "wasPrice": 4999,
      "size": {
       "qty": 55,
       "unit": "g"
@@ -29288,7 +28627,6 @@
      "name": "Spice Season Nutmeg Shaker 55g",
      "brand": "Spice Season",
      "price": 39.99,
-     "wasPrice": 3999,
      "promo": "Buy 2 & Save 20%",
      "size": {
       "qty": 55,
@@ -29304,7 +28642,6 @@
      "name": "Robertsons Ground Cinnamon Baking Spice Refill 40g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 40,
       "unit": "g"
@@ -29319,7 +28656,6 @@
      "name": "Spice Mecca Ground Cinnamon 50g",
      "brand": "Spice Mecca",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -29334,7 +28670,6 @@
      "name": "Robertsons Ground Ginger Spice 39g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 39,
       "unit": "g"
@@ -29349,7 +28684,6 @@
      "name": "Robertsons Ground Black Pepper Seasoning Refill 50g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -29364,7 +28698,6 @@
      "name": "Robertsons Ground Cinnamon Spice 42g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 42,
       "unit": "g"
@@ -29379,7 +28712,6 @@
      "name": "Robertsons Ground Cloves Spice 45g",
      "brand": "Robertsons",
      "price": 46.99,
-     "wasPrice": 4699,
      "size": {
       "qty": 45,
       "unit": "g"
@@ -29394,7 +28726,6 @@
      "name": "Spice Season Ground Black Pepper 50g",
      "brand": "Spice Season",
      "price": 39.99,
-     "wasPrice": 3999,
      "promo": "Buy 2 & Save 20%",
      "size": {
       "qty": 50,
@@ -29410,7 +28741,6 @@
      "name": "Spice Mecca Fine Ground Ginger 50g",
      "brand": "Spice Mecca",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -29425,7 +28755,6 @@
      "name": "Robertsons Ground Cumin 39g",
      "brand": "Robertsons",
      "price": 46.99,
-     "wasPrice": 4699,
      "size": {
       "qty": 39,
       "unit": "g"
@@ -29440,7 +28769,6 @@
      "name": "Spice Season Refill Ground Black Pepper Spice 50g",
      "brand": "Spice Season",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -29756,7 +29084,6 @@
      "name": "Farmer's Choice Chicken Drumsticks 8 Piece Per Kg",
      "brand": "Farmer's Choice",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -29771,7 +29098,6 @@
      "name": "Farmer's Choice Chicken Drumsticks 16 Piece Per Kg",
      "brand": "Farmer's Choice",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -29786,7 +29112,6 @@
      "name": "Farmer's Choice Fresh Skinless Chicken Drumsticks & Thighs Per KG",
      "brand": "Farmer's Choice",
      "price": 89.99,
-     "wasPrice": 8999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -29801,7 +29126,6 @@
      "name": "Farmer's Choice Fresh Chicken 16 Piece Drumsticks & Wings Per kg",
      "brand": "Farmer's Choice",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -29816,7 +29140,6 @@
      "name": "Farmer's Choice Fresh Chicken 8 Piece Thighs & Drumsticks Per KG (800g - 1000g)",
      "brand": "Farmer's Choice",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -29831,7 +29154,6 @@
      "name": "Simple Truth Free-Range Chicken Drumsticks Per kg",
      "brand": "Simple Truth",
      "price": 134.99,
-     "wasPrice": 13499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -29846,7 +29168,6 @@
      "name": "Farmer's Choice Fresh Drum & Thigh Chicken Individually Wrapped 16-Piece",
      "brand": "Farmer's Choice",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -29861,7 +29182,6 @@
      "name": "Farmer's Choice Chicken 8 Piece Thighs Per kg",
      "brand": "Farmer's Choice",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -29876,7 +29196,6 @@
      "name": "Simple Truth Free-Range Chicken 4 Drumsticks & 4 Thighs Per kg",
      "brand": "Simple Truth",
      "price": 124.99,
-     "wasPrice": 12499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -29891,7 +29210,6 @@
      "name": "Farmer's Choice Chicken 8 Piece Wings Per Kg",
      "brand": "Farmer's Choice",
      "price": 99.99,
-     "wasPrice": 9999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -29906,7 +29224,6 @@
      "name": "Simple Truth Free-Range Skinless Chicken Thighs & Drumsticks Per kg",
      "brand": "Simple Truth",
      "price": 124.99,
-     "wasPrice": 12499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -29921,7 +29238,6 @@
      "name": "Farmer's Choice Fresh Skinless Chicken Drumsticks & Thighs Per KG",
      "brand": "Farmer's Choice",
      "price": 89.99,
-     "wasPrice": 8999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -30268,7 +29584,6 @@
      "name": "Ginger 150g",
      "brand": "Freshmark",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 150,
       "unit": "g"
@@ -30283,7 +29598,6 @@
      "name": "Hinds Spices Pure Ground Ginger 50g",
      "brand": "Hinds Spices",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -30298,7 +29612,6 @@
      "name": "Spice Mecca Fine Ground Ginger 50g",
      "brand": "Spice Mecca",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -30313,7 +29626,6 @@
      "name": "Crushed Garlic & Ginger 100g",
      "brand": "Freshmark",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -30328,7 +29640,6 @@
      "name": "Extra Pickled Ginger",
      "brand": "In-Store Deli",
      "price": 5,
-     "wasPrice": 500,
      "promo": "Spend R250 Or More On Sushi & Save 30%",
      "url": "https://www.checkers.co.za/search?Search=Extra%20Pickled%20Ginger",
      "image": "https://catalog.sixty60.co.za/v2/files/6accd77eb83171bdeb397677?width=600&height=600",
@@ -30340,7 +29651,6 @@
      "name": "Gingerbon Ginger Candy 125g",
      "brand": "Gingerbon",
      "price": 49.99,
-     "wasPrice": 4999,
      "size": {
       "qty": 125,
       "unit": "g"
@@ -30355,7 +29665,6 @@
      "name": "Crushed Garlic & Ginger 300g",
      "brand": "Freshmark",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 300,
       "unit": "g"
@@ -30370,7 +29679,6 @@
      "name": "Cape Herb & Spice Ginger Liquid Seasonings 100ml",
      "brand": "Cape Herb & Spice",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 100,
       "unit": "ml"
@@ -30385,7 +29693,6 @@
      "name": "Gemmerkat Craft Ginger Beer 500ml",
      "brand": "GemmerKat",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -30400,7 +29707,6 @@
      "name": "Stoney Ginger Beer Bottle 1.5L",
      "brand": "Stoney",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 1500,
       "unit": "ml"
@@ -30415,7 +29721,6 @@
      "name": "Qualifresh Garlic & Ginger 125g",
      "brand": "Qualifresh",
      "price": 16.99,
-     "wasPrice": 1699,
      "size": {
       "qty": 125,
       "unit": "g"
@@ -30430,7 +29735,6 @@
      "name": "Ginger Squeeze 100g",
      "brand": "Freshmark",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -30775,7 +30079,6 @@
      "name": "Turmeric 150g",
      "brand": "Freshmark",
      "price": 28.99,
-     "wasPrice": 2899,
      "size": {
       "qty": 150,
       "unit": "g"
@@ -30790,7 +30093,6 @@
      "name": "Robertsons Turmeric Spice Refill 57g",
      "brand": "Robertsons",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 57,
       "unit": "g"
@@ -30805,7 +30107,6 @@
      "name": "Hinds Spices Turmeric 60g",
      "brand": "Hinds Spices",
      "price": 16.99,
-     "wasPrice": 1699,
      "size": {
       "qty": 60,
       "unit": "g"
@@ -30820,7 +30121,6 @@
      "name": "Robertsons Turmeric Spice 58g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 58,
       "unit": "g"
@@ -30835,7 +30135,6 @@
      "name": "Sir Fruit Spicy Turmeric Health Shot 100ml",
      "brand": "Sir Fruit",
      "price": 29.99,
-     "wasPrice": 2999,
      "promo": "Buy 4 For R89",
      "size": {
       "qty": 100,
@@ -30851,7 +30150,6 @@
      "name": "Spice Season Tumeric Spice Shaker 60g",
      "brand": "Spice Season",
      "price": 27.99,
-     "wasPrice": 2799,
      "promo": "Buy 2 & Save 20%",
      "size": {
       "qty": 60,
@@ -30867,7 +30165,6 @@
      "name": "Rajah Hot Curry Powder 50g",
      "brand": "Rajah",
      "price": 17.99,
-     "wasPrice": 1799,
      "promo": "Buy 2 For R30",
      "size": {
       "qty": 50,
@@ -30883,7 +30180,6 @@
      "name": "Osman's Taj Mahal Extra Special Hot Curry Powder 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -30898,7 +30194,6 @@
      "name": "Osman's Taj Mahal Extra Special Jeera & Dhania Powder 100g",
      "brand": "Osman's Taj Mahal",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -30913,7 +30208,6 @@
      "name": "Hinds Spices Pure Ground Ginger 50g",
      "brand": "Hinds Spices",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -30928,7 +30222,6 @@
      "name": "Osman's Taj Mahal Durban Masala Spice 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -30943,7 +30236,6 @@
      "name": "Osman's Taj Mahal Extra Special Tumeric Powder 100g",
      "brand": "Osman's Taj Mahal",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -31262,7 +30554,6 @@
      "name": "Osman's Taj Mahal Extra Special Garum Masala 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -31277,7 +30568,6 @@
      "name": "Osman's Taj Mahal Extra Special A1 Mix Masala 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -31292,7 +30582,6 @@
      "name": "Osman's Taj Mahal Extra Special Breyani Masala Spice 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -31307,7 +30596,6 @@
      "name": "Osman's Taj Mahal Durban Masala Spice 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -31322,7 +30610,6 @@
      "name": "Osman's Taj Mahal Extra Special Mutton Masala 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -31337,7 +30624,6 @@
      "name": "Osman's Taj Mahal Mother-In-Law Masala 100g Box",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -31352,7 +30638,6 @@
      "name": "Spice Mecca Chicken Masala 100g",
      "brand": "Spice Mecca",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -31367,7 +30652,6 @@
      "name": "Osman's Taj Mahal Extra Special Hot Curry Powder 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -31382,7 +30666,6 @@
      "name": "Spice Mecca Eleven-In-One Masala Spice 100g",
      "brand": "Spice Mecca",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -31397,7 +30680,6 @@
      "name": "Spice Mecca Masala Leaf Spice 100g",
      "brand": "Spice Mecca",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -31412,7 +30694,6 @@
      "name": "Osman's Taj Mahal Extra Special Jeera & Dhania Powder 100g",
      "brand": "Osman's Taj Mahal",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -31427,7 +30708,6 @@
      "name": "Osman's Taj Mahal Extra Special Kashmiri Masalla Spice 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -31777,7 +31057,6 @@
      "name": "Spice Mecca Chilli Powder 100g",
      "brand": "Spice Mecca",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -31792,7 +31071,6 @@
      "name": "Spice Mecca Crushed Chillies 50g",
      "brand": "Spice Mecca",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -31807,7 +31085,6 @@
      "name": "Robertsons Crushed Chilli Spice 38g",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 38,
       "unit": "g"
@@ -31822,7 +31099,6 @@
      "name": "Aromat Chilli Beef Seasoning 7g",
      "brand": "Aromat",
      "price": 3.99,
-     "wasPrice": 399,
      "size": {
       "qty": 7,
       "unit": "g"
@@ -31837,7 +31113,6 @@
      "name": "Rajah Hot Curry Powder 50g",
      "brand": "Rajah",
      "price": 17.99,
-     "wasPrice": 1799,
      "promo": "Buy 2 For R30",
      "size": {
       "qty": 50,
@@ -31853,7 +31128,6 @@
      "name": "Aromat Chilli Beef All Purpose Seasoning 75g",
      "brand": "Aromat",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 75,
       "unit": "g"
@@ -31868,7 +31142,6 @@
      "name": "Rajah Hot Curry Powder 100g",
      "brand": "Rajah",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -31883,7 +31156,6 @@
      "name": "Aromat Chilli Beef All Purpose Seasoning Refill 200g",
      "brand": "Aromat",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -31898,7 +31170,6 @@
      "name": "Osman's Taj Mahal Extra Special Hot Curry Powder 100g",
      "brand": "Osman's Taj Mahal",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -31913,7 +31184,6 @@
      "name": "Rajah Medium Curry Powder 50g",
      "brand": "Rajah",
      "price": 17.99,
-     "wasPrice": 1799,
      "promo": "Buy 2 For R30",
      "size": {
       "qty": 50,
@@ -31929,7 +31199,6 @@
      "name": "Rajah Mild & Spicy Curry Powder Box 50g",
      "brand": "Rajah",
      "price": 17.99,
-     "wasPrice": 1799,
      "promo": "Buy 2 For R30",
      "size": {
       "qty": 50,
@@ -31945,7 +31214,6 @@
      "name": "Rajah Hot Curry Powder Envelope 7g",
      "brand": "Rajah",
      "price": 3.99,
-     "wasPrice": 399,
      "size": {
       "qty": 7,
       "unit": "g"
@@ -32290,7 +31558,6 @@
      "name": "Clover Ghee Butter 1.5kg",
      "brand": "Clover",
      "price": 349.99,
-     "wasPrice": 34999,
      "size": {
       "qty": 1500,
       "unit": "g"
@@ -32305,7 +31572,6 @@
      "name": "Epic Ghee Butter 400g",
      "brand": "Epic",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -32320,7 +31586,6 @@
      "name": "Flowergold 40% Fat Spread 1kg",
      "brand": "Flowergold",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -32335,7 +31600,6 @@
      "name": "Flowergold 40% Fat Spread 500g",
      "brand": "Flowergold",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -32350,7 +31614,6 @@
      "name": "First Choice Traditional Style Salted Butter Brick 500g",
      "brand": "First Choice",
      "price": 89.99,
-     "wasPrice": 8999,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -32365,7 +31628,6 @@
      "name": "Clover Full Cream Modified Butter Spread 500g",
      "brand": "Clover",
      "price": 85.99,
-     "wasPrice": 8599,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -32380,7 +31642,6 @@
      "name": "Fair Cape Dairies Salted Butter 500g",
      "brand": "Fair Cape Dairies",
      "price": 84.99,
-     "wasPrice": 8499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -32395,7 +31656,6 @@
      "name": "Crystal Valley Salted Butter Brick 500g",
      "brand": "Crystal Valley",
      "price": 89.99,
-     "wasPrice": 8999,
      "promo": "Now R79.99",
      "promoPrice": 79.99,
      "size": {
@@ -32412,7 +31672,6 @@
      "name": "Marvello 70% Fat Spread 500g",
      "brand": "Marvello",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -32427,7 +31686,6 @@
      "name": "Crystal Valley Easy Spread Medium Fat Modified Butter 500g",
      "brand": "Crystal Valley",
      "price": 99.99,
-     "wasPrice": 9999,
      "promo": "Now R94.99",
      "promoPrice": 94.99,
      "size": {
@@ -32444,7 +31702,6 @@
      "name": "Clover Butro Full Cream Modified Butter Spread 500g",
      "brand": "Clover Butro",
      "price": 99.99,
-     "wasPrice": 9999,
      "promo": "Now R79.99",
      "promoPrice": 79.99,
      "size": {
@@ -32461,7 +31718,6 @@
      "name": "Rama Original 60% Fat Spread 1kg",
      "brand": "Rama",
      "price": 74.99,
-     "wasPrice": 7499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -32808,7 +32064,6 @@
      "name": "Forage And Feast Sicilian Tomato Passata 520g",
      "brand": "Forage And Feast",
      "price": 64.99,
-     "wasPrice": 6499,
      "size": {
       "qty": 520,
       "unit": "g"
@@ -32823,7 +32078,6 @@
      "name": "Monteverde Passata Sauce 700g",
      "brand": "Monteverde",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 700,
       "unit": "g"
@@ -32838,7 +32092,6 @@
      "name": "Pot O' Gold Tomato Paste 50g",
      "brand": "Pot O' Gold",
      "price": 6.99,
-     "wasPrice": 699,
      "promo": "Buy 3 For R18",
      "size": {
       "qty": 50,
@@ -32854,7 +32107,6 @@
      "name": "Rhodes Quality Tomato Paste 50g",
      "brand": "Rhodes Quality",
      "price": 7.99,
-     "wasPrice": 799,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -32869,7 +32121,6 @@
      "name": "KOO Original Tomato Paste 50g",
      "brand": "KOO",
      "price": 7.99,
-     "wasPrice": 799,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -32884,7 +32135,6 @@
      "name": "ALL GOLD Tomato Sauce Bottle 500ml",
      "brand": "ALL GOLD",
      "price": 39.99,
-     "wasPrice": 3999,
      "promo": "Buy 2 For R69",
      "size": {
       "qty": 500,
@@ -32900,7 +32150,6 @@
      "name": "Pot O' Gold Whole Italian Peeled Tomatoes in Tomato Juice 400g",
      "brand": "Pot O' Gold",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 400,
       "unit": "g"
@@ -32915,7 +32164,6 @@
      "name": "KOO Tomato Paste 100g",
      "brand": "KOO",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -32930,7 +32178,6 @@
      "name": "ALL GOLD Tomato Paste 100g",
      "brand": "ALL GOLD",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -32945,7 +32192,6 @@
      "name": "Rhodes Quality Tomato Puree 410g",
      "brand": "Rhodes Quality",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 410,
       "unit": "g"
@@ -32960,7 +32206,6 @@
      "name": "Rhodes Quality Tomato Paste 115g",
      "brand": "Rhodes Quality",
      "price": 14.99,
-     "wasPrice": 1499,
      "promo": "Buy 2 For R25",
      "size": {
       "qty": 115,
@@ -32976,7 +32221,6 @@
      "name": "ALL GOLD Original Tomato Paste 50g",
      "brand": "ALL GOLD",
      "price": 7.99,
-     "wasPrice": 799,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -33331,7 +32575,6 @@
      "name": "ButtaNutt Coconut Milk 1L",
      "brand": "ButtaNutt",
      "price": 37.99,
-     "wasPrice": 3799,
      "promo": "Buy 2 For R60",
      "size": {
       "qty": 1000,
@@ -33347,7 +32590,6 @@
      "name": "Kara UHT Coconut Milk 200ml",
      "brand": "Kara",
      "price": 37.99,
-     "wasPrice": 3799,
      "size": {
       "qty": 200,
       "unit": "ml"
@@ -33362,7 +32604,6 @@
      "name": "Pot O' Gold Coconut Milk 400ml",
      "brand": "Pot O' Gold",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 400,
       "unit": "ml"
@@ -33377,7 +32618,6 @@
      "name": "ButtaNutt Coconut Milk 6 x 1L",
      "brand": "ButtaNutt",
      "price": 199.99,
-     "wasPrice": 19999,
      "size": {
       "qty": 6000,
       "unit": "ml"
@@ -33392,7 +32632,6 @@
      "name": "Kara Coco Coconut Milk 1L",
      "brand": "Kara",
      "price": 64.99,
-     "wasPrice": 6499,
      "size": {
       "qty": 1000,
       "unit": "ml"
@@ -33407,7 +32646,6 @@
      "name": "Pot O' Gold Lite Coconut Milk 400ml",
      "brand": "Pot O' Gold",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 400,
       "unit": "ml"
@@ -33422,7 +32660,6 @@
      "name": "Shogun Coconut Milk 165ml",
      "brand": "Shogun",
      "price": 21.99,
-     "wasPrice": 2199,
      "size": {
       "qty": 165,
       "unit": "ml"
@@ -33437,7 +32674,6 @@
      "name": "Thai-Choice Coconut Milk Powder 160g",
      "brand": "Thai-Choice",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 160,
       "unit": "g"
@@ -33452,7 +32688,6 @@
      "name": "Kara UHT Coconut Cream 200ml",
      "brand": "Kara",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 200,
       "unit": "ml"
@@ -33467,7 +32702,6 @@
      "name": "Venga Original Coconut Milk Drink 330ml",
      "brand": "VENGA",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 330,
       "unit": "ml"
@@ -33482,7 +32716,6 @@
      "name": "Pot O' Gold Coconut Cream 400ml",
      "brand": "Pot O' Gold",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 400,
       "unit": "ml"
@@ -33497,7 +32730,6 @@
      "name": "Mayfair Coconut Milk 400ml",
      "brand": "Mayfair",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 400,
       "unit": "ml"
@@ -33846,7 +33078,6 @@
      "name": "Willow Creek Red Wine Vinegar Reduction Bottle 150ml",
      "brand": "Willow Creek",
      "price": 89.99,
-     "wasPrice": 8999,
      "promo": "Buy 2 For R159",
      "size": {
       "qty": 150,
@@ -33862,7 +33093,6 @@
      "name": "Checkers Housebrand White Grape Vinegar 750ml",
      "brand": "Checkers Housebrand",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 750,
       "unit": "ml"
@@ -33877,7 +33107,6 @@
      "name": "Checkers Housebrand White Spirit Vinegar 750ml",
      "brand": "Checkers Housebrand",
      "price": 16.99,
-     "wasPrice": 1699,
      "size": {
       "qty": 750,
       "unit": "ml"
@@ -33892,7 +33121,6 @@
      "name": "Checkers Housebrand Brown Grape Vinegar 750ml",
      "brand": "Checkers Housebrand",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 750,
       "unit": "ml"
@@ -33907,7 +33135,6 @@
      "name": "Checkers Housebrand White Spirit Vinegar 2L",
      "brand": "Checkers Housebrand",
      "price": 36.99,
-     "wasPrice": 3699,
      "size": {
       "qty": 2000,
       "unit": "ml"
@@ -33922,7 +33149,6 @@
      "name": "Checkers Housebrand Brown Spirit Vinegar 750ml",
      "brand": "Checkers Housebrand",
      "price": 16.99,
-     "wasPrice": 1699,
      "size": {
       "qty": 750,
       "unit": "ml"
@@ -33937,7 +33163,6 @@
      "name": "Forage And Feast White Wine Vinegar 250ml",
      "brand": "Forage And Feast",
      "price": 42.99,
-     "wasPrice": 4299,
      "size": {
       "qty": 250,
       "unit": "ml"
@@ -33952,7 +33177,6 @@
      "name": "SAFARI White Grape Vinegar 750ml",
      "brand": "SAFARI",
      "price": 38.99,
-     "wasPrice": 3899,
      "size": {
       "qty": 750,
       "unit": "ml"
@@ -33967,7 +33191,6 @@
      "name": "Willow Creek Cabernet Sauvignon Balsamic Style Wine Vinegar 250ml",
      "brand": "Willow Creek",
      "price": 54.99,
-     "wasPrice": 5499,
      "promo": "Buy 2 For R99",
      "size": {
       "qty": 250,
@@ -33983,7 +33206,6 @@
      "name": "Checkers Housebrand Brown Vinegar 2L",
      "brand": "Checkers Housebrand",
      "price": 36.99,
-     "wasPrice": 3699,
      "size": {
       "qty": 2000,
       "unit": "ml"
@@ -33998,7 +33220,6 @@
      "name": "Checkers Housebrand Apple Cider Vinegar 375ml",
      "brand": "Checkers Housebrand",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 375,
       "unit": "ml"
@@ -34013,7 +33234,6 @@
      "name": "Forage And Feast Red Wine Vinegar 250ml",
      "brand": "Forage And Feast",
      "price": 42.99,
-     "wasPrice": 4299,
      "size": {
       "qty": 250,
       "unit": "ml"
@@ -34370,7 +33590,6 @@
      "name": "Knorr Vegetable Stock Pot 4 x 28g",
      "brand": "Knorr",
      "price": 39.99,
-     "wasPrice": 3999,
      "promo": "Buy 2 & Save R7",
      "size": {
       "qty": 112,
@@ -34386,7 +33605,6 @@
      "name": "Ina Paarman Vegetable Stock Powder 150g",
      "brand": "Ina Paarman's Kitchen",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 150,
       "unit": "g"
@@ -34401,7 +33619,6 @@
      "name": "Ina Paarman's Kitchen Concentrated Liquid Vegetable Stock 8 x 25g",
      "brand": "Ina Paarman's Kitchen",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -34416,7 +33633,6 @@
      "name": "Knorrox Beef Flavoured Stock Cubes 12 x 10g",
      "brand": "Knorrox",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 120,
       "unit": "g"
@@ -34431,7 +33647,6 @@
      "name": "Knorrox Beef Flavoured Stock Cubes 24 x 10g",
      "brand": "Knorrox",
      "price": 29.99,
-     "wasPrice": 2999,
      "promo": "Now R21.99",
      "promoPrice": 21.99,
      "size": {
@@ -34448,7 +33663,6 @@
      "name": "Knorrox Chicken Flavoured Stock Cubes 12 x 10g",
      "brand": "Knorrox",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 120,
       "unit": "g"
@@ -34463,7 +33677,6 @@
      "name": "Knorrox Beef Flavoured Stock Cubes 6 x 10g",
      "brand": "Knorrox",
      "price": 9.99,
-     "wasPrice": 999,
      "size": {
       "qty": 60,
       "unit": "g"
@@ -34478,7 +33691,6 @@
      "name": "Knorrox Chicken Flavoured Stock Cubes 6 x 10g",
      "brand": "Knorrox",
      "price": 9.99,
-     "wasPrice": 999,
      "size": {
       "qty": 60,
       "unit": "g"
@@ -34493,7 +33705,6 @@
      "name": "Knorr Beef Stock Pot 4 x 28g",
      "brand": "Knorr",
      "price": 39.99,
-     "wasPrice": 3999,
      "promo": "Buy 2 & Save R7",
      "size": {
       "qty": 112,
@@ -34509,7 +33720,6 @@
      "name": "Knorrox Chicken Flavoured Stock Cubes 24 x 10g",
      "brand": "Knorrox",
      "price": 29.99,
-     "wasPrice": 2999,
      "promo": "Now R21.99",
      "promoPrice": 21.99,
      "size": {
@@ -34526,7 +33736,6 @@
      "name": "Knorr Vegetable Thick Soup 50g",
      "brand": "Knorr",
      "price": 6.99,
-     "wasPrice": 699,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -34541,7 +33750,6 @@
      "name": "Knorrox Chilli Beef Flavoured Stock Cubes 12 x 10g",
      "brand": "Knorrox",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 120,
       "unit": "g"
@@ -34890,7 +34098,6 @@
      "name": "Robertsons Vanilla Flavour Essence 40ml",
      "brand": "Robertsons",
      "price": 14.99,
-     "wasPrice": 1499,
      "promo": "Buy 2 For R20",
      "size": {
       "qty": 40,
@@ -34906,7 +34113,6 @@
      "name": "Robertsons Vanilla Essence 100ml",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 100,
       "unit": "ml"
@@ -34921,7 +34127,6 @@
      "name": "Moir's Vanilla Essence 40ml",
      "brand": "Moir's",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 40,
       "unit": "ml"
@@ -34936,7 +34141,6 @@
      "name": "Moir's Vanilla Essence 100ml",
      "brand": "Moir's",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 100,
       "unit": "ml"
@@ -34951,7 +34155,6 @@
      "name": "Health Connection Concentrated Vanilla Bean Extract 50ml",
      "brand": "Health Connection",
      "price": 139.99,
-     "wasPrice": 13999,
      "size": {
       "qty": 50,
       "unit": "ml"
@@ -34966,7 +34169,6 @@
      "name": "Clover Vanilla Flavoured Custard 1kg",
      "brand": "Clover",
      "price": 35.99,
-     "wasPrice": 3599,
      "promo": "Now R24.99",
      "promoPrice": 24.99,
      "size": {
@@ -34983,7 +34185,6 @@
      "name": "Ab Products Vanilla Flavoured Syrup 250ml",
      "brand": "AB Products",
      "price": 64.99,
-     "wasPrice": 6499,
      "size": {
       "qty": 250,
       "unit": "ml"
@@ -34998,7 +34199,6 @@
      "name": "Health Connection Concentrated Vanilla Bean Paste 50ml",
      "brand": "Health Connection",
      "price": 139.99,
-     "wasPrice": 13999,
      "size": {
       "qty": 50,
       "unit": "ml"
@@ -35013,7 +34213,6 @@
      "name": "Danone Ultra Mel Vanilla Flavoured Custard 1kg",
      "brand": "Danone",
      "price": 39.99,
-     "wasPrice": 3999,
      "promo": "Now R24.99",
      "promoPrice": 24.99,
      "size": {
@@ -35030,7 +34229,6 @@
      "name": "Robertsons Banana Flavour Essence 40ml",
      "brand": "Robertsons",
      "price": 14.99,
-     "wasPrice": 1499,
      "promo": "Buy 2 For R20",
      "size": {
       "qty": 40,
@@ -35046,7 +34244,6 @@
      "name": "Robertsons Caramel Flavour Essence 40ml",
      "brand": "Robertsons",
      "price": 14.99,
-     "wasPrice": 1499,
      "promo": "Buy 2 For R20",
      "size": {
       "qty": 40,
@@ -35062,7 +34259,6 @@
      "name": "Moir's Vanilla Custard Powder Tub 500g",
      "brand": "Moir's",
      "price": 47.99,
-     "wasPrice": 4799,
      "promo": "Now R39.99",
      "promoPrice": 39.99,
      "size": {
@@ -35347,7 +34543,6 @@
      "name": "Robertsons Vanilla Essence 100ml",
      "brand": "Robertsons",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 100,
       "unit": "ml"
@@ -35362,7 +34557,6 @@
      "name": "Robertsons Vanilla Flavour Essence 40ml",
      "brand": "Robertsons",
      "price": 14.99,
-     "wasPrice": 1499,
      "promo": "Buy 2 For R20",
      "size": {
       "qty": 40,
@@ -35378,7 +34572,6 @@
      "name": "Moir's Vanilla Essence 40ml",
      "brand": "Moir's",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 40,
       "unit": "ml"
@@ -35393,7 +34586,6 @@
      "name": "Moir's Vanilla Essence 100ml",
      "brand": "Moir's",
      "price": 27.99,
-     "wasPrice": 2799,
      "size": {
       "qty": 100,
       "unit": "ml"
@@ -35408,7 +34600,6 @@
      "name": "Robertsons Caramel Flavour Essence 40ml",
      "brand": "Robertsons",
      "price": 14.99,
-     "wasPrice": 1499,
      "promo": "Buy 2 For R20",
      "size": {
       "qty": 40,
@@ -35424,7 +34615,6 @@
      "name": "Robertsons Banana Flavour Essence 40ml",
      "brand": "Robertsons",
      "price": 14.99,
-     "wasPrice": 1499,
      "promo": "Buy 2 For R20",
      "size": {
       "qty": 40,
@@ -35440,7 +34630,6 @@
      "name": "Moir's Caramel Essence 40ml",
      "brand": "Moir's",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 40,
       "unit": "ml"
@@ -35455,7 +34644,6 @@
      "name": "Robertsons Orange Flavour Essence 40ml",
      "brand": "Robertsons",
      "price": 14.99,
-     "wasPrice": 1499,
      "promo": "Buy 2 For R20",
      "size": {
       "qty": 40,
@@ -35471,7 +34659,6 @@
      "name": "Robertsons Lemon Flavour Essence 40ml",
      "brand": "Robertsons",
      "price": 14.99,
-     "wasPrice": 1499,
      "promo": "Buy 2 For R20",
      "size": {
       "qty": 40,
@@ -35487,7 +34674,6 @@
      "name": "Moir's Almond Essence 40ml",
      "brand": "Moir's",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 40,
       "unit": "ml"
@@ -35502,7 +34688,6 @@
      "name": "Health Connection Concentrated Vanilla Bean Extract 50ml",
      "brand": "Health Connection",
      "price": 139.99,
-     "wasPrice": 13999,
      "size": {
       "qty": 50,
       "unit": "ml"
@@ -35517,7 +34702,6 @@
      "name": "Moir's Lemon Essence 40ml",
      "brand": "Moir's",
      "price": 14.99,
-     "wasPrice": 1499,
      "size": {
       "qty": 40,
       "unit": "ml"
@@ -35794,7 +34978,6 @@
      "name": "Robertsons Bicarbonate Of Soda 100g",
      "brand": "Robertsons",
      "price": 13.99,
-     "wasPrice": 1399,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -35809,7 +34992,6 @@
      "name": "Robertsons Bicarbonate Of Soda 500g",
      "brand": "Robertsons",
      "price": 37.99,
-     "wasPrice": 3799,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -35824,7 +35006,6 @@
      "name": "The Kitchen Bicarbonate Of Soda 500g",
      "brand": "The Kitchen",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -35839,7 +35020,6 @@
      "name": "Moir's Bicarbonate Of Soda 500g",
      "brand": "Moir's",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -35854,7 +35034,6 @@
      "name": "Robertsons Double Action Baking Powder 200g",
      "brand": "Robertsons",
      "price": 37.99,
-     "wasPrice": 3799,
      "promo": "Now R24.99",
      "promoPrice": 24.99,
      "size": {
@@ -35871,7 +35050,6 @@
      "name": "Robertsons Cream Of Tartar 100g",
      "brand": "Robertsons",
      "price": 22.99,
-     "wasPrice": 2299,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -35886,7 +35064,6 @@
      "name": "The Kitchen Baking Powder 500g",
      "brand": "The Kitchen",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -35901,7 +35078,6 @@
      "name": "The Kitchen Baking Powder 200g",
      "brand": "The Kitchen",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -35916,7 +35092,6 @@
      "name": "Robertsons Epsom Salts 500g",
      "brand": "Robertsons",
      "price": 34.99,
-     "wasPrice": 3499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -35931,7 +35106,6 @@
      "name": "Robertsons Cream of Tartar 12g",
      "brand": "Robertsons",
      "price": 6.49,
-     "wasPrice": 649,
      "size": {
       "qty": 12,
       "unit": "g"
@@ -35946,7 +35120,6 @@
      "name": "HTH Soda Ash 500g",
      "brand": "HTH",
      "price": 59.99,
-     "wasPrice": 5999,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -35961,7 +35134,6 @@
      "name": "Robertsons Bicarbonate Of Soda 2kg",
      "brand": "Robertsons",
      "price": 94.99,
-     "wasPrice": 9499,
      "promo": "Now R84.99",
      "promoPrice": 84.99,
      "size": {
@@ -36312,7 +35484,6 @@
      "name": "Snowflake Baking Powder 50g",
      "brand": "Snowflake",
      "price": 9.99,
-     "wasPrice": 999,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -36327,7 +35498,6 @@
      "name": "Royal Baking Powder 200g",
      "brand": "Royal",
      "price": 38.99,
-     "wasPrice": 3899,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -36342,7 +35512,6 @@
      "name": "The Kitchen Baking Powder 50g",
      "brand": "The Kitchen",
      "price": 7.99,
-     "wasPrice": 799,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -36357,7 +35526,6 @@
      "name": "The Kitchen Baking Powder 200g",
      "brand": "The Kitchen",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -36372,7 +35540,6 @@
      "name": "Snowflake Baking Powder Refill 200g",
      "brand": "Snowflake",
      "price": 29.99,
-     "wasPrice": 2999,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -36387,7 +35554,6 @@
      "name": "The Kitchen Baking Powder 500g",
      "brand": "The Kitchen",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -36402,7 +35568,6 @@
      "name": "Royal Baking Powder Sachet 50g",
      "brand": "Royal",
      "price": 12.99,
-     "wasPrice": 1299,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -36417,7 +35582,6 @@
      "name": "Robertsons Double Action Baking Powder 200g",
      "brand": "Robertsons",
      "price": 37.99,
-     "wasPrice": 3799,
      "promo": "Now R24.99",
      "promoPrice": 24.99,
      "size": {
@@ -36434,7 +35598,6 @@
      "name": "Royal Baking Powder Refill 500g",
      "brand": "Royal",
      "price": 64.99,
-     "wasPrice": 6499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -36449,7 +35612,6 @@
      "name": "Robertsons Bicarbonate Of Soda 100g",
      "brand": "Robertsons",
      "price": 13.99,
-     "wasPrice": 1399,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -36464,7 +35626,6 @@
      "name": "Robertsons Bicarbonate Of Soda 500g",
      "brand": "Robertsons",
      "price": 37.99,
-     "wasPrice": 3799,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -36479,7 +35640,6 @@
      "name": "Moir's Baking Powder Pack 200g",
      "brand": "Moir's",
      "price": 37.99,
-     "wasPrice": 3799,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -36836,7 +35996,6 @@
      "name": "Cadbury Bournville Dark Chocolate Slab 150g",
      "brand": "Cadbury",
      "price": 49.99,
-     "wasPrice": 4999,
      "size": {
       "qty": 150,
       "unit": "g"
@@ -36851,7 +36010,6 @@
      "name": "Lindt Excellence 85% Cocoa Dark Chocolate Slab 100g",
      "brand": "Lindt",
      "price": 99.99,
-     "wasPrice": 9999,
      "promo": "Now R74.99",
      "promoPrice": 74.99,
      "size": {
@@ -36868,7 +36026,6 @@
      "name": "Lindt Excellence Mild 70% Cocoa Dark Chocolate Slab 100g",
      "brand": "Lindt",
      "price": 99.99,
-     "wasPrice": 9999,
      "promo": "Now R74.99",
      "promoPrice": 74.99,
      "size": {
@@ -36885,7 +36042,6 @@
      "name": "Lindt Excellence Caramelised Hazelnut Dark Chocolate Slab 100g",
      "brand": "Lindt",
      "price": 99.99,
-     "wasPrice": 9999,
      "promo": "Now R74.99",
      "promoPrice": 74.99,
      "size": {
@@ -36902,7 +36058,6 @@
      "name": "Ritter Sport Dark Chocolate 100g",
      "brand": "Ritter Sport",
      "price": 69.99,
-     "wasPrice": 6999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -36917,7 +36072,6 @@
      "name": "Lindt Excellence 90% Cocoa Dark Chocolate 100g",
      "brand": "Lindt",
      "price": 99.99,
-     "wasPrice": 9999,
      "promo": "Now R74.99",
      "promoPrice": 74.99,
      "size": {
@@ -36934,7 +36088,6 @@
      "name": "Lindt Lindor Irresistibly Smooth Extra Dark Chocolate Slab 100g",
      "brand": "Lindt",
      "price": 99.99,
-     "wasPrice": 9999,
      "promo": "Now R74.99",
      "promoPrice": 74.99,
      "size": {
@@ -36951,7 +36104,6 @@
      "name": "Lindt Excellence Pistachio Dark Chocolate 100g",
      "brand": "Lindt",
      "price": 99.99,
-     "wasPrice": 9999,
      "promo": "Now R74.99",
      "promoPrice": 74.99,
      "size": {
@@ -36968,7 +36120,6 @@
      "name": "Forage And Feast Dark Chocolate With Hazelnut Slab 100g",
      "brand": "Forage And Feast",
      "price": 89.99,
-     "wasPrice": 8999,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -36983,7 +36134,6 @@
      "name": "Lindt Excellence Cranberry, Almond & Hazelnut Dark Chocolate Slab 100g",
      "brand": "Lindt",
      "price": 99.99,
-     "wasPrice": 9999,
      "promo": "Now R74.99",
      "promoPrice": 74.99,
      "size": {
@@ -37000,7 +36150,6 @@
      "name": "Lindt Excellence Caramel With A Touch Of Salt Dark Chocolate Slab 100g",
      "brand": "Lindt",
      "price": 99.99,
-     "wasPrice": 9999,
      "promo": "Now R74.99",
      "promoPrice": 74.99,
      "size": {
@@ -37017,7 +36166,6 @@
      "name": "Lindt Excellence 70% Dark Chocolate Slab 100g",
      "brand": "Lindt",
      "price": 99.99,
-     "wasPrice": 9999,
      "promo": "Now R74.99",
      "promoPrice": 74.99,
      "size": {
@@ -37370,7 +36518,6 @@
      "name": "Ina Paarman Vegetable Stock Powder 150g",
      "brand": "Ina Paarman's Kitchen",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 150,
       "unit": "g"
@@ -37385,7 +36532,6 @@
      "name": "Knorr Vegetable Stock Pot 4 x 28g",
      "brand": "Knorr",
      "price": 39.99,
-     "wasPrice": 3999,
      "promo": "Buy 2 & Save R7",
      "size": {
       "qty": 112,
@@ -37401,7 +36547,6 @@
      "name": "Knorrox Garlic & Onion Flavoured Stock Powder 100g",
      "brand": "Knorrox",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -37416,7 +36561,6 @@
      "name": "Knorrox Beef Flavoured Stock Powder 100g",
      "brand": "Knorrox",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 100,
       "unit": "g"
@@ -37431,7 +36575,6 @@
      "name": "Knorrox Beef Flavoured Stock Cubes 12 x 10g",
      "brand": "Knorrox",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 120,
       "unit": "g"
@@ -37446,7 +36589,6 @@
      "name": "Knorrox Beef Flavoured Stock Cubes 24 x 10g",
      "brand": "Knorrox",
      "price": 29.99,
-     "wasPrice": 2999,
      "promo": "Now R21.99",
      "promoPrice": 21.99,
      "size": {
@@ -37463,7 +36605,6 @@
      "name": "Knorr Vegetable Thick Soup 50g",
      "brand": "Knorr",
      "price": 6.99,
-     "wasPrice": 699,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -37478,7 +36619,6 @@
      "name": "Knorrox Chicken Flavoured Stock Cubes 12 x 10g",
      "brand": "Knorrox",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 120,
       "unit": "g"
@@ -37493,7 +36633,6 @@
      "name": "Ina Paarman's Kitchen Concentrated Liquid Vegetable Stock 8 x 25g",
      "brand": "Ina Paarman's Kitchen",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -37508,7 +36647,6 @@
      "name": "Knorrox Chicken Flavoured Stock Cubes 6 x 10g",
      "brand": "Knorrox",
      "price": 9.99,
-     "wasPrice": 999,
      "size": {
       "qty": 60,
       "unit": "g"
@@ -37523,7 +36661,6 @@
      "name": "Knorrox Chicken Flavoured Stock Cubes 24 x 10g",
      "brand": "Knorrox",
      "price": 29.99,
-     "wasPrice": 2999,
      "promo": "Now R21.99",
      "promoPrice": 21.99,
      "size": {
@@ -37540,7 +36677,6 @@
      "name": "Ina Paarman Beef Flavoured Stock Powder 150g",
      "brand": "Ina Paarman's Kitchen",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 150,
       "unit": "g"
@@ -37890,7 +37026,6 @@
      "name": "Ina Paarman's Kitchen Concentrated Liquid Vegetable Stock 8 x 25g",
      "brand": "Ina Paarman's Kitchen",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -37905,7 +37040,6 @@
      "name": "Knorr Vegetable Stock Pot 4 x 28g",
      "brand": "Knorr",
      "price": 39.99,
-     "wasPrice": 3999,
      "promo": "Buy 2 & Save R7",
      "size": {
       "qty": 112,
@@ -37921,7 +37055,6 @@
      "name": "Ina Paarman Vegetable Stock Powder 150g",
      "brand": "Ina Paarman's Kitchen",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 150,
       "unit": "g"
@@ -37936,7 +37069,6 @@
      "name": "Knorrox Beef Flavoured Stock Cubes 12 x 10g",
      "brand": "Knorrox",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 120,
       "unit": "g"
@@ -37951,7 +37083,6 @@
      "name": "Knorrox Beef Flavoured Stock Cubes 24 x 10g",
      "brand": "Knorrox",
      "price": 29.99,
-     "wasPrice": 2999,
      "promo": "Now R21.99",
      "promoPrice": 21.99,
      "size": {
@@ -37968,7 +37099,6 @@
      "name": "Knorrox Chicken Flavoured Stock Cubes 12 x 10g",
      "brand": "Knorrox",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 120,
       "unit": "g"
@@ -37983,7 +37113,6 @@
      "name": "Knorrox Chicken Flavoured Stock Cubes 24 x 10g",
      "brand": "Knorrox",
      "price": 29.99,
-     "wasPrice": 2999,
      "promo": "Now R21.99",
      "promoPrice": 21.99,
      "size": {
@@ -38000,7 +37129,6 @@
      "name": "Knorrox Chicken Flavoured Stock Cubes 6 x 10g",
      "brand": "Knorrox",
      "price": 9.99,
-     "wasPrice": 999,
      "size": {
       "qty": 60,
       "unit": "g"
@@ -38015,7 +37143,6 @@
      "name": "Knorr Vegetable Thick Soup 50g",
      "brand": "Knorr",
      "price": 6.99,
-     "wasPrice": 699,
      "size": {
       "qty": 50,
       "unit": "g"
@@ -38030,7 +37157,6 @@
      "name": "Knorrox Beef Flavoured Stock Cubes 6 x 10g",
      "brand": "Knorrox",
      "price": 9.99,
-     "wasPrice": 999,
      "size": {
       "qty": 60,
       "unit": "g"
@@ -38045,7 +37171,6 @@
      "name": "Knorrox Chilli Beef Flavoured Stock Cubes 12 x 10g",
      "brand": "Knorrox",
      "price": 19.99,
-     "wasPrice": 1999,
      "size": {
       "qty": 120,
       "unit": "g"
@@ -38060,7 +37185,6 @@
      "name": "Knorr Beef Stock Pot 4 x 28g",
      "brand": "Knorr",
      "price": 39.99,
-     "wasPrice": 3999,
      "promo": "Buy 2 & Save R7",
      "size": {
       "qty": 112,
@@ -38414,7 +37538,6 @@
      "name": "Parmalat EasyGest Lactose Free Full Cream Milk 1L",
      "brand": "Parmalat",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 1000,
       "unit": "ml"
@@ -38429,7 +37552,6 @@
      "name": "Simple Truth Lactose Free Full Cream Milk 1L",
      "brand": "Simple Truth",
      "price": 21.99,
-     "wasPrice": 2199,
      "size": {
       "qty": 1000,
       "unit": "ml"
@@ -38444,7 +37566,6 @@
      "name": "Parmalat EasyGest Lactose Free Low Fat Milk 1L",
      "brand": "Parmalat",
      "price": 26.99,
-     "wasPrice": 2699,
      "size": {
       "qty": 1000,
       "unit": "ml"
@@ -38459,7 +37580,6 @@
      "name": "Simple Truth Lactose Free Full Cream Milk 6 x 1L",
      "brand": "Simple Truth",
      "price": 129.99,
-     "wasPrice": 12999,
      "size": {
       "qty": 6000,
       "unit": "ml"
@@ -38474,7 +37594,6 @@
      "name": "Clover Nolac Lactose Free Medium Cream Milk 1L",
      "brand": "Clover",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 1000,
       "unit": "ml"
@@ -38489,7 +37608,6 @@
      "name": "Parmalat EasyGest UHT Lactose Free Full Cream Milk Cartons 6 x 1L",
      "brand": "Parmalat",
      "price": 154.99,
-     "wasPrice": 15499,
      "size": {
       "qty": 6000,
       "unit": "ml"
@@ -38504,7 +37622,6 @@
      "name": "Parmalat EasyGest Lactose Free Low Fat Milk 6 x 1L",
      "brand": "Parmalat",
      "price": 154.99,
-     "wasPrice": 15499,
      "size": {
       "qty": 6000,
       "unit": "ml"
@@ -38519,7 +37636,6 @@
      "name": "Darling Lactose Free Fresh Full Cream Milk 1L",
      "brand": "Darling",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 1000,
       "unit": "ml"
@@ -38534,7 +37650,6 @@
      "name": "Clover Nolac Lactose Free Medium Cream Milk 6 x 1L",
      "brand": "Clover",
      "price": 129.99,
-     "wasPrice": 12999,
      "promo": "Now R99.99",
      "promoPrice": 99.99,
      "size": {
@@ -38551,7 +37666,6 @@
      "name": "Parmalat EasyGest Lactose Free Full Cream Milk 500ml",
      "brand": "Parmalat",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -38566,7 +37680,6 @@
      "name": "Parmalat EasyGest Lactose Free Low Fat Milk 500ml",
      "brand": "Parmalat",
      "price": 17.99,
-     "wasPrice": 1799,
      "size": {
       "qty": 500,
       "unit": "ml"
@@ -38581,7 +37694,6 @@
      "name": "Parmalat EasyGest Lactose-Free Low Fat Milk 10 x 500ml",
      "brand": "Parmalat",
      "price": 149.99,
-     "wasPrice": 14999,
      "size": {
       "qty": 5000,
       "unit": "ml"
@@ -38931,7 +38043,6 @@
      "name": "LANCEWOOD Cheddar Cheese 900g",
      "brand": "LANCEWOOD",
      "price": 169.99,
-     "wasPrice": 16999,
      "promo": "Now R139.99",
      "promoPrice": 139.99,
      "size": {
@@ -38948,7 +38059,6 @@
      "name": "LANCEWOOD Cheddar Cheese Per KG",
      "brand": "LANCEWOOD",
      "price": 169.99,
-     "wasPrice": 16999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -38963,7 +38073,6 @@
      "name": "LANCEWOOD White Cheddar Cheese 900g",
      "brand": "LANCEWOOD",
      "price": 169.99,
-     "wasPrice": 16999,
      "promo": "Now R139.99",
      "promoPrice": 139.99,
      "size": {
@@ -38980,7 +38089,6 @@
      "name": "LANCEWOOD Cheddar Cheese 500g",
      "brand": "LANCEWOOD",
      "price": 129.99,
-     "wasPrice": 12999,
      "promo": "Now R89.99",
      "promoPrice": 89.99,
      "size": {
@@ -38997,7 +38105,6 @@
      "name": "Parmalat Cheddar Cheese Pack 850g",
      "brand": "Parmalat",
      "price": 174.99,
-     "wasPrice": 17499,
      "size": {
       "qty": 850,
       "unit": "g"
@@ -39012,7 +38119,6 @@
      "name": "LANCEWOOD Grated Cheddar Cheese Pack 200g",
      "brand": "LANCEWOOD",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -39027,7 +38133,6 @@
      "name": "LANCEWOOD White Cheddar Cheese Pack 300g",
      "brand": "LANCEWOOD",
      "price": 79.99,
-     "wasPrice": 7999,
      "size": {
       "qty": 300,
       "unit": "g"
@@ -39042,7 +38147,6 @@
      "name": "LANCEWOOD Grated White Cheddar Cheese 200g",
      "brand": "LANCEWOOD",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -39057,7 +38161,6 @@
      "name": "LANCEWOOD White Cheddar Cheese 500g",
      "brand": "LANCEWOOD",
      "price": 129.99,
-     "wasPrice": 12999,
      "promo": "Now R89.99",
      "promoPrice": 89.99,
      "size": {
@@ -39074,7 +38177,6 @@
      "name": "Ladismith Cheddar Cheese 800g",
      "brand": "Ladismith",
      "price": 159.99,
-     "wasPrice": 15999,
      "promo": "Now R129.99",
      "promoPrice": 129.99,
      "size": {
@@ -39091,7 +38193,6 @@
      "name": "Parmalat White Cheddar Cheese 850g",
      "brand": "Parmalat",
      "price": 174.99,
-     "wasPrice": 17499,
      "size": {
       "qty": 850,
       "unit": "g"
@@ -39106,7 +38207,6 @@
      "name": "Simple Truth Lactose Free Cheddar Cheese 300g",
      "brand": "Simple Truth",
      "price": 66.99,
-     "wasPrice": 6699,
      "size": {
       "qty": 300,
       "unit": "g"
@@ -39466,7 +38566,6 @@
      "name": "LANCEWOOD Lactose Free Double Cream Plain Yoghurt 1kg",
      "brand": "LANCEWOOD",
      "price": 59.99,
-     "wasPrice": 5999,
      "promo": "Now R44.99",
      "promoPrice": 44.99,
      "size": {
@@ -39483,7 +38582,6 @@
      "name": "LANCEWOOD Plain Lactose Free Low Fat Yoghurt 1kg",
      "brand": "LANCEWOOD",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -39498,7 +38596,6 @@
      "name": "LANCEWOOD Plain Double Cream Yoghurt 1kg",
      "brand": "LANCEWOOD",
      "price": 59.99,
-     "wasPrice": 5999,
      "promo": "Now R44.99",
      "promoPrice": 44.99,
      "size": {
@@ -39515,7 +38612,6 @@
      "name": "LANCEWOOD Plain Low Fat Yoghurt 1kg",
      "brand": "LANCEWOOD",
      "price": 44.99,
-     "wasPrice": 4499,
      "promo": "Now R39.99",
      "promoPrice": 39.99,
      "size": {
@@ -39532,7 +38628,6 @@
      "name": "LANCEWOOD Strawberry Lactose Free Low Fat Yoghurt 1kg",
      "brand": "LANCEWOOD",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -39547,7 +38642,6 @@
      "name": "LANCEWOOD Lactose Free Strawberry & Apple Double Cream Smooth Yoghurt 1kg",
      "brand": "LANCEWOOD",
      "price": 59.99,
-     "wasPrice": 5999,
      "promo": "Now R44.99",
      "promoPrice": 44.99,
      "size": {
@@ -39564,7 +38658,6 @@
      "name": "LANCEWOOD Greek Delight Double Cream Plain Yoghurt 700g",
      "brand": "LANCEWOOD",
      "price": 59.99,
-     "wasPrice": 5999,
      "promo": "Now R44.99",
      "promoPrice": 44.99,
      "size": {
@@ -39581,7 +38674,6 @@
      "name": "LANCEWOOD Tropical Fruit Lactose Free Double Cream Yoghurt 1kg",
      "brand": "LANCEWOOD",
      "price": 59.99,
-     "wasPrice": 5999,
      "promo": "Now R44.99",
      "promoPrice": 44.99,
      "size": {
@@ -39598,7 +38690,6 @@
      "name": "Clover Plain Double Cream Yoghurt 1kg",
      "brand": "Clover",
      "price": 44.99,
-     "wasPrice": 4499,
      "promo": "Now R34.99",
      "promoPrice": 34.99,
      "size": {
@@ -39615,7 +38706,6 @@
      "name": "LANCEWOOD Plain Double Cream Yoghurt 500g",
      "brand": "LANCEWOOD",
      "price": 32.99,
-     "wasPrice": 3299,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -39630,7 +38720,6 @@
      "name": "LANCEWOOD Greek Delight Fat Free Plain Yoghurt 700g",
      "brand": "LANCEWOOD",
      "price": 59.99,
-     "wasPrice": 5999,
      "promo": "Now R44.99",
      "promoPrice": 44.99,
      "size": {
@@ -39647,7 +38736,6 @@
      "name": "LANCEWOOD Double Cream Plain Yoghurt 6 x 100g",
      "brand": "LANCEWOOD",
      "price": 39.99,
-     "wasPrice": 3999,
      "size": {
       "qty": 600,
       "unit": "g"
@@ -39995,7 +39083,6 @@
      "name": "LANCEWOOD Gouda Cheese 900g",
      "brand": "LANCEWOOD",
      "price": 169.99,
-     "wasPrice": 16999,
      "promo": "Now R139.99",
      "promoPrice": 139.99,
      "size": {
@@ -40012,7 +39099,6 @@
      "name": "LANCEWOOD Gouda Cheese Pack Per kg",
      "brand": "LANCEWOOD",
      "price": 169.99,
-     "wasPrice": 16999,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -40027,7 +39113,6 @@
      "name": "LANCEWOOD Gouda Cheese 500g",
      "brand": "LANCEWOOD",
      "price": 129.99,
-     "wasPrice": 12999,
      "promo": "Now R89.99",
      "promoPrice": 89.99,
      "size": {
@@ -40044,7 +39129,6 @@
      "name": "LANCEWOOD Grated Gouda Cheese 200g",
      "brand": "LANCEWOOD",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 200,
       "unit": "g"
@@ -40059,7 +39143,6 @@
      "name": "LANCEWOOD Gouda Cheese Slices 500g",
      "brand": "LANCEWOOD",
      "price": 124.99,
-     "wasPrice": 12499,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -40074,7 +39157,6 @@
      "name": "Parmalat Gouda Cheese 500g",
      "brand": "Parmalat",
      "price": 89.99,
-     "wasPrice": 8999,
      "size": {
       "qty": 500,
       "unit": "g"
@@ -40089,7 +39171,6 @@
      "name": "Parmalat White Gouda Cheese Pack 850g",
      "brand": "Parmalat",
      "price": 174.99,
-     "wasPrice": 17499,
      "size": {
       "qty": 850,
       "unit": "g"
@@ -40104,7 +39185,6 @@
      "name": "LANCEWOOD Gouda Slices 10 Pack",
      "brand": "LANCEWOOD",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 10,
       "unit": "ea"
@@ -40119,7 +39199,6 @@
      "name": "Ladismith White Gouda Cheese Pack 800g",
      "brand": "Ladismith",
      "price": 159.99,
-     "wasPrice": 15999,
      "promo": "Now R129.99",
      "promoPrice": 129.99,
      "size": {
@@ -40136,7 +39215,6 @@
      "name": "Ladismith Full Fat Gouda Cheese 800g",
      "brand": "Ladismith",
      "price": 159.99,
-     "wasPrice": 15999,
      "promo": "Now R129.99",
      "promoPrice": 129.99,
      "size": {
@@ -40153,7 +39231,6 @@
      "name": "Clover Gouda Cheese 800g",
      "brand": "Clover",
      "price": 154.99,
-     "wasPrice": 15499,
      "size": {
       "qty": 800,
       "unit": "g"
@@ -40168,7 +39245,6 @@
      "name": "Simple Truth Lactose-Free Gouda Cheese 300g",
      "brand": "Simple Truth",
      "price": 69.99,
-     "wasPrice": 6999,
      "size": {
       "qty": 300,
       "unit": "g"
@@ -40522,7 +39598,6 @@
      "name": "LANCEWOOD Lactose-Free Sour Cream 250ml",
      "brand": "LANCEWOOD",
      "price": 36.99,
-     "wasPrice": 3699,
      "size": {
       "qty": 250,
       "unit": "ml"
@@ -40537,7 +39612,6 @@
      "name": "LANCEWOOD Lactose Free Double Cream Plain Yoghurt 1kg",
      "brand": "LANCEWOOD",
      "price": 59.99,
-     "wasPrice": 5999,
      "promo": "Now R44.99",
      "promoPrice": 44.99,
      "size": {
@@ -40554,7 +39628,6 @@
      "name": "LANCEWOOD Fresh Sour Cream 250g",
      "brand": "LANCEWOOD",
      "price": 38.99,
-     "wasPrice": 3899,
      "size": {
       "qty": 250,
       "unit": "g"
@@ -40569,7 +39642,6 @@
      "name": "LANCEWOOD Plain Lactose Free Low Fat Yoghurt 1kg",
      "brand": "LANCEWOOD",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -40584,7 +39656,6 @@
      "name": "LANCEWOOD Plain Lactose Free Medium Fat Cream Cheese 230g",
      "brand": "LANCEWOOD",
      "price": 62.99,
-     "wasPrice": 6299,
      "promo": "Now R49.99",
      "promoPrice": 49.99,
      "size": {
@@ -40601,7 +39672,6 @@
      "name": "Clover Nolac Lactose Free Medium Cream Milk 1L",
      "brand": "Clover",
      "price": 24.99,
-     "wasPrice": 2499,
      "size": {
       "qty": 1000,
       "unit": "ml"
@@ -40616,7 +39686,6 @@
      "name": "LANCEWOOD Cultured Cream Crème Fraîche 250g",
      "brand": "LANCEWOOD",
      "price": 54.99,
-     "wasPrice": 5499,
      "size": {
       "qty": 250,
       "unit": "g"
@@ -40631,7 +39700,6 @@
      "name": "Clover Medium Fat Sour Cream 250ml",
      "brand": "Clover",
      "price": 36.99,
-     "wasPrice": 3699,
      "size": {
       "qty": 250,
       "unit": "ml"
@@ -40646,7 +39714,6 @@
      "name": "LANCEWOOD Plain Lactose Free Low Fat Smooth Cottage Cheese 250g",
      "brand": "LANCEWOOD",
      "price": 52.99,
-     "wasPrice": 5299,
      "promo": "Now R44.99",
      "promoPrice": 44.99,
      "size": {
@@ -40663,7 +39730,6 @@
      "name": "LANCEWOOD Plain Double Cream Yoghurt 1kg",
      "brand": "LANCEWOOD",
      "price": 59.99,
-     "wasPrice": 5999,
      "promo": "Now R44.99",
      "promoPrice": 44.99,
      "size": {
@@ -40680,7 +39746,6 @@
      "name": "LANCEWOOD Strawberry Lactose Free Low Fat Yoghurt 1kg",
      "brand": "LANCEWOOD",
      "price": 44.99,
-     "wasPrice": 4499,
      "size": {
       "qty": 1000,
       "unit": "g"
@@ -40695,7 +39760,6 @@
      "name": "Simple Truth Lactose Free Full Cream Milk 1L",
      "brand": "Simple Truth",
      "price": 21.99,
-     "wasPrice": 2199,
      "size": {
       "qty": 1000,
       "unit": "ml"

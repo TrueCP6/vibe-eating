@@ -38,13 +38,15 @@ export async function searchCheckers(query: string, limit: number): Promise<Prod
       const promo = p.bonusBuy?.name?.trim() || undefined;
       let size = parseSize(name);
       if (!size && p.unitOfMeasure?.toUpperCase() === 'KG') size = { qty: 1000, unit: 'g' };
+      // oldPrice comes in cents (3299 = R32.99) and equals the price when nothing is on sale.
+      const oldPrice = p.oldPrice ? p.oldPrice / 100 : undefined;
       return {
         store: 'checkers' as const,
         id: p.id,
         name,
         brand: p.brand,
         price: p.price,
-        wasPrice: p.oldPrice && p.oldPrice > p.price ? p.oldPrice : undefined,
+        wasPrice: oldPrice && oldPrice > p.price + 0.005 ? oldPrice : undefined,
         promo,
         promoPrice: parsePromoPrice(promo),
         size,
