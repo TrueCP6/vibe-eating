@@ -173,6 +173,15 @@ export default function BasketPage() {
           {best.feasible ? (
             <div className="card">
               <div className="store-amount">{rand(best.total)}</div>
+              <p className="used-cost">
+                Ingredients these meals use: <strong>{rand(best.usedCost)}</strong>
+                {best.orders.some((o) => o.lines.some((l) => l.usedCost < l.cost - 0.005)) && (
+                  <span className="muted small">
+                    {' '}
+                    · {rand(best.orders.reduce((a, o) => a + o.subtotal - o.usedCost, 0))} of bulk pantry items left over
+                  </span>
+                )}
+              </p>
               <p className="muted small">
                 {best.orders.map((o) => STORE_NAMES[o.store]).join(' + ')} · groceries {rand(best.orders.reduce((a, o) => a + o.subtotal, 0))} · delivery{' '}
                 {rand(best.orders.reduce((a, o) => a + o.deliveryFee, 0))}
@@ -191,6 +200,11 @@ export default function BasketPage() {
             }).join(' · ')}
           </p>
 
+          <p className="muted small">
+            Stores are chosen on what the meals use: pantry items that keep (oil, rice, spices…) come in the best-value pack, and only the amount used
+            counts towards the choice. The total above is what you pay.
+          </p>
+
           <h3>Compared with one store only</h3>
           <div className="store-totals">
             {STORES.map((s) => {
@@ -203,6 +217,7 @@ export default function BasketPage() {
                   <div className="store-amount">{noData || !o ? '–' : rand(p.total)}</div>
                   {noData && <div className="missing">No prices yet</div>}
                   {!noData && p.unavailable.length > 0 && <div className="missing">{p.unavailable.length} item{p.unavailable.length === 1 ? '' : 's'} not stocked</div>}
+                  {o && <div className="muted small">meals use {rand(p.usedCost)}</div>}
                   {o && <div className="muted small">incl. {rand(o.deliveryFee)} delivery</div>}
                 </div>
               );

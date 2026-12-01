@@ -33,6 +33,8 @@ export interface OrderLine {
   baseQty: number;
   packs: number;
   cost: number;
+  /** Cost of what the recipes use: the whole cost for perishables, just the amount used for non-perishables. */
+  usedCost: number;
 }
 
 export interface StoreOrder {
@@ -43,6 +45,8 @@ export interface StoreOrder {
   topUp: number;
   deliveryFee: number;
   total: number;
+  /** Sum of line usedCost: ingredients the meals use, excluding bulk left over, top-up and delivery. */
+  usedCost: number;
 }
 
 export interface SlotAssignment {
@@ -56,7 +60,10 @@ export interface SlotAssignment {
 export interface PurchasePlan {
   feasible: boolean;
   orders: StoreOrder[];
+  /** What you pay: groceries incl. bulk packs, top-ups and delivery. */
   total: number;
+  /** Ingredients the meals actually use (bulk left over excluded), without delivery or top-ups. */
+  usedCost: number;
   assignments: SlotAssignment[];
   /** Recipe items no allowed store can supply. */
   unavailable: string[];
@@ -65,6 +72,8 @@ export interface PurchasePlan {
 }
 
 const SUBSTITUTION_TIEBREAK = 0.01;
+/** Non-perishable packs cost almost nothing in the objective (their used value is charged via x). */
+const BULK_PACK_TIEBREAK = 1e-4;
 const f = (v: number) => (Math.abs(v) < 1e-9 ? '0' : v.toFixed(6));
 
 export async function optimisePurchase(
@@ -108,15 +117,21 @@ export async function optimisePurchase(
       else unavailable.push(`${label} (${recipe.name})`);
     }
   }
-  if (!slots.length) return { feasible: unavailable.length === 0, orders: [], total: 0, assignments: [], unavailable, fromHome };
+  if (!slots.length) return { feasible: unavailable.length === 0, orders: [], total: 0, usedCost: 0, assignments: [], unavailable, fromHome };
 
   // Ingredients each store might need, with every product (pack size) that could supply them.
   const packInfo = new Map<StoreId, Map<string, { ingredient: IngredientDef; picks: ProductPick[] }>>();
   for (const s of stores) packInfo.set(s, new Map());
+  // Most each store could need of each ingredient (if every slot were bought there), to cap bulk packs.
+  const maxNeed = new Map<string, number>();
+  for (const slot of slots)
+    for (const [s, r] of Object.entries(slot.per) as [StoreId, ResolvedItem][])
+      for (const c of r.components) maxNeed.set(`${s}:${c.ingredient.id}`, (maxNeed.get(`${s}:${c.ingredient.id}`) ?? 0) + c.baseQty);
   for (const slot of slots)
     for (const [s, r] of Object.entries(slot.per) as [StoreId, ResolvedItem][])
       for (const c of r.components)
-        if (!packInfo.get(s)!.has(c.ingredient.id)) packInfo.get(s)!.set(c.ingredient.id, { ingredient: c.ingredient, picks: purchaseOptions(prices, c.ingredient, s, opts) });
+        if (!packInfo.get(s)!.has(c.ingredient.id))
+          packInfo.get(s)!.set(c.ingredient.id, { ingredient: c.ingredient, picks: purchaseOptions(prices, c.ingredient, s, opts, maxNeed.get(`${s}:${c.ingredient.id}`)) });
 
   const ingIndex = new Map<string, number>();
   for (const m of packInfo.values()) for (const id of m.keys()) if (!ingIndex.has(id)) ingIndex.set(id, ingIndex.size);
@@ -129,6 +144,10 @@ export async function optimisePurchase(
   const bounds: string[] = [];
   let c = 0;
   const con = (expr: string) => cons.push(` c${c++}: ${expr}`);
+  /** Objective cost per assignment variable x[k,s] (used value of non-perishables + substitution tie-break). */
+  const xCost = new Map<string, number>();
+  /** Non-perishable ingredient index -> its z[s,i] variables (bought at store s). */
+  const bulkStores = new Map<number, string[]>();
 
   for (const s of stores) {
     const S = si(s);
@@ -144,16 +163,34 @@ export async function optimisePurchase(
     const allPacks = items.flatMap(({ ingredient, picks }) => picks.map((_, p) => nv(ingIndex.get(ingredient.id)!, p)));
     for (const { ingredient, picks } of items) {
       const I = ingIndex.get(ingredient.id)!;
+      // Non-perishables: the bulk left over keeps, so the objective counts only the
+      // value of what the recipes use (the packs still count towards the real
+      // subtotal, minimum order and fee tiers).
+      const keeps = ingredient.perishable === false;
       picks.forEach((pk, p) => {
         ints.push(nv(I, p));
-        obj.push(`${f(effectivePrice(pk.product, opts))} ${nv(I, p)}`);
+        obj.push(`${f(effectivePrice(pk.product, opts) * (keeps ? BULK_PACK_TIEBREAK : 1))} ${nv(I, p)}`);
       });
-      const need = slots.flatMap((slot, k) => {
+      const needTerms: [string, number][] = slots.flatMap((slot, k) => {
         const comp = slot.per[s]?.components.filter((x) => x.ingredient.id === ingredient.id) ?? [];
         const q = comp.reduce((a, x) => a + x.baseQty, 0);
-        return q > 0 ? [`- ${f(q)} x${k}_${S}`] : [];
+        return q > 0 ? [[`x${k}_${S}`, q] as [string, number]] : [];
       });
+      const need = needTerms.map(([x, q]) => `- ${f(q)} ${x}`);
       con(`${picks.map((pk, p) => `${f(pk.pack)} ${nv(I, p)}`).join(' + ')} ${need.join(' ')} >= 0`);
+      if (keeps) {
+        const perBase = Math.min(...picks.map((pk) => pk.perBase));
+        for (const [x, q] of needTerms) xCost.set(x, (xCost.get(x) ?? 0) + perBase * q);
+        // Never more packs than needed (extra packs would otherwise look free).
+        for (const [p, pk] of picks.entries()) {
+          con(`${f(pk.pack)} ${nv(I, p)} ${need.join(' ')} <= ${f(pk.pack * 0.999)}`);
+          // Bought at this store only if z[s,i] (each pantry item from one store).
+          const most = Math.ceil((needTerms.reduce((a, [, q]) => a + q, 0) + 1e-9) / pk.pack) + 1;
+          con(`${nv(I, p)} - ${most} z${S}_${I} <= 0`);
+        }
+        bins.push(`z${S}_${I}`);
+        (bulkStores.get(I) ?? bulkStores.set(I, []).get(I)!).push(`z${S}_${I}`);
+      }
     }
 
     // Fee tiers, minimum order and top-up.
@@ -170,19 +207,22 @@ export async function optimisePurchase(
     if (t.maxItems && allPacks.length) con(`${allPacks.join(' + ')} <= ${t.maxItems}`);
   }
 
+  for (const zs of bulkStores.values()) if (zs.length > 1) con(`${zs.join(' + ')} <= 1`);
+
   slots.forEach((slot, k) => {
     const options = Object.entries(slot.per) as [StoreId, ResolvedItem][];
     con(`${options.map(([s]) => `x${k}_${si(s)}`).join(' + ')} = 1`);
     for (const [s, r] of options) {
       bins.push(`x${k}_${si(s)}`);
       con(`x${k}_${si(s)} - y${si(s)} <= 0`);
-      if (r.optionIndex > 0) obj.push(`${f(SUBSTITUTION_TIEBREAK * r.optionIndex)} x${k}_${si(s)}`);
+      const cost = (xCost.get(`x${k}_${si(s)}`) ?? 0) + SUBSTITUTION_TIEBREAK * r.optionIndex;
+      if (cost) obj.push(`${f(cost)} x${k}_${si(s)}`);
     }
   });
 
   const lp = ['Minimize', ` obj: ${obj.join(' + ')}`, 'Subject To', ...cons, 'Bounds', ...bounds, 'General', ...ints.map((v) => ` ${v}`), 'Binary', ...bins.map((v) => ` ${v}`), 'End'].join('\n');
   const sol = highs.solve(lp);
-  if (sol.Status !== 'Optimal') return { feasible: false, orders: [], total: Infinity, assignments: [], unavailable, fromHome };
+  if (sol.Status !== 'Optimal') return { feasible: false, orders: [], total: Infinity, usedCost: Infinity, assignments: [], unavailable, fromHome };
 
   const val = (name: string) => Math.round((sol.Columns[name] as { Primal?: number } | undefined)?.Primal ?? 0);
   const orders: StoreOrder[] = [];
@@ -194,7 +234,12 @@ export async function optimisePurchase(
       const baseQty = slots.reduce((a, slot, k) => (val(`x${k}_${S}`) ? a + (slot.per[s]?.components.filter((x) => x.ingredient.id === ingredient.id).reduce((b, x) => b + x.baseQty, 0) ?? 0) : a), 0);
       picks.forEach((pick, p) => {
         const packs = val(`n${S}_${ingIndex.get(ingredient.id)}_${p}`);
-        if (packs) lines.push({ ingredient, pick, baseQty, packs, cost: packs * effectivePrice(pick.product, opts) });
+        if (packs) {
+          const cost = packs * effectivePrice(pick.product, opts);
+          // Non-perishables: only the used share; the rest stays in the pantry.
+          const usedCost = ingredient.perishable === false ? Math.min(cost, pick.perBase * baseQty) : cost;
+          lines.push({ ingredient, pick, baseQty, packs, cost, usedCost });
+        }
       });
     }
     lines.sort((a, b) => a.ingredient.name.localeCompare(b.ingredient.name));
@@ -204,12 +249,12 @@ export async function optimisePurchase(
     // Top up with other groceries to reach the minimum order and the chosen fee tier.
     const topUp = Math.max(0, terms[s].minOrder - subtotal, tiers[j].minSubtotal - subtotal);
     const deliveryFee = tiers[j].fee;
-    orders.push({ store: s, lines, subtotal, topUp, deliveryFee, total: subtotal + topUp + deliveryFee });
+    orders.push({ store: s, lines, subtotal, topUp, deliveryFee, total: subtotal + topUp + deliveryFee, usedCost: lines.reduce((a, l) => a + l.usedCost, 0) });
   }
   const assignments: SlotAssignment[] = slots.flatMap((slot, k) =>
     (Object.entries(slot.per) as [StoreId, ResolvedItem][]).filter(([s]) => val(`x${k}_${si(s)}`)).map(([s, r]) => ({ recipe: slot.recipe, item: slot.item, store: s, optionIndex: r.optionIndex })),
   );
-  return { feasible: true, orders, total: orders.reduce((a, o) => a + o.total, 0), assignments, unavailable, fromHome };
+  return { feasible: true, orders, total: orders.reduce((a, o) => a + o.total, 0), usedCost: orders.reduce((a, o) => a + o.usedCost, 0), assignments, unavailable, fromHome };
 }
 
 export interface PurchaseComparison {

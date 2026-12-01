@@ -44,7 +44,7 @@ npm run scrape -- --recipe-ingredients   # the daily stock check
 - `unit`: what recipes and prices are compared in: `g`, `ml` or `ea` (items).
 - `include` / `exclude`: words a product name must / must not contain to count as this ingredient.
 - `density` (g per ml) and `perEach` (g per item) let recipes use cups, tbsp or "2 onions".
-- `perishable` (required): `false` for things that keep (oils, rice, pasta, tins, spices, sugar, nuts…). For those the optimiser only buys the best-value pack (lowest price per kg / L / item; ties go to the smaller pack) instead of the cheapest way to cover the amount, since the rest keeps.
+- `perishable` (required): `false` for things that keep (oils, rice, pasta, tins, spices, sugar, nuts…). For those the optimiser buys the best-value pack (lowest price per kg / L / item; ties go to the smaller pack; at most 10× what the basket needs), from one store only, and counts only the share the recipes use when choosing stores. The Basket total is still what you pay, with a line for what the meals use.
 - `roundUp` marks an ingredient indivisible: when servings are scaled, its amount rounds up to a multiple of that many items (`1` = whole eggs, tins, onions; `0.5` = halves, used for lemons). Tins use `perEach` as the tin size (400 g).
 - `searches`: optional per-store search terms, e.g. `{ "woolworths": "cake wheat flour" }`.
 

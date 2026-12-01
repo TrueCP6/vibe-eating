@@ -64,15 +64,23 @@ export interface ProductPick {
   pinned: boolean;
 }
 
+/** A non-perishable pack may be at most this many times what the basket needs. */
+export const MAX_BULK_FACTOR = 10;
+
 /**
  * Products the optimiser may buy for an ingredient: every candidate for
- * perishables (buy as little as possible), only the best value per unit for
- * non-perishables (the rest keeps). Ties go to the smaller pack.
+ * perishables (buy as little as possible); for non-perishables only the best
+ * value per unit (the rest keeps), among packs no bigger than MAX_BULK_FACTOR
+ * times `need` (or the smallest pack, if all are bigger). Ties go to the smaller pack.
  */
-export function purchaseOptions(prices: PriceFile | undefined, ing: IngredientDef, store: StoreId, opts: PriceOptions): ProductPick[] {
+export function purchaseOptions(prices: PriceFile | undefined, ing: IngredientDef, store: StoreId, opts: PriceOptions, need = Infinity): ProductPick[] {
   const all = candidateProducts(prices, ing, store, opts);
   if (ing.perishable !== false || all.length < 2) return all;
-  const best = all.reduce((a, b) => (b.perBase < a.perBase - 1e-12 || (Math.abs(b.perBase - a.perBase) <= 1e-12 && b.pack < a.pack) ? b : a));
+  const smallest = Math.min(...all.map((p) => p.pack));
+  const limit = Math.max(smallest, MAX_BULK_FACTOR * need);
+  const best = all
+    .filter((p) => p.pack <= limit + 1e-9)
+    .reduce((a, b) => (b.perBase < a.perBase - 1e-12 || (Math.abs(b.perBase - a.perBase) <= 1e-12 && b.pack < a.pack) ? b : a));
   return [best];
 }
 

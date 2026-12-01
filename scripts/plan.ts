@@ -34,12 +34,13 @@ for (const s of STORES) {
     console.log(`  ${STORE_NAMES[s].padEnd(11)}         –  no price data`);
     continue;
   }
-  console.log(`  ${STORE_NAMES[s].padEnd(11)} ${o ? R(p.total).padStart(9) : '        –'}${o ? `  (items ${R(o.subtotal)}, delivery ${R(o.deliveryFee)}${o.topUp ? `, top-up ${R(o.topUp)}` : ''})` : ''}${p.unavailable.length ? `  missing: ${p.unavailable.join(', ')}` : ''}`);
+  console.log(`  ${STORE_NAMES[s].padEnd(11)} ${o ? R(p.total).padStart(9) : "        –"}${o ? `  uses ${R(p.usedCost)}` : ""}${o ? `  (items ${R(o.subtotal)}, delivery ${R(o.deliveryFee)}${o.topUp ? `, top-up ${R(o.topUp)}` : ''})` : ''}${p.unavailable.length ? `  missing: ${p.unavailable.join(', ')}` : ''}`);
 }
 console.log(`\nCheapest overall: ${R(best.total)} from ${best.orders.map((o) => STORE_NAMES[o.store]).join(' + ')}`);
+console.log(`Ingredients the meals use: ${R(best.usedCost)} (bulk non-perishables left over: ${R(best.orders.reduce((a, o) => a + o.subtotal - o.usedCost, 0))})`);
 for (const o of best.orders) {
   console.log(`\n  ${STORE_NAMES[o.store]}: items ${R(o.subtotal)} + delivery ${R(o.deliveryFee)}${o.topUp ? ` + top-up ${R(o.topUp)}` : ''} = ${R(o.total)}`);
-  for (const l of o.lines) console.log(`    ${l.packs} × ${l.pick.product.name.padEnd(55)} ${R(l.cost)}`);
+  for (const l of o.lines) console.log(`    ${l.packs} × ${l.pick.product.name.padEnd(55)} ${R(l.cost).padStart(8)}${l.usedCost < l.cost - 0.005 ? `  (uses ${R(l.usedCost)})` : ""}`);
 }
 const subs = best.assignments.filter((a) => a.optionIndex > 0);
 if (subs.length) console.log(`\nSubstitutions used: ${subs.map((a) => `${a.item} (${a.recipe}) → option ${a.optionIndex + 1} at ${STORE_NAMES[a.store]}`).join('; ')}`);

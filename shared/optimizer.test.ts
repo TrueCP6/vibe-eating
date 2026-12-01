@@ -318,3 +318,45 @@ describe('perishables', () => {
     for (const i of all) expect(typeof i.perishable, i.id).toBe('boolean');
   });
 });
+
+describe('used value of non-perishables', () => {
+  it('chooses stores on the value used, but the total is what you pay', async () => {
+    // Need 100 g. PnP only sells 1 kg at R200 (R0.20/g, R20 used); Checkers 100 g at R40.
+    const { ingredients, prices } = setup({ a: { pnp: [200, 1000], checkers: [40, 100] } });
+    ingredients.set('a', { ...ingredients.get('a')!, perishable: false });
+    const plan = await optimisePurchase([{ recipe: recipeOf({ a: 100 }), servings: 1 }], ingredients, prices, opts, terms(), highs);
+    expect(plan.orders.map((o) => o.store)).toEqual(['pnp']);
+    expect(plan.orders[0].lines[0].packs).toBe(1);
+    expect(plan.total).toBeCloseTo(240); // R200 + R40 delivery
+    expect(plan.usedCost).toBeCloseTo(20);
+  });
+
+  it('does not buy extra bulk packs to reach a minimum order', async () => {
+    const { ingredients, prices } = setup({ a: { pnp: [20, 1000] } });
+    ingredients.set('a', { ...ingredients.get('a')!, perishable: false });
+    const plan = await optimisePurchase([{ recipe: recipeOf({ a: 100 }), servings: 1 }], ingredients, prices, opts, terms({ pnp: { minOrder: 150 } }), highs);
+    expect(plan.orders[0]).toMatchObject({ subtotal: 20, topUp: 130 });
+  });
+});
+
+describe('bulk safeguards', () => {
+  it('caps a bulk pack at 10x the need, unless every pack is bigger', async () => {
+    // Need 10 g. 100 g at R10 (R0.10/g) vs 8 kg at R200 (R0.025/g): the 8 kg is over 10x.
+    const { ingredients, prices } = setup({ a: { pnp: [10, 100] } });
+    prices.ingredients.a.pnp!.push(prod('pnp', 'a-8kg', 200, 8000));
+    ingredients.set('a', { ...ingredients.get('a')!, perishable: false });
+    const plan = await optimisePurchase([{ recipe: recipeOf({ a: 10 }), servings: 1 }], ingredients, prices, opts, terms(), highs);
+    expect(plan.orders[0].lines.map((l) => l.pick.product.id)).toEqual(['pnp-a']);
+  });
+
+  it('buys a non-perishable from one store even when two recipes use it', async () => {
+    // b is only at PnP and c only at Checkers, so both stores are used; "a" (used by both recipes) comes from one.
+    const { ingredients, prices } = setup({ a: { pnp: [30, 100], checkers: [31, 100] }, b: { pnp: [50, 100] }, c: { checkers: [50, 100] } });
+    ingredients.set('a', { ...ingredients.get('a')!, perishable: false });
+    const plan = await optimisePurchase(
+      [{ recipe: recipeOf({ a: 10, b: 100 }), servings: 1 }, { recipe: recipeOf({ a: 10, c: 100 }), servings: 1 }],
+      ingredients, prices, opts, terms(), highs,
+    );
+    expect(plan.orders.flatMap((o) => o.lines.filter((l) => l.ingredient.id === 'a').map(() => o.store))).toHaveLength(1);
+  });
+});
