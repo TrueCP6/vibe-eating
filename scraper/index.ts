@@ -97,6 +97,11 @@ async function main() {
           failures++;
           lastError = e instanceof Error ? e.message : String(e);
           console.warn(`[${store}] ${ing.id}: FAILED (${lastError}) - keeping previous data`);
+          if (failures >= 3 && found === 0) {
+            console.warn(`[${store}] first ${failures} searches failed; stopping (blocked?)`);
+            failures = ingredients.length;
+            break;
+          }
         }
         await pause();
       }

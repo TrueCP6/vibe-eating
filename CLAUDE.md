@@ -13,6 +13,7 @@ Personal meal app for one user (South Africa) with unusual dietary requirements 
 - Scrape **periodically, about once a week** (not continuously) to refresh prices in the app.
 - **Stock**: use the user's local branches (user is in **Newlands, Cape Town**; Pick n Pay = **Claremont**). Check stock **daily** for the ingredients recipes use (prices still fully refreshed weekly). Out-of-stock products count as unavailable at that store.
 - Scraping is for personal use; the user considers it acceptable.
+- **Checkers** is scraped from the **user's own computer** (one command, weekly), since it blocks cloud servers; the GitHub run does Pick n Pay and Woolworths. Don't disguise the scraper to get past blocks.
 
 ## Recipes
 - Baked into the repo (`data/recipes/*.yaml`, format in `data/recipes/README.md`); the user adds them by committing. **No adding or editing recipes in the app.**
@@ -46,4 +47,4 @@ Personal meal app for one user (South Africa) with unusual dietary requirements 
 
 ## Open questions
 - The user's diet beyond lactose intolerance is unknown. Pick n Pay's minimum order (R100) is unverified.
-- Checkers blocks the scraper (HTTP 403, incl. GitHub Actions since 2026-12-01), so its branch/stock isn't set up.
+- Checkers blocks cloud servers (HTTP 403, incl. GitHub Actions since 2026-12-01); its branch/stock isn't set up.

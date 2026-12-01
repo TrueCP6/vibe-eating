@@ -26,18 +26,16 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx playwright install --with-deps chromium
+      # Checkers blocks cloud servers: it's scraped from the user's computer (npm run checkers).
       - name: Scrape
         run: |
           if [ "$(date -u +%u)" = 7 ] || [ "${{ github.event_name }}" = workflow_dispatch ]; then
-            npm run scrape
+            npm run scrape -- --stores=pnp,woolworths
           else
-            npm run scrape -- --recipe-ingredients
+            npm run scrape -- --stores=pnp,woolworths --recipe-ingredients
           fi
       - name: Commit updated prices
         run: |
           git config user.name "price-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data
-          git diff --cached --quiet && exit 0
-          git commit -m "Price and stock update $(date -u +%F)"
-          git push
+          npx tsx scripts/publish-prices.ts --stores=pnp,woolworths

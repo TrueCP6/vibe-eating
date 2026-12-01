@@ -16,10 +16,12 @@ export async function postJson<T>(url: string, body: unknown, tries = 3): Promis
         body: JSON.stringify(body),
         signal: AbortSignal.timeout(30_000),
       });
+      if (res.status === 403) throw Object.assign(new Error(`HTTP 403 from ${new URL(url).host} (blocked)`), { blocked: true });
       if (!res.ok) throw new Error(`HTTP ${res.status} from ${new URL(url).host}`);
       return (await res.json()) as T;
     } catch (e) {
       lastErr = e;
+      if ((e as { blocked?: boolean }).blocked) break; // retrying a block is pointless
       await sleep(3000 * (i + 1));
     }
   }

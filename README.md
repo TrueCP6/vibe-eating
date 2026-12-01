@@ -3,7 +3,7 @@
 A personal meal planner that costs recipes against **Checkers**, **Pick n Pay** and **Woolworths** prices, so you can see what meals cost and which store is cheapest this week.
 
 - **Web + installable PWA**: open it in a browser on your computer, or "Add to Home Screen" on your phone. Works offline with the last prices. The installed app updates itself: it checks for a new version on open, when brought back to the foreground and hourly, and reloads onto it as soon as it has downloaded (`src/pwa.ts`; `node scripts/check-autoupdate.mjs` tests this).
-- **Price scrape + daily stock check**: a GitHub Action runs every morning (06:17 SAST). On Sundays it searches each store for every tracked ingredient; on other days only for the ingredients the recipes use, which refreshes stock (and prices) for them. It commits `public/data/prices.json`.
+- **Price scrape + daily stock check**: a GitHub Action runs every morning (06:17 SAST) for Pick n Pay and Woolworths. On Sundays it searches each store for every tracked ingredient; on other days only for the ingredients the recipes use, which refreshes stock (and prices) for them. It commits `public/data/prices.json`. **Checkers** blocks cloud servers, so you run it from your own computer (see below).
 - **Local stock**: prices and stock are for the branches that deliver to the user (`data/location.json`): Pick n Pay Claremont (store `WC18`) and Woolworths Cavendish (store 3701, found by entering a Newlands street in the site's delivery-address box). Out-of-stock products are skipped by costing and the optimiser, which then uses another product, a substitute or another store.
 - **Compare stores**: per-ingredient price per kg / L / item, recipe cost per store, and a weekly basket total per store (rounded up to whole packs) plus a "cheapest mix" split.
 - **Recipes live in the repo** (`data/recipes/*.yaml`, see its README): instructions plus ingredients, each with an ordered list of substitutions (a substitution can be several ingredients). Each store is priced with the best option it stocks.
@@ -31,6 +31,24 @@ npm run scrape       # refresh prices (all stores)
 npm run scrape -- --stores=pnp --only=lactose-free-milk,eggs-large
 npm run scrape -- --recipe-ingredients   # the daily stock check
 ```
+
+## Checkers prices (run on your computer, weekly)
+
+Checkers returns HTTP 403 to cloud servers (GitHub Actions included), so its prices come from your own computer. Once:
+
+```bash
+git clone https://github.com/TrueCP6/vibe-eating.git && cd vibe-eating
+npm install          # needs Node 22+ and git (with push access to the repo)
+```
+
+Then each week (e.g. Sunday after 06:17, once the Pick n Pay and Woolworths run is in):
+
+```bash
+npm run checkers             # full Checkers price scrape, ~5 minutes
+npm run checkers -- --stock  # optional: quick refresh of just what the recipes use
+```
+
+It pulls the latest `main`, scrapes Checkers, and commits and pushes only the Checkers data (`scripts/publish-prices.ts` lays it over the latest prices, so it never overwrites the GitHub run's Pick n Pay and Woolworths data, or vice versa). If Checkers blocks your connection too, it says so and publishes nothing; the app keeps the last Checkers prices.
 
 ## Tracked ingredients
 
@@ -69,7 +87,7 @@ Some listings give no weight (e.g. "PnP Garlic in Netting"), so they can't be pr
 ## Notes and limits
 
 - Scraping is for personal use, once a week, with pauses between requests. Store sites change; if a store's scrape fails, last week's prices are kept and the Prices tab shows the failure.
-- **Checkers** blocks the scraper with HTTP 403. It worked from GitHub Actions until 1 Dec 2026, then started blocking there too; when it fails, the last Checkers prices are kept. Its stock flag (`isStockAvailable`) is read, but for the site's default store: picking a Checkers branch isn't implemented.
+- **Checkers** blocks the scraper with HTTP 403 from cloud servers (GitHub Actions too since 1 Dec 2026), so it's scraped from your computer with `npm run checkers`. When a store blocks a run, the scraper stops after 3 failed searches and the last prices are kept. Its stock flag (`isStockAvailable`) is read, but for the site's default store: picking a Checkers branch isn't implemented.
 - Pick n Pay branch: `data/location.json` (`PNP_STORE_CODE` overrides it). Store codes and names are listed at `https://www.pnp.co.za/occ/v2/basesites?fields=FULL` (base site `pnp-spa`).
 - Woolworths: the delivery address is `data/location.json` (`WOOLWORTHS_ADDRESS` overrides it). If setting it fails, Woolworths stock is unknown for that run (treated as in stock).
 - Loyalty-card promos (Smart Shopper, Xtra Savings) are stored separately and only used if you switch them on in Settings.
