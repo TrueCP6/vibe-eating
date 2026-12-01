@@ -1,0 +1,24 @@
+name: Authentic chimichurri
+servings: 8
+tags: [sauce, vegetarian, quick, no-cook]
+source: https://cafedelites.com/authentic-chimichurri-uruguay-argentina/
+ingredients:
+  - use: { ingredient: olive-oil, amount: 0.5, unit: cup }
+  - use: { ingredient: red-wine-vinegar, amount: 2, unit: tbsp }
+    substitutes:
+      - { ingredient: lemons, amount: 1, unit: ea, note: 2 tbsp fresh lemon juice }
+    note: not balsamic or white vinegar
+  - use: { ingredient: parsley, amount: 15, unit: g, note: ½ cup, finely chopped by hand }
+  - use: { ingredient: garlic, amount: 4, unit: ea, note: cloves, finely chopped (start with 2–3 and taste) }
+  - use: { ingredient: red-chilli, amount: 1, unit: ea, note: de-seeded, finely chopped (or 2 small) }
+    substitutes:
+      - { ingredient: chilli-flakes, amount: 1.5, unit: tsp, note: the traditional way }
+  - use: { ingredient: dried-oregano, amount: 0.75, unit: tsp }
+  - use: { ingredient: salt, amount: 0.75, unit: tsp, note: 1 tsp coarse salt }
+  - use: { ingredient: black-pepper, amount: 0.5, unit: tsp, note: to taste }
+instructions:
+  - Finely chop the parsley, garlic and chilli by hand (a food processor turns it into a purée).
+  - Mix them in a bowl with the olive oil, vinegar and oregano, then season with salt and pepper. Taste and add more garlic, chilli or salt as you like.
+  - Leave it to sit for at least 10 minutes, ideally 2 hours or more, so the flavours go into the oil.
+  - Brush it over chicken or steak while grilling, and spoon a couple of tablespoons over the meat to serve.
+notes: A side sauce for 8. Better for basting than as a marinade. Keeps about a week in an airtight container in the fridge.

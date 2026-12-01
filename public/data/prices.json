@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-01T13:11:13.142Z",
+ "generatedAt": "2026-12-01T13:56:50.605Z",
  "stores": {
   "pnp": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:14:12.377Z",
-   "stockCheckedAt": "2026-12-01T13:14:12.377Z",
-   "products": 678,
+   "stockCheckedAt": "2026-12-01T13:57:17.252Z",
+   "products": 106,
    "branch": "Pick n Pay Claremont"
   },
   "woolworths": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:23:10.193Z",
-   "stockCheckedAt": "2026-12-01T13:23:10.193Z",
-   "products": 722,
+   "stockCheckedAt": "2026-12-01T13:58:43.530Z",
+   "products": 108,
    "branch": "Woolworths Cavendish (store 3701)"
   },
   "checkers": {
@@ -29908,6 +29908,2965 @@
      },
      "url": "https://www.checkers.co.za/search?Search=Farmer's%20Choice%20Chicken%20Drumsticks%2016%20Piece%20Per%20Kg",
      "image": "https://catalog.sixty60.co.za/v2/files/6a60ea6021411ae2b694249c?width=600&height=600"
+    }
+   ]
+  },
+  "fresh-ginger": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000458199_EA",
+     "name": "PnP Ginger in Netting",
+     "brand": "PICK N PAY",
+     "price": 32.99,
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-ginger-in-netting/p/000000000000458199_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5e/hf8/67129666109470/silo-product-image-v2-12Aug2026-060040-6001007223229-Straight_on-454465-838_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000899923_EA",
+     "name": "PnP Let's Cook Crushed Ginger 100g",
+     "brand": "PICK N PAY",
+     "price": 22.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-let-s-cook-crushed-ginger-100g/p/000000000000899923_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h61/h4d/63044258267166/silo-product-image-v2-26Jun2026-060029-6009218132651-Straight_on-440973-23_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000312407_EA",
+     "name": "PnP Garlic in Netting",
+     "brand": "PICK N PAY",
+     "price": 34.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-garlic-in-netting/p/000000000000312407_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6e/h67/79254909386782/silo-product-image-v2-18Sep2026-060030-6001007342012-Straight_on-467347-745_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000778840_EA",
+     "name": "PnP Bird's Eye Chillies 50g",
+     "brand": "PICK N PAY",
+     "price": 15.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-bird-s-eye-chillies-50g/p/000000000000778840_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8e/h56/81400035704862/silo-product-image-v2-10Oct2026-060051-6001000014947-Straight_on-472934-396_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000822304_EA",
+     "name": "Sir Fruit Fiery Ginger Shot 100ml",
+     "brand": "SIR FRUIT (PTY) LTD - PERISHABLES",
+     "price": 29.99,
+     "size": {
+      "qty": 100,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Juices/Fresh-Fruit-Juice/sir-fruit-fiery-ginger-shot-100ml/p/000000000000822304_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h70/h0c/11416343642142/silo-product-image-v2-15May2024-180058-6004923003876-Straight_on-223973-75_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000795279_EA",
+     "name": "PnP Soy, Honey & Ginger Stir Fry Sauce 100ml",
+     "brand": "PICK N PAY",
+     "price": 26.99,
+     "size": {
+      "qty": 100,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Ready-Meals-%26-Desserts/Fresh-Pasta%2C-Pesto-%26-Sauces/Pesto-%26-Sauces/pnp-soy-honey-ginger-stir-fry-sauce-100ml/p/000000000000795279_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6d/hfb/66501965938718/silo-product-image-v2-04Aug2026-060025-6001000542396-Straight_on-451527-412_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000899911_EA",
+     "name": "PnP Let's Cook Crushed Garlic & Ginger 100g",
+     "brand": "PICK N PAY",
+     "price": 22.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-let-s-cook-crushed-garlic-ginger-100g/p/000000000000899911_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd2/h42/63044258594846/silo-product-image-v2-26Jun2026-060029-6009218010003-Straight_on-440969-26_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000228078_EA",
+     "name": "Hq Foods Crushed Garlic 100ml",
+     "brand": "HQ FOODS CC",
+     "price": 19.99,
+     "size": {
+      "qty": 100,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/hq-foods-crushed-garlic-100ml/p/000000000000228078_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hdb/hf5/11638654861342/silo-product-image-v2-01Apr2025-180338-6001475018921-Straight_on-304429-1162_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001000543_EA",
+     "name": "Boston Lemon Juice With Ginger 500ml",
+     "brand": "BOSTON MICRO GRIP (PTY)LTD (CL",
+     "price": 26.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Juices/Fresh-Fruit-Juice/boston-lemon-juice-with-ginger-500ml/p/000000000001000543_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hbe/h52/13164361121822/silo-product-image-v2-10Jul2025-180048-6001663000943-Straight_on-334372-913_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000685093_EA",
+     "name": "PnP Let's Cook Crushed Garlic & Ginger 500g",
+     "brand": "PICK N PAY",
+     "price": 64.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-let-s-cook-crushed-garlic-ginger-500g/p/000000000000685093_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h95/h40/63043815243806/silo-product-image-v2-26Jun2026-060029-6001007313029-Straight_on-440965-15_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000899922_EA",
+     "name": "PnP Let's Cook Crushed Garlic 100g",
+     "brand": "PICK N PAY",
+     "price": 23.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-let-s-cook-crushed-garlic-100g/p/000000000000899922_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he0/h18/63044262789150/silo-product-image-v2-26Jun2026-060029-6009218132668-Straight_on-440977-27_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000969205_EA",
+     "name": "HQ Foods Garlic & Ginger 100ml",
+     "brand": "HQ FOODS CC",
+     "price": 19.99,
+     "size": {
+      "qty": 100,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/hq-foods-garlic-ginger-100ml/p/000000000000969205_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h90/h9f/11488834486302/silo-product-image-v2-20Sep2024-180050-6001475018716-Straight_on-250830-2641_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20108564",
+     "name": "Whole Ginger Min 150 g",
+     "price": 43.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20108564",
+     "image": "https://assets.woolworthsstatic.co.za/Whole-Ginger-Min-150-g-20108564.jpg?V=6Wt4&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTE2LzIwMTA4NTY0X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009101284269",
+     "name": "Fresh Crushed Ginger 50 g",
+     "price": 32.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009101284269",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Crushed-Ginger-50-g-6009101284269.jpg?V=8CCN&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA4LTA0LzYwMDkxMDEyODQyNjlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20197919",
+     "name": "Fresh Crushed Garlic, Ginger & Chilli 70 g",
+     "price": 39.99,
+     "size": {
+      "qty": 70,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20197919",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Crushed-Garlic-Ginger-Chilli-70-g-20197919.jpg?V=iFwp&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA4LTA0LzIwMTk3OTE5X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009204007178",
+     "name": "Fresh Crushed Garlic, Ginger, Chilli & Turmeric 70 g",
+     "price": 39.99,
+     "size": {
+      "qty": 70,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009204007178",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Crushed-Garlic-Ginger-Chilli-Turmeric-70-g-6009204007178.jpg?V=pC1@&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA4LTA0LzYwMDkyMDQwMDcxNzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009101134533",
+     "name": "Fresh Crushed Garlic 150 g",
+     "price": 52.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009101134533",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Crushed-Garlic-150-g-6009101134533.jpg?V=8kWc&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA4LTA0LzYwMDkxMDExMzQ1MzNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009000998847",
+     "name": "Medium Hot Serenade Chillies 45 g",
+     "price": 16.99,
+     "size": {
+      "qty": 45,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009000998847",
+     "image": "https://assets.woolworthsstatic.co.za/Medium-Hot-Serenade-Chillies-45-g-6009000998847.jpg?V=7VLr&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA2LTE5LzYwMDkwMDA5OTg4NDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009211813878",
+     "name": "Cold Pressed Ginger 100% Juice 750 ml",
+     "price": 85.99,
+     "size": {
+      "qty": 750,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009211813878",
+     "image": "https://assets.woolworthsstatic.co.za/Cold-Pressed-Ginger-100-Juice-750-ml-6009211813878.jpg?V=RG9b&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTA4LTI0LzYwMDkyMTE4MTM4NzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20150501",
+     "name": "Garlic Min 120 g",
+     "price": 37.99,
+     "size": {
+      "qty": 120,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20150501",
+     "image": "https://assets.woolworthsstatic.co.za/Garlic-Min-120-g-20150501.jpg?V=gAZc&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAzLTIwLzIwMTUwNTAxX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245602332",
+     "name": "Ginger & Garlic Paste 250 g",
+     "price": 62.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245602332",
+     "image": "https://assets.woolworthsstatic.co.za/Ginger-Garlic-Paste-250-g-6009245602332.jpg?V=Ze4L&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAzLTA2LzYwMDkyNDU2MDIzMzJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245310206",
+     "name": "Citrus & Ginger Sparkling Fermented Kombucha Tea 1 L",
+     "price": 68.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245310206",
+     "image": "https://assets.woolworthsstatic.co.za/Citrus-Ginger-Sparkling-Fermented-Kombucha-Tea-1-L-6009245310206.jpg?V=xKIQ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTEwLTE3LzYwMDkyNDUzMTAyMDZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009175612517",
+     "name": "Ginger Lemonade 1 L",
+     "price": 52.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009175612517",
+     "image": "https://assets.woolworthsstatic.co.za/Ginger-Lemonade-1-L-6009175612517.jpg?V=6W3Y&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTE1LzYwMDkxNzU2MTI1MTdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189555572",
+     "name": "Black Garlic 50 g",
+     "price": 48.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189555572",
+     "image": "https://assets.woolworthsstatic.co.za/Black-Garlic-50-g-6009189555572.jpg?V=KS@7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAyLTE5LzYwMDkxODk1NTU1NzJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "ground-turmeric": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000137014_EA",
+     "name": "Robertsons Turmeric Powder Spice Refill 57g",
+     "brand": "UNILEVER S.A.",
+     "price": 19.99,
+     "promo": "2 For R25.00",
+     "size": {
+      "qty": 57,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/robertsons-turmeric-powder-spice-refill-57g/p/000000000000137014_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9b/h5a/10869336309790/silo-product-image-v2-08Jun2022-180354-6001038284602-Straight_on-40606-39603_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000830775_EA",
+     "name": "Hinds Turmeric Spice 60g",
+     "brand": "RHODES",
+     "price": 17.99,
+     "promo": "2 For R30.00",
+     "size": {
+      "qty": 60,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/hinds-turmeric-spice-60g/p/000000000000830775_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hee/hce/81153208614942/silo-product-image-v2-07Oct2026-060026-6001010429236-Straight_on-472000-76_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000979829_EA",
+     "name": "PnP Turmeric Bottle 58g",
+     "brand": "PICK N PAY",
+     "price": 24.99,
+     "size": {
+      "qty": 58,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/pnp-turmeric-bottle-58g/p/000000000000979829_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd5/hf8/32609117241374/silo-product-image-v2-10Jan2026-180058-6009242002227-Straight_on-394739-2319_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000744149_EA",
+     "name": "PnP Turmeric 150g",
+     "brand": "PICK N PAY",
+     "price": 31.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Garlic%2C-Ginger-%26-Chillies/pnp-turmeric-150g/p/000000000000744149_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd9/h48/69258026778654/silo-product-image-v2-04Sep2026-060036-6001007498849-Straight_on-464281-183_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000203870_EA",
+     "name": "Robertsons Turmeric Powder Spice 58g",
+     "brand": "UNILEVER S.A.",
+     "price": 34.99,
+     "size": {
+      "qty": 58,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/robertsons-turmeric-powder-spice-58g/p/000000000000203870_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he5/h35/10868279476254/silo-product-image-v2-08Jun2022-180214-6001038227555-Straight_on-40401-37349_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001041087_EA",
+     "name": "Hinds Turmeric Spice 100g",
+     "brand": "RHODES",
+     "price": 24.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/hinds-turmeric-spice-100g/p/000000000001041087_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h4a/hf8/81649118019614/silo-product-image-v2-13Oct2026-060051-6001010001968-Straight_on-474098-568_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000207819_EA",
+     "name": "Taj Mahal Tumeric Powder 100g",
+     "brand": "OSMANS SPICE WORKS CC",
+     "price": 28.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/taj-mahal-tumeric-powder-100g/p/000000000000207819_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h01/h6a/11208673099806/silo-product-image-v2-23Jun2023-181104-6001721011980-Straight_on-156786-2863_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000803068_EA",
+     "name": "Nature's Choice Turmeric Powder 100g",
+     "brand": "NATURE'S CHOICE",
+     "price": 34.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/nature-s-choice-turmeric-powder-100g/p/000000000000803068_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h59/h21/12112704405534/silo-product-image-v2-21May2025-180100-6007732026647-Straight_on-323254-56_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001001329_EA",
+     "name": "Ef-Active Turmeric Pure Glycerine Soap 100g",
+     "brand": "EF-ACTIVE",
+     "price": 26.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Personal-Care-%26-Hygiene/Bath%2C-Shower-%26-Soap/Handwash/Soap-Bars/ef-active-turmeric-pure-glycerine-soap-100g/p/000000000001001329_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h99/hc2/14307919069214/silo-product-image-v2-08Aug2025-180101-6009712251827-Straight_on-341620-491_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001008375_EA",
+     "name": "Cuticura Ethiopian Honey with Turmeric Black Soap 100g",
+     "brand": "AMKA PRODUCTS PTY LTD",
+     "price": 27.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Personal-Care-%26-Hygiene/Bath%2C-Shower-%26-Soap/Handwash/Soap-Bars/cuticura-ethiopian-honey-with-turmeric-black-soap-100g/p/000000000001008375_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h86/h7a/28423186776094/silo-product-image-v2-06Nov2025-180044-6001374017230-Straight_on-370508-34_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000636196_EA",
+     "name": "Hq Foods Turmeric Spice 50g",
+     "brand": "HQ FOODS CC",
+     "price": 16.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/hq-foods-turmeric-spice-50g/p/000000000000636196_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3e/hea/12126115201054/silo-product-image-v2-22May2025-180057-6001475110656-Straight_on-326183-636_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000258123_EA",
+     "name": "PnP Ground Turmeric Refill 57g",
+     "brand": "PICK N PAY",
+     "price": 19.99,
+     "size": {
+      "qty": 57,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/pnp-ground-turmeric-refill-57g/p/000000000000258123_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h58/hc2/11576940363806/silo-product-image-v2-12Feb2025-180105-6001007096359-Straight_on-290808-1946_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20167004",
+     "name": "Turmeric 55 g",
+     "price": 39.99,
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20167004",
+     "image": "https://assets.woolworthsstatic.co.za/Turmeric-55-g-20167004.jpg?V=gJL7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTA2LzIwMTY3MDA0X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173963192",
+     "name": "Turmeric Refill 55 g",
+     "price": 29.99,
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173963192",
+     "image": "https://assets.woolworthsstatic.co.za/Turmeric-Refill-55-g-6009173963192.jpg?V=cPEq&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA3LzYwMDkxNzM5NjMxOTJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6008000449762",
+     "name": "Organic Turmeric 40 g",
+     "price": 35.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6008000449762",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Turmeric-40-g-6008000449762.jpg?V=mnqB&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTI5LzYwMDgwMDA0NDk3NjJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009204007154",
+     "name": "Whole Turmeric",
+     "price": 32.99,
+     "url": "https://www.woolworths.co.za/prod/_/A-6009204007154",
+     "image": "https://assets.woolworthsstatic.co.za/Whole-Turmeric-6009204007154.jpg?V=fFFL&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE2LTEyLTI4LzYwMDkyMDQwMDcxNTRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009204007178",
+     "name": "Fresh Crushed Garlic, Ginger, Chilli & Turmeric 70 g",
+     "price": 39.99,
+     "size": {
+      "qty": 70,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009204007178",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Crushed-Garlic-Ginger-Chilli-Turmeric-70-g-6009204007178.jpg?V=pC1@&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA4LTA0LzYwMDkyMDQwMDcxNzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875565874",
+     "name": "Ginger and Turmeric Infusions Tea Bags 20 pk",
+     "price": 54.99,
+     "size": {
+      "qty": 20,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875565874",
+     "image": "https://assets.woolworthsstatic.co.za/Ginger-and-Turmeric-Infusions-Tea-Bags-20-pk-6007875565874.jpg?V=rrtB&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEyLTEyLzYwMDc4NzU1NjU4NzRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20108564",
+     "name": "Whole Ginger Min 150 g",
+     "price": 43.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20108564",
+     "image": "https://assets.woolworthsstatic.co.za/Whole-Ginger-Min-150-g-20108564.jpg?V=6Wt4&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTE2LzIwMTA4NTY0X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20150501",
+     "name": "Garlic Min 120 g",
+     "price": 37.99,
+     "size": {
+      "qty": 120,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20150501",
+     "image": "https://assets.woolworthsstatic.co.za/Garlic-Min-120-g-20150501.jpg?V=gAZc&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAzLTIwLzIwMTUwNTAxX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009000999349",
+     "name": "Hot Green Finger Chillies 50 g",
+     "price": 16.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009000999349",
+     "image": "https://assets.woolworthsstatic.co.za/Hot-Green-Finger-Chillies-50-g-6009000999349.jpg?V=2bHm&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA2LTE5LzYwMDkwMDA5OTkzNDlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245602332",
+     "name": "Ginger & Garlic Paste 250 g",
+     "price": 62.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245602332",
+     "image": "https://assets.woolworthsstatic.co.za/Ginger-Garlic-Paste-250-g-6009245602332.jpg?V=Ze4L&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAzLTA2LzYwMDkyNDU2MDIzMzJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009101284269",
+     "name": "Fresh Crushed Ginger 50 g",
+     "price": 32.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009101284269",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Crushed-Ginger-50-g-6009101284269.jpg?V=8CCN&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA4LTA0LzYwMDkxMDEyODQyNjlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245436647",
+     "name": "Garlic Paste 250 g",
+     "price": 64.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245436647",
+     "image": "https://assets.woolworthsstatic.co.za/Garlic-Paste-250-g-6009245436647.jpg?V=eXxe&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAzLTA2LzYwMDkyNDU0MzY2NDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "garam-masala": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000999211_EA",
+     "name": "Spice Mecca Garum Masala Bottle 100ml",
+     "brand": "SPICE MECCA CC",
+     "price": 31.99,
+     "size": {
+      "qty": 100,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/spice-mecca-garum-masala-bottle-100ml/p/000000000000999211_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h44/hcb/14176543932446/silo-product-image-v2-05Aug2025-180059-6007857041457-Straight_on-339506-44_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000205890_EA",
+     "name": "Spice Mecca Garum Masala 100g",
+     "brand": "SPICE MECCA CC",
+     "price": 41.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/spice-mecca-garum-masala-100g/p/000000000000205890_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb8/hb5/28365976371230/silo-product-image-v2-05Nov2025-180038-6007857000089-Straight_on-369386-1162_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000123144_EA",
+     "name": "Taj Mahal Durban Masala 100g",
+     "brand": "OSMANS SPICE WORKS CC",
+     "price": 21.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/taj-mahal-durban-masala-100g/p/000000000000123144_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h85/h4c/11250464456734/silo-product-image-v2-25Aug2023-181412-6001721012482-Straight_on-169591-1954_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000679861_EA",
+     "name": "Cape Herb & Spice Curry Originals Garam Masala 100g",
+     "brand": "CAPE HERB AND SPICE",
+     "price": 66.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/cape-herb-spice-curry-originals-garam-masala-100g/p/000000000000679861_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he0/hdf/11249563992094/silo-product-image-v2-25Aug2023-180505-6006507005788-Straight_on-166379-562_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000146041_EA",
+     "name": "Taj Mahal Ginger & Garlic Masala 100g 100g",
+     "brand": "OSMANS SPICE WORKS CC",
+     "price": 21.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/taj-mahal-ginger-garlic-masala-100g-100g/p/000000000000146041_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3a/hf9/11295376441374/silo-product-image-v2-01Nov2023-180104-6001721011485-Straight_on-187397-13_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000222198_EA",
+     "name": "Taj Mahal Jeera Powder 100g",
+     "brand": "OSMANS SPICE WORKS CC",
+     "price": 21.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/taj-mahal-jeera-powder-100g/p/000000000000222198_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h7c/h02/11250468716574/silo-product-image-v2-25Aug2023-181415-6001721010082-Straight_on-169601-1960_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000378985_EA",
+     "name": "Osman's Taj Mahal Mother In Law Masal 100g",
+     "brand": "OSMAN'S SPICES",
+     "price": 23.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/osman-s-taj-mahal-mother-in-law-masal-100g/p/000000000000378985_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h70/h6f/11250105974814/silo-product-image-v2-25Aug2023-181036-6001721013083-Straight_on-168100-1398_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000169339_EA",
+     "name": "Taj Mahal Extra Special A1 Mix Masala 100g",
+     "brand": "OSMANS SPICE WORKS CC",
+     "price": 23.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/taj-mahal-extra-special-a1-mix-masala-100g/p/000000000000169339_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h78/h8d/11250462294046/silo-product-image-v2-25Aug2023-181411-6001721012086-Straight_on-169581-1950_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000176331_EA",
+     "name": "Taj Mahal Extra Special Chicken Masala 100g",
+     "brand": "OSMANS SPICE WORKS CC",
+     "price": 23.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/taj-mahal-extra-special-chicken-masala-100g/p/000000000000176331_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hab/h16/11250463637534/silo-product-image-v2-25Aug2023-181411-6001721010686-Straight_on-169589-1953_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000164139_EA",
+     "name": "Osman's Taj Mahal Spices Ginger Garlic Masala 50g",
+     "brand": "OSMAN'S SPICES",
+     "price": 11.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/osman-s-taj-mahal-spices-ginger-garlic-masala-50g/p/000000000000164139_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf6/h4e/17056968867870/silo-product-image-v2-26Sep2025-180020-6001721081501-Straight_on-355409-144_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009182309936",
+     "name": "Garam Masala Blend 60 g",
+     "price": 39.99,
+     "size": {
+      "qty": 60,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182309936",
+     "image": "https://assets.woolworthsstatic.co.za/Garam-Masala-Blend-60-g-6009182309936.jpg?V=A3VO&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEwLTI4LzYwMDkxODIzMDk5MzZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009204007178",
+     "name": "Fresh Crushed Garlic, Ginger, Chilli & Turmeric 70 g",
+     "price": 39.99,
+     "size": {
+      "qty": 70,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009204007178",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Crushed-Garlic-Ginger-Chilli-Turmeric-70-g-6009204007178.jpg?V=pC1@&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA4LTA0LzYwMDkyMDQwMDcxNzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233390661",
+     "name": "Jalfrezi Cook-in-Sauce With Garam Masala Spice Blend 360 g",
+     "price": 69.99,
+     "size": {
+      "qty": 360,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233390661",
+     "image": "https://assets.woolworthsstatic.co.za/Jalfrezi-Cook-in-Sauce-With-Garam-Masala-Spice-Blend-360-g-6009233390661.jpg?V=KGiE&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA4LTMwLzYwMDkyMzMzOTA2NjFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184138732",
+     "name": "Mother in Law Spice Mix 45 g",
+     "price": 29.99,
+     "size": {
+      "qty": 45,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184138732",
+     "image": "https://assets.woolworthsstatic.co.za/Mother-in-Law-Spice-Mix-45-g-6009184138732.jpg?V=Ku0o&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA3LzYwMDkxODQxMzg3MzJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6001009014078",
+     "name": "Medium Curry 65 g",
+     "price": 34.99,
+     "size": {
+      "qty": 65,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001009014078",
+     "image": "https://assets.woolworthsstatic.co.za/Medium-Curry-65-g-6001009014078.jpg?V=YiJg&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTA3LzYwMDEwMDkwMTQwNzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184138763",
+     "name": "Meat Masala 50 g",
+     "price": 39.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184138763",
+     "image": "https://assets.woolworthsstatic.co.za/Meat-Masala-50-g-6009184138763.jpg?V=8G3U&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA3LzYwMDkxODQxMzg3NjNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182324441",
+     "name": "Garlic Powder 55 g",
+     "price": 36.99,
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182324441",
+     "image": "https://assets.woolworthsstatic.co.za/Garlic-Powder-55-g-6009182324441.jpg?V=PFgf&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTAyLTI2LzYwMDkxODIzMjQ0NDFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20167004",
+     "name": "Turmeric 55 g",
+     "price": 39.99,
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20167004",
+     "image": "https://assets.woolworthsstatic.co.za/Turmeric-55-g-20167004.jpg?V=gJL7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTA2LzIwMTY3MDA0X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009000106501",
+     "name": "Ginger Powder 45 g",
+     "price": 39.99,
+     "size": {
+      "qty": 45,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009000106501",
+     "image": "https://assets.woolworthsstatic.co.za/Ginger-Powder-45-g-6009000106501.jpg?V=2hwk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTAyLTI2LzYwMDkwMDAxMDY1MDFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182310598",
+     "name": "Middle Eastern Spice Blend 65 g",
+     "price": 42.99,
+     "size": {
+      "qty": 65,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182310598",
+     "image": "https://assets.woolworthsstatic.co.za/Middle-Eastern-Spice-Blend-65-g-6009182310598.jpg?V=hm18&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEwLTExLzYwMDkxODIzMTA1OThfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184138749",
+     "name": "Chicken Masala 50 g",
+     "price": 29.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184138749",
+     "image": "https://assets.woolworthsstatic.co.za/Chicken-Masala-50-g-6009184138749.jpg?V=yhxN&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA3LzYwMDkxODQxMzg3NDlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233390593",
+     "name": "Vindaloo Cook-in-Sauce with Garam Masala Spice Blend 360 g",
+     "price": 69.99,
+     "size": {
+      "qty": 360,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233390593",
+     "image": "https://assets.woolworthsstatic.co.za/Vindaloo-Cook-in-Sauce-with-Garam-Masala-Spice-Blend-360-g-6009233390593.jpg?V=TpV$&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA4LTMwLzYwMDkyMzMzOTA1OTNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "chilli-powder": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000130538_EA",
+     "name": "Taj Mahal Extra Special Chilli Powder 100g",
+     "brand": "OSMANS SPICE WORKS CC",
+     "price": 21.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/taj-mahal-extra-special-chilli-powder-100g/p/000000000000130538_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h43/h13/11250463735838/silo-product-image-v2-25Aug2023-181412-6001721011584-Straight_on-169593-1955_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000126509_EA",
+     "name": "Spice Mecca Chilli Powder 100g",
+     "brand": "SPICE MECCA CC",
+     "price": 26.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/spice-mecca-chilli-powder-100g/p/000000000000126509_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h44/h3c/11611371667486/silo-product-image-v2-19Mar2025-180031-6007857000416-Straight_on-299307-2_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000840837_EA",
+     "name": "Osman's Taj Mahal Kashmiri Chilli Powder 100g",
+     "brand": "OSMANS TAJMAHAL",
+     "price": 31.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Global-flavours/Indian/osman-s-taj-mahal-kashmiri-chilli-powder-100g/p/000000000000840837_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h26/hcf/33232740057118/silo-product-image-v2-21Jan2026-180043-6001721088548-Straight_on-398102-492_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000999174_EA",
+     "name": "Spice Mecca Chilli Powder Bottle 100ml",
+     "brand": "SPICE MECCA CC",
+     "price": 31.99,
+     "size": {
+      "qty": 100,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/spice-mecca-chilli-powder-bottle-100ml/p/000000000000999174_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h90/hec/14176399294494/silo-product-image-v2-05Aug2025-180104-6007857041525-Straight_on-339526-27_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000944508_EA",
+     "name": "Osman's Taj Mahal Kashmiri Chilli Powder 200g",
+     "brand": "OSMANS TAJMAHAL",
+     "price": 59.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Global-flavours/Indian/osman-s-taj-mahal-kashmiri-chilli-powder-200g/p/000000000000944508_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb9/h2a/33232543449118/silo-product-image-v2-21Jan2026-180043-6001721077320-Straight_on-398100-441_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000117986_EA",
+     "name": "Osman's Taj Mahal Extra Special Chilli Powder 50g",
+     "brand": "OSMAN'S SPICES",
+     "price": 11.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/osman-s-taj-mahal-extra-special-chilli-powder-50g/p/000000000000117986_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9f/he6/44077711294494/silo-product-image-v2-19Feb2026-180042-6001721081600-Straight_on-405996-270_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000264157_EA",
+     "name": "Knorrox Chilli Beef Stock Cubes 24 x 10g",
+     "brand": "UNILEVER S.A.",
+     "price": 26.99,
+     "promo": "R21.99",
+     "promoPrice": 21.99,
+     "size": {
+      "qty": 240,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorrox-chilli-beef-stock-cubes-24-x-10g/p/000000000000264157_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc6/h8d/11192432427038/silo-product-image-v2-02Jun2023-180130-6001038063153-Straight_on-149602-7700_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000195368_EA",
+     "name": "Knorrox Chilli Beef Stock Cubes 12 x 10g",
+     "brand": "UNILEVER S.A.",
+     "price": 19.99,
+     "size": {
+      "qty": 120,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorrox-chilli-beef-stock-cubes-12-x-10g/p/000000000000195368_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h49/hf0/11192428036126/silo-product-image-v2-02Jun2023-180128-6001038062651-Straight_on-149554-7684_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000597926_EA",
+     "name": "Knorrox Chilli Beef Stock Cubes 360g",
+     "brand": "UNILEVER S.A.",
+     "price": 42.99,
+     "size": {
+      "qty": 360,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorrox-chilli-beef-stock-cubes-360g/p/000000000000597926_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb4/h73/11192377049118/silo-product-image-v2-02Jun2023-180043-6001087352307-Straight_on-149694-7591_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000852793_EA",
+     "name": "No Name Stock Cube Chilli Beef 12 Pack",
+     "brand": "PICK N PAY",
+     "price": 14.99,
+     "size": {
+      "qty": 12,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/no-name-stock-cube-chilli-beef-12-pack/p/000000000000852793_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hca/h1b/30239763595294/silo-product-image-v2-04Dec2025-180027-6009219009471-Straight_on-381052-30_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000164432_EA",
+     "name": "Imana Chilli Beef Stock Cubes 24 Pack",
+     "brand": "IMANA FOODS",
+     "price": 29.99,
+     "size": {
+      "qty": 24,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/imana-chilli-beef-stock-cubes-24-pack/p/000000000000164432_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc9/hb6/10859513872414/silo-product-image-v2-03Jun2022-180120-6002657500074-Straight_on-39086-30560_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000188091_EA",
+     "name": "Imana Chilli Beef Stock Cubes 12 Pack",
+     "brand": "IMANA FOODS",
+     "price": 16.99,
+     "size": {
+      "qty": 12,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/imana-chilli-beef-stock-cubes-12-pack/p/000000000000188091_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h78/hdf/10859519377438/silo-product-image-v2-03Jun2022-180120-6002657500173-Straight_on-39084-30562_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009175048637",
+     "name": "Chilli Powder 45 g",
+     "price": 34.99,
+     "size": {
+      "qty": 45,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009175048637",
+     "image": "https://assets.woolworthsstatic.co.za/Chilli-Powder-45-g-6009175048637.jpg?V=ZtdU&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTAyLTI2LzYwMDkxNzUwNDg2MzdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6008000453660",
+     "name": "Organic Chilli Powder 40 g",
+     "price": 45.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6008000453660",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Chilli-Powder-40-g-6008000453660.jpg?V=0NB0&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTI5LzYwMDgwMDA0NTM2NjBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20167073",
+     "name": "Chilli Flakes 35 g",
+     "price": 36.99,
+     "size": {
+      "qty": 35,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20167073",
+     "image": "https://assets.woolworthsstatic.co.za/Chilli-Flakes-35-g-20167073.jpg?V=QUYi&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTEyLTE4LzIwMTY3MDczX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173963222",
+     "name": "Chilli Flakes Refill 35 g",
+     "price": 34.99,
+     "size": {
+      "qty": 35,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173963222",
+     "image": "https://assets.woolworthsstatic.co.za/Chilli-Flakes-Refill-35-g-6009173963222.jpg?V=$4V5&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA4LzYwMDkxNzM5NjMyMjJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182324441",
+     "name": "Garlic Powder 55 g",
+     "price": 36.99,
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182324441",
+     "image": "https://assets.woolworthsstatic.co.za/Garlic-Powder-55-g-6009182324441.jpg?V=PFgf&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTAyLTI2LzYwMDkxODIzMjQ0NDFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20166977",
+     "name": "Paprika 45 g",
+     "price": 39.99,
+     "size": {
+      "qty": 45,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20166977",
+     "image": "https://assets.woolworthsstatic.co.za/Paprika-45-g-20166977.jpg?V=Z6EH&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTAyLTI2LzIwMTY2OTc3X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217871216",
+     "name": "Ghost Chilli Seasoning 75 g",
+     "price": 45.99,
+     "size": {
+      "qty": 75,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217871216",
+     "image": "https://assets.woolworthsstatic.co.za/Ghost-Chilli-Seasoning-75-g-6009217871216.jpg?V=5KJv&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA1LTE4LzYwMDkyMTc4NzEyMTZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217869701",
+     "name": "Smoked Chilli Seasoning in Tin 80 g",
+     "price": 45.99,
+     "size": {
+      "qty": 80,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217869701",
+     "image": "https://assets.woolworthsstatic.co.za/Smoked-Chilli-Seasoning-in-Tin-80-g-6009217869701.jpg?V=3K6s&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA5LTE0LzYwMDkyMTc4Njk3MDFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182324199",
+     "name": "Onion Powder 40 g",
+     "price": 36.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182324199",
+     "image": "https://assets.woolworthsstatic.co.za/Onion-Powder-40-g-6009182324199.jpg?V=EvJo&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTA2LzYwMDkxODIzMjQxOTlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009214607351",
+     "name": "Smoked Chilli Flakes 25 g",
+     "price": 35.99,
+     "size": {
+      "qty": 25,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009214607351",
+     "image": "https://assets.woolworthsstatic.co.za/Smoked-Chilli-Flakes-25-g-6009214607351.jpg?V=RDYL&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA3LTE5LzYwMDkyMTQ2MDczNTFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223535546",
+     "name": "Chilli and Lime Salt 40 g",
+     "price": 26.99,
+     "promo": "Buy Any 2 Save 20% Taco Tuesday",
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223535546",
+     "image": "https://assets.woolworthsstatic.co.za/Chilli-and-Lime-Salt-40-g-6009223535546.jpg?V=$DEb&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA4LTE2LzYwMDkyMjM1MzU1NDZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223211778",
+     "name": "Pepper Sauce Powder 38 g",
+     "price": 24.99,
+     "size": {
+      "qty": 38,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223211778",
+     "image": "https://assets.woolworthsstatic.co.za/Pepper-Sauce-Powder-38-g-6009223211778.jpg?V=gi$N&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTExLTA1LzYwMDkyMjMyMTE3NzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "ghee": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000921312_EA",
+     "name": "Epic Butter Ghee 400g",
+     "brand": "CLOVER SA (PTY) LTD - EPIC",
+     "price": 89.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Butter-%26-Margarine/Fats/epic-butter-ghee-400g/p/000000000000921312_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h15/h8e/11375357067294/silo-product-image-v2-01Mar2024-180152-6001114000478-Straight_on-210587-2681_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000252800_EA",
+     "name": "Clover Butter Pure Ghee 1.5kg",
+     "brand": "CLOVER",
+     "price": 349.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Butter-%26-Margarine/Butter-%26-Butter-Spreads/clover-butter-pure-ghee-1-5kg/p/000000000000252800_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h33/h7e/14479582756894/silo-product-image-v2-12Aug2025-180139-6001299810893-Straight_on-342230-959_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000920345_EA",
+     "name": "Epic Butter Ghee 1kg",
+     "brand": "CLOVER SA (PTY) LTD - EPIC",
+     "price": 204.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Butter-%26-Margarine/Fats/epic-butter-ghee-1kg/p/000000000000920345_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/had/h1f/11375332982814/silo-product-image-v2-01Mar2024-180147-6001114000461-Straight_on-210581-2647_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000923041_EA",
+     "name": "Willowfield Authenthic Ghee 450g",
+     "brand": "WILLOWFIELD",
+     "price": 109.99,
+     "size": {
+      "qty": 450,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Butter-%26-Margarine/Fats/willowfield-authenthic-ghee-450g/p/000000000000923041_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h88/h37/33732267081758/silo-product-image-v2-27Jan2026-180033-781718973014-Straight_on-399770-89_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000104928_EA",
+     "name": "Miami Sweet & Tangy Gherkins 380g",
+     "brand": "MIAMI CANNERS CC",
+     "price": 49.99,
+     "size": {
+      "qty": 380,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/miami-sweet-tangy-gherkins-380g/p/000000000000104928_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1e/h4a/10773356937246/silo-product-image-v2-15Mar2022-180829-6001317008035-Straight_on-8649-23341_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000777804_EA",
+     "name": "PnP Gouda Cheese 700g",
+     "brand": "PICK N PAY",
+     "price": 119.99,
+     "wasPrice": 129.99,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Gouda/pnp-gouda-cheese-700g/p/000000000000777804_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h65/h38/68430058848286/silo-product-image-v2-27Aug2026-060032-6001000014381-Straight_on-461382-320_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000551213_EA",
+     "name": "Miami Hamburger Gherkins 380g",
+     "brand": "MIAMI CANNERS CC",
+     "price": 50.99,
+     "size": {
+      "qty": 380,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/miami-hamburger-gherkins-380g/p/000000000000551213_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hdc/hbe/10772889829406/silo-product-image-v2-15Mar2022-180543-6001317008073-Straight_on-6526-22420_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000246723_EA",
+     "name": "Miami Sweet & Tangy Cucumbers 760g",
+     "brand": "MIAMI CANNERS CC",
+     "price": 54.99,
+     "size": {
+      "qty": 760,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/miami-sweet-tangy-cucumbers-760g/p/000000000000246723_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8d/h6e/10773353660446/silo-product-image-v2-15Mar2022-180829-6001317008042-Straight_on-8643-23338_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000923192_EA",
+     "name": "Willowfield Authentic Ghee 1.5kg",
+     "brand": "WILLOWFIELD",
+     "price": 279.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Butter-%26-Margarine/Fats/willowfield-authentic-ghee-1-5kg/p/000000000000923192_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hcc/h9c/29833809821726/silo-product-image-v2-28Nov2025-180033-781718973007-Straight_on-379624-313_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000378402_EA",
+     "name": "PnP Sweet & Sour Baby Gherkins 410g",
+     "brand": "PICK N PAY",
+     "price": 42.99,
+     "size": {
+      "qty": 410,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/pnp-sweet-sour-baby-gherkins-410g/p/000000000000378402_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8a/h4c/86110878040094/silo-product-image-v2-25Nov2026-060035-6001007173104-Straight_on-487889-689_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000744014_KGM",
+     "name": "PnP Gouda Cheese",
+     "brand": "PICK N PAY",
+     "price": 149.99,
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Gouda/pnp-gouda-cheese/p/000000000000744014_KGM",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/haf/hab/81649057202206/silo-product-image-v2-13Oct2026-060040-2097611000000-Straight_on-474462-520_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000378330_EA",
+     "name": "PnP Sweet & Sour Gherkins 740g",
+     "brand": "PICK N PAY",
+     "price": 54.99,
+     "size": {
+      "qty": 740,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Condiments/Gherkins/pnp-sweet-sour-gherkins-740g/p/000000000000378330_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h0e/h1a/86110880759838/silo-product-image-v2-25Nov2026-060035-6001007173111-Straight_on-487893-691_400Wx400H",
+     "inStock": false
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009217237746",
+     "name": "Ghee 500 g",
+     "price": 99.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217237746",
+     "image": "https://assets.woolworthsstatic.co.za/Ghee-500-g-6009217237746.jpg?V=GOYD&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTEwLTMwLzYwMDkyMTcyMzc3NDZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20011826",
+     "name": "Salted Butter 500 g",
+     "price": 99.99,
+     "promo": "Buy 2 for R140 Salted Butter 500g",
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20011826",
+     "image": "https://assets.woolworthsstatic.co.za/Salted-Butter-500-g-20011826.jpg?V=NXUa&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA5LTExLzIwMDExODI2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20011840",
+     "name": "Unsalted Butter 250 g",
+     "price": 69.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20011840",
+     "image": "https://assets.woolworthsstatic.co.za/Unsalted-Butter-250-g-20011840.jpg?V=CyM0&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA5LTExLzIwMDExODQwX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20011833",
+     "name": "Salted Butter 250 g",
+     "price": 69.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20011833",
+     "image": "https://assets.woolworthsstatic.co.za/Salted-Butter-250-g-20011833.jpg?V=lWFW&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA5LTExLzIwMDExODMzX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009195203320",
+     "name": "Salted Butter 500 g",
+     "price": 104.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009195203320",
+     "image": "https://assets.woolworthsstatic.co.za/Salted-Butter-500-g-6009195203320.jpg?V=NiaJ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA5LTA2LzYwMDkxOTUyMDMzMjBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "5011038133450",
+     "name": "Kerrygold® Butter 500 g",
+     "price": 194.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-5011038133450",
+     "image": "https://assets.woolworthsstatic.co.za/Kerrygold-Butter-500-g-5011038133450.jpg?V=mXDA&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTAxLTI0LzUwMTEwMzgxMzM0NTBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "5000165024014",
+     "name": "Kerrygold™ Butter Brick 250 g",
+     "price": 99.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-5000165024014",
+     "image": "https://assets.woolworthsstatic.co.za/Kerrygold-Butter-Brick-250-g-5000165024014.jpg?V=b8r2&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA3LTE5LzUwMDAxNjUwMjQwMTRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "5740900846401",
+     "name": "Lurpak® Salted Cultured Butter 100 g",
+     "price": 54.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-5740900846401",
+     "image": "https://assets.woolworthsstatic.co.za/Lurpak-Salted-Cultured-Butter-100-g-5740900846401.jpg?V=3pND&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA4LTA3LzU3NDA5MDA4NDY0MDFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "5011038133108",
+     "name": "Kerrygold® Butter 250 g",
+     "price": 104.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-5011038133108",
+     "image": "https://assets.woolworthsstatic.co.za/Kerrygold-Butter-250-g-5011038133108.jpg?V=M$Ql&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTA5LTE5LzUwMTEwMzgxMzMxMDhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "5011038005009",
+     "name": "Kerrygold® Butter Brick 500 g",
+     "price": 189.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-5011038005009",
+     "image": "https://assets.woolworthsstatic.co.za/Kerrygold-Butter-Brick-500-g-5011038005009.jpg?V=OfW9&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA1LTIxLzUwMTEwMzgwMDUwMDlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009710390177",
+     "name": "Stork Country 40% Fat Spread 1 kg",
+     "price": 59.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009710390177",
+     "image": "https://assets.woolworthsstatic.co.za/Stork-Country-40-Fat-Spread-1-kg-6009710390177.jpg?V=bK5H&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA4LTA1LzYwMDk3MTAzOTAxNzdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009204538474",
+     "name": "Salted Butter 250 g",
+     "price": 69.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009204538474",
+     "image": "https://assets.woolworthsstatic.co.za/Salted-Butter-250-g-6009204538474.jpg?V=B4iE&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA5LTA2LzYwMDkyMDQ1Mzg0NzRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "tomato-passata": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000952496_EA",
+     "name": "Italdoro Tomato Passata 680g",
+     "brand": "ITALDORO",
+     "price": 42.99,
+     "size": {
+      "qty": 680,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Pasta-Sauce/italdoro-tomato-passata-680g/p/000000000000952496_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h04/h1b/11684876156958/silo-product-image-v2-09Apr2025-180105-8009755006918-Straight_on-309104-460_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001020021_EA",
+     "name": "Serena Passata 680g",
+     "brand": "RIESES FOOD IMPORTS (PTY) LTD",
+     "price": 49.99,
+     "size": {
+      "qty": 680,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Canned-Foods-%26-Packets/Tomatoes-%26-Tomato-Puree/serena-passata-680g/p/000000000001020021_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h30/h17/48941907017758/silo-product-image-v2-22Apr2026-180030-6009712410385-Straight_on-425097-2_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000922277_EA",
+     "name": "PnP Tomato Paste 140g",
+     "brand": "PICK N PAY",
+     "price": 34.99,
+     "size": {
+      "qty": 140,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Canned-Foods-%26-Packets/Tomatoes-%26-Tomato-Puree/pnp-tomato-paste-140g/p/000000000000922277_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc8/hc0/11410983321630/silo-product-image-v2-04May2024-180052-6009218004996-Straight_on-222072-154_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000469847_EA",
+     "name": "Rhodes Tomato Paste Sachet 50g",
+     "brand": "RHODES",
+     "price": 7.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Canned-Foods-%26-Packets/Tomatoes-%26-Tomato-Puree/rhodes-tomato-paste-sachet-50g/p/000000000000469847_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h39/h8e/81786500677662/silo-product-image-v2-15Oct2026-060030-6005044005534-Straight_on-475522-32_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000950173_EA",
+     "name": "Regano Pasta Sauce Tomato & Basil 300g",
+     "brand": "REGANO",
+     "price": 21.99,
+     "size": {
+      "qty": 300,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Pasta-Sauce/regano-pasta-sauce-tomato-basil-300g/p/000000000000950173_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h7c/h4f/11642412498974/silo-product-image-v2-02Apr2025-180235-7892930862451-Straight_on-307565-2414_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000436180_EA",
+     "name": "Rhodes Tomato Paste Cup 115g",
+     "brand": "RHODES",
+     "price": 14.99,
+     "size": {
+      "qty": 115,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Canned-Foods-%26-Packets/Tomatoes-%26-Tomato-Puree/rhodes-tomato-paste-cup-115g/p/000000000000436180_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h19/h0e/81400173953054/silo-product-image-v2-10Oct2026-060052-6005118000311-Straight_on-473574-328_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000785612_EA",
+     "name": "Tuscanini Tomato Passata 500g",
+     "brand": "TUSCANINI",
+     "price": 38.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Canned-Foods-%26-Packets/Tomatoes-%26-Tomato-Puree/tuscanini-tomato-passata-500g/p/000000000000785612_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h29/he0/10209226915870/silo-product-image-v2-13Mar2021-180105-710069312104-front-500047-10108_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000220329_EA",
+     "name": "Ina Paarman's Tomato & Basil Pasta Sauce 400g",
+     "brand": "INA PAARMAN'S",
+     "price": 79.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Pasta-Sauce/ina-paarman-s-tomato-basil-pasta-sauce-400g/p/000000000000220329_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h36/h44/32609369948190/silo-product-image-v2-10Jan2026-180113-6003105001228-Straight_on-394607-2141_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001021296_EA",
+     "name": "No Name Tomato Paste 50g",
+     "brand": "PICK N PAY",
+     "price": 5.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Canned-Foods-%26-Packets/Tomatoes-%26-Tomato-Puree/no-name-tomato-paste-50g/p/000000000001021296_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h66/h41/48683965120542/silo-product-image-v2-18Apr2026-180114-6009242285064-Straight_on-424445-761_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000189624_EA",
+     "name": "All Gold Tomato Paste 50g",
+     "brand": "TIGER BRANDS",
+     "price": 7.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Canned-Foods-%26-Packets/Tomatoes-%26-Tomato-Puree/all-gold-tomato-paste-50g/p/000000000000189624_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd1/h68/10404797972510/silo-product-image-v2-24Aug2021-180146-6001059982822-front-1545913-3250_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000918539_EA",
+     "name": "Serena Tomato Paste 50g",
+     "brand": "RIESES FOOD IMPORTS (PTY) LTD",
+     "price": 6.49,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Canned-Foods-%26-Packets/Tomatoes-%26-Tomato-Puree/serena-tomato-paste-50g/p/000000000000918539_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf5/hcd/11208620671006/silo-product-image-v2-23Jun2023-181038-6009712410088-Straight_on-156618-2783_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000950172_EA",
+     "name": "Regano Pasta Sauce Tomato & Herbs 300g",
+     "brand": "REGANO",
+     "price": 21.99,
+     "size": {
+      "qty": 300,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Pasta-Sauce/regano-pasta-sauce-tomato-herbs-300g/p/000000000000950172_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9e/ha7/11614298865694/silo-product-image-v2-21Mar2025-180127-7899817509126-Straight_on-300717-1226_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20108793",
+     "name": "Tomato Purée 660 ml",
+     "price": 53.99,
+     "size": {
+      "qty": 660,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20108793",
+     "image": "https://assets.woolworthsstatic.co.za/Tomato-Puree-660-ml-20108793.jpg?V=0x1e&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE2LTA3LTAxLzIwMTA4NzkzX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217888818",
+     "name": "Passata Rustica Basil or Crushed Tomato with Basil 340 ml",
+     "price": 39.99,
+     "size": {
+      "qty": 340,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217888818",
+     "image": "https://assets.woolworthsstatic.co.za/Passata-Rustica-Basil-or-Crushed-Tomato-with-Basil-340-ml-6009217888818.jpg?V=@Hj@&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTIzLzYwMDkyMTc4ODg4MThfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217888801",
+     "name": "Passata Rustica Sofritto or Crushed Tomato with Vegetables 340 ml",
+     "price": 39.99,
+     "size": {
+      "qty": 340,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217888801",
+     "image": "https://assets.woolworthsstatic.co.za/Passata-Rustica-Sofritto-or-Crushed-Tomato-with-Vegetables-340-ml-6009217888801.jpg?V=l4OJ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTIzLzYwMDkyMTc4ODg4MDFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217900893",
+     "name": "Organic Italian Tomato Purèe 690 ml",
+     "price": 61.99,
+     "size": {
+      "qty": 690,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217900893",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Italian-Tomato-Puree-690-ml-6009217900893.jpg?V=ZdN8&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA0LTA5LzYwMDkyMTc5MDA4OTNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875194906",
+     "name": "Datterini Tomato Puree In Jar 340 ml",
+     "price": 39.99,
+     "size": {
+      "qty": 340,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875194906",
+     "image": "https://assets.woolworthsstatic.co.za/Datterini-Tomato-Puree-In-Jar-340-ml-6007875194906.jpg?V=1jfC&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTAzLTAxLzYwMDc4NzUxOTQ5MDZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20103354",
+     "name": "Tomato Paste 70 g",
+     "price": 17.99,
+     "size": {
+      "qty": 70,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20103354",
+     "image": "https://assets.woolworthsstatic.co.za/Tomato-Paste-70-g-20103354.jpg?V=02E2&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE2LTA2LTMwLzIwMTAzMzU0X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184618586",
+     "name": "Tomato Paste 140 g",
+     "price": 35.99,
+     "size": {
+      "qty": 140,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184618586",
+     "image": "https://assets.woolworthsstatic.co.za/Tomato-Paste-140-g-6009184618586.jpg?V=56Nl&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTIzLzYwMDkxODQ2MTg1ODZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009214614281",
+     "name": "Tomato Puree in Tub 240 g",
+     "price": 21.99,
+     "size": {
+      "qty": 240,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009214614281",
+     "image": "https://assets.woolworthsstatic.co.za/Tomato-Puree-in-Tub-240-g-6009214614281.jpg?V=zBHg&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA5LTIwLzYwMDkyMTQ2MTQyODFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217888412",
+     "name": "Sofritto Tomato Paste 70 g",
+     "price": 17.99,
+     "size": {
+      "qty": 70,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217888412",
+     "image": "https://assets.woolworthsstatic.co.za/Sofritto-Tomato-Paste-70-g-6009217888412.jpg?V=W4BA&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTIzLzYwMDkyMTc4ODg0MTJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245459813",
+     "name": "Organic Pomodori Tomato Paste in Tube 140 g",
+     "price": 35.99,
+     "size": {
+      "qty": 140,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245459813",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Pomodori-Tomato-Paste-in-Tube-140-g-6009245459813.jpg?V=B17l&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTIxLzYwMDkyNDU0NTk4MTNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217888795",
+     "name": "Whole Baby Plum Tomatoes in Tomato Juice 400 g",
+     "price": 39.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217888795",
+     "image": "https://assets.woolworthsstatic.co.za/Whole-Baby-Plum-Tomatoes-in-Tomato-Juice-400-g-6009217888795.jpg?V=5LAD&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTIzLzYwMDkyMTc4ODg3OTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217888405",
+     "name": "Crushed Tomato with Parmigiano Reggiano 350 ml",
+     "price": 79.99,
+     "size": {
+      "qty": 350,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217888405",
+     "image": "https://assets.woolworthsstatic.co.za/Crushed-Tomato-with-Parmigiano-Reggiano-350-ml-6009217888405.jpg?V=f6qD&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAzLTMxLzYwMDkyMTc4ODg0MDVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "fresh-cream": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000351116_EA",
+     "name": "PnP Fresh Cream 500ml",
+     "brand": "PICK N PAY",
+     "price": 49.99,
+     "promo": "R44.99",
+     "promoPrice": 44.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/pnp-fresh-cream-500ml/p/000000000000351116_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hbc/h53/81649056776222/silo-product-image-v2-13Oct2026-060040-6001007159764-Straight_on-474486-525_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000225456_EA",
+     "name": "PnP Fresh Cream 250ml",
+     "brand": "PICK N PAY",
+     "price": 29.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/pnp-fresh-cream-250ml/p/000000000000225456_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h94/h8f/64314589151262/silo-product-image-v2-10Jul2026-060042-6001007091743-Straight_on-444915-20_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000264064_EA",
+     "name": "Fair Cape Fresh Cream 250ml",
+     "brand": "FAIR CAPE DAIRIES",
+     "price": 31.99,
+     "promo": "R29.99",
+     "promoPrice": 29.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/fair-cape-fresh-cream-250ml/p/000000000000264064_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2c/h38/14520462671902/silo-product-image-v2-13Aug2025-180056-6007414000088-Straight_on-343534-1198_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000381919_EA",
+     "name": "Clover Fresh Cream 500ml",
+     "brand": "CLOVER",
+     "price": 59.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/clover-fresh-cream-500ml/p/000000000000381919_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h84/h1f/11572772765726/silo-product-image-v2-07Feb2025-180151-6001299011917-Straight_on-289372-851_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000566494_EA",
+     "name": "First Choice UHT Dessert Cream 250ml",
+     "brand": "WOODLANDS DAIRY",
+     "price": 32.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/first-choice-uht-dessert-cream-250ml/p/000000000000566494_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hda/hf1/10772383563806/silo-product-image-v2-15Mar2022-180450-6007251001996-Straight_on-11929-21306_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000381918_EA",
+     "name": "Clover Ultra Pasteurised Cream 250ml",
+     "brand": "CLOVER",
+     "price": 36.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/clover-ultra-pasteurised-cream-250ml/p/000000000000381918_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb2/he0/83979393105950/silo-product-image-v2-03Nov2026-060040-6001299012082-Straight_on-480478-5_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000781578_EA",
+     "name": "Fair Cape Pouring Cream 250ml",
+     "brand": "FAIR CAPE DAIRIES",
+     "price": 29.99,
+     "promo": "R26.99",
+     "promoPrice": 26.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Buttermilk/fair-cape-pouring-cream-250ml/p/000000000000781578_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha5/h93/10855753383966/silo-product-image-v2-31May2022-180216-6007414004611-Straight_on-38131-29056_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000909834_EA",
+     "name": "First Choice Uht Process Whipped Cream 250ml",
+     "brand": "WOODLANDS DAIRY",
+     "price": 32.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/first-choice-uht-process-whipped-cream-250ml/p/000000000000909834_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h72/h59/11187814367262/silo-product-image-v2-01Jun2023-182214-6007251006045-Straight_on-141586-4715_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000193768_EA",
+     "name": "PnP Sour Cream 250ml",
+     "brand": "PICK N PAY",
+     "price": 31.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/pnp-sour-cream-250ml/p/000000000000193768_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9b/hee/10939187265566/silo-product-image-v2-03Mar2022-122351-6001007091750-Straight_on-7493-3809_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000201085_EA",
+     "name": "Clover Whipped Cream 250g",
+     "brand": "CLOVER",
+     "price": 86.99,
+     "promo": "R79.99",
+     "promoPrice": 79.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/clover-whipped-cream-250g/p/000000000000201085_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h67/h8c/11572781973534/silo-product-image-v2-07Feb2025-180155-6001299845000-Straight_on-289382-861_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000357781_EA",
+     "name": "PnP Full Cream Fresh Milk 2L",
+     "brand": "PICK N PAY",
+     "price": 34.99,
+     "size": {
+      "qty": 2000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Fresh-Milk/Full-Cream/pnp-full-cream-fresh-milk-2l/p/000000000000357781_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha6/hab/63177270558750/silo-product-image-v2-27Jun2026-060051-6001007162474-Straight_on-441005-30_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000310004_EA",
+     "name": "Clover UHT Dairy Cream 500ml",
+     "brand": "CLOVER",
+     "price": 59.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Fresh-Milk-%26-Cream/Cream-%26-Sauces/Cream/clover-uht-dairy-cream-500ml/p/000000000000310004_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf6/h11/11572772372510/silo-product-image-v2-07Feb2025-180152-6001299026430-Straight_on-289380-853_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20123253",
+     "name": "Ayrshire Pouring Cream 250 ml",
+     "brand": "Ayrshire",
+     "price": 37.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20123253",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Pouring-Cream-250-ml-20123253.jpg?V=CAiK&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTExLzIwMTIzMjUzX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189991974",
+     "name": "Whipping Cream 500 ml",
+     "price": 59.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189991974",
+     "image": "https://assets.woolworthsstatic.co.za/Whipping-Cream-500-ml-6009189991974.jpg?V=bs4b&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA1LTAzLzYwMDkxODk5OTE5NzRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20077983",
+     "name": "Ayrshire Whipping Cream 250 ml",
+     "brand": "Ayrshire",
+     "price": 37.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20077983",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Whipping-Cream-250-ml-20077983.jpg?V=$kgE&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTExLzIwMDc3OTgzX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20067090",
+     "name": "Ayrshire Double Thick Cream 250 ml",
+     "brand": "Ayrshire",
+     "price": 47.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20067090",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Double-Thick-Cream-250-ml-20067090.jpg?V=tgAT&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTE1LzIwMDY3MDkwX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6001009017666",
+     "name": "Organic Cream 250 ml",
+     "price": 44.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001009017666",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Cream-250-ml-6001009017666.jpg?V=si4c&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEyLTE4LzYwMDEwMDkwMTc2NjZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226676888",
+     "name": "Pouring Cream 250 ml",
+     "price": 36.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226676888",
+     "image": "https://assets.woolworthsstatic.co.za/Pouring-Cream-250-ml-6009226676888.jpg?V=ax0f&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTEwLzYwMDkyMjY2NzY4ODhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226676895",
+     "name": "Whipping Cream 250 ml",
+     "price": 36.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226676895",
+     "image": "https://assets.woolworthsstatic.co.za/Whipping-Cream-250-ml-6009226676895.jpg?V=CcI7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTEwLzYwMDkyMjY2NzY4OTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20093877",
+     "name": "UHT Whipping Cream 250 g",
+     "price": 84.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20093877",
+     "image": "https://assets.woolworthsstatic.co.za/UHT-Whipping-Cream-250-g-20093877.jpg?V=IX4D&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA4LTIzLzIwMDkzODc3X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189991950",
+     "name": "Jersey Double Thick Cream 250 ml",
+     "price": 44.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189991950",
+     "image": "https://assets.woolworthsstatic.co.za/Jersey-Double-Thick-Cream-250-ml-6009189991950.jpg?V=MDTy&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE1LTEyLTE3LzYwMDkxODk5OTE5NTBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20011826",
+     "name": "Salted Butter 500 g",
+     "price": 99.99,
+     "promo": "Buy 2 for R140 Salted Butter 500g",
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20011826",
+     "image": "https://assets.woolworthsstatic.co.za/Salted-Butter-500-g-20011826.jpg?V=NXUa&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA5LTExLzIwMDExODI2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20011758",
+     "name": "Fresh Custard with Vanilla Bean Seeds 500 ml",
+     "price": 44.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20011758",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Custard-with-Vanilla-Bean-Seeds-500-ml-20011758.jpg?V=Mdau&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTE4LzIwMDExNzU4X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189922855",
+     "name": "Sour Cream 250 ml",
+     "price": 38.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189922855",
+     "image": "https://assets.woolworthsstatic.co.za/Sour-Cream-250-ml-6009189922855.jpg?V=UsAv&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTE1LzYwMDkxODk5MjI4NTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "coconut-milk": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000136893_EA",
+     "name": "Mayfair Coconut Milk 400ml",
+     "brand": "ORSOM AFRICA DISTRIBUTORS",
+     "price": 24.99,
+     "size": {
+      "qty": 400,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Coconut-Milk-%26-Cream/mayfair-coconut-milk-400ml/p/000000000000136893_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha1/h78/11323752742942/silo-product-image-v2-07Dec2023-091932-6001097501801-Straight_on-180615-1646_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000982204_EA",
+     "name": "ButtaNutt Coconut Milk 1L",
+     "brand": "BOS BRANDS (PTY) LTD",
+     "price": 36.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/Dairy-Alternatives/buttanutt-coconut-milk-1l/p/000000000000982204_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h4b/hf2/62800971857950/silo-product-image-v2-23Jun2026-060030-6009888668375-Straight_on-440189-603_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000157319_EA",
+     "name": "Mayfair Cream Coconut 400ml",
+     "brand": "ORSOM AFRICA DISTRIBUTORS",
+     "price": 29.99,
+     "size": {
+      "qty": 400,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Coconut-Milk-%26-Cream/mayfair-cream-coconut-400ml/p/000000000000157319_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h69/h48/10899739312158/silo-product-image-v2-13Jul2022-180119-6001097499900-Straight_on-49276-6978_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000206643_EA",
+     "name": "Jemz Coconut Milk 400ml",
+     "brand": "RIESES FOOD IMPORTS (PTY) LTD",
+     "price": 39.99,
+     "size": {
+      "qty": 400,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Coconut-Milk-%26-Cream/jemz-coconut-milk-400ml/p/000000000000206643_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/had/hd5/10773342322718/silo-product-image-v2-15Mar2022-180828-6004791001394-Straight_on-8597-23310_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000377909_EA",
+     "name": "Jemz Coconut Milk Light 400ml",
+     "brand": "RIESES FOOD IMPORTS (PTY) LTD",
+     "price": 32.95,
+     "size": {
+      "qty": 400,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Coconut-Milk-%26-Cream/jemz-coconut-milk-light-400ml/p/000000000000377909_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha8/hb9/10773347696670/silo-product-image-v2-15Mar2022-180828-6004791001714-Straight_on-8599-23311_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000732176_EA",
+     "name": "Blue Crane Coconut Milk 400ml",
+     "brand": "BLUE CRANE DISTRIBUTORS (PTY) LTD",
+     "price": 31.99,
+     "size": {
+      "qty": 400,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Canned-Foods-%26-Packets/Coconut-Milk-%26-Cream/blue-crane-coconut-milk-400ml/p/000000000000732176_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc9/h5d/11285415067678/silo-product-image-v2-17Oct2023-180303-6009706574697-Straight_on-182508-244_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000377933_EA",
+     "name": "Jemz Coconut Cream 400ml",
+     "brand": "RIESES FOOD IMPORTS (PTY) LTD",
+     "price": 43.99,
+     "size": {
+      "qty": 400,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Canned-Foods-%26-Packets/Coconut-Milk-%26-Cream/jemz-coconut-cream-400ml/p/000000000000377933_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3b/hf2/12112977002526/silo-product-image-v2-21May2025-180121-6004791001707-Straight_on-323096-224_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000982204_CS",
+     "name": "ButtaNutt Coconut Milk 6 x 1L",
+     "brand": "BOS BRANDS (PTY) LTD",
+     "price": 199.99,
+     "size": {
+      "qty": 6000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Long-Life-Milk/Dairy-Alternatives/buttanutt-coconut-milk-6-x-1l/p/000000000000982204_CS",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8c/he7/62800976019486/silo-product-image-v2-23Jun2026-060030-16009888668372-Straight_on-440139-605_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000732384_EA",
+     "name": "Blue Crane Coconut Cream 400ml",
+     "brand": "BLUE CRANE DISTRIBUTORS (PTY) LTD",
+     "price": 38.99,
+     "size": {
+      "qty": 400,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Canned-Foods-%26-Packets/Coconut-Milk-%26-Cream/blue-crane-coconut-cream-400ml/p/000000000000732384_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc3/ha4/11252205551646/silo-product-image-v2-26Aug2023-180132-6009706578077-Straight_on-170573-2805_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000830857_EA",
+     "name": "Kara Coconut Milk Drink 1L",
+     "brand": "JELLISPAN INVESTMENTS",
+     "price": 67.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Soft-Drinks-%26-Juice/Water/Speciality-Water/kara-coconut-milk-drink-1l/p/000000000000830857_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h97/he7/11272738144286/silo-product-image-v2-28Sep2023-180203-8997212611051-Straight_on-178446-1458_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001018199_EA",
+     "name": "Blue Dragon Light Coconut Milk 400ml",
+     "brand": "BLUE DRAGON",
+     "price": 68.99,
+     "size": {
+      "qty": 400,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Coconut-Milk-%26-Cream/blue-dragon-light-coconut-milk-400ml/p/000000000001018199_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5e/hf0/33019580284958/silo-product-image-v2-17Jan2026-180029-5010338013363-Straight_on-397306-311_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000626243_EA",
+     "name": "Cadbury Dairy Milk Cashew & Coconut Chocolate Slab 80g",
+     "brand": "MONDELEZ SOUTH AFRICA ",
+     "price": 24.99,
+     "size": {
+      "qty": 80,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chocolates-%26-Sweets/Chocolates/Chocolate-Slabs/cadbury-dairy-milk-cashew-coconut-chocolate-slab-80g/p/000000000000626243_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h64/h93/10773191983134/silo-product-image-v2-15Mar2022-180721-6001065601021-Straight_on-7861-23027_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20175689",
+     "name": "Coconut Milk 400 ml",
+     "price": 39.99,
+     "promo": "Buy any 2 Save 20% Coconut milk & cream",
+     "size": {
+      "qty": 400,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20175689",
+     "image": "https://assets.woolworthsstatic.co.za/Coconut-Milk-400-ml-20175689.jpg?V=LQiC&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA2LTI5LzIwMTc1Njg5X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6005000946963",
+     "name": "Reduced Fat Coconut Milk 400 ml",
+     "price": 39.99,
+     "promo": "Buy any 2 Save 20% Coconut milk & cream",
+     "size": {
+      "qty": 400,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6005000946963",
+     "image": "https://assets.woolworthsstatic.co.za/Reduced-Fat-Coconut-Milk-400-ml-6005000946963.jpg?V=Y@K1&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA2LTI5LzYwMDUwMDA5NDY5NjNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226417139",
+     "name": "Coconut Milk 165 ml",
+     "price": 22.99,
+     "size": {
+      "qty": 165,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226417139",
+     "image": "https://assets.woolworthsstatic.co.za/Coconut-Milk-165-ml-6009226417139.jpg?V=FFS@&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA2LTI5LzYwMDkyMjY0MTcxMzlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20175696",
+     "name": "Coconut Cream 400 ml",
+     "price": 39.99,
+     "promo": "Buy any 2 Save 20% Coconut milk & cream",
+     "size": {
+      "qty": 400,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20175696",
+     "image": "https://assets.woolworthsstatic.co.za/Coconut-Cream-400-ml-20175696.jpg?V=kDFb&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA2LTI5LzIwMTc1Njk2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226417122",
+     "name": "Organic Coconut Milk 400 ml",
+     "price": 42.99,
+     "promo": "Buy any 2 Save 20% Coconut milk & cream",
+     "size": {
+      "qty": 400,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226417122",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Coconut-Milk-400-ml-6009226417122.jpg?V=0MTe&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA3LTA2LzYwMDkyMjY0MTcxMjJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226417146",
+     "name": "Coconut Cream 165 ml",
+     "price": 22.99,
+     "size": {
+      "qty": 165,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226417146",
+     "image": "https://assets.woolworthsstatic.co.za/Coconut-Cream-165-ml-6009226417146.jpg?V=nRDw&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA2LTI5LzYwMDkyMjY0MTcxNDZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875137729",
+     "name": "Organic Unsweetened Coconut and Rice Drink 1 L",
+     "price": 38.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875137729",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Unsweetened-Coconut-and-Rice-Drink-1-L-6007875137729.jpg?V=CBGv&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTA4LzYwMDc4NzUxMzc3MjlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226440137",
+     "name": "Organic Coconut Cream 400 ml",
+     "price": 42.99,
+     "promo": "Buy any 2 Save 20% Coconut milk & cream",
+     "size": {
+      "qty": 400,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226440137",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Coconut-Cream-400-ml-6009226440137.jpg?V=oZsD&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA3LTA2LzYwMDkyMjY0NDAxMzdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245008608",
+     "name": "Ayrshire Coconut & Pineapple Lassi 350 ml",
+     "brand": "Ayrshire",
+     "price": 24.99,
+     "size": {
+      "qty": 350,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245008608",
+     "image": "https://assets.woolworthsstatic.co.za/Ayrshire-Coconut-Pineapple-Lassi-350-ml-6009245008608.jpg?V=vDFy&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAzLTE4LzYwMDkyNDUwMDg2MDhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245397221",
+     "name": "Fabulously Fruity Freeze-Dried Coconut Chunks in Milk Chocolate 15 g",
+     "price": 24.99,
+     "size": {
+      "qty": 15,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245397221",
+     "image": "https://assets.woolworthsstatic.co.za/Fabulously-Fruity-Freeze-Dried-Coconut-Chunks-in-Milk-Chocolate-15-g-6009245397221.jpg?V=wiVz&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTEyLTE5LzYwMDkyNDUzOTcyMjFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223152347",
+     "name": "CHUCKLES® Coconut Ice in Milk Chocolate Slab 80 g",
+     "brand": "Chuckles",
+     "price": 46.99,
+     "size": {
+      "qty": 80,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223152347",
+     "image": "https://assets.woolworthsstatic.co.za/CHUCKLES-Coconut-Ice-in-Milk-Chocolate-Slab-80-g-6009223152347.jpg?V=@oHP&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTA5LzYwMDkyMjMxNTIzNDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233909030",
+     "name": "CHUCKLES® Coconut Biscuits Enrobed in Milk Chocolate 30 g",
+     "brand": "Chuckles",
+     "price": 19.99,
+     "size": {
+      "qty": 30,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233909030",
+     "image": "https://assets.woolworthsstatic.co.za/CHUCKLES-Coconut-Biscuits-Enrobed-in-Milk-Chocolate-30-g-6009233909030.jpg?V=@GlN&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAxLTI5LzYwMDkyMzM5MDkwMzBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "red-wine-vinegar": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000658385_EA",
+     "name": "PnP Red Wine Vinegar 500ml",
+     "brand": "PICK N PAY",
+     "price": 72.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Oil-%26-Vinegar/Vinegar/pnp-red-wine-vinegar-500ml/p/000000000000658385_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfc/h2c/11124997292062/silo-product-image-v2-16Mar2023-184038-6001007294892-Straight_on-103699-9024_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000518793_EA",
+     "name": "Serena Red Wine Vinegar 500ml",
+     "brand": "RIESES FOOD IMPORTS (PTY) LTD",
+     "price": 74.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Oil-%26-Vinegar/Vinegar/serena-red-wine-vinegar-500ml/p/000000000000518793_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h22/h1d/27889696702494/silo-product-image-v2-29Oct2025-180230-6004791001974-Straight_on-365241-616_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000953189_EA",
+     "name": "Carlo Magno Red Wine Vinegar 500ml",
+     "brand": "GEFFEN TRADING CC",
+     "price": 107.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Oil-%26-Vinegar/Vinegar/carlo-magno-red-wine-vinegar-500ml/p/000000000000953189_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5a/h03/11555252043806/silo-product-image-v2-15Jan2025-180135-8007178995307-Straight_on-283438-910_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000658386_EA",
+     "name": "PnP White Wine Vinegar 500ml",
+     "brand": "PICK N PAY",
+     "price": 72.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Oil-%26-Vinegar/Vinegar/pnp-white-wine-vinegar-500ml/p/000000000000658386_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h37/h9e/11197583425566/silo-product-image-v2-09Jun2023-180049-6001007294885-Straight_on-151483-1024_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001000875_EA",
+     "name": "No Name Brown Spirit Vinegar 750ml",
+     "brand": "PICK N PAY",
+     "price": 15.99,
+     "size": {
+      "qty": 750,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Oil-%26-Vinegar/Vinegar/no-name-brown-spirit-vinegar-750ml/p/000000000001000875_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h57/h66/86110564352030/silo-product-image-v2-25Nov2026-060034-6009242004856-Straight_on-488173-652_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000157336_EA",
+     "name": "Safari Brown Grape Vinegar 750ml",
+     "brand": "RCL GROUP SERVICES",
+     "price": 39.99,
+     "size": {
+      "qty": 750,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Oil-%26-Vinegar/Vinegar/safari-brown-grape-vinegar-750ml/p/000000000000157336_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h4b/h15/67616908476446/silo-product-image-v2-18Aug2026-060038-6001020020331-Straight_on-459164-865_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000113363_EA",
+     "name": "PnP Brown Grape Vinegar 750ml",
+     "brand": "PICK N PAY",
+     "price": 39.99,
+     "size": {
+      "qty": 750,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Oil-%26-Vinegar/Vinegar/pnp-brown-grape-vinegar-750ml/p/000000000000113363_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hac/h6f/11123580174366/silo-product-image-v2-16Mar2023-183104-6001007095949-Straight_on-102319-6626_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000952994_EA",
+     "name": "Safari White Spirit Vinegar 1L",
+     "brand": "RCL GROUP SERVICES",
+     "price": 16.99,
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Oil-%26-Vinegar/Vinegar/safari-white-spirit-vinegar-1l/p/000000000000952994_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd6/hfb/79600568369182/silo-product-image-v2-22Sep2026-060047-6001052014056-Straight_on-468271-23_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000362782_EA",
+     "name": "Willow Creek Cabernet Sauvignon Balsamic Vinegar 500ml",
+     "brand": "WILLOW CREEK PRODUCTS",
+     "price": 79.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Oil-%26-Vinegar/Vinegar/willow-creek-cabernet-sauvignon-balsamic-vinegar-500ml/p/000000000000362782_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9b/h25/32950485418014/silo-product-image-v2-16Jan2026-180030-6009681270393-Straight_on-396456-151_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000518792_EA",
+     "name": "Serena White Wine Vinegar 500ml",
+     "brand": "RIESES FOOD IMPORTS (PTY) LTD",
+     "price": 74.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Oil-%26-Vinegar/Vinegar/serena-white-wine-vinegar-500ml/p/000000000000518792_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2d/ha6/27889698275358/silo-product-image-v2-29Oct2025-180230-6004791001967-Straight_on-365237-617_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000266307_EA",
+     "name": "Boston White Spirit Vinegar 2L",
+     "brand": "BOSTON MICRO GRIP (PTY)LTD (CL",
+     "price": 37.99,
+     "size": {
+      "qty": 2000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Oil-%26-Vinegar/Vinegar/boston-white-spirit-vinegar-2l/p/000000000000266307_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h22/h12/11538368561182/silo-product-image-v2-10Dec2024-180046-6001663003104-Straight_on-276491-94_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000969690_EA",
+     "name": "Willow Creek Cabernet Sauvignon Balsamic Vinegar Spray 300ml",
+     "brand": "WILLOW CREEK PRODUCTS",
+     "price": 99.99,
+     "size": {
+      "qty": 300,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Oil-%26-Vinegar/Vinegar/willow-creek-cabernet-sauvignon-balsamic-vinegar-spray-300ml/p/000000000000969690_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/heb/h8d/32950276522014/silo-product-image-v2-16Jan2026-180029-6009681273554-Straight_on-396508-166_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009171831127",
+     "name": "Red Wine Vinegar 250 ml",
+     "price": 44.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009171831127",
+     "image": "https://assets.woolworthsstatic.co.za/Red-Wine-Vinegar-250-ml-6009171831127.jpg?V=W2eg&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA5LTEzLzYwMDkxNzE4MzExMjdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009171831134",
+     "name": "White Wine Vinegar 250 ml",
+     "price": 44.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009171831134",
+     "image": "https://assets.woolworthsstatic.co.za/White-Wine-Vinegar-250-ml-6009171831134.jpg?V=nRV$&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA5LTEzLzYwMDkxNzE4MzExMzRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009101961764",
+     "name": "Apple Cider Vinegar 250 ml",
+     "price": 42.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009101961764",
+     "image": "https://assets.woolworthsstatic.co.za/Apple-Cider-Vinegar-250-ml-6009101961764.jpg?V=8Z3B&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTE1LzYwMDkxMDE5NjE3NjRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009681270386",
+     "name": "Willow Creek Cabernet Sauvignon Balsamic Vinegar 250 ml",
+     "price": 59.99,
+     "size": {
+      "qty": 250,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009681270386",
+     "image": "https://assets.woolworthsstatic.co.za/Willow-Creek-Cabernet-Sauvignon-Balsamic-Vinegar-250-ml-6009681270386.jpg?V=Pou9&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE5LzYwMDk2ODEyNzAzODZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217736911",
+     "name": "Brown Grape Vinegar 750 ml",
+     "price": 39.99,
+     "size": {
+      "qty": 750,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217736911",
+     "image": "https://assets.woolworthsstatic.co.za/Brown-Grape-Vinegar-750-ml-6009217736911.jpg?V=GZPN&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTAzLzYwMDkyMTc3MzY5MTFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217717538",
+     "name": "Organic Apple Cider Vinegar 500 ml",
+     "price": 139.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217717538",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Apple-Cider-Vinegar-500-ml-6009217717538.jpg?V=tpLS&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTE5LzYwMDkyMTc3MTc1MzhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20175566",
+     "name": "Asian Rice Vinegar 200 ml",
+     "price": 82.99,
+     "size": {
+      "qty": 200,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20175566",
+     "image": "https://assets.woolworthsstatic.co.za/Asian-Rice-Vinegar-200-ml-20175566.jpg?V=llvn&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTEwLTA1LzIwMTc1NTY2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009101961788",
+     "name": "White Spirit Vinegar 750 ml",
+     "price": 25.99,
+     "promo": "Buy Any 2 For R40 Spirit Vinegar",
+     "size": {
+      "qty": 750,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009101961788",
+     "image": "https://assets.woolworthsstatic.co.za/White-Spirit-Vinegar-750-ml-6009101961788.jpg?V=0SAh&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTAzLzYwMDkxMDE5NjE3ODhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6001222501232",
+     "name": "The Verjuice Co, Verjuice 500 ml",
+     "price": 84.99,
+     "size": {
+      "qty": 500,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001222501232",
+     "image": "https://assets.woolworthsstatic.co.za/The-Verjuice-Co-Verjuice-500-ml-6001222501232.jpg?V=tozx&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE5LzYwMDEyMjI1MDEyMzJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009207662343",
+     "name": "Italian Style Balsamic Reduction 150 ml",
+     "price": 79.99,
+     "size": {
+      "qty": 150,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009207662343",
+     "image": "https://assets.woolworthsstatic.co.za/Italian-Style-Balsamic-Reduction-150-ml-6009207662343.jpg?V=gG30&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTAyLTEyLzYwMDkyMDc2NjIzNDNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009101961771",
+     "name": "Brown Spirit Vinegar 750 ml",
+     "price": 25.99,
+     "promo": "Buy Any 2 For R40 Spirit Vinegar",
+     "size": {
+      "qty": 750,
+      "unit": "ml"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009101961771",
+     "image": "https://assets.woolworthsstatic.co.za/Brown-Spirit-Vinegar-750-ml-6009101961771.jpg?V=m2gn&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTAzLzYwMDkxMDE5NjE3NzFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245611648",
+     "name": "Taste Hack Red Wine Flavour Concentrate Tubs 4 x 24 g",
+     "price": 54.99,
+     "size": {
+      "qty": 96,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245611648",
+     "image": "https://assets.woolworthsstatic.co.za/Taste-Hack-Red-Wine-Flavour-Concentrate-Tubs-4-x-24-g-6009245611648.jpg?V=tX@k&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTA5LzYwMDkyNDU2MTE2NDhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
     }
    ]
   }

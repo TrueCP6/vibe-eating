@@ -1,0 +1,47 @@
+name: One-pan baked butter chicken
+servings: 6
+tags: [chicken, curry, oven]
+source: https://www.recipetineats.com/one-pan-baked-butter-chicken
+ingredients:
+  # Chicken
+  - use: { ingredient: chicken-thighs, amount: 1.2, unit: kg, note: bone-in (about 6 pieces), skin removed }
+    substitutes:
+      - { ingredient: chicken-drumsticks, amount: 1.4, unit: kg, note: use a bit more }
+      - { ingredient: chicken-breast, amount: 650, unit: g, note: big bite-size pieces; simmer the sauce 20 min first, then bake the chicken 15–20 min }
+  # Marinade
+  - use: { ingredient: plain-yoghurt, amount: 0.5, unit: cup, note: full fat, unsweetened }
+  - use: { ingredient: lemons, amount: 0.25, unit: ea, note: 1 tbsp juice }
+    substitutes:
+      - { ingredient: apple-cider-vinegar, amount: 1, unit: tbsp }
+  - use: { ingredient: fresh-ginger, amount: 8, unit: g, note: 1 tbsp finely grated }
+  - use: { ingredient: garlic, amount: 2, unit: ea, note: cloves, finely grated or crushed }
+  - use: { ingredient: ground-turmeric, amount: 1, unit: tsp }
+  - use: { ingredient: garam-masala, amount: 2, unit: tsp }
+  - use: { ingredient: chilli-powder, amount: 0.5, unit: tsp, note: pure chilli powder }
+    substitutes:
+      - { ingredient: cayenne-pepper, amount: 0.5, unit: tsp }
+    note: leave out for no heat
+  - use: { ingredient: ground-cumin, amount: 1, unit: tsp }
+  - use: { ingredient: salt, amount: 0.5, unit: tsp }
+  # Sauce
+  - use: { ingredient: ghee, amount: 30, unit: g, note: melted }
+    substitutes:
+      - { ingredient: butter-salted, amount: 30, unit: g, note: melted }
+  - use: { ingredient: tomato-passata, amount: 1, unit: cup }
+  - use: { ingredient: fresh-cream, amount: 0.75, unit: cup, note: thickened or regular cream }
+    substitutes:
+      - { ingredient: coconut-milk, amount: 0.75, unit: cup }
+  - use: { ingredient: sugar-white, amount: 1.5, unit: tsp }
+  - use: { ingredient: salt, amount: 0.75, unit: tsp }
+  # To serve
+  - use: { ingredient: fresh-coriander, amount: 8, unit: g, note: ½ cup leaves, to garnish }
+    optional: true
+  - use: { ingredient: basmati-rice, amount: 2, unit: cup, note: to serve (not in the original quantities) }
+    optional: true
+instructions:
+  - Preheat the oven to 200°C (180°C fan).
+  - Mix the marinade ingredients in a bowl, add the chicken and toss to coat. (You can marinate it overnight, but it isn't needed.)
+  - In a 23 x 33 cm baking dish, mix the sauce ingredients. Put the chicken in, smooth side up, and dab the leftover marinade from the bowl onto it.
+  - Bake for 45 minutes, basting the chicken with the sauce at 30 and 40 minutes. The sauce turns from pink to orangey-red.
+  - Rest 5 minutes, then serve over basmati rice, sprinkled with coriander. Naan is good for mopping up the sauce.
+notes: If the sauce is thin, take the chicken out and return just the sauce to the oven; watch it, it thickens quickly. Can be assembled the night before and baked the next day. Keeps 3–4 days in the fridge or 3 months frozen.
