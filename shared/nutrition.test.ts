@@ -17,6 +17,15 @@ describe('nutrition data', () => {
     }
   });
 
+  it('every ingredient names its source: USDA FoodData Central ids, or a reason for a hand estimate', () => {
+    for (const i of all) {
+      const s = i.nutritionSource;
+      expect(s, i.id).toBeDefined();
+      if ('usda' in s!) expect(typeof s.usda === 'number' || (Array.isArray(s.usda) && s.usda.length > 0), i.id).toBe(true);
+      else expect(s!.estimate, i.id).toBeTruthy();
+    }
+  });
+
   it('energy roughly matches 4/4/9 kcal per g of protein/carbs/fat', () => {
     for (const i of all) {
       if (['vanilla-extract', 'apple-cider-vinegar', 'red-wine-vinegar'].includes(i.id)) continue; // energy mostly from alcohol / acetic acid

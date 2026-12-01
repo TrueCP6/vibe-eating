@@ -48,6 +48,8 @@ export interface IngredientDef {
    * carbs = total carbohydrate.
    */
   nutrition?: Nutrients;
+  /** Where `nutrition` comes from: USDA FoodData Central ids (filled by scripts/nutrition.ts) or a hand estimate. */
+  nutritionSource?: { usda: number | [number, number][]; factor?: number; note?: string } | { estimate: string };
   tags?: string[];
 }
 

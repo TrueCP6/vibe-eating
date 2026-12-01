@@ -61,7 +61,7 @@ export default function RecipeDetail() {
       <h2>Per serving</h2>
       <NutritionLine n={nutrition.perServing} full />
       <p className="muted small">
-        Approximate, from typical values per ingredient, for the recipe as written ({recipe.servings} serving{recipe.servings === 1 ? '' : 's'}; first choices, not
+        From USDA FoodData Central values per ingredient, for the recipe as written ({recipe.servings} serving{recipe.servings === 1 ? '' : 's'}; first choices, not
         substitutions{recipe.ingredients.some((i) => i.optional) ? ', without optional extras' : ''}).
         {nutrition.missing.length > 0 && ` Not counted: ${nutrition.missing.join(', ')}.`}
       </p>

@@ -1,0 +1,77 @@
+/**
+ * Fill each ingredient's `nutrition` in data/ingredients.json from USDA
+ * FoodData Central (SR Legacy, public domain), using its `nutritionSource`:
+ *   { "usda": 171287 }                       one USDA food (fdcId)
+ *   { "usda": [[170922, 2], [170923, 1]] }   a blend, by weight
+ *   { "factor": 0.88 }                       share of the recipe amount that is eaten/used (shell, bone, juice)
+ *   { "estimate": "why" }                    no USDA match: `nutrition` is entered by hand and left alone
+ * ml ingredients get values per 100 ml (USDA gives per 100 g; converted with `density`).
+ *
+ *   npx tsx scripts/nutrition.ts            downloads the dataset to .cache/fdc on first run
+ *   npx tsx scripts/nutrition.ts --check    only report differences
+ */
+import { execFileSync } from 'node:child_process';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import type { IngredientDef, Nutrients } from '../shared/types';
+
+const DATASET = 'FoodData_Central_sr_legacy_food_json_2018-04';
+const CACHE = '.cache/fdc';
+const FILE = 'data/ingredients.json';
+
+function loadUsda(): Map<number, { description: string; n: Nutrients }> {
+  const json = join(CACHE, `${DATASET}.json`);
+  if (!existsSync(json)) {
+    mkdirSync(CACHE, { recursive: true });
+    const zip = join(CACHE, `${DATASET}.zip`);
+    console.log(`Downloading ${DATASET}…`);
+    execFileSync('curl', ['-sSfL', '-o', zip, `https://fdc.nal.usda.gov/fdc-datasets/${DATASET}.zip`], { stdio: 'inherit' });
+    execFileSync('unzip', ['-oq', zip, '-d', CACHE], { stdio: 'inherit' });
+  }
+  type Food = { fdcId: number; description: string; foodNutrients: { amount?: number; nutrient?: { number: string } }[] };
+  const foods = (JSON.parse(readFileSync(json, 'utf8')) as { SRLegacyFoods: Food[] }).SRLegacyFoods;
+  const map = new Map<number, { description: string; n: Nutrients }>();
+  for (const f of foods) {
+    const get = (num: string) => f.foodNutrients.find((x) => x.nutrient?.number === num)?.amount ?? 0;
+    // 208 energy (kcal), 203 protein, 205 carbohydrate (by difference), 204 total fat
+    map.set(f.fdcId, { description: f.description, n: { kcal: get('208'), protein: get('203'), carbs: get('205'), fat: get('204') } });
+  }
+  return map;
+}
+
+const round = (n: Nutrients): Nutrients => ({
+  kcal: Math.round(n.kcal),
+  protein: +n.protein.toFixed(1),
+  carbs: +n.carbs.toFixed(1),
+  fat: +n.fat.toFixed(1),
+});
+
+const check = process.argv.includes('--check');
+const usda = loadUsda();
+const ingredients = JSON.parse(readFileSync(FILE, 'utf8')) as IngredientDef[];
+let changed = 0;
+for (const ing of ingredients) {
+  const src = ing.nutritionSource;
+  if (!src) throw new Error(`${ing.id}: no nutritionSource`);
+  if ('estimate' in src) {
+    if (!ing.nutrition) throw new Error(`${ing.id}: estimate without nutrition`);
+    continue;
+  }
+  const parts: [number, number][] = typeof src.usda === 'number' ? [[src.usda, 1]] : src.usda;
+  const total = parts.reduce((a, [, w]) => a + w, 0);
+  const sum: Nutrients = { kcal: 0, protein: 0, carbs: 0, fat: 0 };
+  for (const [id, w] of parts) {
+    const food = usda.get(id);
+    if (!food) throw new Error(`${ing.id}: USDA food ${id} not found`);
+    for (const k of Object.keys(sum) as (keyof Nutrients)[]) sum[k] += (food.n[k] * w) / total;
+  }
+  const f = (src.factor ?? 1) * (ing.unit === 'ml' ? (ing.density ?? 1) : 1);
+  const n = round({ kcal: sum.kcal * f, protein: sum.protein * f, carbs: sum.carbs * f, fat: sum.fat * f });
+  if (JSON.stringify(n) !== JSON.stringify(ing.nutrition)) {
+    changed++;
+    console.log(`${ing.id.padEnd(28)} ${JSON.stringify(ing.nutrition)} -> ${JSON.stringify(n)}  (${parts.map(([id]) => usda.get(id)!.description).join(' + ')})`);
+    ing.nutrition = n;
+  }
+}
+if (!check) writeFileSync(FILE, `[\n${ingredients.map((i) => `  ${JSON.stringify(i)}`).join(',\n')}\n]\n`);
+console.log(`${changed} ingredient${changed === 1 ? '' : 's'} ${check ? 'differ' : 'updated'}.`);
