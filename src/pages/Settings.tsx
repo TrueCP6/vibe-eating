@@ -27,7 +27,7 @@ export default function SettingsPage() {
   const importData = async (f: File) => {
     try {
       const data = JSON.parse(await f.text());
-      if (!Array.isArray(data.recipes)) throw new Error('not a backup file');
+      if (!data || data.version !== 1) throw new Error('not a backup file');
       replaceState(data);
       alert('Imported.');
     } catch (e) {
@@ -142,7 +142,7 @@ export default function SettingsPage() {
 
       <section className="card">
         <h2>Your data</h2>
-        <p className="muted small">Recipes, plan and settings are stored on this device. Export a backup to move them to another device.</p>
+        <p className="muted small">Your plan, pinned products and settings are stored on this device. Export a backup to move them to another device.</p>
         <div className="row">
           <button className="btn ghost" onClick={exportData}>
             Export backup
@@ -151,7 +151,7 @@ export default function SettingsPage() {
             Import backup
           </button>
           <input ref={file} type="file" accept="application/json" hidden onChange={(e) => e.target.files?.[0] && importData(e.target.files[0])} />
-          <button className="link danger push-right" onClick={() => confirm('Reset everything to the starter recipes?') && resetState()}>
+          <button className="link danger push-right" onClick={() => confirm('Reset your plan, pins and settings?') && resetState()}>
             Reset
           </button>
         </div>

@@ -1,0 +1,32 @@
+# Recipes
+
+One YAML file per recipe; the file name (without `.yaml`) is the recipe id. Recipes are only added or changed by committing here. The app can't edit them.
+
+```yaml
+name: Baharat chicken with chickpeas
+servings: 4
+tags: [dinner]
+ingredients:
+  # `use` is what the recipe calls for. `substitutes` are fallbacks, best first.
+  - use: { ingredient: chinese-cooking-wine, amount: 2, unit: tbsp }
+    substitutes:
+      - { ingredient: dry-sherry, amount: 2, unit: tbsp }
+      - { ingredient: mirin, amount: 1, unit: tbsp }
+  # A substitution can be several ingredients used together (a list):
+  - use: { ingredient: baharat, amount: 2, unit: tsp }
+    substitutes:
+      - - { ingredient: ground-cumin, amount: 1, unit: tsp }
+        - { ingredient: ground-coriander, amount: 0.5, unit: tsp }
+        - { ingredient: paprika, amount: 0.5, unit: tsp }
+    note: optional note shown with the ingredient
+instructions:
+  - Step one.
+  - Step two.
+notes: optional free text
+```
+
+- `ingredient` must be an id in `data/ingredients.json` (that's what gets price-scraped), including every substitute.
+- `unit`: `g`, `kg`, `ml`, `l`, `tsp`, `tbsp`, `cup` (250 ml) or `ea` (items).
+- `use` may also be a list, if the recipe's first choice is itself a combination.
+- When pricing at a store, the app uses the first option (`use`, then each substitute in order) that the store has.
+- `npm test` checks every recipe parses and only references known ingredients and units.

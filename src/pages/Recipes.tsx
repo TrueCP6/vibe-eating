@@ -1,14 +1,14 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { cheapestStore, costLines, storeTotals } from '../../shared/pricing';
+import { cheapestStore, costRecipe } from '../../shared/pricing';
 import { STORE_NAMES } from '../../shared/types';
 import { Empty } from '../components';
-import { dietClashes, INGREDIENT_MAP, usePriceOptions, usePrices } from '../lib/data';
+import { dietClashes, INGREDIENT_MAP, RECIPES, usePriceOptions, usePrices } from '../lib/data';
 import { rand } from '../lib/format';
 import { useAppState } from '../lib/store';
 
 export default function RecipesPage() {
-  const { recipes, settings } = useAppState();
+  const { settings } = useAppState();
   const { prices } = usePrices();
   const opts = usePriceOptions();
   const [q, setQ] = useState('');
@@ -16,15 +16,15 @@ export default function RecipesPage() {
 
   const rows = useMemo(
     () =>
-      recipes.map((r) => {
-        const totals = storeTotals(costLines(r.lines, INGREDIENT_MAP, prices, opts));
-        const complete = Object.fromEntries(totals.filter((t) => !t.missing.length).map((t) => [t.store, t.total]));
-        const best = cheapestStore(complete) ?? cheapestStore(Object.fromEntries(totals.map((t) => [t.store, t.total])));
-        const bestTotal = totals.find((t) => t.store === best);
-        const clashes = dietClashes(r.lines.map((l) => l.ingredientId), settings.avoidTags, settings.avoidIngredients);
-        return { r, best, perServing: bestTotal ? bestTotal.total / r.servings : undefined, clashes };
+      RECIPES.map((r) => {
+        const costs = costRecipe(r, INGREDIENT_MAP, prices, opts);
+        const complete = Object.fromEntries(costs.filter((c) => !c.missing.length).map((c) => [c.store, c.total]));
+        const best = cheapestStore(complete);
+        const total = costs.find((c) => c.store === best)?.total;
+        const ids = r.ingredients.map((i) => i.options[0].map((c) => c.ingredient)).flat();
+        return { r, best, perServing: total !== undefined ? total / r.servings : undefined, clashes: dietClashes(ids, settings.avoidTags, settings.avoidIngredients) };
       }),
-    [recipes, prices, opts, settings],
+    [prices, opts, settings],
   );
 
   const shown = rows
@@ -35,12 +35,7 @@ export default function RecipesPage() {
 
   return (
     <div className="page">
-      <div className="page-head">
-        <h1>Recipes</h1>
-        <Link className="btn" to="/recipes/new">
-          New recipe
-        </Link>
-      </div>
+      <h1>Recipes</h1>
       <div className="row">
         <input type="search" placeholder="Search recipes or tags" value={q} onChange={(e) => setQ(e.target.value)} />
       </div>
@@ -50,7 +45,7 @@ export default function RecipesPage() {
           Hide {hidden} recipe{hidden === 1 ? '' : 's'} that clash with my diet settings
         </label>
       )}
-      {shown.length === 0 && <Empty>No recipes yet.</Empty>}
+      {shown.length === 0 && <Empty>No recipes. Add YAML files to data/recipes/.</Empty>}
       <ul className="recipe-grid">
         {shown.map(({ r, best, perServing, clashes }) => (
           <li key={r.id}>
@@ -65,7 +60,7 @@ export default function RecipesPage() {
               </div>
               <div className="recipe-cost">
                 <strong>{rand(perServing)}</strong>
-                <span className="muted small"> / serving{best ? ` at ${STORE_NAMES[best]}` : ''}</span>
+                <span className="muted small"> / serving{best ? ` at ${STORE_NAMES[best]}` : ' (no store has everything)'}</span>
               </div>
               {clashes.length > 0 && <div className="warn small">Contains: {clashes.join(', ')}</div>}
             </Link>

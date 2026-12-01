@@ -1,49 +1,45 @@
 import { useMemo, useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
-import { cheapestStore, costLines, pickProduct, storeTotals } from '../../shared/pricing';
+import { useNavigate, useParams } from 'react-router-dom';
+import { cheapestStore, costRecipe } from '../../shared/pricing';
+import type { Component } from '../../shared/recipes';
 import { STORE_NAMES, STORES } from '../../shared/types';
 import { RECIPE_UNITS } from '../../shared/units';
 import { Empty, StoreTotals } from '../components';
-import { dietClashes, INGREDIENT_MAP, usePriceOptions, usePrices } from '../lib/data';
+import { dietClashes, INGREDIENT_MAP, RECIPE_MAP, usePriceOptions, usePrices } from '../lib/data';
 import { rand } from '../lib/format';
 import { setState, useAppState } from '../lib/store';
+
+const fmt = (c: Component, scale: number) =>
+  `${+(c.amount * scale).toFixed(2)} ${RECIPE_UNITS[c.unit]?.label ?? c.unit} ${INGREDIENT_MAP.get(c.ingredient)?.name ?? c.ingredient}${c.note ? ` (${c.note})` : ''}`;
 
 export default function RecipeDetail() {
   const { id } = useParams();
   const nav = useNavigate();
-  const { recipes, settings } = useAppState();
+  const { settings } = useAppState();
   const { prices } = usePrices();
   const opts = usePriceOptions();
-  const recipe = recipes.find((r) => r.id === id);
+  const recipe = id ? RECIPE_MAP.get(id) : undefined;
   const [servings, setServings] = useState(recipe?.servings ?? 1);
-
-  const costs = useMemo(
-    () => (recipe ? costLines(recipe.lines, INGREDIENT_MAP, prices, opts, servings / recipe.servings) : []),
-    [recipe, prices, opts, servings],
-  );
+  const costs = useMemo(() => (recipe ? costRecipe(recipe, INGREDIENT_MAP, prices, opts, servings) : []), [recipe, prices, opts, servings]);
   if (!recipe) return <Empty>Recipe not found.</Empty>;
 
-  const totals = storeTotals(costs);
-  const clashes = dietClashes(recipe.lines.map((l) => l.ingredientId), settings.avoidTags, settings.avoidIngredients);
+  const scale = servings / recipe.servings;
+  const ids = recipe.ingredients.flatMap((i) => i.options[0].map((c) => c.ingredient));
+  const clashes = dietClashes(ids, settings.avoidTags, settings.avoidIngredients);
 
   return (
     <div className="page">
       <div className="page-head">
         <h1>{recipe.name}</h1>
-        <div className="row">
-          <Link className="btn ghost" to={`/recipes/${recipe.id}/edit`}>
-            Edit
-          </Link>
-          <button
-            className="btn"
-            onClick={() => {
-              setState((s) => ({ ...s, plan: [...s.plan, { recipeId: recipe.id, servings }] }));
-              nav('/plan');
-            }}
-          >
-            Add to plan
-          </button>
-        </div>
+        <button
+          className="btn"
+          onClick={() => {
+            setState((s) => ({ ...s, plan: [...s.plan, { recipeId: recipe.id, servings }] }));
+            nav('/plan');
+          }}
+        >
+          Add to plan
+        </button>
       </div>
       {clashes.length > 0 && <p className="warn">Clashes with your diet settings: {clashes.join(', ')}</p>}
       <div className="row">
@@ -57,9 +53,12 @@ export default function RecipeDetail() {
 
       <h2>Cost of ingredients used</h2>
       <StoreTotals
-        totals={Object.fromEntries(totals.filter((t) => t.missing.length < costs.length).map((t) => [t.store, t.total]))}
-        missing={Object.fromEntries(totals.map((t) => [t.store, t.missing.length]))}
-        note={(s) => <div className="muted small">{rand((totals.find((t) => t.store === s)?.total ?? 0) / servings)} / serving</div>}
+        totals={Object.fromEntries(costs.filter((c) => c.missing.length < recipe.ingredients.length).map((c) => [c.store, c.total]))}
+        missing={Object.fromEntries(costs.map((c) => [c.store, c.missing.length]))}
+        note={(s) => {
+          const c = costs.find((x) => x.store === s)!;
+          return c.substituted ? <div className="muted small">{c.substituted} substitution{c.substituted === 1 ? '' : 's'}</div> : null;
+        }}
       />
 
       <div className="table-wrap">
@@ -75,23 +74,25 @@ export default function RecipeDetail() {
             </tr>
           </thead>
           <tbody>
-            {costs.map((c, i) => {
-              const best = cheapestStore(c.used);
-              const u = RECIPE_UNITS[c.line.unit];
+            {recipe.ingredients.map((item, i) => {
+              const best = cheapestStore(Object.fromEntries(costs.map((c) => [c.store, c.items[i]?.cost])));
               return (
                 <tr key={i}>
                   <td>
-                    <div>{c.ingredient?.name ?? `Unknown: ${c.line.ingredientId}`}</div>
-                    <div className="muted small">
-                      {+(c.line.amount * (servings / recipe.servings)).toFixed(2)} {u?.label ?? c.line.unit}
-                      {c.line.note ? ` · ${c.line.note}` : ''}
-                    </div>
+                    <div>{item.options[0].map((c) => fmt(c, scale)).join(' + ')}</div>
+                    {item.options.slice(1).map((opt, o) => (
+                      <div key={o} className="muted small">
+                        sub {o + 1}: {opt.map((c) => fmt(c, scale)).join(' + ')}
+                      </div>
+                    ))}
+                    {item.note && <div className="muted small">{item.note}</div>}
                   </td>
-                  {STORES.map((s) => {
-                    const pick = c.ingredient ? pickProduct(prices, c.ingredient, s, opts) : undefined;
+                  {costs.map((c) => {
+                    const r = c.items[i];
                     return (
-                      <td key={s} className={`num ${best === s ? 'best-cell' : ''}`} title={pick?.product.name}>
-                        {rand(c.used[s])}
+                      <td key={c.store} className={`num ${best === c.store ? 'best-cell' : ''}`} title={r?.components.map((x) => x.pick.product.name).join(', ')}>
+                        {rand(r?.cost)}
+                        {r && r.optionIndex > 0 && <div className="small warn-text">sub {r.optionIndex}</div>}
                       </td>
                     );
                   })}
@@ -102,12 +103,13 @@ export default function RecipeDetail() {
         </table>
       </div>
 
-      {recipe.method && (
-        <>
-          <h2>Method</h2>
-          <p className="method">{recipe.method}</p>
-        </>
-      )}
+      <h2>Instructions</h2>
+      <ol className="method">
+        {recipe.instructions.map((s, i) => (
+          <li key={i}>{s}</li>
+        ))}
+      </ol>
+      {recipe.notes && <p className="muted">{recipe.notes}</p>}
     </div>
   );
 }

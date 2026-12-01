@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-01T10:31:17.625Z",
+ "generatedAt": "2026-12-01T10:46:28.521Z",
  "stores": {
   "pnp": {
    "ok": true,
-   "scrapedAt": "2026-12-01T10:32:51.255Z",
-   "products": 339
+   "scrapedAt": "2026-12-01T10:46:43.482Z",
+   "products": 40
   },
   "woolworths": {
    "ok": true,
-   "scrapedAt": "2026-12-01T10:35:22.300Z",
-   "products": 352
+   "scrapedAt": "2026-12-01T10:47:40.266Z",
+   "products": 47
   }
  },
  "ingredients": {
@@ -8860,6 +8860,1122 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-6001009035929",
      "image": "https://assets.woolworthsstatic.co.za/Organic-Crunchy-Peanut-Butter-500-g-6001009035929.jpg?V=0fa@&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA0LTA5LzYwMDEwMDkwMzU5MjlfaGVyby5qcGcifQ&&w=310&q=85"
+    }
+   ]
+  },
+  "baharat": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000989891_EA",
+     "name": "Grants Large Bahamas Deluxe Square Dog Bed",
+     "brand": "EDWARD SNELL & CO LTD",
+     "price": 329.99,
+     "url": "https://www.pnp.co.za/grants-large-bahamas-deluxe-square-dog-bed/p/000000000000989891_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2e/hfb/12036825579550/silo-product-image-v2-15May2025-180026-6009710213100-Straight_on-319512-10_400Wx400H"
+    }
+   ],
+   "woolworths": []
+  },
+  "ground-cumin": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000980067_EA",
+     "name": "Pnp Ground Cumin Bottle 41g",
+     "brand": "PICK N PAY",
+     "price": 29.99,
+     "size": {
+      "qty": 41,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/pnp-ground-cumin-bottle-41g/p/000000000000980067_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h52/hab/11704152653854/silo-product-image-v2-12Apr2025-180127-6009242002388-Straight_on-311485-942_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000260541_EA",
+     "name": "HQ Foods Cumin Pure Ground 50g",
+     "brand": "HQ FOODS CC",
+     "price": 16.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/hq-foods-cumin-pure-ground-50g/p/000000000000260541_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf8/hb8/33232476733470/silo-product-image-v2-21Jan2026-180041-6001475069473-Straight_on-398070-512_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000134900_EA",
+     "name": "Robertsons Ground Cumin Spice 39g",
+     "brand": "UNILEVER S.A.",
+     "price": 47.99,
+     "size": {
+      "qty": 39,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/robertsons-ground-cumin-spice-39g/p/000000000000134900_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h7f/h5b/10868350713886/silo-product-image-v2-08Jun2022-180220-6001087303637-Straight_on-41504-37492_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000148274_EA",
+     "name": "PnP Ground Cinnamon Refill 55g",
+     "brand": "PICK N PAY",
+     "price": 17.99,
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/pnp-ground-cinnamon-refill-55g/p/000000000000148274_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hae/h97/11596576686110/silo-product-image-v2-05Mar2025-180123-6009218008048-Straight_on-295511-744_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000175944_EA",
+     "name": "Robertsons Ground Coriander Spice 38g",
+     "brand": "UNILEVER S.A.",
+     "price": 34.99,
+     "size": {
+      "qty": 38,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/robertsons-ground-coriander-spice-38g/p/000000000000175944_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb1/hf6/10868272988190/silo-product-image-v2-08Jun2022-180214-6001038223151-Straight_on-40361-37347_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000149058_EA",
+     "name": "Spice Mecca Coriander Powder 100g",
+     "brand": "SPICE MECCA CC",
+     "price": 29.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/spice-mecca-coriander-powder-100g/p/000000000000149058_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd7/hb3/28366858780702/silo-product-image-v2-05Nov2025-180104-6007857000379-Straight_on-369286-1260_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000999168_EA",
+     "name": "Spice Mecca Cumin Seeds Bottle 35g",
+     "brand": "SPICE MECCA CC",
+     "price": 35.99,
+     "size": {
+      "qty": 35,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/spice-mecca-cumin-seeds-bottle-35g/p/000000000000999168_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb3/he4/14176581124126/silo-product-image-v2-05Aug2025-180106-6007857041907-Straight_on-339550-46_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000180860_EA",
+     "name": "Spice Mecca Jeera Whole 50g",
+     "brand": "SPICE MECCA CC",
+     "price": 34.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/spice-mecca-jeera-whole-50g/p/000000000000180860_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6a/hb9/28366149287966/silo-product-image-v2-05Nov2025-180038-6007857004216-Straight_on-369308-1125_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000979828_EA",
+     "name": "PnP Coriander Bottle 43g",
+     "brand": "PICK N PAY",
+     "price": 24.99,
+     "size": {
+      "qty": 43,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/pnp-coriander-bottle-43g/p/000000000000979828_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb1/h11/32608924499998/silo-product-image-v2-10Jan2026-180056-6009242002197-Straight_on-394735-2213_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000124857_EA",
+     "name": "Spice Mecca Dhania Whole 50g",
+     "brand": "SPICE MECCA CC",
+     "price": 29.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/spice-mecca-dhania-whole-50g/p/000000000000124857_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9a/h1e/28366150729758/silo-product-image-v2-05Nov2025-180038-6007857003141-Straight_on-369304-1124_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000258123_EA",
+     "name": "PnP Ground Turmeric Refill 57g",
+     "brand": "PICK N PAY",
+     "price": 19.99,
+     "size": {
+      "qty": 57,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/pnp-ground-turmeric-refill-57g/p/000000000000258123_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h58/hc2/11576940363806/silo-product-image-v2-12Feb2025-180105-6001007096359-Straight_on-290808-1946_400Wx400H"
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20169794",
+     "name": "Ground Cumin 50 g",
+     "price": 39.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20169794",
+     "image": "https://assets.woolworthsstatic.co.za/Ground-Cumin-50-g-20169794.jpg?V=D84S&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTA2LzIwMTY5Nzk0X2hlcm8uanBnIn0&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173963215",
+     "name": "Ground Cumin Refill 50 g",
+     "price": 34.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173963215",
+     "image": "https://assets.woolworthsstatic.co.za/Ground-Cumin-Refill-50-g-6009173963215.jpg?V=E8yd&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA4LzYwMDkxNzM5NjMyMTVfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "20167011",
+     "name": "Ground Coriander  40 g",
+     "price": 34.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20167011",
+     "image": "https://assets.woolworthsstatic.co.za/Ground-Coriander-40-g-20167011.jpg?V=VVxX&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTA3LzIwMTY3MDExX2hlcm8uanBnIn0&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6008000449779",
+     "name": "Organic Cumin 40 g",
+     "price": 45.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6008000449779",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Cumin-40-g-6008000449779.jpg?V=iWbv&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTI5LzYwMDgwMDA0NDk3NzlfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009214607344",
+     "name": "Finely Ground Cinnamon 30 g",
+     "price": 34.99,
+     "size": {
+      "qty": 30,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009214607344",
+     "image": "https://assets.woolworthsstatic.co.za/Finely-Ground-Cinnamon-30-g-6009214607344.jpg?V=YPdM&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA3LTE4LzYwMDkyMTQ2MDczNDRfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173963192",
+     "name": "Turmeric Refill 55 g",
+     "price": 29.99,
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173963192",
+     "image": "https://assets.woolworthsstatic.co.za/Turmeric-Refill-55-g-6009173963192.jpg?V=cPEq&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA3LzYwMDkxNzM5NjMxOTJfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "20167004",
+     "name": "Turmeric 55 g",
+     "price": 39.99,
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20167004",
+     "image": "https://assets.woolworthsstatic.co.za/Turmeric-55-g-20167004.jpg?V=gJL7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTA2LzIwMTY3MDA0X2hlcm8uanBnIn0&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6008000453653",
+     "name": "Organic Ground Coriander 40 g",
+     "price": 35.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6008000453653",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Ground-Coriander-40-g-6008000453653.jpg?V=yUvk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTI5LzYwMDgwMDA0NTM2NTNfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009214607368",
+     "name": "Finely Ground Cinnamon Refill 30 g",
+     "price": 29.99,
+     "size": {
+      "qty": 30,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009214607368",
+     "image": "https://assets.woolworthsstatic.co.za/Finely-Ground-Cinnamon-Refill-30-g-6009214607368.jpg?V=GuiW&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA3LTE4LzYwMDkyMTQ2MDczNjhfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6008000449748",
+     "name": "Organic Ceylon Cinnamon 30 g",
+     "price": 39.99,
+     "size": {
+      "qty": 30,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6008000449748",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Ceylon-Cinnamon-30-g-6008000449748.jpg?V=5cb3&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTI5LzYwMDgwMDA0NDk3NDhfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182324441",
+     "name": "Garlic Powder 55 g",
+     "price": 36.99,
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182324441",
+     "image": "https://assets.woolworthsstatic.co.za/Garlic-Powder-55-g-6009182324441.jpg?V=PFgf&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTAyLTI2LzYwMDkxODIzMjQ0NDFfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009000106525",
+     "name": "Cumin Seeds 40 g",
+     "price": 43.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009000106525",
+     "image": "https://assets.woolworthsstatic.co.za/Cumin-Seeds-40-g-6009000106525.jpg?V=1zKf&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTIxLzYwMDkwMDAxMDY1MjVfaGVyby5qcGcifQ&&w=310&q=85"
+    }
+   ]
+  },
+  "ground-coriander": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000979828_EA",
+     "name": "PnP Coriander Bottle 43g",
+     "brand": "PICK N PAY",
+     "price": 24.99,
+     "size": {
+      "qty": 43,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/pnp-coriander-bottle-43g/p/000000000000979828_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb1/h11/32608924499998/silo-product-image-v2-10Jan2026-180056-6009242002197-Straight_on-394735-2213_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000175944_EA",
+     "name": "Robertsons Ground Coriander Spice 38g",
+     "brand": "UNILEVER S.A.",
+     "price": 34.99,
+     "size": {
+      "qty": 38,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/robertsons-ground-coriander-spice-38g/p/000000000000175944_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb1/hf6/10868272988190/silo-product-image-v2-08Jun2022-180214-6001038223151-Straight_on-40361-37347_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000149058_EA",
+     "name": "Spice Mecca Coriander Powder 100g",
+     "brand": "SPICE MECCA CC",
+     "price": 29.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/spice-mecca-coriander-powder-100g/p/000000000000149058_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd7/hb3/28366858780702/silo-product-image-v2-05Nov2025-180104-6007857000379-Straight_on-369286-1260_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000980067_EA",
+     "name": "Pnp Ground Cumin Bottle 41g",
+     "brand": "PICK N PAY",
+     "price": 29.99,
+     "size": {
+      "qty": 41,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/pnp-ground-cumin-bottle-41g/p/000000000000980067_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h52/hab/11704152653854/silo-product-image-v2-12Apr2025-180127-6009242002388-Straight_on-311485-942_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000673033_EA",
+     "name": "PnP Let's Cook Coriander 20g",
+     "brand": "PICK N PAY",
+     "price": 14.99,
+     "size": {
+      "qty": 20,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Salad-%26-Herbs/Fresh-Herbs/pnp-let-s-cook-coriander-20g/p/000000000000673033_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he7/hd0/67616845824030/silo-product-image-v2-18Aug2026-060036-6001007302252-Straight_on-459128-820_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000260541_EA",
+     "name": "HQ Foods Cumin Pure Ground 50g",
+     "brand": "HQ FOODS CC",
+     "price": 16.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/hq-foods-cumin-pure-ground-50g/p/000000000000260541_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf8/hb8/33232476733470/silo-product-image-v2-21Jan2026-180041-6001475069473-Straight_on-398070-512_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000124857_EA",
+     "name": "Spice Mecca Dhania Whole 50g",
+     "brand": "SPICE MECCA CC",
+     "price": 29.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/spice-mecca-dhania-whole-50g/p/000000000000124857_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9a/h1e/28366150729758/silo-product-image-v2-05Nov2025-180038-6007857003141-Straight_on-369304-1124_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000673022_EA",
+     "name": "PnP Coriander 80g",
+     "brand": "PICK N PAY",
+     "price": 27.99,
+     "size": {
+      "qty": 80,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Salad-%26-Herbs/Fresh-Herbs/pnp-coriander-80g/p/000000000000673022_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3a/h8b/10771201425438/silo-product-image-v2-15Mar2022-180250-6001007302139-Straight_on-7822-18738_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000134900_EA",
+     "name": "Robertsons Ground Cumin Spice 39g",
+     "brand": "UNILEVER S.A.",
+     "price": 47.99,
+     "size": {
+      "qty": 39,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/robertsons-ground-cumin-spice-39g/p/000000000000134900_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h7f/h5b/10868350713886/silo-product-image-v2-08Jun2022-180220-6001087303637-Straight_on-41504-37492_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000180860_EA",
+     "name": "Spice Mecca Jeera Whole 50g",
+     "brand": "SPICE MECCA CC",
+     "price": 34.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/spice-mecca-jeera-whole-50g/p/000000000000180860_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6a/hb9/28366149287966/silo-product-image-v2-05Nov2025-180038-6007857004216-Straight_on-369308-1125_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000999172_EA",
+     "name": "Spice Mecca Coriander Powder Dhania Bottle 100ml",
+     "brand": "SPICE MECCA CC",
+     "price": 31.99,
+     "size": {
+      "qty": 100,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/spice-mecca-coriander-powder-dhania-bottle-100ml/p/000000000000999172_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9a/ha3/14176600162334/silo-product-image-v2-05Aug2025-180106-6007857041587-Straight_on-339534-33_400Wx400H"
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20167011",
+     "name": "Ground Coriander  40 g",
+     "price": 34.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20167011",
+     "image": "https://assets.woolworthsstatic.co.za/Ground-Coriander-40-g-20167011.jpg?V=VVxX&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTA3LzIwMTY3MDExX2hlcm8uanBnIn0&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6008000453653",
+     "name": "Organic Ground Coriander 40 g",
+     "price": 35.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6008000453653",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Ground-Coriander-40-g-6008000453653.jpg?V=yUvk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTI5LzYwMDgwMDA0NTM2NTNfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173963215",
+     "name": "Ground Cumin Refill 50 g",
+     "price": 34.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173963215",
+     "image": "https://assets.woolworthsstatic.co.za/Ground-Cumin-Refill-50-g-6009173963215.jpg?V=E8yd&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA4LzYwMDkxNzM5NjMyMTVfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "20169794",
+     "name": "Ground Cumin 50 g",
+     "price": 39.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20169794",
+     "image": "https://assets.woolworthsstatic.co.za/Ground-Cumin-50-g-20169794.jpg?V=D84S&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTA2LzIwMTY5Nzk0X2hlcm8uanBnIn0&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6008000449779",
+     "name": "Organic Cumin 40 g",
+     "price": 45.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6008000449779",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Cumin-40-g-6008000449779.jpg?V=iWbv&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTI5LzYwMDgwMDA0NDk3NzlfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "20099268",
+     "name": "Fresh Coriander 30 g",
+     "price": 15.99,
+     "size": {
+      "qty": 30,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20099268",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Coriander-30-g-20099268.jpg?V=wW3@&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA2LTE5LzIwMDk5MjY4X2hlcm8uanBnIn0&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "20167004",
+     "name": "Turmeric 55 g",
+     "price": 39.99,
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20167004",
+     "image": "https://assets.woolworthsstatic.co.za/Turmeric-55-g-20167004.jpg?V=gJL7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTA2LzIwMTY3MDA0X2hlcm8uanBnIn0&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182324441",
+     "name": "Garlic Powder 55 g",
+     "price": 36.99,
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182324441",
+     "image": "https://assets.woolworthsstatic.co.za/Garlic-Powder-55-g-6009182324441.jpg?V=PFgf&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTAyLTI2LzYwMDkxODIzMjQ0NDFfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182324199",
+     "name": "Onion Powder 40 g",
+     "price": 36.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182324199",
+     "image": "https://assets.woolworthsstatic.co.za/Onion-Powder-40-g-6009182324199.jpg?V=EvJo&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTA2LzYwMDkxODIzMjQxOTlfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009175048316",
+     "name": "Ground Allspice 55 g",
+     "price": 59.99,
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009175048316",
+     "image": "https://assets.woolworthsstatic.co.za/Ground-Allspice-55-g-6009175048316.jpg?V=N9CU&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTA2LzYwMDkxNzUwNDgzMTZfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009000106518",
+     "name": "Coriander Seeds 25 g",
+     "price": 34.99,
+     "size": {
+      "qty": 25,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009000106518",
+     "image": "https://assets.woolworthsstatic.co.za/Coriander-Seeds-25-g-6009000106518.jpg?V=jVrU&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTAyLTI2LzYwMDkwMDAxMDY1MThfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "20192815",
+     "name": "Fresh Coriander 80 g",
+     "price": 28.99,
+     "size": {
+      "qty": 80,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20192815",
+     "image": "https://assets.woolworthsstatic.co.za/Fresh-Coriander-80-g-20192815.jpg?V=B9M3&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA2LTE5LzIwMTkyODE1X2hlcm8uanBnIn0&&w=310&q=85"
+    }
+   ]
+  },
+  "paprika": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000212100_EA",
+     "name": "Robertsons Paprika Spice Refill 55g",
+     "brand": "UNILEVER S.A.",
+     "price": 19.99,
+     "promo": "2 For R25.00",
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/robertsons-paprika-spice-refill-55g/p/000000000000212100_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h6c/h82/10869321433118/silo-product-image-v2-08Jun2022-180356-6001038284503-Straight_on-40596-39625_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000830760_EA",
+     "name": "Hinds Paprika Spice 55g",
+     "brand": "RHODES",
+     "price": 17.99,
+     "promo": "2 For R30.00",
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/hinds-paprika-spice-55g/p/000000000000830760_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb4/h53/81153210712094/silo-product-image-v2-07Oct2026-060026-6001010429311-Straight_on-472012-81_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000126954_EA",
+     "name": "Robertsons Paprika Spice 44g",
+     "brand": "UNILEVER S.A.",
+     "price": 34.99,
+     "size": {
+      "qty": 44,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/robertsons-paprika-spice-44g/p/000000000000126954_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h35/h40/11291238367262/silo-product-image-v2-25Oct2023-180221-6001038225551-Straight_on-185938-808_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000104346_EA",
+     "name": "PnP Paprika Refill 55g",
+     "brand": "PICK N PAY",
+     "price": 17.99,
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/pnp-paprika-refill-55g/p/000000000000104346_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2a/h5c/11576942788638/silo-product-image-v2-12Feb2025-180106-6001007096342-Straight_on-290804-1955_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000979831_EA",
+     "name": "PnP Paprika Bottle 52g",
+     "brand": "PICK N PAY",
+     "price": 24.99,
+     "size": {
+      "qty": 52,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/pnp-paprika-bottle-52g/p/000000000000979831_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8d/hed/32608578928670/silo-product-image-v2-10Jan2026-180054-6009242002265-Straight_on-394743-2294_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001041158_EA",
+     "name": "Hinds Paprika Spice 100g",
+     "brand": "RHODES",
+     "price": 24.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/hinds-paprika-spice-100g/p/000000000001041158_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h42/h1b/81649103142942/silo-product-image-v2-13Oct2026-060051-6001010001982-Straight_on-474102-640_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000838429_EA",
+     "name": "Qualifresh Paprika Refill 40g",
+     "brand": "MOR NAP ENTERPRISES CC",
+     "price": 15.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/qualifresh-paprika-refill-40g/p/000000000000838429_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h31/hee/29164811649054/silo-product-image-v2-19Nov2025-180020-6004401001585-Straight_on-376646-573_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000679858_EA",
+     "name": "Cape Herb & Spice Smoked Paprika 50g",
+     "brand": "CAPE HERB AND SPICE",
+     "price": 41.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/cape-herb-spice-smoked-paprika-50g/p/000000000000679858_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h54/h50/79174422921246/silo-product-image-v2-17Sep2026-060039-6006507005832-Straight_on-467057-533_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000110408_EA",
+     "name": "Spice Mecca Paprika 100g",
+     "brand": "SPICE MECCA CC",
+     "price": 36.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/spice-mecca-paprika-100g/p/000000000000110408_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h94/h81/28366775615518/silo-product-image-v2-05Nov2025-180052-6007857005671-Straight_on-369600-1254_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000855871_EA",
+     "name": "Nando's Mozambican Paprika Peri Peri Sauce 250g",
+     "brand": "NANDO'S",
+     "price": 52.99,
+     "promo": "R42.99",
+     "promoPrice": 42.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Sauces/Hot-Sauces/nando-s-mozambican-paprika-peri-peri-sauce-250g/p/000000000000855871_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h29/h9f/34493861986334/silo-product-image-v2-07Feb2026-180026-6003770010310-Straight_on-400747-202_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000999175_EA",
+     "name": "Spice Mecca Paprika Powder Bottle 100ml",
+     "brand": "SPICE MECCA CC",
+     "price": 31.99,
+     "size": {
+      "qty": 100,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/spice-mecca-paprika-powder-bottle-100ml/p/000000000000999175_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hce/hd7/14176386023454/silo-product-image-v2-05Aug2025-180058-6007857041518-Straight_on-339522-2_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000770702_EA",
+     "name": "PnP Smokey Paprika Flavoured Pork Sausage 400g",
+     "brand": "PICK N PAY",
+     "price": 49.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Boerewors-%26-Sausage/pnp-smokey-paprika-flavoured-pork-sausage-400g/p/000000000000770702_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h73/h9e/85494356541470/silo-product-image-v2-19Nov2026-060049-6001000009905-Straight_on-485050-239_400Wx400H"
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20166977",
+     "name": "Paprika 45 g",
+     "price": 39.99,
+     "size": {
+      "qty": 45,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20166977",
+     "image": "https://assets.woolworthsstatic.co.za/Paprika-45-g-20166977.jpg?V=Z6EH&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTAyLTI2LzIwMTY2OTc3X2hlcm8uanBnIn0&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173963178",
+     "name": "Paprika Refill 45 g",
+     "price": 29.99,
+     "size": {
+      "qty": 45,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173963178",
+     "image": "https://assets.woolworthsstatic.co.za/Paprika-Refill-45-g-6009173963178.jpg?V=F@gW&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA3LzYwMDkxNzM5NjMxNzhfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6001009013989",
+     "name": "Spanish Smoked Paprika 45 g",
+     "price": 42.99,
+     "size": {
+      "qty": 45,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001009013989",
+     "image": "https://assets.woolworthsstatic.co.za/Spanish-Smoked-Paprika-45-g-6001009013989.jpg?V=f6OA&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA1LTA2LzYwMDEwMDkwMTM5ODlfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223320937",
+     "name": "Spanish Smoked Paprika Refill 45 g",
+     "price": 29.99,
+     "size": {
+      "qty": 45,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223320937",
+     "image": "https://assets.woolworthsstatic.co.za/Spanish-Smoked-Paprika-Refill-45-g-6009223320937.jpg?V=cyA6&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA1LTE4LzYwMDkyMjMzMjA5MzdfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6008000449731",
+     "name": "Organic Paprika 45 g",
+     "price": 45.99,
+     "size": {
+      "qty": 45,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6008000449731",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Paprika-45-g-6008000449731.jpg?V=Y1qp&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTI5LzYwMDgwMDA0NDk3MzFfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "2578410000005",
+     "name": "Free Range Smoked Paprika & Coriander Chicken Steaks Avg 700 g",
+     "price": 146.99,
+     "promo": "Buy any 2 Save 20% Marinated Braai",
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2578410000005",
+     "image": "https://assets.woolworthsstatic.co.za/Free-Range-Smoked-Paprika-Coriander-Chicken-Steaks-Avg-700-g-2578410000005.jpg?V=IjMb&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTEwLTE0LzI1Nzg0MTAwMDAwMDVfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245445304",
+     "name": "Pop! Chip Smoked Paprika And Chipotle Flavoured Popped Corn Chips 85 g",
+     "price": 24.99,
+     "promo": "Buy Any 3 for R60 Pop chips",
+     "size": {
+      "qty": 85,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245445304",
+     "image": "https://assets.woolworthsstatic.co.za/Pop-Chip-Smoked-Paprika-And-Chipotle-Flavoured-Popped-Corn-Chips-85-g-6009245445304.jpg?V=743b&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA5LTIzLzYwMDkyNDU0NDUzMDRfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "2579940000008",
+     "name": "Free Range Smoked Paprika & Coriander Deboned Chicken Avg 1 kg",
+     "price": 164.99,
+     "promo": "Buy any 2 Save 20% Marinated Braai",
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2579940000008",
+     "image": "https://assets.woolworthsstatic.co.za/Free-Range-Smoked-Paprika-Coriander-Deboned-Chicken-Avg-1-kg-2579940000008.jpg?V=jFyM&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA5LTMwLzI1Nzk5NDAwMDAwMDhfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245445311",
+     "name": "Pop! Chip Smoked Paprika And Chipotle Flavoured Popped Corn Chips 28 g",
+     "price": 10.99,
+     "size": {
+      "qty": 28,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245445311",
+     "image": "https://assets.woolworthsstatic.co.za/Pop-Chip-Smoked-Paprika-And-Chipotle-Flavoured-Popped-Corn-Chips-28-g-6009245445311.jpg?V=m34j&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTEwLTAyLzYwMDkyNDU0NDUzMTFfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "2585520000009",
+     "name": "Whole Smoked Paprika & Jalapeño Mini Salami Avg 170 g",
+     "price": 108.8,
+     "size": {
+      "qty": 170,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2585520000009",
+     "image": "https://assets.woolworthsstatic.co.za/Whole-Smoked-Paprika-Jalapeno-Mini-Salami-Avg-170-g-2585520000009.jpg?V=77T$&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTI1LzI1ODU1MjAwMDAwMDlfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "2097140000005",
+     "name": "Free Range Slow Cooked Rosemary & Paprika Confit Duck Legs Avg 900 g",
+     "price": 220.99,
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2097140000005",
+     "image": "https://assets.woolworthsstatic.co.za/Free-Range-Slow-Cooked-Rosemary-Paprika-Confit-Duck-Legs-Avg-900-g-2097140000005.jpg?V=1Tmp&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEyLTA0LzIwOTcxNDAwMDAwMDVfaGVyby5qcGcifQ&&w=310&q=85"
+    }
+   ]
+  },
+  "ground-cinnamon": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000148274_EA",
+     "name": "PnP Ground Cinnamon Refill 55g",
+     "brand": "PICK N PAY",
+     "price": 17.99,
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/pnp-ground-cinnamon-refill-55g/p/000000000000148274_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hae/h97/11596576686110/silo-product-image-v2-05Mar2025-180123-6009218008048-Straight_on-295511-744_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000109348_EA",
+     "name": "Robertsons Ground Cinnamon Spice 42g",
+     "brand": "UNILEVER S.A.",
+     "price": 34.99,
+     "size": {
+      "qty": 42,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/robertsons-ground-cinnamon-spice-42g/p/000000000000109348_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h87/h6e/11291222179870/silo-product-image-v2-25Oct2023-180212-6001038222154-Straight_on-185908-780_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000979620_EA",
+     "name": "PnP Ground Cinnamon Bottle 43g",
+     "brand": "PICK N PAY",
+     "price": 24.99,
+     "size": {
+      "qty": 43,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/pnp-ground-cinnamon-bottle-43g/p/000000000000979620_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3a/h39/32608920076318/silo-product-image-v2-10Jan2026-180054-6009242002272-Straight_on-394747-2204_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000803069_EA",
+     "name": "Nature's Choice Cinnamon Powder 100g",
+     "brand": "NATURE'S CHOICE",
+     "price": 39.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/nature-s-choice-cinnamon-powder-100g/p/000000000000803069_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h54/h95/12112973168670/silo-product-image-v2-21May2025-180121-6007732026630-Straight_on-323252-225_400Wx400H"
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000248178_EA",
+     "name": "Spice Mecca Ground Cinnamon 50g",
+     "brand": "SPICE MECCA CC",
+     "price": 31.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Dry-Spices/spice-mecca-ground-cinnamon-50g/p/000000000000248178_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h43/h47/28366801240094/silo-product-image-v2-05Nov2025-180051-6007857000478-Straight_on-369584-1275_400Wx400H"
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009214607344",
+     "name": "Finely Ground Cinnamon 30 g",
+     "price": 34.99,
+     "size": {
+      "qty": 30,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009214607344",
+     "image": "https://assets.woolworthsstatic.co.za/Finely-Ground-Cinnamon-30-g-6009214607344.jpg?V=YPdM&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA3LTE4LzYwMDkyMTQ2MDczNDRfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009214607368",
+     "name": "Finely Ground Cinnamon Refill 30 g",
+     "price": 29.99,
+     "size": {
+      "qty": 30,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009214607368",
+     "image": "https://assets.woolworthsstatic.co.za/Finely-Ground-Cinnamon-Refill-30-g-6009214607368.jpg?V=GuiW&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTA3LTE4LzYwMDkyMTQ2MDczNjhfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6008000449748",
+     "name": "Organic Ceylon Cinnamon 30 g",
+     "price": 39.99,
+     "size": {
+      "qty": 30,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6008000449748",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Ceylon-Cinnamon-30-g-6008000449748.jpg?V=5cb3&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTI5LzYwMDgwMDA0NDk3NDhfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "20167011",
+     "name": "Ground Coriander  40 g",
+     "price": 34.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20167011",
+     "image": "https://assets.woolworthsstatic.co.za/Ground-Coriander-40-g-20167011.jpg?V=VVxX&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTA3LzIwMTY3MDExX2hlcm8uanBnIn0&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189549670",
+     "name": "Ground Cardamom 40 g",
+     "price": 94.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189549670",
+     "image": "https://assets.woolworthsstatic.co.za/Ground-Cardamom-40-g-6009189549670.jpg?V=Ss8g&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTA2LzYwMDkxODk1NDk2NzBfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009000106501",
+     "name": "Ginger Powder 45 g",
+     "price": 39.99,
+     "size": {
+      "qty": 45,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009000106501",
+     "image": "https://assets.woolworthsstatic.co.za/Ginger-Powder-45-g-6009000106501.jpg?V=2hwk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE5LTAyLTI2LzYwMDkwMDAxMDY1MDFfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "20169794",
+     "name": "Ground Cumin 50 g",
+     "price": 39.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20169794",
+     "image": "https://assets.woolworthsstatic.co.za/Ground-Cumin-50-g-20169794.jpg?V=D84S&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTA2LzIwMTY5Nzk0X2hlcm8uanBnIn0&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173963215",
+     "name": "Ground Cumin Refill 50 g",
+     "price": 34.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173963215",
+     "image": "https://assets.woolworthsstatic.co.za/Ground-Cumin-Refill-50-g-6009173963215.jpg?V=E8yd&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA4LzYwMDkxNzM5NjMyMTVfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182325066",
+     "name": "Thin Cinnamon Quills 15 g",
+     "price": 47.99,
+     "size": {
+      "qty": 15,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182325066",
+     "image": "https://assets.woolworthsstatic.co.za/Thin-Cinnamon-Quills-15-g-6009182325066.jpg?V=ANNE&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTEyLTE5LzYwMDkxODIzMjUwNjZfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009000106525",
+     "name": "Cumin Seeds 40 g",
+     "price": 43.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009000106525",
+     "image": "https://assets.woolworthsstatic.co.za/Cumin-Seeds-40-g-6009000106525.jpg?V=1zKf&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTIxLzYwMDkwMDAxMDY1MjVfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223344490",
+     "name": "Ground Ginger Refill 45 g",
+     "price": 32.99,
+     "size": {
+      "qty": 45,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223344490",
+     "image": "https://assets.woolworthsstatic.co.za/Ground-Ginger-Refill-45-g-6009223344490.jpg?V=tewE&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA1LTE4LzYwMDkyMjMzNDQ0OTBfaGVyby5qcGcifQ&&w=310&q=85"
+    },
+    {
+     "store": "woolworths",
+     "id": "6008000453653",
+     "name": "Organic Ground Coriander 40 g",
+     "price": 35.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6008000453653",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-Ground-Coriander-40-g-6008000453653.jpg?V=yUvk&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTI5LzYwMDgwMDA0NTM2NTNfaGVyby5qcGcifQ&&w=310&q=85"
     }
    ]
   }

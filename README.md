@@ -5,6 +5,7 @@ A personal meal planner that costs recipes against **Checkers**, **Pick n Pay** 
 - **Web + installable PWA**: open it in a browser on your computer, or "Add to Home Screen" on your phone. Works offline with the last prices.
 - **Weekly price scrape**: a GitHub Action runs every Sunday morning, searches each store for every tracked ingredient, and commits `public/data/prices.json`.
 - **Compare stores**: per-ingredient price per kg / L / item, recipe cost per store, and a weekly basket total per store (rounded up to whole packs) plus a "cheapest mix" split.
+- **Recipes live in the repo** (`data/recipes/*.yaml`, see its README): instructions plus ingredients, each with an ordered list of substitutions (a substitution can be several ingredients). Each store is priced with the best option it stocks.
 - **Your diet**: mark ingredient types or specific ingredients to avoid; clashing recipes are flagged and hidden.
 
 ## Stack
@@ -16,7 +17,7 @@ A personal meal planner that costs recipes against **Checkers**, **Pick n Pay** 
 | Shared logic | `shared/` – size parsing, unit conversion, product matching, costing (unit-tested with Vitest) |
 | Hosting / schedule | GitHub Actions (weekly scrape) + GitHub Pages (or any static host) |
 
-Recipes, plan, pinned products and settings live in the browser's local storage. Use **Settings → Export / Import backup** to move them between devices.
+Recipes are bundled from the repo at build time. Your plan, pinned products and settings live in the browser's local storage. Use **Settings → Export / Import backup** to move them between devices.
 
 ## Develop
 

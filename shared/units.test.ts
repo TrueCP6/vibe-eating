@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildBasket, pickProduct } from './pricing';
+import { pickProduct } from './pricing';
 import type { IngredientDef, PriceFile } from './types';
 import { parseSize, recipeQtyToBase } from './units';
 
@@ -51,9 +51,5 @@ describe('pricing', () => {
   it('uses promos only when asked', () => {
     expect(pickProduct(prices, milk, 'checkers', opts)?.perBase).toBeCloseTo(0.02);
     expect(pickProduct(prices, milk, 'checkers', { usePromos: true, pins: {} })?.perBase).toBeCloseTo(0.0125);
-  });
-  it('rounds basket up to whole packs', () => {
-    const basket = buildBasket([{ line: { ingredientId: 'milk', amount: 3, unit: 'l' }, scale: 1 }], new Map([['milk', milk]]), prices, opts);
-    expect(basket[0].perStore.pnp).toMatchObject({ packs: 2, cost: 60 });
   });
 });

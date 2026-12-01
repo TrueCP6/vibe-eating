@@ -1,16 +1,5 @@
 import { useSyncExternalStore } from 'react';
-import type { RecipeLine } from '../../shared/pricing';
 import type { StoreId } from '../../shared/types';
-import { SEED_RECIPES } from './seed';
-
-export interface Recipe {
-  id: string;
-  name: string;
-  servings: number;
-  tags: string[];
-  lines: RecipeLine[];
-  method: string;
-}
 
 export interface Settings {
   usePromos: boolean;
@@ -27,7 +16,6 @@ export interface PlanItem {
 
 export interface AppState {
   version: 1;
-  recipes: Recipe[];
   pins: Record<string, Partial<Record<StoreId, string>>>;
   settings: Settings;
   plan: PlanItem[];
@@ -37,7 +25,6 @@ const KEY = 'vibe-eating:v1';
 
 const initial = (): AppState => ({
   version: 1,
-  recipes: SEED_RECIPES,
   pins: {},
   settings: { usePromos: false, avoidTags: [], avoidIngredients: [] },
   plan: [],
@@ -88,4 +75,3 @@ export function useAppState(): AppState {
   );
 }
 
-export const newId = () => Math.random().toString(36).slice(2, 10);

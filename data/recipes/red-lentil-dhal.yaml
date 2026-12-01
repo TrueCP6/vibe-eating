@@ -1,0 +1,22 @@
+name: Red lentil dhal
+servings: 4
+tags: [vegan, batch-cook]
+ingredients:
+  - use: { ingredient: lentils-red, amount: 300, unit: g }
+  - use: { ingredient: onions, amount: 1, unit: ea }
+  - use: { ingredient: garlic, amount: 3, unit: ea, note: cloves }
+  - use: { ingredient: chopped-tomatoes, amount: 400, unit: g }
+    substitutes:
+      - { ingredient: tomatoes, amount: 500, unit: g }
+  - use: { ingredient: sunflower-oil, amount: 2, unit: tbsp }
+    substitutes:
+      - { ingredient: olive-oil, amount: 2, unit: tbsp }
+  - use: { ingredient: ground-cumin, amount: 1, unit: tsp }
+  - use: { ingredient: spinach, amount: 100, unit: g }
+  - use: { ingredient: lemons, amount: 0.5, unit: ea }
+  - use: { ingredient: rice-white, amount: 300, unit: g }
+instructions:
+  - Soften the onion and garlic in the oil, then add the cumin for 30 seconds.
+  - Add the lentils, tomatoes and 750 ml water; simmer 20 min until thick.
+  - Stir in the spinach and lemon juice.
+  - Serve with rice.

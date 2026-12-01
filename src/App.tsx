@@ -2,7 +2,6 @@ import { NavLink, Navigate, Route, Routes } from 'react-router-dom';
 import PlanPage from './pages/Plan';
 import PricesPage from './pages/Prices';
 import RecipeDetail from './pages/RecipeDetail';
-import RecipeEdit from './pages/RecipeEdit';
 import RecipesPage from './pages/Recipes';
 import SettingsPage from './pages/Settings';
 
@@ -31,9 +30,7 @@ export default function App() {
           <Route path="/" element={<Navigate to="/plan" replace />} />
           <Route path="/plan" element={<PlanPage />} />
           <Route path="/recipes" element={<RecipesPage />} />
-          <Route path="/recipes/new" element={<RecipeEdit />} />
           <Route path="/recipes/:id" element={<RecipeDetail />} />
-          <Route path="/recipes/:id/edit" element={<RecipeEdit />} />
           <Route path="/prices" element={<PricesPage />} />
           <Route path="/settings" element={<SettingsPage />} />
           <Route path="*" element={<Navigate to="/plan" replace />} />

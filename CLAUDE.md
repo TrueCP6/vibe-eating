@@ -13,6 +13,13 @@ Personal meal app for one user (South Africa) with unusual dietary requirements 
 - Scrape **periodically, about once a week** (not continuously) to refresh prices in the app.
 - Scraping is for personal use; the user considers it acceptable.
 
+## Recipes
+- Baked into the repo (`data/recipes/*.yaml`, format in `data/recipes/README.md`); the user adds them by committing. **No adding or editing recipes in the app.**
+- Each recipe has instructions and ingredients; ingredients link to the scraped prices.
+- Each ingredient has an **ordered list of substitutions, best first** (e.g. Chinese cooking wine → dry sherry → …).
+- A substitution can be **several ingredients together** (e.g. Baharat → its component spices when a shop doesn't stock it).
+- *(inferred)* When pricing at a store, use the best option that store can supply; fall back down the list only when a better option isn't available there.
+
 ## Core purpose
 - Show how much meals will cost, based on current prices.
 - Compare grocery prices across the three stores so the user can always order from the cheapest one.

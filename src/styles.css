@@ -716,3 +716,4 @@ legend {
 code {
   font-size: 0.85em;
 }
+.warn-text { color: var(--warn); }

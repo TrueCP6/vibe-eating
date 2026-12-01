@@ -1,3 +1,4 @@
+import type { Component, IngredientOption, Recipe, RecipeItem } from './recipes';
 import type { IngredientDef, PriceFile, Product, StoreId } from './types';
 import { STORES } from './types';
 import { convertBase, recipeQtyToBase } from './units';
@@ -70,86 +71,126 @@ export function pickProduct(prices: PriceFile | undefined, ing: IngredientDef, s
   return best;
 }
 
-export interface RecipeLine {
-  ingredientId: string;
-  amount: number;
-  unit: string;
-  note?: string;
-}
-
-export interface LineCost {
-  line: RecipeLine;
-  ingredient?: IngredientDef;
-  baseQty?: number;
-  /** Cost of just the amount used, per store. */
-  used: Partial<Record<StoreId, number>>;
-}
-
-export function costLines(lines: RecipeLine[], ingredients: Map<string, IngredientDef>, prices: PriceFile | undefined, opts: PriceOptions, scale = 1): LineCost[] {
-  return lines.map((line) => {
-    const ing = ingredients.get(line.ingredientId);
-    const out: LineCost = { line, ingredient: ing, used: {} };
-    if (!ing) return out;
-    const base = recipeQtyToBase(line.amount * scale, line.unit, ing);
-    out.baseQty = base;
-    if (base === undefined) return out;
-    for (const s of STORES) {
-      const pick = pickProduct(prices, ing, s, opts);
-      if (pick) out.used[s] = pick.perBase * base;
-    }
-    return out;
-  });
-}
-
-export interface StoreTotal {
-  store: StoreId;
-  total: number;
-  missing: string[];
-}
-
-/** Total of "cost of amount used" per store, listing ingredients a store couldn't price. */
-export function storeTotals(costs: LineCost[]): StoreTotal[] {
-  return STORES.map((store) => {
-    let total = 0;
-    const missing: string[] = [];
-    for (const c of costs) {
-      const v = c.used[store];
-      if (v === undefined) missing.push(c.ingredient?.name ?? c.line.ingredientId);
-      else total += v;
-    }
-    return { store, total, missing };
-  });
-}
-
-export interface BasketItem {
+/** A component of a recipe slot, priced at one store. */
+export interface ResolvedComponent {
+  component: Component;
   ingredient: IngredientDef;
   baseQty: number;
-  perStore: Partial<Record<StoreId, { pick: ProductPick; packs: number; cost: number }>>;
+  pick: ProductPick;
+  /** Cost of just the amount used. */
+  cost: number;
 }
 
-/** Aggregate many recipe lines into a shopping basket, rounding up to whole packs. */
-export function buildBasket(lines: { line: RecipeLine; scale: number }[], ingredients: Map<string, IngredientDef>, prices: PriceFile | undefined, opts: PriceOptions): BasketItem[] {
-  const totals = new Map<string, number>();
-  for (const { line, scale } of lines) {
-    const ing = ingredients.get(line.ingredientId);
-    if (!ing) continue;
-    const base = recipeQtyToBase(line.amount * scale, line.unit, ing);
-    if (base === undefined) continue;
-    totals.set(ing.id, (totals.get(ing.id) ?? 0) + base);
+/** How one recipe slot is filled at one store. */
+export interface ResolvedItem {
+  /** Index into item.options: 0 = what the recipe calls for, 1+ = substitutions. */
+  optionIndex: number;
+  components: ResolvedComponent[];
+  cost: number;
+}
+
+function resolveOption(option: IngredientOption, store: StoreId, ingredients: Map<string, IngredientDef>, prices: PriceFile | undefined, opts: PriceOptions, scale: number): ResolvedComponent[] | undefined {
+  const out: ResolvedComponent[] = [];
+  for (const component of option) {
+    const ingredient = ingredients.get(component.ingredient);
+    if (!ingredient) return undefined;
+    const baseQty = recipeQtyToBase(component.amount * scale, component.unit, ingredient);
+    if (baseQty === undefined) return undefined;
+    const pick = pickProduct(prices, ingredient, store, opts);
+    if (!pick) return undefined;
+    out.push({ component, ingredient, baseQty, pick, cost: pick.perBase * baseQty });
   }
-  const items: BasketItem[] = [];
-  for (const [id, baseQty] of totals) {
-    const ing = ingredients.get(id)!;
-    const perStore: BasketItem['perStore'] = {};
-    for (const s of STORES) {
-      const pick = pickProduct(prices, ing, s, opts);
-      if (!pick) continue;
-      const packs = Math.max(1, Math.ceil(baseQty / pick.pack - 1e-9));
-      perStore[s] = { pick, packs, cost: packs * effectivePrice(pick.product, opts) };
+  return out;
+}
+
+/** Best option for a recipe slot that this store can fully supply (best first), or undefined. */
+export function resolveItem(item: RecipeItem, store: StoreId, ingredients: Map<string, IngredientDef>, prices: PriceFile | undefined, opts: PriceOptions, scale = 1): ResolvedItem | undefined {
+  for (let i = 0; i < item.options.length; i++) {
+    const components = resolveOption(item.options[i], store, ingredients, prices, opts, scale);
+    if (components) return { optionIndex: i, components, cost: components.reduce((a, c) => a + c.cost, 0) };
+  }
+  return undefined;
+}
+
+export interface RecipeStoreCost {
+  store: StoreId;
+  /** Cost of the amounts used (not whole packs). */
+  total: number;
+  /** Per slot, how it was filled (undefined = no option available at this store). */
+  items: (ResolvedItem | undefined)[];
+  /** Names of slots this store can't supply at all. */
+  missing: string[];
+  /** Number of slots filled with a substitution rather than the recipe's first choice. */
+  substituted: number;
+}
+
+export function itemLabel(item: RecipeItem, ingredients: Map<string, IngredientDef>): string {
+  return item.options[0].map((c) => ingredients.get(c.ingredient)?.name ?? c.ingredient).join(' + ');
+}
+
+export function costRecipe(recipe: Recipe, ingredients: Map<string, IngredientDef>, prices: PriceFile | undefined, opts: PriceOptions, servings = recipe.servings): RecipeStoreCost[] {
+  const scale = servings / recipe.servings;
+  return STORES.map((store) => {
+    const items = recipe.ingredients.map((item) => resolveItem(item, store, ingredients, prices, opts, scale));
+    return {
+      store,
+      items,
+      total: items.reduce((a, r) => a + (r?.cost ?? 0), 0),
+      missing: recipe.ingredients.filter((_, i) => !items[i]).map((item) => itemLabel(item, ingredients)),
+      substituted: items.filter((r) => r && r.optionIndex > 0).length,
+    };
+  });
+}
+
+export interface BasketLine {
+  ingredient: IngredientDef;
+  baseQty: number;
+  pick: ProductPick;
+  packs: number;
+  cost: number;
+}
+
+export interface StoreBasket {
+  store: StoreId;
+  lines: BasketLine[];
+  /** Whole-pack total. */
+  total: number;
+  missing: string[];
+  substituted: number;
+}
+
+/**
+ * Shopping basket for several recipes at each store: every slot is filled with the
+ * best option that store has, quantities are combined, and rounded up to whole packs.
+ */
+export function buildBaskets(entries: { recipe: Recipe; servings: number }[], ingredients: Map<string, IngredientDef>, prices: PriceFile | undefined, opts: PriceOptions): StoreBasket[] {
+  return STORES.map((store) => {
+    const qty = new Map<string, { ingredient: IngredientDef; baseQty: number; pick: ProductPick }>();
+    const missing: string[] = [];
+    let substituted = 0;
+    for (const { recipe, servings } of entries) {
+      const scale = servings / recipe.servings;
+      for (const item of recipe.ingredients) {
+        const r = resolveItem(item, store, ingredients, prices, opts, scale);
+        if (!r) {
+          missing.push(`${itemLabel(item, ingredients)} (${recipe.name})`);
+          continue;
+        }
+        if (r.optionIndex > 0) substituted++;
+        for (const c of r.components) {
+          const prev = qty.get(c.ingredient.id);
+          qty.set(c.ingredient.id, { ingredient: c.ingredient, pick: c.pick, baseQty: (prev?.baseQty ?? 0) + c.baseQty });
+        }
+      }
     }
-    items.push({ ingredient: ing, baseQty, perStore });
-  }
-  return items.sort((a, b) => a.ingredient.name.localeCompare(b.ingredient.name));
+    const lines = [...qty.values()]
+      .map(({ ingredient, baseQty, pick }) => {
+        const packs = Math.max(1, Math.ceil(baseQty / pick.pack - 1e-9));
+        return { ingredient, baseQty, pick, packs, cost: packs * effectivePrice(pick.product, opts) };
+      })
+      .sort((a, b) => a.ingredient.name.localeCompare(b.ingredient.name));
+    return { store, lines, total: lines.reduce((a, l) => a + l.cost, 0), missing, substituted };
+  });
 }
 
 export function cheapestStore(perStore: Partial<Record<StoreId, number>>): StoreId | undefined {
