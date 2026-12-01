@@ -31,6 +31,12 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}'],
         // Prices change weekly: try the network first, fall back to the cached copy offline.
         runtimeCaching: [
+          // The solver's WebAssembly (~3.5 MB) is cached on first use rather than precached.
+          {
+            urlPattern: ({ url }) => url.pathname.endsWith('.wasm'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'solver-wasm' },
+          },
           {
             urlPattern: ({ url }) => url.pathname.endsWith('/data/prices.json') || url.pathname.endsWith('/data/history.json'),
             handler: 'NetworkFirst',

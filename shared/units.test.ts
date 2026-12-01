@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { pickProduct } from './pricing';
 import type { IngredientDef, PriceFile } from './types';
-import { parseSize, recipeQtyToBase } from './units';
+import { formatQty, parseSize, recipeQtyToBase } from './units';
 
 describe('parseSize', () => {
   it.each([
@@ -56,4 +56,9 @@ describe('pricing', () => {
 
 describe('naming quirks', () => {
   it('reads "Single Red Pepper" as one item', () => expect(parseSize('Single Red Pepper')).toEqual({ qty: 1, unit: 'ea' }));
+});
+
+describe('formatQty', () => {
+  it('keeps small amounts visible', () => expect(formatQty(0.25, 'g')).toBe('0.25 g'));
+  it('rounds normal amounts', () => expect(formatQty(638.2, 'g')).toBe('638 g'));
 });

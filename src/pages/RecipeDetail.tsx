@@ -35,10 +35,10 @@ export default function RecipeDetail() {
           className="btn"
           onClick={() => {
             setState((s) => ({ ...s, plan: [...s.plan, { recipeId: recipe.id, servings }] }));
-            nav('/plan');
+            nav('/basket');
           }}
         >
-          Add to plan
+          Add to basket
         </button>
       </div>
       {clashes.length > 0 && <p className="warn">Clashes with your diet settings: {clashes.join(', ')}</p>}

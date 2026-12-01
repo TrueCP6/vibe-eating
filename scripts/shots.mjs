@@ -9,10 +9,11 @@ for (const [label, opts] of [['phone', devices['Pixel 7']], ['desktop', { viewpo
   const p = await ctx.newPage();
   p.on('pageerror', (e) => errors.push(`${label}: ${e.message}`));
   p.on('console', (m) => m.type() === 'error' && errors.push(`${label}: ${m.text()}`));
-  await p.goto(base + '/plan');
-  for (const v of ['penne-arrabbiata', 'portuguese-chicken-potato-bake', 'golden-saffron-rice-bake']) await p.selectOption('select[aria-label="Add a recipe"]', v);
-  await p.waitForTimeout(500);
-  await p.screenshot({ path: `${out}/${label}-plan.png`, fullPage: true });
+  await p.goto(base + '/basket');
+  for (const v of ['penne-arrabbiata', 'portuguese-chicken-potato-bake', 'golden-saffron-rice-bake']) await p.selectOption('select[aria-label="Add a meal"]', v);
+  await p.waitForSelector('text=Cheapest way to order', { timeout: 20000 });
+  await p.waitForTimeout(1500);
+  await p.screenshot({ path: `${out}/${label}-basket.png`, fullPage: true });
   await p.goto(base + '/recipes');
   await p.waitForTimeout(400);
   await p.screenshot({ path: `${out}/${label}-recipes.png`, fullPage: true });

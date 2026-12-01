@@ -94,8 +94,9 @@ export function recipeQtyToBase(amount: number, unit: string, ing: IngredientDef
 }
 
 export function formatQty(qty: number, unit: BaseUnit): string {
-  if (unit === 'g') return qty >= 1000 ? `${+(qty / 1000).toFixed(2)} kg` : `${Math.round(qty)} g`;
-  if (unit === 'ml') return qty >= 1000 ? `${+(qty / 1000).toFixed(2)} L` : `${Math.round(qty)} ml`;
+  const small = (q: number) => (q < 10 ? `${+q.toFixed(q < 1 ? 2 : 1)}` : `${Math.round(q)}`);
+  if (unit === 'g') return qty >= 1000 ? `${+(qty / 1000).toFixed(2)} kg` : `${small(qty)} g`;
+  if (unit === 'ml') return qty >= 1000 ? `${+(qty / 1000).toFixed(2)} L` : `${small(qty)} ml`;
   return `${+qty.toFixed(1)}`;
 }
 
