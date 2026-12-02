@@ -13,7 +13,8 @@
     "biesiekierski2011": "Biesiekierski JR et al. Quantification of fructans, galacto-oligosacharides and other short-chain carbohydrates in processed grains and cereals. J Hum Nutr Diet 2011;24:154-176. Values as cited by Pejcz 2019 (basis not stated there); not read first-hand.",
     "aprea2017": "Aprea E et al. Sweet taste in apple: the role of sorbitol, individual sugars, organic acids and volatile compounds. Sci Rep 2017;7:44950. doi:10.1038/srep44950 (PMC5359574). HPIC-PAD, g/kg flesh; 40 batches of 17 cultivars.",
     "siva2019": "Siva N et al. Variability in prebiotic carbohydrates in different market classes of chickpea, common bean, and lentil collected from the American local market. Front Nutr 2019;6:38. doi:10.3389/fnut.2019.00038 (PMC6462997). HPAE-PAD, dry seed at 10% moisture; GOS = raffinose + stachyose + verbascose; fructans = kestose + nystose.",
-    "abdelrahman2021": "Abdelrahman M et al. Comprehensive metabolite profiling in genetic resources of garlic (Allium sativum L.) collected from different geographical regions. Molecules 2021;26(5):1415. doi:10.3390/molecules26051415 (PMC7962061). Thiobarbituric acid method, g inulin equivalent/100 g fresh weight."
+    "abdelrahman2021": "Abdelrahman M et al. Comprehensive metabolite profiling in genetic resources of garlic (Allium sativum L.) collected from different geographical regions. Molecules 2021;26(5):1415. doi:10.3390/molecules26051415 (PMC7962061). Thiobarbituric acid method, g inulin equivalent/100 g fresh weight.",
+    "liljebo2020": "Liljebo T, Störsrud S, Andreasson A. Presence of FODMAPs in commonly eaten foods: extension of a database to indicate dietary FODMAP content. BMC Nutr 2020;6:47. doi:10.1186/s40795-020-00374-3 (PMC7499970), Additional file 1. A compilation: each value's note names the original paper (Muir 2007/2009 and Biesiekierski 2011 are Monash HPLC/enzymatic analyses, g/100 g fresh weight)."
   },
   "ingredients": {
     "lactose-free-milk": {
@@ -156,7 +157,7 @@
       "excessFructose": {"g":1.14,"src":"usda"},
       "lactose": {"g":0.01,"src":"usda"},
       "fructans": {"g":1.42,"src":"biesiekierski2011","note":"\"dark bread\""},
-      "gos": null,
+      "gos": {"g":0.57,"src":"liljebo2020","note":"proxy: whole meal wheat bread; from Biesiekierski 2011"},
       "sorbitol": null,
       "mannitol": null
     },
@@ -164,7 +165,7 @@
       "excessFructose": null,
       "lactose": {"g":0,"src":"composition","note":"plant food"},
       "fructans": {"g":1.05,"src":"biesiekierski2011","note":"proxy: \"light bread\""},
-      "gos": null,
+      "gos": {"g":0.2,"src":"liljebo2020","note":"proxy: white bread; from Biesiekierski 2011"},
       "sorbitol": null,
       "mannitol": null
     },
@@ -172,7 +173,7 @@
       "excessFructose": null,
       "lactose": {"g":0,"src":"composition","note":"plant food"},
       "fructans": {"g":1.05,"src":"biesiekierski2011","note":"proxy: \"light bread\""},
-      "gos": null,
+      "gos": {"g":0.2,"src":"liljebo2020","note":"proxy: white bread; from Biesiekierski 2011"},
       "sorbitol": null,
       "mannitol": null
     },
@@ -187,7 +188,7 @@
     "onions": {
       "excessFructose": {"g":0,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": null,
+      "fructans": {"g":6.3,"src":"liljebo2020","note":"onion bulb; from Muir 2007"},
       "gos": null,
       "sorbitol": null,
       "mannitol": null
@@ -221,8 +222,8 @@
       "lactose": {"g":0,"src":"usda"},
       "fructans": null,
       "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "sorbitol": {"g":0,"src":"liljebo2020","note":"counted in the mannitol figure; from Muir 2009"},
+      "mannitol": {"g":2.74,"src":"liljebo2020","note":"sorbitol + mannitol combined (mushroom polyol is mainly mannitol); from Muir 2009"}
     },
     "chopped-tomatoes": {
       "excessFructose": {"g":0.07,"src":"usda"},
@@ -267,7 +268,7 @@
     "apples-red": {
       "excessFructose": {"g":3.19,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": null,
+      "fructans": {"g":0.01,"src":"liljebo2020","note":"apple; from Campbell 1997"},
       "gos": null,
       "sorbitol": {"g":0.55,"src":"aprea2017","note":"proxy: mean of all 40 batches (Red Delicious not tested)"},
       "mannitol": null
@@ -275,7 +276,7 @@
     "apples-golden-delicious": {
       "excessFructose": {"g":4.23,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": null,
+      "fructans": {"g":0.01,"src":"liljebo2020","note":"apple; from Campbell 1997"},
       "gos": null,
       "sorbitol": {"g":0.22,"src":"aprea2017","note":"mean of 5 Golden Delicious batches"},
       "mannitol": null
@@ -283,7 +284,7 @@
     "apples-granny-smith": {
       "excessFructose": {"g":2.34,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": null,
+      "fructans": {"g":0.01,"src":"liljebo2020","note":"apple; from Campbell 1997"},
       "gos": null,
       "sorbitol": {"g":0.33,"src":"aprea2017","note":"1 Granny Smith batch"},
       "mannitol": null
@@ -291,7 +292,7 @@
     "apples-pink-lady": {
       "excessFructose": {"g":3.47,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": null,
+      "fructans": {"g":0.01,"src":"liljebo2020","note":"apple; from Campbell 1997"},
       "gos": null,
       "sorbitol": {"g":0.55,"src":"aprea2017","note":"proxy: mean of all 40 batches (Pink Lady not tested)"},
       "mannitol": null
@@ -340,7 +341,7 @@
       "excessFructose": null,
       "lactose": {"g":0,"src":"composition","note":"plant food"},
       "fructans": null,
-      "gos": null,
+      "gos": {"g":0.19,"src":"liljebo2020","note":"canned chickpeas; stated in the article text"},
       "sorbitol": null,
       "mannitol": null
     },
@@ -515,7 +516,7 @@
     "red-onion": {
       "excessFructose": {"g":0,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": null,
+      "fructans": {"g":6.3,"src":"liljebo2020","note":"proxy: onion bulb; from Muir 2007"},
       "gos": null,
       "sorbitol": null,
       "mannitol": null
@@ -525,7 +526,7 @@
       "lactose": {"g":0,"src":"usda"},
       "fructans": null,
       "gos": null,
-      "sorbitol": null,
+      "sorbitol": {"g":0.37,"src":"liljebo2020","note":"bell peppers (yellow, green, red); polyols, type not stated; from Muir 2009"},
       "mannitol": null
     },
     "apple-cider-vinegar": {
