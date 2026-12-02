@@ -25,7 +25,7 @@ instructions:
 notes: optional free text
 ```
 
-- The user is lactose intolerant: use the `lactose-free-*` dairy ingredients (butter and parmesan are fine as they are; for cream, use the recipe's own substitute).
+- The user is lactose intolerant: use the `lactose-free-*` dairy ingredients (butter, parmesan and feta are fine as they are; for cream, use the recipe's own substitute).
 - `ingredient` must be an id in `data/ingredients.json` (that's what gets price-scraped), including every substitute.
 - `unit`: `g`, `kg`, `ml`, `l`, `tsp`, `tbsp`, `cup` (250 ml) or `ea` (items).
 - `use` may also be a list, if the recipe's first choice is itself a combination.

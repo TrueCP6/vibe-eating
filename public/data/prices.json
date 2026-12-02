@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-01T19:37:02.263Z",
+ "generatedAt": "2026-12-02T10:34:42.427Z",
  "stores": {
   "pnp": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:14:12.377Z",
-   "stockCheckedAt": "2026-12-01T19:15:47.331Z",
-   "products": 60,
+   "stockCheckedAt": "2026-12-02T10:35:03.638Z",
+   "products": 74,
    "branch": "Pick n Pay Claremont"
   },
   "woolworths": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:23:10.193Z",
-   "stockCheckedAt": "2026-12-01T19:17:22.696Z",
-   "products": 72,
+   "stockCheckedAt": "2026-12-02T10:36:26.186Z",
+   "products": 84,
    "branch": "Woolworths Cavendish (store 3701)"
   },
   "checkers": {
@@ -43942,6 +43942,2219 @@
      "url": "https://www.checkers.co.za/search?Search=Miami%20Dill%20Gherkins%20380g",
      "image": "https://catalog.sixty60.co.za/v2/files/6a64fd83f23b9f61c71eb220?width=600&height=600",
      "inStock": false
+    }
+   ]
+  },
+  "streaky-bacon": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000673434_EA",
+     "name": "PnP Streaky Bacon 200g",
+     "brand": "PICK N PAY",
+     "price": 49.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/pnp-streaky-bacon-200g/p/000000000000673434_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5c/h5d/44523681939486/silo-product-image-v2-25Feb2026-180058-6001007303174-Straight_on-407836-505_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000624303_EA",
+     "name": "Eskort Streaky Bacon 200g",
+     "brand": "ESKORT LIMITED",
+     "price": 65.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/eskort-streaky-bacon-200g/p/000000000000624303_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb5/h9f/44523906695198/silo-product-image-v2-25Feb2026-180110-6001336121548-Straight_on-408132-536_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000490866_EA",
+     "name": "Eskort Shoulder Bacon 200g",
+     "brand": "ESKORT LIMITED",
+     "price": 47.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/eskort-shoulder-bacon-200g/p/000000000000490866_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h66/h5e/44524136005662/silo-product-image-v2-25Feb2026-180108-6001336003691-Straight_on-408032-557_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672501_EA",
+     "name": "PnP Shoulder Bacon 200g",
+     "brand": "PICK N PAY",
+     "price": 43.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/pnp-shoulder-bacon-200g/p/000000000000672501_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3f/h41/44524555370526/silo-product-image-v2-25Feb2026-180223-6001007300272-Straight_on-407828-575_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000602852_EA",
+     "name": "Eskort Rindless Back Bacon 200g",
+     "brand": "ESKORT LIMITED",
+     "price": 49.99,
+     "promo": "R39.99",
+     "promoPrice": 39.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/eskort-rindless-back-bacon-200g/p/000000000000602852_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd9/h7a/44524202623006/silo-product-image-v2-25Feb2026-180110-6001336121661-Straight_on-408134-491_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672493_EA",
+     "name": "PnP Back Bacon 200g",
+     "brand": "PICK N PAY",
+     "price": 45.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/pnp-back-bacon-200g/p/000000000000672493_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h71/hd5/44523683774494/silo-product-image-v2-25Feb2026-180058-6001007300289-Straight_on-407830-504_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000624301_EA",
+     "name": "Eskort Diced Bacon 200g",
+     "brand": "ESKORT LIMITED",
+     "price": 47.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/eskort-diced-bacon-200g/p/000000000000624301_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hec/hbe/44524205506590/silo-product-image-v2-25Feb2026-180110-6001336121890-Straight_on-408136-488_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672584_EA",
+     "name": "PnP Diced Bacon 200g",
+     "brand": "PICK N PAY",
+     "price": 43.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/pnp-diced-bacon-200g/p/000000000000672584_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h71/h2b/44524513296414/silo-product-image-v2-25Feb2026-180223-6001007300326-Straight_on-407832-535_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000624304_EA",
+     "name": "Eskort Round Cut Bacon 200g",
+     "brand": "ESKORT LIMITED",
+     "price": 29.99,
+     "wasPrice": 47.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/eskort-round-cut-bacon-200g/p/000000000000624304_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h35/h32/44524500844574/silo-product-image-v2-25Feb2026-180219-6001336121401-Straight_on-408130-510_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000965314_EA",
+     "name": "PnP Snacky Fingers Bacon Streaky Bites Snack 100g",
+     "brand": "SNACKY FINGERS",
+     "price": 32.99,
+     "promo": "2 For R52.00",
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Chocolates%2C-Chips-%26-Snacks/Chips-%26-Dip/Chips/Puffed-Chips/pnp-snacky-fingers-bacon-streaky-bites-snack-100g/p/000000000000965314_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h90/h06/11531443470366/silo-product-image-v2-29Nov2024-180134-6009229382120-Straight_on-273205-1372_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000393313_EA",
+     "name": "Eskort Rindless Back Bacon 1kg",
+     "brand": "ESKORT LIMITED",
+     "price": 239.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/eskort-rindless-back-bacon-1kg/p/000000000000393313_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h79/hf0/11024712630302/silo-product-image-v2-23Nov2022-180152-6001336021800-Straight_on-74262-444_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001012141_EA",
+     "name": "PnP Thick Cut Rib Eye Bacon 250g",
+     "brand": "PICK N PAY",
+     "price": 49.99,
+     "promo": "R42.99",
+     "promoPrice": 42.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/pnp-thick-cut-rib-eye-bacon-250g/p/000000000001012141_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h80/h4d/44524665929758/silo-product-image-v2-25Feb2026-180304-6009242009431-Straight_on-408290-558_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009178801727",
+     "name": "Streaky Wood Smoked Bacon 250 g",
+     "price": 58.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178801727",
+     "image": "https://assets.woolworthsstatic.co.za/Streaky-Wood-Smoked-Bacon-250-g-6009178801727.jpg?V=XAkd&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTIwLzYwMDkxNzg4MDE3MjdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233501203",
+     "name": "Streaky Wood Smoked Bacon 500 g",
+     "price": 99.99,
+     "promo": "Buy any 2 Save 20% Bacon",
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233501203",
+     "image": "https://assets.woolworthsstatic.co.za/Streaky-Wood-Smoked-Bacon-500-g-6009233501203.jpg?V=Q1VQ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA4LTA2LzYwMDkyMzM1MDEyMDNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875704051",
+     "name": "Made Without Added Nitrites Wood Smoked Streaky Bacon 250 g",
+     "price": 74.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875704051",
+     "image": "https://assets.woolworthsstatic.co.za/Made-Without-Added-Nitrites-Wood-Smoked-Streaky-Bacon-250-g-6007875704051.jpg?V=Tyh0&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE0LzYwMDc4NzU3MDQwNTFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178802120",
+     "name": "Wood Smoked Back Bacon 500 g",
+     "price": 92.99,
+     "promo": "Buy any 2 Save 20% Bacon",
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178802120",
+     "image": "https://assets.woolworthsstatic.co.za/Wood-Smoked-Back-Bacon-500-g-6009178802120.jpg?V=NR6x&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTIwLzYwMDkxNzg4MDIxMjBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178801734",
+     "name": "Wood Smoked Back Bacon 250 g",
+     "price": 53.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178801734",
+     "image": "https://assets.woolworthsstatic.co.za/Wood-Smoked-Back-Bacon-250-g-6009178801734.jpg?V=XjFy&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTIwLzYwMDkxNzg4MDE3MzRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178477823",
+     "name": "Streaky Crackles 100 g",
+     "price": 39.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178477823",
+     "image": "https://assets.woolworthsstatic.co.za/Streaky-Crackles-100-g-6009178477823.jpg?V=diFA&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTA4LTMxLzYwMDkxNzg0Nzc4MjNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178802113",
+     "name": "Diced Wood Smoked Bacon 250 g",
+     "price": 48.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178802113",
+     "image": "https://assets.woolworthsstatic.co.za/Diced-Wood-Smoked-Bacon-250-g-6009178802113.jpg?V=wUXl&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTI3LzYwMDkxNzg4MDIxMTNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182649780",
+     "name": "Bulk Diced Wood Smoked Bacon 500 g",
+     "price": 76.99,
+     "promo": "Buy any 2 Save 20% Bacon",
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182649780",
+     "image": "https://assets.woolworthsstatic.co.za/Bulk-Diced-Wood-Smoked-Bacon-500-g-6009182649780.jpg?V=@N@B&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTI3LzYwMDkxODI2NDk3ODBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009175940382",
+     "name": "Streaky Crackles 30 g",
+     "price": 19.99,
+     "size": {
+      "qty": 30,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009175940382",
+     "image": "https://assets.woolworthsstatic.co.za/Streaky-Crackles-30-g-6009175940382.jpg?V=TXv0&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTA5LTAxLzYwMDkxNzU5NDAzODJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233549663",
+     "name": "Smoked Cheese & Bacon Pork Grillers 300 g",
+     "brand": "Smoked Cheese & Bacon Pork Grillers 350 g",
+     "price": 61.99,
+     "size": {
+      "qty": 300,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233549663",
+     "image": "https://assets.woolworthsstatic.co.za/Smoked-Cheese-Bacon-Pork-Grillers-350-g-6009233549663.jpg?V=Cm6r&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEwLTE2LzYwMDkyMzM1NDk2NjNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20098186",
+     "name": "Wood Smoked Chicken Rashers 250 g",
+     "price": 54.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20098186",
+     "image": "https://assets.woolworthsstatic.co.za/Wood-Smoked-Chicken-Rashers-250-g-20098186.jpg?V=yP9a&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEyLTA1LzIwMDk4MTg2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178801987",
+     "name": "Reduced Fat Wood Smoked Bacon 200 g",
+     "price": 56.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178801987",
+     "image": "https://assets.woolworthsstatic.co.za/Reduced-Fat-Wood-Smoked-Bacon-200-g-6009178801987.jpg?V=ka7$&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTI3LzYwMDkxNzg4MDE5ODdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "back-bacon": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000602852_EA",
+     "name": "Eskort Rindless Back Bacon 200g",
+     "brand": "ESKORT LIMITED",
+     "price": 49.99,
+     "promo": "R39.99",
+     "promoPrice": 39.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/eskort-rindless-back-bacon-200g/p/000000000000602852_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd9/h7a/44524202623006/silo-product-image-v2-25Feb2026-180110-6001336121661-Straight_on-408134-491_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672493_EA",
+     "name": "PnP Back Bacon 200g",
+     "brand": "PICK N PAY",
+     "price": 45.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/pnp-back-bacon-200g/p/000000000000672493_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h71/hd5/44523683774494/silo-product-image-v2-25Feb2026-180058-6001007300289-Straight_on-407830-504_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000490866_EA",
+     "name": "Eskort Shoulder Bacon 200g",
+     "brand": "ESKORT LIMITED",
+     "price": 47.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/eskort-shoulder-bacon-200g/p/000000000000490866_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h66/h5e/44524136005662/silo-product-image-v2-25Feb2026-180108-6001336003691-Straight_on-408032-557_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672501_EA",
+     "name": "PnP Shoulder Bacon 200g",
+     "brand": "PICK N PAY",
+     "price": 43.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/pnp-shoulder-bacon-200g/p/000000000000672501_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3f/h41/44524555370526/silo-product-image-v2-25Feb2026-180223-6001007300272-Straight_on-407828-575_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000624301_EA",
+     "name": "Eskort Diced Bacon 200g",
+     "brand": "ESKORT LIMITED",
+     "price": 47.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/eskort-diced-bacon-200g/p/000000000000624301_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hec/hbe/44524205506590/silo-product-image-v2-25Feb2026-180110-6001336121890-Straight_on-408136-488_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672584_EA",
+     "name": "PnP Diced Bacon 200g",
+     "brand": "PICK N PAY",
+     "price": 43.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/pnp-diced-bacon-200g/p/000000000000672584_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h71/h2b/44524513296414/silo-product-image-v2-25Feb2026-180223-6001007300326-Straight_on-407832-535_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000624303_EA",
+     "name": "Eskort Streaky Bacon 200g",
+     "brand": "ESKORT LIMITED",
+     "price": 65.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/eskort-streaky-bacon-200g/p/000000000000624303_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb5/h9f/44523906695198/silo-product-image-v2-25Feb2026-180110-6001336121548-Straight_on-408132-536_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000673434_EA",
+     "name": "PnP Streaky Bacon 200g",
+     "brand": "PICK N PAY",
+     "price": 49.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/pnp-streaky-bacon-200g/p/000000000000673434_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5c/h5d/44523681939486/silo-product-image-v2-25Feb2026-180058-6001007303174-Straight_on-407836-505_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000624304_EA",
+     "name": "Eskort Round Cut Bacon 200g",
+     "brand": "ESKORT LIMITED",
+     "price": 29.99,
+     "wasPrice": 47.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/eskort-round-cut-bacon-200g/p/000000000000624304_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h35/h32/44524500844574/silo-product-image-v2-25Feb2026-180219-6001336121401-Straight_on-408130-510_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000393313_EA",
+     "name": "Eskort Rindless Back Bacon 1kg",
+     "brand": "ESKORT LIMITED",
+     "price": 239.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/eskort-rindless-back-bacon-1kg/p/000000000000393313_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h79/hf0/11024712630302/silo-product-image-v2-23Nov2022-180152-6001336021800-Straight_on-74262-444_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000342052_EA",
+     "name": "Eskort Minced Bacon 500g",
+     "brand": "ESKORT LIMITED",
+     "price": 59.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Meat%2C-Poultry-%26-Seafood/Fresh-Meat/Fresh-Pork/Bacon/eskort-minced-bacon-500g/p/000000000000342052_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hae/h99/44524561268766/silo-product-image-v2-25Feb2026-180226-6001336000393-Straight_on-408030-589_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000843386_EA",
+     "name": "Eskort Sliced Bacon Loaf 180g",
+     "brand": "ESKORT LIMITED",
+     "price": 34.99,
+     "promo": "R28.99",
+     "promoPrice": 28.99,
+     "size": {
+      "qty": 180,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Deli-%26-Party/Deli-Meats-%26-Sausages/Pork-Deli-Meats/eskort-sliced-bacon-loaf-180g/p/000000000000843386_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc8/h59/44524142952478/silo-product-image-v2-25Feb2026-180110-6001336124853-Straight_on-408148-563_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009178801734",
+     "name": "Wood Smoked Back Bacon 250 g",
+     "price": 53.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178801734",
+     "image": "https://assets.woolworthsstatic.co.za/Wood-Smoked-Back-Bacon-250-g-6009178801734.jpg?V=XjFy&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTIwLzYwMDkxNzg4MDE3MzRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178802120",
+     "name": "Wood Smoked Back Bacon 500 g",
+     "price": 92.99,
+     "promo": "Buy any 2 Save 20% Bacon",
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178802120",
+     "image": "https://assets.woolworthsstatic.co.za/Wood-Smoked-Back-Bacon-500-g-6009178802120.jpg?V=NR6x&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTIwLzYwMDkxNzg4MDIxMjBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875704044",
+     "name": "Made Without Added Nitrites Wood Smoked Back Bacon 250 g",
+     "price": 69.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875704044",
+     "image": "https://assets.woolworthsstatic.co.za/Made-Without-Added-Nitrites-Wood-Smoked-Back-Bacon-250-g-6007875704044.jpg?V=2Z9d&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE0LzYwMDc4NzU3MDQwNDRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178801727",
+     "name": "Streaky Wood Smoked Bacon 250 g",
+     "price": 58.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178801727",
+     "image": "https://assets.woolworthsstatic.co.za/Streaky-Wood-Smoked-Bacon-250-g-6009178801727.jpg?V=XAkd&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTIwLzYwMDkxNzg4MDE3MjdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178801987",
+     "name": "Reduced Fat Wood Smoked Bacon 200 g",
+     "price": 56.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178801987",
+     "image": "https://assets.woolworthsstatic.co.za/Reduced-Fat-Wood-Smoked-Bacon-200-g-6009178801987.jpg?V=ka7$&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTI3LzYwMDkxNzg4MDE5ODdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233501203",
+     "name": "Streaky Wood Smoked Bacon 500 g",
+     "price": 99.99,
+     "promo": "Buy any 2 Save 20% Bacon",
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233501203",
+     "image": "https://assets.woolworthsstatic.co.za/Streaky-Wood-Smoked-Bacon-500-g-6009233501203.jpg?V=Q1VQ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA4LTA2LzYwMDkyMzM1MDEyMDNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182649780",
+     "name": "Bulk Diced Wood Smoked Bacon 500 g",
+     "price": 76.99,
+     "promo": "Buy any 2 Save 20% Bacon",
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182649780",
+     "image": "https://assets.woolworthsstatic.co.za/Bulk-Diced-Wood-Smoked-Bacon-500-g-6009182649780.jpg?V=@N@B&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTI3LzYwMDkxODI2NDk3ODBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233549663",
+     "name": "Smoked Cheese & Bacon Pork Grillers 300 g",
+     "brand": "Smoked Cheese & Bacon Pork Grillers 350 g",
+     "price": 61.99,
+     "size": {
+      "qty": 300,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233549663",
+     "image": "https://assets.woolworthsstatic.co.za/Smoked-Cheese-Bacon-Pork-Grillers-350-g-6009233549663.jpg?V=Cm6r&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEwLTE2LzYwMDkyMzM1NDk2NjNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178802113",
+     "name": "Diced Wood Smoked Bacon 250 g",
+     "price": 48.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178802113",
+     "image": "https://assets.woolworthsstatic.co.za/Diced-Wood-Smoked-Bacon-250-g-6009178802113.jpg?V=wUXl&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTI3LzYwMDkxNzg4MDIxMTNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20098186",
+     "name": "Wood Smoked Chicken Rashers 250 g",
+     "price": 54.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20098186",
+     "image": "https://assets.woolworthsstatic.co.za/Wood-Smoked-Chicken-Rashers-250-g-20098186.jpg?V=yP9a&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEyLTA1LzIwMDk4MTg2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233551635",
+     "name": "BBQ Smoked Pork Bacon Biltong 100 g",
+     "price": 82.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233551635",
+     "image": "https://assets.woolworthsstatic.co.za/BBQ-Smoked-Pork-Bacon-Biltong-100-g-6009233551635.jpg?V=vB9U&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTE4LzYwMDkyMzM1NTE2MzVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "2071580000009",
+     "name": "Smoked Pork Rashers Avg 400 g",
+     "price": 65.1,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2071580000009",
+     "image": "https://assets.woolworthsstatic.co.za/Smoked-Pork-Rashers-Avg-400-g-2071580000009.jpg?V=5wZr&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA4LTIyLzIwNzE1ODAwMDAwMDlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "cherry-tomatoes": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000237970_EA",
+     "name": "PnP Mini Plum Tomatoes 250g",
+     "brand": "PICK N PAY",
+     "price": 26.99,
+     "promo": "Plum 250g",
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Tomatoes-%26-Peppers/pnp-mini-plum-tomatoes-250g/p/000000000000237970_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha9/h0a/11123515850782/silo-product-image-v2-16Mar2023-183031-6001007069971-Straight_on-126909-6522_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000250285_EA",
+     "name": "PnP Mini Plum Tomatoes 500g",
+     "brand": "PICK N PAY",
+     "price": 49.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Tomatoes-%26-Peppers/pnp-mini-plum-tomatoes-500g/p/000000000000250285_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfe/hba/10898472697886/silo-product-image-v2-12Jul2022-180154-6001007319984-Straight_on-48782-6459_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000345823_EA",
+     "name": "PnP Tomatoes 1.5kg",
+     "brand": "PICK N PAY",
+     "price": 39.99,
+     "promo": "5 For R150.00",
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Tomatoes-%26-Peppers/pnp-tomatoes-1-5kg/p/000000000000345823_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hab/h7b/28308503396382/silo-product-image-v2-04Nov2025-180033-6001007155971-Straight_on-368934-1078_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000127152_EA",
+     "name": "PnP English Tomatoes 1kg",
+     "brand": "PICK N PAY",
+     "price": 26.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Tomatoes-%26-Peppers/pnp-english-tomatoes-1kg/p/000000000000127152_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h51/h46/68310960570398/silo-product-image-v2-26Aug2026-060055-6001007058821-Straight_on-460538-274_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000256481_EA",
+     "name": "PnP Cherry Tomatoes 250g",
+     "brand": "PICK N PAY",
+     "price": 26.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Tomatoes-%26-Peppers/pnp-cherry-tomatoes-250g/p/000000000000256481_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h85/hd7/30239567020062/silo-product-image-v2-04Dec2025-180024-6001007041519-Straight_on-380969-4_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000261794_EA",
+     "name": "PnP Salad Tomatoes 750g",
+     "brand": "PICK N PAY",
+     "price": 21.99,
+     "size": {
+      "qty": 750,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Tomatoes-%26-Peppers/pnp-salad-tomatoes-750g/p/000000000000261794_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h0f/h45/10898426232862/silo-product-image-v2-12Jul2022-180149-6002007008502-Straight_on-48853-6375_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000774827_EA",
+     "name": "PnP Jam Tomatoes 1kg",
+     "brand": "PICK N PAY",
+     "price": 29.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Tomatoes-%26-Peppers/pnp-jam-tomatoes-1kg/p/000000000000774827_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h97/h62/86110564220958/silo-product-image-v2-25Nov2026-060034-6001000012738-Straight_on-488155-651_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000147333_EA",
+     "name": "PnP Cherry Tomatoes 500g",
+     "brand": "PICK N PAY",
+     "price": 49.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Tomatoes-%26-Peppers/pnp-cherry-tomatoes-500g/p/000000000000147333_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hdd/h6e/10770921914398/silo-product-image-v2-15Mar2022-180218-6001007140847-Straight_on-7510-18250_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000726024_EA",
+     "name": "PnP Slicing Tomatoes 4 Pack",
+     "brand": "PICK N PAY",
+     "price": 21.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Tomatoes-%26-Peppers/pnp-slicing-tomatoes-4-pack/p/000000000000726024_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h31/he9/34771920912414/silo-product-image-v2-12Feb2026-180037-6001007448172-Straight_on-402204-89_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000831707_EA",
+     "name": "Fitch & Leedes Rose & Cucumber Sugar Free Tonic 1L",
+     "brand": "FITCH & LEEDES",
+     "price": 19.99,
+     "promo": "2 For R32.00",
+     "size": {
+      "qty": 1000,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Beverages/Tonic-%26-Mixers/Tonics/fitch-leedes-rose-cucumber-sugar-free-tonic-1l/p/000000000000831707_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd8/hb9/79355386724382/silo-product-image-v2-19Sep2026-060048-6009660904059-Straight_on-467913-849_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000873248_EA",
+     "name": "PnP Tomato Medley Mix 250g",
+     "brand": "PICK N PAY",
+     "price": 31.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Tomatoes-%26-Peppers/pnp-tomato-medley-mix-250g/p/000000000000873248_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h02/h23/11550751162398/silo-product-image-v2-08Jan2025-180041-6009218702380-Straight_on-281047-3856_400Wx400H",
+     "inStock": false
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20115944",
+     "name": "Rosa Tomatoes 200 g",
+     "price": 28.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20115944",
+     "image": "https://assets.woolworthsstatic.co.za/Rosa-Tomatoes-200-g-20115944.jpg?V=f6b6&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTIyLzIwMTE1OTQ0X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20104894",
+     "name": "Rosa Tomatoes 400 g",
+     "price": 46.99,
+     "promo": "Buy any 2 save R10 Tomatoes",
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20104894",
+     "image": "https://assets.woolworthsstatic.co.za/Rosa-Tomatoes-400-g-20104894.jpg?V=vpgU&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTIyLzIwMTA0ODk0X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20186937",
+     "name": "Mini Rosa Tomatoes 200 g",
+     "price": 28.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20186937",
+     "image": "https://assets.woolworthsstatic.co.za/Mini-Rosa-Tomatoes-200-g-20186937.jpg?V=en@C&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTE4LzIwMTg2OTM3X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20177874",
+     "name": "Rosa Tomatoes 600 g",
+     "price": 59.99,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20177874",
+     "image": "https://assets.woolworthsstatic.co.za/Rosa-Tomatoes-600-g-20177874.jpg?V=KeNh&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTIyLzIwMTc3ODc0X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20120115",
+     "name": "Roma Tomatoes 800 g",
+     "price": 36.99,
+     "size": {
+      "qty": 800,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20120115",
+     "image": "https://assets.woolworthsstatic.co.za/Roma-Tomatoes-800-g-20120115.jpg?V=rwFe&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA3LTMwLzIwMTIwMTE1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009000205761",
+     "name": "Exotic Tomato Mix 350 g",
+     "price": 46.99,
+     "promo": "Buy any 2 save R10 Tomatoes",
+     "size": {
+      "qty": 350,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009000205761",
+     "image": "https://assets.woolworthsstatic.co.za/Exotic-Tomato-Mix-350-g-6009000205761.jpg?V=Xiw$&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTI1LzYwMDkwMDAyMDU3NjFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226669651",
+     "name": "Roma Tomatoes 4 pk",
+     "price": 29.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226669651",
+     "image": "https://assets.woolworthsstatic.co.za/Roma-Tomatoes-4-pk-6009226669651.jpg?V=kH6Z&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTIyLzYwMDkyMjY2Njk2NTFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173240828",
+     "name": "Roma Tomatoes 1.5 kg",
+     "price": 48.99,
+     "size": {
+      "qty": 1500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173240828",
+     "image": "https://assets.woolworthsstatic.co.za/Roma-Tomatoes-1-5-kg-6009173240828.jpg?V=Kkf6&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA4LTA1LzYwMDkxNzMyNDA4MjhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20030469",
+     "name": "Cherry Tomatoes 200 g",
+     "price": 26.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20030469",
+     "image": "https://assets.woolworthsstatic.co.za/Cherry-Tomatoes-200-g-20030469.jpg?V=fV8y&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTI1LzIwMDMwNDY5X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184427287",
+     "name": "Cocktail Tomatoes 500 g",
+     "price": 39.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184427287",
+     "image": "https://assets.woolworthsstatic.co.za/Cocktail-Tomatoes-500-g-6009184427287.jpg?V=GAm7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA3LTMwLzYwMDkxODQ0MjcyODdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20101480",
+     "name": "Slicing Tomatoes 4 pk",
+     "price": 28.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20101480",
+     "image": "https://assets.woolworthsstatic.co.za/Slicing-Tomatoes-4-pk-20101480.jpg?V=D6Xg&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTIyLzIwMTAxNDgwX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20142445",
+     "name": "Bella Tomatoes 350 g",
+     "price": 46.99,
+     "promo": "Buy any 2 save R10 Tomatoes",
+     "size": {
+      "qty": 350,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20142445",
+     "image": "https://assets.woolworthsstatic.co.za/Bella-Tomatoes-350-g-20142445.jpg?V=t7so&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTI1LzIwMTQyNDQ1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "mushrooms": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000672927_EA",
+     "name": "PnP White Mushrooms 250g",
+     "brand": "PICK N PAY",
+     "price": 34.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Mushrooms/pnp-white-mushrooms-250g/p/000000000000672927_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h2f/h9d/81059387277342/silo-product-image-v2-06Oct2026-060027-6001007300975-Straight_on-471750-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672930_EA",
+     "name": "PnP White Sliced Mushrooms 250g",
+     "brand": "PICK N PAY",
+     "price": 36.99,
+     "promo": "White Sliced 250gr",
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Mushrooms/pnp-white-sliced-mushrooms-250g/p/000000000000672930_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h44/h62/30533204639774/silo-product-image-v2-09Dec2025-180051-6001007301026-Angle_A-383224-443_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672996_EA",
+     "name": "PnP Portabellini Mushrooms 250g",
+     "brand": "PICK N PAY",
+     "price": 36.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Mushrooms/pnp-portabellini-mushrooms-250g/p/000000000000672996_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h57/h8d/81059489808414/silo-product-image-v2-06Oct2026-060027-6001007301873-Straight_on-471752-6_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000251163_EA",
+     "name": "Mayfair Button Mushrooms 285 GR",
+     "brand": "ORSOM AFRICA DISTRIBUTORS",
+     "price": 34.99,
+     "size": {
+      "qty": 285,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Canned-Foods-%26-Packets/Vegetables/mayfair-button-mushrooms-285-gr/p/000000000000251163_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h40/h73/11121870471198/silo-product-image-v2-16Mar2023-181740-6001097225301-Straight_on-118944-3902_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000673015_EA",
+     "name": "PnP Chopped Mushroom Mix 400g",
+     "brand": "PICK N PAY",
+     "price": 44.99,
+     "promo": "Buy 2, Save R10.00",
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Prepared-Vegetables/pnp-chopped-mushroom-mix-400g/p/000000000000673015_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h07/h9f/10773167996958/silo-product-image-v2-15Mar2022-180717-6001007301989-Straight_on-7839-22974_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000942567_EA",
+     "name": "Blue Crane Button Mushrooms In Brine 285g",
+     "brand": "BLUE CRANE DISTRIBUTORS (PTY) LTD",
+     "price": 31.99,
+     "size": {
+      "qty": 285,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Canned-Foods-%26-Packets/Vegetables/blue-crane-button-mushrooms-in-brine-285g/p/000000000000942567_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h20/hf9/11704148885534/silo-product-image-v2-12Apr2025-180127-606110546683-Straight_on-311603-939_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000836252_EA",
+     "name": "PnP Sliced Portabellini Mushrooms 250g",
+     "brand": "PICK N PAY",
+     "price": 36.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Mushrooms/pnp-sliced-portabellini-mushrooms-250g/p/000000000000836252_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h40/h2f/81059389046814/silo-product-image-v2-06Oct2026-060027-6009219506932-Straight_on-471756-2_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000873497_EA",
+     "name": "PnP Baby Portabellini Mushrooms 150g",
+     "brand": "PICK N PAY",
+     "price": 32.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Mushrooms/pnp-baby-portabellini-mushrooms-150g/p/000000000000873497_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h78/h16/65933293387806/silo-product-image-v2-29Jul2026-060032-6009218702069-Straight_on-449959-49_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20008918",
+     "name": "Button Mushrooms 250 g",
+     "price": 38.99,
+     "promo": "Buy Any 2 For R60 Whole Mushrooms",
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20008918",
+     "image": "https://assets.woolworthsstatic.co.za/Button-Mushrooms-250-g-20008918.jpg?V=m@ar&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTE4LzIwMDA4OTE4X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20046637",
+     "name": "Sliced Button Mushrooms 250 g",
+     "price": 39.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20046637",
+     "image": "https://assets.woolworthsstatic.co.za/Sliced-Button-Mushrooms-250-g-20046637.jpg?V=Pnsu&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTE4LzIwMDQ2NjM3X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20162894",
+     "name": "Portabellini Mushrooms 250 g",
+     "price": 38.99,
+     "promo": "Buy Any 2 For R60 Whole Mushrooms",
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20162894",
+     "image": "https://assets.woolworthsstatic.co.za/Portabellini-Mushrooms-250-g-20162894.jpg?V=ieRL&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA5LTE5LzIwMTYyODk0X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20173036",
+     "name": "Chopped Mushrooms 400 g",
+     "price": 45.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20173036",
+     "image": "https://assets.woolworthsstatic.co.za/Chopped-Mushrooms-400-g-20173036.jpg?V=lQfd&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTE4LzIwMTczMDM2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009214714387",
+     "name": "Sliced Portabellini Mushrooms 250 g",
+     "price": 39.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009214714387",
+     "image": "https://assets.woolworthsstatic.co.za/Sliced-Portabellini-Mushrooms-250-g-6009214714387.jpg?V=qyA4&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTE4LzYwMDkyMTQ3MTQzODdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6008000923880",
+     "name": "Cheesy Garlic & Thyme Stuffed Mushrooms 4 pk",
+     "price": 119.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6008000923880",
+     "image": "https://assets.woolworthsstatic.co.za/Cheesy-Garlic-Thyme-Stuffed-Mushrooms-4-pk-6008000923880.jpg?V=hELQ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTA4LzYwMDgwMDA5MjM4ODBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20176938",
+     "name": "Portabello Mushrooms 4 pk",
+     "price": 61.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20176938",
+     "image": "https://assets.woolworthsstatic.co.za/Portabello-Mushrooms-4-pk-20176938.jpg?V=kfXT&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTE4LzIwMTc2OTM4X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009195976101",
+     "name": "Baby Portabellini Mushrooms 150 g",
+     "price": 39.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009195976101",
+     "image": "https://assets.woolworthsstatic.co.za/Baby-Portabellini-Mushrooms-150-g-6009195976101.jpg?V=gvy1&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTEwLTA5LzYwMDkxOTU5NzYxMDFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20102166",
+     "name": "Shimeji Mushrooms 150 g",
+     "price": 39.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20102166",
+     "image": "https://assets.woolworthsstatic.co.za/Shimeji-Mushrooms-150-g-20102166.jpg?V=G5BF&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTA2LzIwMTAyMTY2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20008932",
+     "name": "Brown Mushrooms 250 g",
+     "price": 41.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20008932",
+     "image": "https://assets.woolworthsstatic.co.za/Brown-Mushrooms-250-g-20008932.jpg?V=VKBf&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTE4LzIwMDA4OTMyX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20008895",
+     "name": "Brown Mushrooms 400 g",
+     "price": 61.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20008895",
+     "image": "https://assets.woolworthsstatic.co.za/Brown-Mushrooms-400-g-20008895.jpg?V=zJew&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA5LTE5LzIwMDA4ODk1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009204380585",
+     "name": "Exotic Mushroom Mix 300 g",
+     "price": 66.99,
+     "size": {
+      "qty": 300,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009204380585",
+     "image": "https://assets.woolworthsstatic.co.za/Exotic-Mushroom-Mix-300-g-6009204380585.jpg?V=9Yfd&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTA2LzYwMDkyMDQzODA1ODVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "fusilli": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000001032700_EA",
+     "name": "Delvento Fusilli Pasta 500g",
+     "brand": "DELVENTO",
+     "price": 25.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Rice%2C-Pasta-%26-Maize/Pasta/Short-Pasta/delvento-fusilli-pasta-500g/p/000000000001032700_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h84/he2/64934245203998/silo-product-image-v2-18Jul2026-060105-6009900744025-Straight_on-447335-439_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000624818_EA",
+     "name": "Serena Fusilli Pasta 500g",
+     "brand": "RIESES FOOD IMPORTS (PTY) LTD",
+     "price": 35.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Rice%2C-Pasta-%26-Maize/Pasta/Short-Pasta/serena-fusilli-pasta-500g/p/000000000000624818_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hfa/hea/11126810148894/silo-product-image-v2-16Mar2023-185142-6004791002520-Straight_on-107099-11914_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000874230_EA",
+     "name": "Rummo Fusilli Pasta 500g",
+     "brand": "ADRIATIC SHIP SUPPLY & TRADING CO.",
+     "price": 48.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Rice%2C-Pasta-%26-Maize/Pasta/Short-Pasta/rummo-fusilli-pasta-500g/p/000000000000874230_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h17/h1c/11033677004830/silo-product-image-v2-30Nov2022-180215-8008343200486-Straight_on-76380-2629_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000522001_EA",
+     "name": "Reggia Fusilli 500g",
+     "brand": "REGGIA",
+     "price": 26.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Rice%2C-Pasta-%26-Maize/Pasta/Short-Pasta/reggia-fusilli-500g/p/000000000000522001_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9f/h78/32950179561502/silo-product-image-v2-16Jan2026-180037-8008857300481-Straight_on-396908-230_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000624819_EA",
+     "name": "Serena Fusilli Tricolore 500g",
+     "brand": "RIESES FOOD IMPORTS (PTY) LTD",
+     "price": 43.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Rice%2C-Pasta-%26-Maize/Pasta/Short-Pasta/serena-fusilli-tricolore-500g/p/000000000000624819_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h76/ha6/11398726582302/silo-product-image-v2-09Apr2024-170911-6004791002582-Straight_on-38618-1315_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000163000_EA",
+     "name": "Barilla No 98 Fusilli 500g",
+     "brand": "TACOMA FOODS",
+     "price": 49.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Rice%2C-Pasta-%26-Maize/Pasta/Short-Pasta/barilla-no-98-fusilli-500g/p/000000000000163000_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h3a/h28/11272943140894/silo-product-image-v2-28Sep2023-180353-8076802085981-Straight_on-178380-1784_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000671822_EA",
+     "name": "San Remo Brown Rice Fusilli Gluten Free 250g",
+     "brand": "RIESES FOOD IMPORTS",
+     "price": 59.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Rice%2C-Pasta-%26-Maize/Pasta/Short-Pasta/san-remo-brown-rice-fusilli-gluten-free-250g/p/000000000000671822_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc6/ha5/11126669901854/silo-product-image-v2-16Mar2023-185049-9310155005524-Straight_on-109756-11685_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009223182641",
+     "name": "Fusilli Pasta 500 g",
+     "price": 22.99,
+     "promo": "Buy any 3 for R55 Everyday Pasta",
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223182641",
+     "image": "https://assets.woolworthsstatic.co.za/Fusilli-Pasta-500-g-6009223182641.jpg?V=pLqf&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAzLTA2LzYwMDkyMjMxODI2NDFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20074579",
+     "name": "Fusilli Pasta 500 g",
+     "price": 49.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20074579",
+     "image": "https://assets.woolworthsstatic.co.za/Fusilli-Pasta-500-g-20074579.jpg?V=ALNO&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE2LTA1LTMwLzIwMDc0NTc5X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189404955",
+     "name": "Whole Wheat Fusilli 500 g",
+     "price": 47.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189404955",
+     "image": "https://assets.woolworthsstatic.co.za/Whole-Wheat-Fusilli-500-g-6009189404955.jpg?V=2lkH&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAzLTExLzYwMDkxODk0MDQ5NTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009101001828",
+     "name": "Fusilli Tricolore Pasta 500 g",
+     "price": 69.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009101001828",
+     "image": "https://assets.woolworthsstatic.co.za/Fusilli-Tricolore-Pasta-500-g-6009101001828.jpg?V=8sau&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDEzLTA3LTAzLzYwMDkxMDEwMDE4MjhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875598759",
+     "name": "Gnocchi Shells Pasta 500 g",
+     "price": 22.99,
+     "promo": "Buy any 3 for R55 Everyday Pasta",
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875598759",
+     "image": "https://assets.woolworthsstatic.co.za/Gnocchi-Shells-Pasta-500-g-6007875598759.jpg?V=FNnL&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTIzLzYwMDc4NzU1OTg3NTlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226769702",
+     "name": "Gluten Free Fusilli Pasta 250 g",
+     "price": 56.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226769702",
+     "image": "https://assets.woolworthsstatic.co.za/Gluten-Free-Fusilli-Pasta-250-g-6009226769702.jpg?V=DdsG&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEwLTE0LzYwMDkyMjY3Njk3MTlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189404924",
+     "name": "Penne Pasta 500 g",
+     "price": 22.99,
+     "promo": "Buy any 3 for R55 Everyday Pasta",
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189404924",
+     "image": "https://assets.woolworthsstatic.co.za/Penne-Pasta-500-g-6009189404924.jpg?V=3DA$&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAzLTA1LzYwMDkxODk0MDQ5MjRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189404931",
+     "name": "Linguine Pasta 500 g",
+     "price": 22.99,
+     "promo": "Buy any 3 for R55 Everyday Pasta",
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189404931",
+     "image": "https://assets.woolworthsstatic.co.za/Linguine-Pasta-500-g-6009189404931.jpg?V=r@HM&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAzLTA2LzYwMDkxODk0MDQ5MzFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875598742",
+     "name": "Tagliatelle Pasta 500 g",
+     "price": 22.99,
+     "promo": "Buy any 3 for R55 Everyday Pasta",
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875598742",
+     "image": "https://assets.woolworthsstatic.co.za/Tagliatelle-Pasta-500-g-6007875598742.jpg?V=N3oL&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTIzLzYwMDc4NzU1OTg3NDJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20074555",
+     "name": "Bronze Die Penne Pasta 500 g",
+     "price": 49.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20074555",
+     "image": "https://assets.woolworthsstatic.co.za/Bronze-Die-Penne-Pasta-500-g-20074555.jpg?V=1KW2&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTIzLzIwMDc0NTU1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875598735",
+     "name": "Orzo Pasta 500 g",
+     "price": 22.99,
+     "promo": "Buy any 3 for R55 Everyday Pasta",
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875598735",
+     "image": "https://assets.woolworthsstatic.co.za/Orzo-Pasta-500-g-6007875598735.jpg?V=6Uml&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTIzLzYwMDc4NzU1OTg3MzVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875598766",
+     "name": "Bronze Die Rigatoni Pasta 500 g",
+     "price": 59.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875598766",
+     "image": "https://assets.woolworthsstatic.co.za/Bronze-Die-Rigatoni-Pasta-500-g-6007875598766.jpg?V=nIww&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA0LTIyLzYwMDc4NzU1OTg3NjZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "feta": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000216296_EA",
+     "name": "Clover Traditional Plain Feta Cheese 400g",
+     "brand": "CLOVER",
+     "price": 74.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Feta-%26-Goats-Cheese/clover-traditional-plain-feta-cheese-400g/p/000000000000216296_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/he2/h54/44524123127838/silo-product-image-v2-25Feb2026-180103-6001299695025-Straight_on-408024-535_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000212116_EA",
+     "name": "PnP Plain Feta Cheese 200g",
+     "brand": "PICK N PAY",
+     "price": 39.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Feta-%26-Goats-Cheese/pnp-plain-feta-cheese-200g/p/000000000000212116_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/haa/h0b/11123659440158/silo-product-image-v2-16Mar2023-183139-6009219004391-Straight_on-130195-6753_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000124621_EA",
+     "name": "PnP Feta Cheese with Black Pepper 200g",
+     "brand": "PICK N PAY",
+     "price": 39.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Feta-%26-Goats-Cheese/pnp-feta-cheese-with-black-pepper-200g/p/000000000000124621_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hc9/he3/11123660226590/silo-product-image-v2-16Mar2023-183139-6009219004414-Straight_on-130199-6754_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000109947_EA",
+     "name": "Clover Traditional Feta Cheese with Black Pepper 400g",
+     "brand": "CLOVER",
+     "price": 74.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Feta-%26-Goats-Cheese/clover-traditional-feta-cheese-with-black-pepper-400g/p/000000000000109947_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/ha1/hb7/44524188270622/silo-product-image-v2-25Feb2026-180103-6001299695162-Straight_on-409200-475_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000425228_EA",
+     "name": "Fairview Feta Cheese 100g",
+     "brand": "VECTOR LOGISTICS/FAIRVIEW CHEESE",
+     "price": 24.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Feta-%26-Goats-Cheese/fairview-feta-cheese-100g/p/000000000000425228_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h7f/hc3/11579233042462/silo-product-image-v2-15Feb2025-180027-6002291002460-Straight_on-291328-138_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000157210_EA",
+     "name": "PnP Feta Cheese with Mixed Herbs 200g",
+     "brand": "PICK N PAY",
+     "price": 39.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Feta-%26-Goats-Cheese/pnp-feta-cheese-with-mixed-herbs-200g/p/000000000000157210_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h46/h78/11123320848414/silo-product-image-v2-16Mar2023-182830-6009219004407-Straight_on-129787-6215_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000112717_EA",
+     "name": "Clover Traditional Feta Cheese With Herbs 400g",
+     "brand": "CLOVER",
+     "price": 74.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Feta-%26-Goats-Cheese/clover-traditional-feta-cheese-with-herbs-400g/p/000000000000112717_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8d/h1f/44524096389150/silo-product-image-v2-25Feb2026-180103-6001299695186-Straight_on-409204-445_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000265522_EA",
+     "name": "PnP Plain Feta Cheese 400g",
+     "brand": "PICK N PAY",
+     "price": 66.99,
+     "promo": "R64.99",
+     "promoPrice": 64.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Feta-%26-Goats-Cheese/pnp-plain-feta-cheese-400g/p/000000000000265522_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h34/ha2/11240782135326/silo-product-image-v2-15Aug2023-180247-6009219004421-Straight_on-165059-142_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000193977_EA",
+     "name": "PnP Feta Cheese With Black Pepper 400g",
+     "brand": "PICK N PAY",
+     "price": 66.99,
+     "promo": "R64.99",
+     "promoPrice": 64.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Feta-%26-Goats-Cheese/pnp-feta-cheese-with-black-pepper-400g/p/000000000000193977_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h31/h5a/11240695824414/silo-product-image-v2-15Aug2023-180119-6009219004438-Straight_on-165065-1_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000248679_EA",
+     "name": "President Traditional Feta Cheese 400g",
+     "brand": "LACTALIS SA",
+     "price": 69.99,
+     "wasPrice": 76.99,
+     "promo": "R59.99",
+     "promoPrice": 59.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Feta-%26-Goats-Cheese/president-traditional-feta-cheese-400g/p/000000000000248679_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h0b/hde/44524659867678/silo-product-image-v2-25Feb2026-180257-6001049118231-Straight_on-407918-552_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000858941_EA",
+     "name": "Fairview Feta with Black Pepper 100g",
+     "brand": "VECTOR LOGISTICS/FAIRVIEW CHEESE",
+     "price": 24.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Feta-%26-Goats-Cheese/fairview-feta-with-black-pepper-100g/p/000000000000858941_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hdc/h6d/11579232616478/silo-product-image-v2-15Feb2025-180027-6002291004181-Straight_on-291332-139_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001039522_EA",
+     "name": "Clover Sweet Chilli Feta Cheese 400g",
+     "brand": "CLOVER",
+     "price": 74.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Feta-%26-Goats-Cheese/clover-sweet-chilli-feta-cheese-400g/p/000000000001039522_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9c/he2/69157379964958/silo-product-image-v2-03Sep2026-060037-6001299036149-Straight_on-463011-6_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20011246",
+     "name": "Plain South African Feta Cheese 400 g",
+     "price": 79.99,
+     "promo": "Buy any 2 for R120 FetaMyDifference Buy any 2 for R110 Feta",
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20011246",
+     "image": "https://assets.woolworthsstatic.co.za/Plain-South-African-Feta-Cheese-400-g-20011246.jpg?V=Wm2b&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTAyLTA4LzIwMDExMjQ2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009211512214",
+     "name": "Plain South African Feta Cheese 300 g",
+     "price": 69.99,
+     "size": {
+      "qty": 300,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009211512214",
+     "image": "https://assets.woolworthsstatic.co.za/Plain-South-African-Feta-Cheese-300-g-6009211512214.jpg?V=pHNU&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA2LTIyLzYwMDkyMTE1MTIyMTRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20187170",
+     "name": "Plain South African Feta Cheese 100 g",
+     "price": 24.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20187170",
+     "image": "https://assets.woolworthsstatic.co.za/Plain-South-African-Feta-Cheese-100-g-20187170.jpg?V=$@xF&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTEwLTA0LzIwMTg3MTcwX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20011222",
+     "name": "Plain South African Feta Cheese 200 g",
+     "price": 62.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20011222",
+     "image": "https://assets.woolworthsstatic.co.za/Plain-South-African-Feta-Cheese-200-g-20011222.jpg?V=qcO@&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTEwLTA0LzIwMDExMjIyX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009207335773",
+     "name": "South African Feta Cheese with Sun-Dried Tomato & Basil 400 g",
+     "price": 79.99,
+     "promo": "Buy any 2 for R120 FetaMyDifference Buy any 2 for R110 Feta",
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009207335773",
+     "image": "https://assets.woolworthsstatic.co.za/South-African-Feta-Cheese-with-Sun-Dried-Tomato-Basil-400-g-6009207335773.jpg?V=UBy$&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAzLTE4LzYwMDkyMDczMzU3NzNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009211512221",
+     "name": "South African Feta Cheese with Red Pepper & Chilli 100 g",
+     "price": 24.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009211512221",
+     "image": "https://assets.woolworthsstatic.co.za/South-African-Feta-Cheese-with-Red-Pepper-Chilli-100-g-6009211512221.jpg?V=lMmG&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA4LTIzLzYwMDkyMTE1MTIyMjFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009211512207",
+     "name": "Fat Free & kJ Controlled™ South African Feta Cheese 300 g",
+     "brand": "kJ Controlled™",
+     "price": 69.99,
+     "size": {
+      "qty": 300,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009211512207",
+     "image": "https://assets.woolworthsstatic.co.za/Fat-Free-kJ-Controlled-South-African-Feta-Cheese-300-g-6009211512207.jpg?V=hmJ8&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA2LTIyLzYwMDkyMTE1MTIyMDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223763376",
+     "name": "Organic South African Plain Feta Cheese 200 g",
+     "price": 84.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223763376",
+     "image": "https://assets.woolworthsstatic.co.za/Organic-South-African-Plain-Feta-Cheese-200-g-6009223763376.jpg?V=wpQF&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTExLTAzLzYwMDkyMjM3NjMzNzZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6008000496032",
+     "name": "South African Feta with Mixed Herbs 400 g",
+     "price": 79.99,
+     "promo": "Buy any 2 for R120 FetaMyDifference Buy any 2 for R110 Feta",
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6008000496032",
+     "image": "https://assets.woolworthsstatic.co.za/South-African-Feta-with-Mixed-Herbs-400-g-6008000496032.jpg?V=rrkX&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTEwLTI5LzYwMDgwMDA0OTYwMzJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "2082230000003",
+     "name": "Sheep & Goats Milk Feta PDO Cheese Avg 180 g",
+     "price": 90,
+     "size": {
+      "qty": 180,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-2082230000003",
+     "image": "https://assets.woolworthsstatic.co.za/Sheep-Goats-Milk-Feta-PDO-Cheese-Avg-180-g-2082230000003.jpg?V=GlZq&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTA5LTA5LzIwODIyMzAwMDAwMDNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20125356",
+     "name": "Goat's Milk Feta Cheese 200 g",
+     "price": 119.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20125356",
+     "image": "https://assets.woolworthsstatic.co.za/Goat-s-Milk-Feta-Cheese-200-g-20125356.jpg?V=M1yx&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTA5LzIwMTI1MzU2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009000019788",
+     "name": "Roydon™ South African Feta with Garlic & Herbs 100 g",
+     "price": 34.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009000019788",
+     "image": "https://assets.woolworthsstatic.co.za/Roydon-South-African-Feta-with-Garlic-Herbs-100-g-6009000019788.jpg?V=g0Ne&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTEwLzYwMDkwMDAwMTk3ODhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "mixed-herbs": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000243714_EA",
+     "name": "Robertsons Mixed Herbs Dry Herbs Refill 18g",
+     "brand": "UNILEVER S.A.",
+     "price": 19.99,
+     "promo": "2 For R25.00",
+     "size": {
+      "qty": 18,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Herbs/robertsons-mixed-herbs-dry-herbs-refill-18g/p/000000000000243714_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h23/h55/10869290958878/silo-product-image-v2-08Jun2022-180352-6001038284657-Straight_on-40611-39554_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000191049_EA",
+     "name": "Robertsons Mixed Herbs 18g",
+     "brand": "UNILEVER S.A.",
+     "price": 34.99,
+     "size": {
+      "qty": 18,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Herbs/robertsons-mixed-herbs-18g/p/000000000000191049_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h56/h79/11291198849054/silo-product-image-v2-25Oct2023-180156-6001038232153-Straight_on-185948-734_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000979800_EA",
+     "name": "PnP Mixed Herbs Bottle 21g",
+     "brand": "PICK N PAY",
+     "price": 23.99,
+     "size": {
+      "qty": 21,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Herbs/pnp-mixed-herbs-bottle-21g/p/000000000000979800_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb7/h3d/32609122582558/silo-product-image-v2-10Jan2026-180058-6009242003057-Straight_on-394795-2318_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000266011_EA",
+     "name": "PnP Mixed Herbs Refill 18g",
+     "brand": "PICK N PAY",
+     "price": 18.99,
+     "size": {
+      "qty": 18,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Herbs/pnp-mixed-herbs-refill-18g/p/000000000000266011_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h30/hd9/11470040530974/silo-product-image-v2-21Aug2024-180105-6001007096380-Straight_on-242350-1091_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000228279_EA",
+     "name": "PnP Crisp Lettuce Head",
+     "brand": "PICK N PAY",
+     "price": 19.99,
+     "promo": "Combo For R60.00",
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Salad-%26-Herbs/Lettuce-%26-Mixed-leaves/pnp-crisp-lettuce-head/p/000000000000228279_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h94/h25/11125891661854/silo-product-image-v2-16Mar2023-184610-6001007050573-Straight_on-102103-10454_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001041153_EA",
+     "name": "Hinds Mixed Herbs 35g",
+     "brand": "RHODES",
+     "price": 24.99,
+     "size": {
+      "qty": 35,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Herbs/hinds-mixed-herbs-35g/p/000000000001041153_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h01/h1f/82489712377886/silo-product-image-v2-23Oct2026-060052-6001010002774-Straight_on-477972-273_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000838426_EA",
+     "name": "Qualifresh Mixed Herbs Refill 10g",
+     "brand": "MOR NAP ENTERPRISES CC",
+     "price": 15.99,
+     "size": {
+      "qty": 10,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Herbs/qualifresh-mixed-herbs-refill-10g/p/000000000000838426_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hbe/h4f/29164814696478/silo-product-image-v2-19Nov2025-180021-6004401001714-Straight_on-376670-581_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000970050_EA",
+     "name": "Hinds Mixed Herbs 200ml",
+     "brand": "RHODES",
+     "price": 39.99,
+     "size": {
+      "qty": 200,
+      "unit": "ml"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Herbs/hinds-mixed-herbs-200ml/p/000000000000970050_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hed/hfe/81400325767198/silo-product-image-v2-10Oct2026-060102-6001010001722-Straight_on-473070-436_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000227770_EA",
+     "name": "Spice Mecca Mixed Herbs 25g",
+     "brand": "SPICE MECCA CC",
+     "price": 29.99,
+     "size": {
+      "qty": 25,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Herbs-%26-Spices/Herbs/spice-mecca-mixed-herbs-25g/p/000000000000227770_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h5f/h5f/28366859108382/silo-product-image-v2-05Nov2025-180104-6007857005084-Straight_on-369314-1261_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000157210_EA",
+     "name": "PnP Feta Cheese with Mixed Herbs 200g",
+     "brand": "PICK N PAY",
+     "price": 39.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Milk%2C-Dairy-%26-Eggs/Cheese/Feta-%26-Goats-Cheese/pnp-feta-cheese-with-mixed-herbs-200g/p/000000000000157210_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h46/h78/11123320848414/silo-product-image-v2-16Mar2023-182830-6009219004407-Straight_on-129787-6215_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001003550_EA",
+     "name": "Hinds Spices Garlic & Herb Salad Dressing Mix 10g",
+     "brand": "RHODES",
+     "price": 8.99,
+     "size": {
+      "qty": 10,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Salad-Dressing-%26-Mayonnaise/Salad-Dressing/hinds-spices-garlic-herb-salad-dressing-mix-10g/p/000000000001003550_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h54/h34/81400306794526/silo-product-image-v2-10Oct2026-060104-6001010002347-Straight_on-473144-396_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000609470_EA",
+     "name": "PnP Italian Leaf Salad 120g",
+     "brand": "PICK N PAY",
+     "price": 25.99,
+     "size": {
+      "qty": 120,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Salad-%26-Herbs/Lettuce-%26-Mixed-leaves/pnp-italian-leaf-salad-120g/p/000000000000609470_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h0a/h29/70302482137118/silo-product-image-v2-16Sep2026-060041-6001007284282-Straight_on-466765-466_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20160456",
+     "name": "Mixed Herbs 15 g",
+     "price": 36.99,
+     "size": {
+      "qty": 15,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20160456",
+     "image": "https://assets.woolworthsstatic.co.za/Mixed-Herbs-15-g-20160456.jpg?V=yFfq&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTEyLzIwMTYwNDU2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173963093",
+     "name": "Mixed Herb Refill 15 g",
+     "price": 26.99,
+     "size": {
+      "qty": 15,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173963093",
+     "image": "https://assets.woolworthsstatic.co.za/Mixed-Herb-Refill-15-g-6009173963093.jpg?V=q2$o&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA3LzYwMDkxNzM5NjMwOTNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009101070824",
+     "name": "Herb Salad 180 g",
+     "price": 29.99,
+     "promo": "Buy any 2 Save R10 Pillow Pack Mixes",
+     "size": {
+      "qty": 180,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009101070824",
+     "image": "https://assets.woolworthsstatic.co.za/Herb-Salad-180-g-6009101070824.jpg?V=@8OZ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA3LTE2LzYwMDkxMDEwNzA4MjRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189064692",
+     "name": "Petite Herb Leaf Salad 60 g",
+     "price": 32.99,
+     "size": {
+      "qty": 60,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189064692",
+     "image": "https://assets.woolworthsstatic.co.za/Petite-Herb-Leaf-Salad-60-g-6009189064692.jpg?V=4Pdh&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA2LTE4LzYwMDkxODkwNjQ2OTJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226280856",
+     "name": "Baby Spinach 100 g",
+     "price": 19.99,
+     "promo": "Buy any 2 for R30 Pick and mix leaf",
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226280856",
+     "image": "https://assets.woolworthsstatic.co.za/Baby-Spinach-100-g-6009226280856.jpg?V=6PGK&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEyLTExLzYwMDkyMjYyODA4NTZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20158392",
+     "name": "Mixed Leaf Salad 180 g",
+     "price": 29.99,
+     "promo": "Buy any 2 Save R10 Pillow Pack Mixes",
+     "size": {
+      "qty": 180,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20158392",
+     "image": "https://assets.woolworthsstatic.co.za/Mixed-Leaf-Salad-180-g-20158392.jpg?V=NVe4&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTExLTI5LzIwMTU4MzkyX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182325127",
+     "name": "Mixed Spice 45 g",
+     "price": 39.99,
+     "size": {
+      "qty": 45,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182325127",
+     "image": "https://assets.woolworthsstatic.co.za/Mixed-Spice-45-g-6009182325127.jpg?V=TJIR&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE3LTEyLTA2LzYwMDkxODIzMjUxMjdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178928080",
+     "name": "Wild Rocket 80 g",
+     "price": 26.99,
+     "size": {
+      "qty": 80,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178928080",
+     "image": "https://assets.woolworthsstatic.co.za/Wild-Rocket-80-g-6009178928080.jpg?V=72Jl&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTExLTIxLzYwMDkxNzg5MjgwODBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20089139",
+     "name": "Mixed Peppers 4 pk",
+     "price": 46.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20089139",
+     "image": "https://assets.woolworthsstatic.co.za/Mixed-Peppers-4-pk-20089139.jpg?V=qrri&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTIyLzIwMDg5MTM5X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184138732",
+     "name": "Mother in Law Spice Mix 45 g",
+     "price": 29.99,
+     "size": {
+      "qty": 45,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184138732",
+     "image": "https://assets.woolworthsstatic.co.za/Mother-in-Law-Spice-Mix-45-g-6009184138732.jpg?V=Ku0o&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA3LzYwMDkxODQxMzg3MzJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6005000551273",
+     "name": "Mixed Leaf Salad 300 g",
+     "price": 39.99,
+     "size": {
+      "qty": 300,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6005000551273",
+     "image": "https://assets.woolworthsstatic.co.za/Mixed-Leaf-Salad-300-g-6005000551273.jpg?V=oJkQ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTExLTI5LzYwMDUwMDA1NTEyNzNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20004071",
+     "name": "Iceberg Lettuce",
+     "price": 26.99,
+     "url": "https://www.woolworths.co.za/prod/_/A-20004071",
+     "image": "https://assets.woolworthsstatic.co.za/Iceberg-Lettuce-20004071.jpg?V=qFsZ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAyLTA0LzIwMDA0MDcxX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
     }
    ]
   }

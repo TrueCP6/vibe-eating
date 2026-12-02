@@ -1,0 +1,45 @@
+name: Tik tok pasta
+servings: 4
+tags: [pasta, oven]
+# Feta stays as is: there's no lactose-free feta in South Africa.
+ingredients:
+  - use: { ingredient: cherry-tomatoes, amount: 400, unit: g }
+    substitutes:
+      - { ingredient: tomatoes, amount: 400, unit: g, note: cut into chunks }
+    note: Rosa (cherry) tomatoes
+  - use: { ingredient: mushrooms, amount: 250, unit: g }
+    note: quartered
+  - use: { ingredient: onions, amount: 1, unit: ea }
+    substitutes:
+      - { ingredient: red-onion, amount: 1, unit: ea }
+    note: medium, cut into wedges
+  - use: { ingredient: garlic, amount: 4, unit: ea }
+    note: cloves, lightly crushed
+  - use: { ingredient: streaky-bacon, amount: 250, unit: g }
+    substitutes:
+      - { ingredient: back-bacon, amount: 250, unit: g }
+    note: chopped
+  - use: { ingredient: olive-oil, amount: 3, unit: tbsp }
+  - use: { ingredient: dried-oregano, amount: 1, unit: tsp }
+    substitutes:
+      - { ingredient: mixed-herbs, amount: 1, unit: tsp }
+  - use: { ingredient: chilli-flakes, amount: 0.5, unit: tsp }
+    optional: true
+  - use: { ingredient: salt, amount: 0.5, unit: tsp }
+    note: feta is salty, so go easy
+  - use: { ingredient: black-pepper, amount: 0.5, unit: tsp }
+  - use: { ingredient: feta, amount: 200, unit: g }
+    note: a block
+  - use: { ingredient: spinach, amount: 100, unit: g }
+  - use: { ingredient: penne, amount: 400, unit: g }
+    substitutes:
+      - { ingredient: fusilli, amount: 400, unit: g }
+instructions:
+  - Preheat the oven to 200°C (180°C fan).
+  - In a large baking dish, toss the tomatoes, mushrooms, onion and garlic with the olive oil, oregano (or mixed herbs), chilli flakes, salt and pepper. Scatter the bacon over the top so it crisps.
+  - Roast for about 20 minutes, until the tomatoes start to burst and the mushrooms soften.
+  - Push the veg aside, nestle the feta in the middle and pile the spinach around it. Adding the spinach now, rather than at the start, stops it going stringy and odd.
+  - Roast for about 15 minutes more, until the feta is soft and golden at the edges and the spinach has wilted.
+  - Meanwhile, boil the pasta in well-salted water until al dente (about 11 minutes). Save a mug of the pasta water, then drain.
+  - Mash the feta and squash the tomatoes with a fork, stirring everything into a creamy sauce. Add the pasta and toss, loosening with a splash of pasta water if it's thick. Taste and season.
+notes: Baked feta pasta with bacon, mushrooms and spinach — one-tray oven-roasted veg and bacon, with feta melted in to make a creamy tomato sauce. The onions, garlic and spices are optional additions to the base recipe. Feta is salty, so go easy on the salt until you've tasted the finished sauce.
