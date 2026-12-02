@@ -9,17 +9,26 @@
  *
  *   npx tsx scripts/nutrition.ts            downloads the dataset to .cache/fdc on first run
  *   npx tsx scripts/nutrition.ts --check    only report differences
+ *
+ * It also fills the FODMAP values in data/fodmap.json whose src is "usda" (excess
+ * fructose = fructose − glucose, and lactose), from the same USDA foods.
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import type { FodmapFile } from '../shared/fodmap';
+import { FODMAP_FIELDS, formatFodmapFile } from '../shared/fodmap';
 import type { IngredientDef, Nutrients } from '../shared/types';
 
 const DATASET = 'FoodData_Central_sr_legacy_food_json_2018-04';
 const CACHE = '.cache/fdc';
 const FILE = 'data/ingredients.json';
+const FODMAP_FILE = 'data/fodmap.json';
 
-function loadUsda(): Map<number, { description: string; n: Nutrients }> {
+/** Sugars USDA lists for a food; undefined = not analysed. */
+type Sugars = { fructose?: number; glucose?: number; lactose?: number };
+
+function loadUsda(): Map<number, { description: string; n: Nutrients; sugars: Sugars }> {
   const json = join(CACHE, `${DATASET}.json`);
   if (!existsSync(json)) {
     mkdirSync(CACHE, { recursive: true });
@@ -30,11 +39,17 @@ function loadUsda(): Map<number, { description: string; n: Nutrients }> {
   }
   type Food = { fdcId: number; description: string; foodNutrients: { amount?: number; nutrient?: { number: string } }[] };
   const foods = (JSON.parse(readFileSync(json, 'utf8')) as { SRLegacyFoods: Food[] }).SRLegacyFoods;
-  const map = new Map<number, { description: string; n: Nutrients }>();
+  const map = new Map<number, { description: string; n: Nutrients; sugars: Sugars }>();
   for (const f of foods) {
-    const get = (num: string) => f.foodNutrients.find((x) => x.nutrient?.number === num)?.amount ?? 0;
-    // 208 energy (kcal), 203 protein, 205 carbohydrate (by difference), 204 total fat
-    map.set(f.fdcId, { description: f.description, n: { kcal: get('208'), protein: get('203'), carbs: get('205'), fat: get('204') } });
+    const listed = (num: string) => f.foodNutrients.find((x) => x.nutrient?.number === num);
+    const get = (num: string) => listed(num)?.amount ?? 0;
+    const sugar = (num: string) => (listed(num) ? get(num) : undefined);
+    // 208 energy (kcal), 203 protein, 205 carbohydrate (by difference), 204 total fat; 212 fructose, 211 glucose, 213 lactose
+    map.set(f.fdcId, {
+      description: f.description,
+      n: { kcal: get('208'), protein: get('203'), carbs: get('205'), fat: get('204') },
+      sugars: { fructose: sugar('212'), glucose: sugar('211'), lactose: sugar('213') },
+    });
   }
   return map;
 }
@@ -75,3 +90,34 @@ for (const ing of ingredients) {
 }
 if (!check) writeFileSync(FILE, `[\n${ingredients.map((i) => `  ${JSON.stringify(i)}`).join(',\n')}\n]\n`);
 console.log(`${changed} ingredient${changed === 1 ? '' : 's'} ${check ? 'differ' : 'updated'}.`);
+
+// FODMAPs: fill the USDA-derived values.
+const fodmaps = JSON.parse(readFileSync(FODMAP_FILE, 'utf8')) as FodmapFile;
+let fodmapChanged = 0;
+for (const ing of ingredients) {
+  const r = fodmaps.ingredients[ing.id];
+  if (!r) throw new Error(`${ing.id}: missing from ${FODMAP_FILE}`);
+  const src = ing.nutritionSource!;
+  for (const k of FODMAP_FIELDS) {
+    const val = r[k];
+    if (val?.src !== 'usda') continue;
+    if ('estimate' in src) throw new Error(`${ing.id}.${k}: src usda but nutrition is a hand estimate`);
+    const parts: [number, number][] = typeof src.usda === 'number' ? [[src.usda, 1]] : src.usda;
+    const total = parts.reduce((a, [, w]) => a + w, 0);
+    const avg = (s: keyof Sugars) =>
+      parts.reduce((a, [id, w]) => {
+        const x = usda.get(id)!.sugars[s];
+        if (x === undefined) throw new Error(`${ing.id}.${k}: USDA food ${id} lists no ${s}`);
+        return a + (x * w) / total;
+      }, 0);
+    const per100 = k === 'lactose' ? avg('lactose') : Math.max(0, avg('fructose') - avg('glucose'));
+    const g = +(per100 * (src.factor ?? 1) * (ing.unit === 'ml' ? (ing.density ?? 1) : 1)).toFixed(2);
+    if (g !== val.g) {
+      fodmapChanged++;
+      console.log(`${ing.id.padEnd(28)} ${k}: ${val.g} -> ${g}`);
+      val.g = g;
+    }
+  }
+}
+if (!check) writeFileSync(FODMAP_FILE, formatFodmapFile(fodmaps));
+console.log(`${fodmapChanged} FODMAP value${fodmapChanged === 1 ? '' : 's'} ${check ? 'differ' : 'updated'}.`);

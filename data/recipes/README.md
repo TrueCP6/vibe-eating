@@ -27,6 +27,7 @@ notes: optional free text
 
 - The user is lactose intolerant: use the `lactose-free-*` dairy ingredients (butter, parmesan and feta are fine as they are; for cream, use the recipe's own substitute).
 - `ingredient` must be an id in `data/ingredients.json` (that's what gets price-scraped), including every substitute.
+- A new ingredient also needs an entry in `data/fodmap.json` (FODMAPs per 100 g, each value with its source; `null` = unknown). Values with src `usda` are filled by `npx tsx scripts/nutrition.ts`.
 - `unit`: `g`, `kg`, `ml`, `l`, `tsp`, `tbsp`, `cup` (250 ml) or `ea` (items).
 - `use` may also be a list, if the recipe's first choice is itself a combination.
 - When pricing at a store, the app uses the first option (`use`, then each substitute in order) that the store has.
