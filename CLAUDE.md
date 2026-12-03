@@ -12,6 +12,7 @@ Personal meal app for one user (South Africa) with unusual dietary requirements 
 - Scrape ingredient/grocery prices from **Checkers, Pick n Pay and Woolworths**.
 - Scrape **periodically, about once a week** (not continuously) to refresh prices in the app.
 - **Stock**: use the user's local branches (user is in **Newlands, Cape Town**; Pick n Pay = **Claremont**). Check stock **daily** for the ingredients recipes use (prices still fully refreshed weekly). Out-of-stock products count as unavailable at that store.
+- **Paused** from 2026-12-03: the user won't need updated prices for about a month, so the scheduled GitHub scrape is off (manual runs still work).
 - Scraping is for personal use; the user considers it acceptable.
 - **Checkers** is scraped from the **user's own computer** (one command, weekly), since it blocks cloud servers; the GitHub run does Pick n Pay and Woolworths. Don't disguise the scraper to get past blocks.
 

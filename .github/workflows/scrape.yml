@@ -1,10 +1,12 @@
 name: Scrape prices
 
 on:
-  schedule:
-    # Daily 04:17 UTC (06:17 SAST): full price scrape on Sundays, stock check
-    # (ingredients the recipes use) on other days.
-    - cron: '17 4 * * *'
+  # Paused from 2026-12-03 (no price updates needed for about a month); run it by
+  # hand from the Actions tab. To resume, restore the schedule:
+  # schedule:
+  #   # Daily 04:17 UTC (06:17 SAST): full price scrape on Sundays, stock check
+  #   # (ingredients the recipes use) on other days.
+  #   - cron: '17 4 * * *'
   workflow_dispatch:
 
 permissions:
