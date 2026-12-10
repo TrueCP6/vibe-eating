@@ -16,7 +16,13 @@
     "liljebo2020": "Liljebo T, Störsrud S, Andreasson A. Presence of FODMAPs in commonly eaten foods: extension of a database to indicate dietary FODMAP content. BMC Nutr 2020;6:47. doi:10.1186/s40795-020-00374-3 (PMC7499970), Additional file 1. A compilation: each value's note names the original paper (Muir 2007/2009 and Biesiekierski 2011 are Monash HPLC/enzymatic analyses, g/100 g fresh weight).",
     "muir2007": "Muir JG et al. Fructan and free fructose content of common Australian vegetables and fruit. J Agric Food Chem 2007;55(16):6619-6627. doi:10.1021/jf070623x. Total fructans by Megazyme enzymatic assay, g/100 g fresh weight; ND = <0.4 g/100 g dry weight; trace = 0.5–0.9 g/100 g dry weight.",
     "muir2009": "Muir JG et al. Measurement of short-chain carbohydrates in common Australian vegetables and fruits by HPLC. J Agric Food Chem 2009;57(2):554-565. doi:10.1021/jf802700e. HPLC-ELSD, g/100 g fresh weight; GOS = raffinose + stachyose; FOS (nystose + kestose) used for fructans only where Muir 2007 found none by its less sensitive total-fructan assay.",
-    "yao2014": "Yao CK et al. Dietary sorbitol and mannitol: food content and distinct absorption patterns between healthy individuals and patients with irritable bowel syndrome. J Hum Nutr Diet 2014;27(Suppl 2):263-275. doi:10.1111/jhn.12144. HPLC-ELSD, g/100 g edible portion."
+    "yao2014": "Yao CK et al. Dietary sorbitol and mannitol: food content and distinct absorption patterns between healthy individuals and patients with irritable bowel syndrome. J Hum Nutr Diet 2014;27(Suppl 2):263-275. doi:10.1111/jhn.12144. HPLC-ELSD, g/100 g edible portion.",
+    "usda-foundation": "USDA FoodData Central, Foundation Foods (April 2025 release): measured lactose for the named food (fdcId in the note).",
+    "derived": "Calculated from another value in this file; the note gives the calculation."
+  },
+  "negligible": {
+    "note": "These are used in such small amounts (spices, dried and fresh herbs, vinegars, vanilla, raising agents: at most a few grams per serving) that they add almost nothing to a meal's FODMAPs, so their unknown values can stay null and count as 0. Garlic powder is not in this list: it is very high in fructans.",
+    "ingredients": ["baharat","ground-cumin","ground-coriander","paprika","ground-cinnamon","chilli-flakes","black-pepper","cayenne-pepper","chilli-powder","ground-turmeric","allspice","ground-nutmeg","garam-masala","saffron","dried-oregano","mixed-herbs","dried-parsley","parsley","fresh-coriander","apple-cider-vinegar","red-wine-vinegar","vanilla-extract","vanilla-essence","baking-powder","salt","bicarbonate-of-soda"]
   },
   "ingredients": {
     "lactose-free-milk": {
@@ -445,7 +451,7 @@
     },
     "parmesan": {
       "excessFructose": {"g":0,"src":"composition","note":"dairy: no plant carbohydrate or polyols"},
-      "lactose": null,
+      "lactose": {"g":0,"src":"usda-foundation","note":"Cheese, parmesan, grated (fdcId 325036 and 2259795): 0"},
       "fructans": {"g":0,"src":"composition","note":"dairy: no plant carbohydrate or polyols"},
       "gos": {"g":0,"src":"composition","note":"dairy: at most traces"},
       "sorbitol": {"g":0,"src":"composition","note":"dairy: no plant carbohydrate or polyols"},
@@ -453,7 +459,7 @@
     },
     "feta": {
       "excessFructose": {"g":0,"src":"composition","note":"dairy: no plant carbohydrate or polyols"},
-      "lactose": null,
+      "lactose": {"g":0.61,"src":"usda-foundation","note":"Cheese, feta, whole milk, crumbled (fdcId 2259796)"},
       "fructans": {"g":0,"src":"composition","note":"dairy: no plant carbohydrate or polyols"},
       "gos": {"g":0,"src":"composition","note":"dairy: at most traces"},
       "sorbitol": {"g":0,"src":"composition","note":"dairy: no plant carbohydrate or polyols"},
@@ -478,10 +484,10 @@
     "garlic-powder": {
       "excessFructose": {"g":0.24,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": null,
-      "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":42.1,"src":"derived","note":"garlic 45 g/100 g dry weight (Muir 2007) × 93.5% dry matter of garlic powder (USDA)"},
+      "gos": {"g":0,"src":"derived","note":"fresh garlic has none (Muir 2009), so neither does dried"},
+      "sorbitol": {"g":0,"src":"derived","note":"fresh garlic has none (Muir 2009), so neither does dried"},
+      "mannitol": {"g":0,"src":"derived","note":"fresh garlic has none (Muir 2009), so neither does dried"}
     },
     "dried-oregano": {
       "excessFructose": {"g":0,"src":"usda"},
@@ -510,10 +516,10 @@
     "brown-sugar": {
       "excessFructose": {"g":0,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": null,
-      "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":0,"src":"composition","note":"cane sugar with molasses: sucrose, glucose and fructose; no fructans, GOS or polyols"},
+      "gos": {"g":0,"src":"composition","note":"cane sugar with molasses: sucrose, glucose and fructose; no fructans, GOS or polyols"},
+      "sorbitol": {"g":0,"src":"composition","note":"cane sugar with molasses: sucrose, glucose and fructose; no fructans, GOS or polyols"},
+      "mannitol": {"g":0,"src":"composition","note":"cane sugar with molasses: sucrose, glucose and fructose; no fructans, GOS or polyols"}
     },
     "red-onion": {
       "excessFructose": {"g":0,"src":"usda"},

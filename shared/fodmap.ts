@@ -20,6 +20,8 @@ export interface FodmapFile {
   about: string;
   fields: Record<FodmapField, string>;
   references: Record<string, string>;
+  /** Ingredients used in amounts too small to matter: unknown values count as 0. */
+  negligible: { note: string; ingredients: string[] };
   ingredients: Record<string, IngredientFodmaps>;
 }
 
@@ -31,5 +33,6 @@ export function formatFodmapFile(f: FodmapFile): string {
   const refs = Object.entries(f.references)
     .map(([k, v]) => `    ${JSON.stringify(k)}: ${JSON.stringify(v)}`)
     .join(',\n');
-  return `{\n  "about": ${JSON.stringify(f.about)},\n  "fields": ${JSON.stringify(f.fields)},\n  "references": {\n${refs}\n  },\n  "ingredients": {\n${ingredients}\n  }\n}\n`;
+  const negligible = `{\n    "note": ${JSON.stringify(f.negligible.note)},\n    "ingredients": ${JSON.stringify(f.negligible.ingredients)}\n  }`;
+  return `{\n  "about": ${JSON.stringify(f.about)},\n  "fields": ${JSON.stringify(f.fields)},\n  "references": {\n${refs}\n  },\n  "negligible": ${negligible},\n  "ingredients": {\n${ingredients}\n  }\n}\n`;
 }

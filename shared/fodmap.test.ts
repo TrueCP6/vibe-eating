@@ -25,4 +25,10 @@ describe('FODMAP data', () => {
         expect(file.references[v.src], `${id}.${k} src ${v.src}`).toBeTruthy();
       }
   });
+
+  it('negligible ingredients are catalogue ingredients', () => {
+    const ids = new Set(all.map((i) => i.id));
+    for (const id of file.negligible.ingredients) expect(ids.has(id), id).toBe(true);
+    expect(file.negligible.ingredients).not.toContain('garlic-powder');
+  });
 });
