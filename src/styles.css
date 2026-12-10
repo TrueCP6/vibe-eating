@@ -514,9 +514,77 @@ button:focus-visible {
 .recipe-card:hover {
   border-color: var(--accent);
 }
+.recipe-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
 .recipe-name {
   font-weight: 600;
   font-size: 1.05rem;
+}
+
+/* FODMAP dots: the Monash app's 3 × 2 layout */
+.fodmap-dots {
+  display: inline-grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 3px;
+  flex: none;
+  margin-top: 0.25rem;
+}
+.fodmap-dots > span {
+  display: flex;
+}
+.fodmap-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.fodmap-dot.partial {
+  outline: 1px dashed var(--muted);
+  outline-offset: 1px;
+}
+.fodmap-dots.labelled {
+  gap: 0.6rem 1.4rem;
+  margin: 0.2rem 0 0.4rem;
+}
+.fodmap-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 4.5rem;
+}
+.fodmap-dots.labelled .fodmap-dot {
+  width: 30px;
+  height: 30px;
+}
+.fodmap-dots.labelled .fodmap-dot.partial {
+  outline: 2px dashed var(--text);
+  outline-offset: 2px;
+}
+.fodmap-name {
+  font-size: 0.85rem;
+  margin-top: 0.3rem;
+}
+.fodmap-amount {
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.sources {
+  margin-top: 2.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.75rem;
+}
+.sources p {
+  margin: 0.3rem 0;
+}
+.sources ul {
+  margin: 0.2rem 0;
+  padding-left: 1.1rem;
 }
 .tags {
   margin: 0.3rem 0 0.5rem -0.35rem;

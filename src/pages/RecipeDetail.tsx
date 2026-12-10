@@ -2,12 +2,13 @@ import { useMemo, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { recipeNutrition } from '../../shared/nutrition';
 import { cheapestStore, costRecipe } from '../../shared/pricing';
+import { FODMAP_DOT_ORDER, FODMAP_LABELS, recipeFodmapSources } from '../../shared/fodmap';
 import type { Component } from '../../shared/recipes';
 import { STORE_NAMES, STORES } from '../../shared/types';
 import { RECIPE_UNITS, scaledAmount } from '../../shared/units';
-import { Empty, NutritionLine, StoreTotals } from '../components';
+import { Empty, FodmapDots, NutritionLine, StoreTotals } from '../components';
 import { CookModeToggle } from '../lib/cookMode';
-import { dietClashes, INGREDIENT_MAP, RECIPE_MAP, usePriceOptions, usePrices } from '../lib/data';
+import { dietClashes, FODMAP_FILE, FODMAP_MAX, INGREDIENT_MAP, RECIPE_FODMAPS, RECIPE_MAP, usePriceOptions, usePrices } from '../lib/data';
 import { rand } from '../lib/format';
 import { setState, useAppState } from '../lib/store';
 
@@ -18,6 +19,9 @@ const fmt = (c: Component, scale: number) => {
   const rounded = Math.abs(amount - raw) > 1e-9 ? ` [rounded up from ${+raw.toFixed(2)}]` : '';
   return `${+amount.toFixed(2)} ${RECIPE_UNITS[c.unit]?.label ?? c.unit} ${ing?.name ?? c.ingredient}${c.note ? ` (${c.note})` : ''}${rounded}`;
 };
+
+/** A reference without its method notes: everything up to the DOI (and PMC id). */
+const citation = (ref: string) => ref.match(/^.*?doi:\S+?(?=\.?(\s|$))(\s\(PMC\d+\))?/)?.[0] ?? ref;
 
 export default function RecipeDetail() {
   const { id } = useParams();
@@ -34,6 +38,9 @@ export default function RecipeDetail() {
   const scale = servings / recipe.servings;
   const ids = recipe.ingredients.flatMap((i) => i.options[0].map((c) => c.ingredient));
   const clashes = dietClashes(ids, settings.avoidTags, settings.avoidIngredients);
+  const fodmaps = RECIPE_FODMAPS.get(recipe.id)!;
+  const fodmapSources = recipeFodmapSources(recipe, FODMAP_FILE).filter((r) => r !== 'composition');
+  const partial = FODMAP_DOT_ORDER.filter((k) => fodmaps[k].unknown.length).map((k) => `${FODMAP_LABELS[k]} unknown for ${fodmaps[k].unknown.join(', ')}`);
 
   return (
     <div className="page">
@@ -62,12 +69,8 @@ export default function RecipeDetail() {
 
       <h2>Per serving</h2>
       <NutritionLine n={nutrition.perServing} full />
-      <p className="muted small">
-        From USDA FoodData Central values per ingredient, for the recipe as written ({recipe.servings} serving{recipe.servings === 1 ? '' : 's'}; first choices, not
-        substitutions{recipe.ingredients.some((i) => i.optional) ? ', without optional extras' : ''}).
-        {nutrition.missing.length > 0 && ` Not counted: ${nutrition.missing.join(', ')}.`}
-      </p>
-
+      <h3>FODMAPs per serving</h3>
+      <FodmapDots f={fodmaps} max={FODMAP_MAX} labelled />
       <h2>Cost of ingredients used</h2>
       <StoreTotals
         totals={Object.fromEntries(costs.filter((c) => c.missing.length < recipe.ingredients.length).map((c) => [c.store, c.total]))}
@@ -127,6 +130,22 @@ export default function RecipeDetail() {
         ))}
       </ol>
       {recipe.notes && <p className="muted">{recipe.notes}</p>}
+
+      <footer className="sources muted small">
+        <p>
+          Nutrition and FODMAPs are per serving of the recipe as written ({recipe.servings} serving{recipe.servings === 1 ? '' : 's'}; first choices
+          {recipe.ingredients.some((i) => i.optional) ? ', without optional extras' : ''}).
+          {nutrition.missing.length > 0 && ` Nutrition leaves out ${nutrition.missing.join(', ')}.`}
+          {partial.length > 0 && ` "≥" marks a FODMAP amount that is a lower bound: ${partial.join('; ')}.`}
+        </p>
+        <p>Nutrition: USDA FoodData Central, SR Legacy (2018).</p>
+        <p>FODMAPs:</p>
+        <ul>
+          {fodmapSources.map((r) => (
+            <li key={r}>{r === 'usda' ? 'USDA FoodData Central, SR Legacy (2018).' : citation(FODMAP_FILE.references[r])}</li>
+          ))}
+        </ul>
+      </footer>
     </div>
   );
 }
