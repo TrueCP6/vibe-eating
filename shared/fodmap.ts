@@ -92,3 +92,16 @@ export function recipeFodmaps(recipe: Recipe, ingredients: Map<string, Ingredien
 export function fodmapMaxima(all: RecipeFodmaps[]): Record<FodmapField, number> {
   return Object.fromEntries(FODMAP_FIELDS.map((k) => [k, Math.max(0, ...all.map((f) => f[k].g))])) as Record<FodmapField, number>;
 }
+
+/** The references (keys of FodmapFile.references) behind a recipe's FODMAP values, in the file's order. */
+export function recipeFodmapSources(recipe: Recipe, file: FodmapFile): string[] {
+  const used = new Set<string>();
+  for (const item of recipe.ingredients) {
+    if (item.optional) continue;
+    for (const c of item.options[0]) for (const k of FODMAP_FIELDS) {
+      const v = file.ingredients[c.ingredient]?.[k];
+      if (v) used.add(v.src);
+    }
+  }
+  return Object.keys(file.references).filter((r) => used.has(r));
+}

@@ -573,13 +573,18 @@ button:focus-visible {
   color: var(--muted);
   font-variant-numeric: tabular-nums;
 }
-.fodmap-scale {
-  display: inline-block;
-  width: 5rem;
-  height: 0.5rem;
-  border-radius: 999px;
-  vertical-align: middle;
-  margin: 0 0.3rem;
+.sources {
+  margin-top: 2.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.75rem;
+}
+.sources p {
+  margin: 0.3rem 0;
+}
+.sources ul {
+  margin: 0.2rem 0;
+  padding-left: 1.1rem;
 }
 .tags {
   margin: 0.3rem 0 0.5rem -0.35rem;
