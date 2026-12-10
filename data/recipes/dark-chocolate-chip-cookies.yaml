@@ -2,6 +2,7 @@ name: Dark chocolate chunk cookies
 servings: 36
 tags: [baking, dessert, sweet, vegetarian]
 source: https://joyfoodsunshine.com/the-most-amazing-chocolate-chip-cookies/
+time: { prep: 10, cook: 8, total: 30 }  # the card's total is longer than prep + cook (several trays)
 ingredients:
   - use: { ingredient: butter-salted, amount: 226, unit: g, note: 1 cup, softened to room temperature }
   - use: { ingredient: sugar-white, amount: 200, unit: g, note: 1 cup granulated }

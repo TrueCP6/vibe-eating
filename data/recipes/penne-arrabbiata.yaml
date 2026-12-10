@@ -2,6 +2,7 @@ name: Penne all'arrabbiata
 servings: 4
 tags: [pasta, vegetarian, quick]
 source: https://www.recipetineats.com/penne-all-arrabbiata-spicy-tomato-pasta/
+time: { prep: 5, cook: 20, total: 25 }
 ingredients:
   - use: { ingredient: penne, amount: 400, unit: g }
     substitutes:

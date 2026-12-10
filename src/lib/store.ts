@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react';
+import type { CookObservation } from '../../shared/cookTime';
 import type { StoreId } from '../../shared/types';
 
 export interface Settings {
@@ -21,6 +22,8 @@ export interface AppState {
   plan: PlanItem[];
   /** Ingredient ids ticked off as already at home (not bought). */
   have: string[];
+  /** Logged cooking times per recipe id ("cooked n servings in k minutes"). */
+  cookLog: Record<string, CookObservation[]>;
 }
 
 const KEY = 'vibe-eating:v1';
@@ -31,6 +34,7 @@ const initial = (): AppState => ({
   settings: { usePromos: false, avoidTags: [], avoidIngredients: [] },
   plan: [],
   have: [],
+  cookLog: {},
 });
 
 function load(): AppState {

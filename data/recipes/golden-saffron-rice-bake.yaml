@@ -2,6 +2,7 @@ name: Golden saffron rice bake with baharat-spiced meat
 servings: 10
 tags: [lamb, bake, middle-eastern, batch-cook]
 source: https://www.recipetineats.com/golden-saffron-rice-bake-with-baharat-spiced-meat/
+time: { prep: 30, cook: 70, total: 100 }  # the source gives these for 8–10 servings
 ingredients:
   # Spiced meat filling
   - use: { ingredient: olive-oil, amount: 1.5, unit: tbsp }

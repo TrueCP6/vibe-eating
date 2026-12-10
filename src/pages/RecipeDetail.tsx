@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
+import { posteriorModel, priorModel, timeQuartiles } from '../../shared/cookTime';
 import { recipeNutrition } from '../../shared/nutrition';
 import { cheapestStore, costRecipe } from '../../shared/pricing';
 import { FODMAP_DOT_ORDER, FODMAP_LABELS, recipeFodmapSources } from '../../shared/fodmap';
@@ -20,22 +21,44 @@ const fmt = (c: Component, scale: number) => {
   return `${+amount.toFixed(2)} ${RECIPE_UNITS[c.unit]?.label ?? c.unit} ${ing?.name ?? c.ingredient}${c.note ? ` (${c.note})` : ''}${rounded}`;
 };
 
+const minutes = (m: number) => {
+  const r = Math.round(m);
+  return r < 60 ? `${r} min` : `${Math.floor(r / 60)} h${r % 60 ? ` ${r % 60} min` : ''}`;
+};
+const minutesRange = (a: number, b: number) => (Math.round(b) < 60 ? `${Math.round(a)}–${Math.round(b)} min` : `${minutes(a)} – ${minutes(b)}`);
+const today = () => new Date().toLocaleDateString('en-CA'); // yyyy-mm-dd, local time
+
 /** A reference without its method notes: everything up to the DOI (and PMC id). */
 const citation = (ref: string) => ref.match(/^.*?doi:\S+?(?=\.?(\s|$))(\s\(PMC\d+\))?/)?.[0] ?? ref;
 
 export default function RecipeDetail() {
   const { id } = useParams();
   const nav = useNavigate();
-  const { settings } = useAppState();
+  const { settings, cookLog } = useAppState();
   const { prices } = usePrices();
   const opts = usePriceOptions();
   const recipe = id ? RECIPE_MAP.get(id) : undefined;
   const [servings, setServings] = useState(recipe?.servings ?? 1);
+  const [logServings, setLogServings] = useState('');
+  const [logMinutes, setLogMinutes] = useState('');
+  const log = (recipe && cookLog?.[recipe.id]) ?? [];
+  const timeModel = useMemo(() => (recipe?.time ? posteriorModel(priorModel(recipe.time, recipe.servings), log) : undefined), [recipe, log]);
   const costs = useMemo(() => (recipe ? costRecipe(recipe, INGREDIENT_MAP, prices, opts, servings) : []), [recipe, prices, opts, servings]);
   const nutrition = useMemo(() => (recipe ? recipeNutrition(recipe, INGREDIENT_MAP) : undefined), [recipe]);
   if (!recipe || !nutrition) return <Empty>Recipe not found.</Empty>;
 
   const scale = servings / recipe.servings;
+  const quartiles = timeModel && timeQuartiles(timeModel, servings);
+  const addLog = () => {
+    const n = Number(logServings || servings);
+    const k = Number(logMinutes);
+    if (!(n > 0 && k > 0)) return;
+    setState((s) => ({ ...s, cookLog: { ...s.cookLog, [recipe.id]: [...(s.cookLog?.[recipe.id] ?? []), { servings: n, minutes: k, date: today() }] } }));
+    setLogServings('');
+    setLogMinutes('');
+  };
+  const removeLog = (i: number) =>
+    setState((s) => ({ ...s, cookLog: { ...s.cookLog, [recipe.id]: (s.cookLog?.[recipe.id] ?? []).filter((_, j) => j !== i) } }));
   const ids = recipe.ingredients.flatMap((i) => i.options[0].map((c) => c.ingredient));
   const clashes = dietClashes(ids, settings.avoidTags, settings.avoidIngredients);
   const fodmaps = RECIPE_FODMAPS.get(recipe.id)!;
@@ -66,6 +89,12 @@ export default function RecipeDetail() {
           <button onClick={() => setServings((s) => s + 1)} aria-label="more servings">+</button>
         </div>
       </div>
+      {quartiles && (
+        <div className="row">
+          <span className="muted">Time (Q1–Q3)</span>
+          <strong>{minutesRange(quartiles.q1, quartiles.q3)}</strong>
+        </div>
+      )}
 
       <h2>Per serving</h2>
       <NutritionLine n={nutrition.perServing} full />
@@ -131,6 +160,35 @@ export default function RecipeDetail() {
       </ol>
       {recipe.notes && <p className="muted">{recipe.notes}</p>}
 
+      <h2>Times cooked</h2>
+      <form
+        className="row cook-log-form"
+        onSubmit={(e) => {
+          e.preventDefault();
+          addLog();
+        }}
+      >
+        <input type="number" min="1" step="any" inputMode="decimal" placeholder={String(servings)} value={logServings} onChange={(e) => setLogServings(e.target.value)} aria-label="servings cooked" />
+        <span className="muted">servings in</span>
+        <input type="number" min="1" step="any" inputMode="numeric" value={logMinutes} onChange={(e) => setLogMinutes(e.target.value)} aria-label="minutes taken" required />
+        <span className="muted">min</span>
+        <button className="btn" type="submit">
+          Log
+        </button>
+      </form>
+      {log.length > 0 && (
+        <ul className="cook-log">
+          {log.map((o, i) => (
+            <li key={i}>
+              <span className="muted">{o.date}</span> {o.servings} serving{o.servings === 1 ? '' : 's'} in {minutes(o.minutes)}
+              <button className="link-btn" onClick={() => removeLog(i)} aria-label="delete this time">
+                ×
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+
       <footer className="sources muted small">
         <p>
           Nutrition and FODMAPs are per serving of the recipe as written ({recipe.servings} serving{recipe.servings === 1 ? '' : 's'}; first choices
@@ -138,6 +196,18 @@ export default function RecipeDetail() {
           {nutrition.missing.length > 0 && ` Nutrition leaves out ${nutrition.missing.join(', ')}.`}
           {partial.length > 0 && ` "≥" marks a FODMAP amount that is a lower bound: ${partial.join('; ')}.`}
         </p>
+        {recipe.time && (
+          <p>
+            Time: prep {recipe.time.prep} min, cook {recipe.time.cook} min, total {recipe.time.total} min for {recipe.servings} servings, {recipe.time.estimated ? 'estimated from the method' : 'as published'}
+            {!recipe.time.estimated && recipe.source?.startsWith('http') ? (
+              <>
+                {' '}
+                (<a href={recipe.source}>{new URL(recipe.source).hostname.replace(/^www\./, '')}</a>)
+              </>
+            ) : null}
+            , updated by {log.length} logged time{log.length === 1 ? '' : 's'}.
+          </p>
+        )}
         <p>Nutrition: USDA FoodData Central, SR Legacy (2018).</p>
         <p>FODMAPs:</p>
         <ul>

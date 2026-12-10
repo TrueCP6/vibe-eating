@@ -1,6 +1,7 @@
 name: Tik tok pasta
 servings: 4
 tags: [pasta, oven]
+time: { prep: 15, cook: 40, total: 55, estimated: true }  # no published time: estimated from the method (two roasts of 20 + 15 min)
 # Feta stays as is: there's no lactose-free feta in South Africa.
 ingredients:
   - use: { ingredient: cherry-tomatoes, amount: 400, unit: g }

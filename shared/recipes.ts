@@ -1,4 +1,5 @@
 import { parse } from 'yaml';
+import type { RecipeTime } from './cookTime';
 import type { IngredientDef } from './types';
 import { RECIPE_UNITS } from './units';
 
@@ -31,6 +32,8 @@ export interface Recipe {
   notes?: string;
   /** Where the recipe came from. */
   source?: string;
+  /** Published prep/cook/total minutes for `servings` (or estimated from the method). */
+  time?: RecipeTime;
 }
 
 type RawComponent = Component | Component[];
@@ -53,6 +56,7 @@ export function parseRecipe(id: string, text: string): Recipe {
     instructions: string[] | string;
     notes?: string;
     source?: string;
+    time?: RecipeTime;
   };
   return {
     id,
@@ -67,6 +71,7 @@ export function parseRecipe(id: string, text: string): Recipe {
     instructions: Array.isArray(raw.instructions) ? raw.instructions : [raw.instructions],
     ...(raw.notes ? { notes: raw.notes } : {}),
     ...(raw.source ? { source: raw.source } : {}),
+    ...(raw.time ? { time: raw.time } : {}),
   };
 }
 
@@ -77,6 +82,7 @@ export function validateRecipe(r: Recipe, ingredients: Map<string, IngredientDef
   if (!(r.servings > 0)) errs.push('servings must be > 0');
   if (!r.ingredients.length) errs.push('no ingredients');
   if (!r.instructions.length || r.instructions.some((s) => typeof s !== 'string' || !s.trim())) errs.push('missing instructions');
+  if (r.time && !(r.time.total > 0 && r.time.prep >= 0 && r.time.cook >= 0)) errs.push('time needs prep, cook and total minutes (total > 0)');
   r.ingredients.forEach((item, i) =>
     item.options.forEach((opt, o) => {
       if (!opt.length) errs.push(`ingredient ${i + 1} option ${o + 1} is empty`);
