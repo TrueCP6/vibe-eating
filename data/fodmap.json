@@ -10,11 +10,13 @@
     "pejcz2024": "Pejcz E et al. Fructan concentrations in cooked cereal grains as a nutritional consideration for low-FODMAP diet. Molecules 2024;29(2):282. doi:10.3390/molecules29020282 (PMC10820302). AOAC 999.03 fructan kit, g/100 g dry mass of cooked grain.",
     "natale2025": "Natale A et al. Quantification of naturally occurring prebiotics in selected foods. Nutrients 2025;17(4):683. doi:10.3390/nu17040683 (PMC11858256). HPAEC-PAD, g/100 g; FOS = kestose + nystose + fructofuranosylnystose (short-chain only), GOS = raffinose + stachyose.",
     "pejcz2019": "Pejcz E, Spychaj R, Gil Z. Technological methods for reducing the content of fructan in wheat bread. Foods 2019;8(12):663. doi:10.3390/foods8120663 (PMC6963594). Megazyme fructan kit, g/100 g dry matter.",
-    "biesiekierski2011": "Biesiekierski JR et al. Quantification of fructans, galacto-oligosacharides and other short-chain carbohydrates in processed grains and cereals. J Hum Nutr Diet 2011;24:154-176. Values as cited by Pejcz 2019 (basis not stated there); not read first-hand.",
+    "biesiekierski2011": "Biesiekierski JR et al. Quantification of fructans, galacto-oligosacharides and other short-chain carbohydrates in processed grains and cereals. J Hum Nutr Diet 2011;24:154-176. doi:10.1111/j.1365-277X.2010.01139.x. HPLC-ELSD and enzymatic total fructans, g/100 g as eaten; ND/trace counted as 0.",
     "aprea2017": "Aprea E et al. Sweet taste in apple: the role of sorbitol, individual sugars, organic acids and volatile compounds. Sci Rep 2017;7:44950. doi:10.1038/srep44950 (PMC5359574). HPIC-PAD, g/kg flesh; 40 batches of 17 cultivars.",
     "siva2019": "Siva N et al. Variability in prebiotic carbohydrates in different market classes of chickpea, common bean, and lentil collected from the American local market. Front Nutr 2019;6:38. doi:10.3389/fnut.2019.00038 (PMC6462997). HPAE-PAD, dry seed at 10% moisture; GOS = raffinose + stachyose + verbascose; fructans = kestose + nystose.",
-    "abdelrahman2021": "Abdelrahman M et al. Comprehensive metabolite profiling in genetic resources of garlic (Allium sativum L.) collected from different geographical regions. Molecules 2021;26(5):1415. doi:10.3390/molecules26051415 (PMC7962061). Thiobarbituric acid method, g inulin equivalent/100 g fresh weight.",
-    "liljebo2020": "Liljebo T, Störsrud S, Andreasson A. Presence of FODMAPs in commonly eaten foods: extension of a database to indicate dietary FODMAP content. BMC Nutr 2020;6:47. doi:10.1186/s40795-020-00374-3 (PMC7499970), Additional file 1. A compilation: each value's note names the original paper (Muir 2007/2009 and Biesiekierski 2011 are Monash HPLC/enzymatic analyses, g/100 g fresh weight)."
+    "liljebo2020": "Liljebo T, Störsrud S, Andreasson A. Presence of FODMAPs in commonly eaten foods: extension of a database to indicate dietary FODMAP content. BMC Nutr 2020;6:47. doi:10.1186/s40795-020-00374-3 (PMC7499970), Additional file 1. A compilation: each value's note names the original paper (Muir 2007/2009 and Biesiekierski 2011 are Monash HPLC/enzymatic analyses, g/100 g fresh weight).",
+    "muir2007": "Muir JG et al. Fructan and free fructose content of common Australian vegetables and fruit. J Agric Food Chem 2007;55(16):6619-6627. doi:10.1021/jf070623x. Total fructans by Megazyme enzymatic assay, g/100 g fresh weight; ND = <0.4 g/100 g dry weight; trace = 0.5–0.9 g/100 g dry weight.",
+    "muir2009": "Muir JG et al. Measurement of short-chain carbohydrates in common Australian vegetables and fruits by HPLC. J Agric Food Chem 2009;57(2):554-565. doi:10.1021/jf802700e. HPLC-ELSD, g/100 g fresh weight; GOS = raffinose + stachyose; FOS (nystose + kestose) used for fructans only where Muir 2007 found none by its less sensitive total-fructan assay.",
+    "yao2014": "Yao CK et al. Dietary sorbitol and mannitol: food content and distinct absorption patterns between healthy individuals and patients with irritable bowel syndrome. J Hum Nutr Diet 2014;27(Suppl 2):263-275. doi:10.1111/jhn.12144. HPLC-ELSD, g/100 g edible portion."
   },
   "ingredients": {
     "lactose-free-milk": {
@@ -138,12 +140,12 @@
       "mannitol": {"g":0,"src":"torbica2025","note":"not detected"}
     },
     "rolled-oats": {
-      "excessFructose": {"g":0,"src":"usda"},
+      "excessFructose": {"g":0,"src":"biesiekierski2011","note":"oats, dry: fructose not detected"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": {"g":0.004,"src":"natale2025","note":"oat flour; short-chain FOS only"},
-      "gos": {"g":0.27,"src":"natale2025","note":"oat flour"},
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":0.32,"src":"biesiekierski2011","note":"oats, dry"},
+      "gos": {"g":0.34,"src":"biesiekierski2011","note":"oats, dry (raffinose; stachyose trace)"},
+      "sorbitol": {"g":0,"src":"biesiekierski2011","note":"oats, dry: not detected"},
+      "mannitol": {"g":0,"src":"biesiekierski2011","note":"oats, dry: not detected"}
     },
     "bread-flour": {
       "excessFructose": null,
@@ -154,108 +156,108 @@
       "mannitol": null
     },
     "bread-brown": {
-      "excessFructose": {"g":1.14,"src":"usda"},
+      "excessFructose": {"g":0.14,"src":"biesiekierski2011","note":"proxy: wholemeal wheat bread"},
       "lactose": {"g":0.01,"src":"usda"},
-      "fructans": {"g":1.42,"src":"biesiekierski2011","note":"\"dark bread\""},
-      "gos": {"g":0.57,"src":"liljebo2020","note":"proxy: whole meal wheat bread; from Biesiekierski 2011"},
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":0.48,"src":"biesiekierski2011","note":"proxy: wholemeal wheat bread"},
+      "gos": {"g":0.5,"src":"biesiekierski2011","note":"proxy: wholemeal wheat bread"},
+      "sorbitol": {"g":0,"src":"biesiekierski2011","note":"proxy: wholemeal wheat bread, trace"},
+      "mannitol": {"g":0,"src":"biesiekierski2011","note":"proxy: wholemeal wheat bread, trace"}
     },
     "flatbreads": {
-      "excessFructose": null,
+      "excessFructose": {"g":0.16,"src":"biesiekierski2011","note":"proxy: white wheat bread"},
       "lactose": {"g":0,"src":"composition","note":"plant food"},
-      "fructans": {"g":1.05,"src":"biesiekierski2011","note":"proxy: \"light bread\""},
-      "gos": {"g":0.2,"src":"liljebo2020","note":"proxy: white bread; from Biesiekierski 2011"},
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":0.68,"src":"biesiekierski2011","note":"proxy: white wheat bread"},
+      "gos": {"g":0.2,"src":"biesiekierski2011","note":"proxy: white wheat bread"},
+      "sorbitol": {"g":0,"src":"yao2014","note":"naan bread"},
+      "mannitol": {"g":0,"src":"yao2014","note":"naan bread"}
     },
     "pita-breads": {
-      "excessFructose": null,
+      "excessFructose": {"g":0.16,"src":"biesiekierski2011","note":"proxy: white wheat bread"},
       "lactose": {"g":0,"src":"composition","note":"plant food"},
-      "fructans": {"g":1.05,"src":"biesiekierski2011","note":"proxy: \"light bread\""},
-      "gos": {"g":0.2,"src":"liljebo2020","note":"proxy: white bread; from Biesiekierski 2011"},
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":0.68,"src":"biesiekierski2011","note":"proxy: white wheat bread"},
+      "gos": {"g":0.2,"src":"biesiekierski2011","note":"proxy: white wheat bread"},
+      "sorbitol": {"g":0,"src":"yao2014","note":"naan bread"},
+      "mannitol": {"g":0,"src":"yao2014","note":"naan bread"}
     },
     "potatoes": {
       "excessFructose": {"g":0,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": null,
-      "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":0,"src":"muir2007","note":"unpeeled; not detected (<0.4 g/100 g dry weight)"},
+      "gos": {"g":0,"src":"muir2009","note":"not detected"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"not detected"}
     },
     "onions": {
       "excessFructose": {"g":0,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": {"g":6.3,"src":"liljebo2020","note":"onion bulb; from Muir 2007"},
-      "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":2.1,"src":"muir2007","note":"brown onion"},
+      "gos": {"g":0.19,"src":"muir2009","note":"white onion (raffinose)"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"white onion: not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"white onion: not detected"}
     },
     "garlic": {
-      "excessFructose": null,
+      "excessFructose": {"g":0,"src":"muir2009","note":"fructose below glucose"},
       "lactose": {"g":0,"src":"composition","note":"plant food"},
-      "fructans": {"g":14.2,"src":"abdelrahman2021","note":"mean of 27 accessions (range 2.6–23)"},
-      "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":17.4,"src":"muir2007"},
+      "gos": {"g":0,"src":"muir2009","note":"not detected"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"not detected"}
     },
     "tomatoes": {
       "excessFructose": {"g":0.12,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": {"g":0,"src":"chumpitazi2018","note":"fresh tomato: not detected"},
-      "gos": {"g":0,"src":"chumpitazi2018","note":"fresh tomato: not detected"},
-      "sorbitol": {"g":0,"src":"chumpitazi2018","note":"fresh tomato: not detected"},
-      "mannitol": {"g":0,"src":"chumpitazi2018","note":"fresh tomato: not detected"}
+      "fructans": {"g":0.09,"src":"muir2009","note":"common tomato; kestose (Muir 2007 total fructans: none detected)"},
+      "gos": {"g":0,"src":"muir2009","note":"not detected"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"not detected"}
     },
     "cherry-tomatoes": {
       "excessFructose": {"g":0.12,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": {"g":0,"src":"chumpitazi2018","note":"proxy: fresh tomato, not detected"},
-      "gos": {"g":0,"src":"chumpitazi2018","note":"proxy: fresh tomato, not detected"},
-      "sorbitol": {"g":0,"src":"chumpitazi2018","note":"proxy: fresh tomato, not detected"},
-      "mannitol": {"g":0,"src":"chumpitazi2018","note":"proxy: fresh tomato, not detected"}
+      "fructans": {"g":0.08,"src":"muir2007","note":"trace (0.5–0.9 g/100 g dry weight at 11% dry matter)"},
+      "gos": {"g":0,"src":"muir2009","note":"cherry tomato: not detected"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"cherry tomato: not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"cherry tomato: not detected"}
     },
     "mushrooms": {
       "excessFructose": {"g":0,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": null,
-      "gos": null,
-      "sorbitol": {"g":0,"src":"liljebo2020","note":"counted in the mannitol figure; from Muir 2009"},
-      "mannitol": {"g":2.74,"src":"liljebo2020","note":"sorbitol + mannitol combined (mushroom polyol is mainly mannitol); from Muir 2009"}
+      "fructans": {"g":0.27,"src":"muir2009","note":"button; nystose + kestose (Muir 2007 total fructans: none detected)"},
+      "gos": {"g":0,"src":"muir2009","note":"button: not detected"},
+      "sorbitol": {"g":0.11,"src":"muir2009","note":"button"},
+      "mannitol": {"g":2.63,"src":"muir2009","note":"button"}
     },
     "chopped-tomatoes": {
       "excessFructose": {"g":0.07,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": {"g":0,"src":"chumpitazi2018","note":"proxy: fresh tomato, not detected"},
-      "gos": {"g":0,"src":"chumpitazi2018","note":"proxy: fresh tomato, not detected"},
-      "sorbitol": {"g":0,"src":"chumpitazi2018","note":"proxy: fresh tomato, not detected"},
-      "mannitol": {"g":0,"src":"chumpitazi2018","note":"proxy: fresh tomato, not detected"}
+      "fructans": {"g":0.08,"src":"muir2009","note":"proxy: fresh tomato 0.09 scaled by carbohydrate (3.47 vs 3.89 g/100 g)"},
+      "gos": {"g":0,"src":"muir2009","note":"proxy: fresh tomato, not detected"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"proxy: fresh tomato, not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"proxy: fresh tomato, not detected"}
     },
     "gherkins": {
       "excessFructose": {"g":0.03,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": null,
-      "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":0,"src":"muir2007","note":"proxy: cucumber; not detected (<0.4 g/100 g dry weight)"},
+      "gos": {"g":0,"src":"muir2009","note":"proxy: cucumber, not detected"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"proxy: cucumber, not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"proxy: cucumber, not detected"}
     },
     "carrots": {
       "excessFructose": {"g":0,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": null,
-      "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":0,"src":"muir2007","note":"not detected (<0.4 g/100 g dry weight)"},
+      "gos": {"g":0,"src":"muir2009","note":"not detected"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"not detected"}
     },
     "spinach": {
       "excessFructose": {"g":0.04,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": {"g":0.14,"src":"chumpitazi2018","note":"frozen spinach"},
-      "gos": {"g":0,"src":"chumpitazi2018","note":"frozen spinach: not detected"},
-      "sorbitol": {"g":0,"src":"chumpitazi2018","note":"frozen spinach: not detected"},
-      "mannitol": {"g":0,"src":"chumpitazi2018","note":"frozen spinach: not detected"}
+      "fructans": {"g":0.14,"src":"muir2007","note":"baby spinach"},
+      "gos": {"g":0,"src":"muir2009","note":"baby spinach: not detected"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"baby spinach: not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"baby spinach: not detected"}
     },
     "bananas": {
       "excessFructose": {"g":0,"src":"usda"},
@@ -269,41 +271,41 @@
       "excessFructose": {"g":3.19,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
       "fructans": {"g":0.01,"src":"liljebo2020","note":"apple; from Campbell 1997"},
-      "gos": null,
-      "sorbitol": {"g":0.55,"src":"aprea2017","note":"proxy: mean of all 40 batches (Red Delicious not tested)"},
-      "mannitol": null
+      "gos": {"g":0,"src":"muir2009","note":"proxy: other apples, not detected"},
+      "sorbitol": {"g":0.77,"src":"muir2009","note":"proxy: mean of Granny Smith and Pink Lady, unpeeled"},
+      "mannitol": {"g":0,"src":"muir2009","note":"proxy: other apples, not detected"}
     },
     "apples-golden-delicious": {
       "excessFructose": {"g":4.23,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
       "fructans": {"g":0.01,"src":"liljebo2020","note":"apple; from Campbell 1997"},
-      "gos": null,
+      "gos": {"g":0,"src":"muir2009","note":"proxy: other apples, not detected"},
       "sorbitol": {"g":0.22,"src":"aprea2017","note":"mean of 5 Golden Delicious batches"},
-      "mannitol": null
+      "mannitol": {"g":0,"src":"muir2009","note":"proxy: other apples, not detected"}
     },
     "apples-granny-smith": {
       "excessFructose": {"g":2.34,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
       "fructans": {"g":0.01,"src":"liljebo2020","note":"apple; from Campbell 1997"},
-      "gos": null,
-      "sorbitol": {"g":0.33,"src":"aprea2017","note":"1 Granny Smith batch"},
-      "mannitol": null
+      "gos": {"g":0,"src":"muir2009","note":"not detected"},
+      "sorbitol": {"g":0.7,"src":"muir2009","note":"Granny Smith, unpeeled"},
+      "mannitol": {"g":0,"src":"muir2009","note":"not detected"}
     },
     "apples-pink-lady": {
       "excessFructose": {"g":3.47,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
       "fructans": {"g":0.01,"src":"liljebo2020","note":"apple; from Campbell 1997"},
-      "gos": null,
-      "sorbitol": {"g":0.55,"src":"aprea2017","note":"proxy: mean of all 40 batches (Pink Lady not tested)"},
-      "mannitol": null
+      "gos": {"g":0,"src":"muir2009","note":"not detected"},
+      "sorbitol": {"g":0.83,"src":"muir2009","note":"Pink Lady, unpeeled"},
+      "mannitol": {"g":0,"src":"muir2009","note":"not detected"}
     },
     "lemons": {
       "excessFructose": {"g":0.05,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": null,
-      "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":0.05,"src":"muir2009","note":"lemon juice kestose 0.11 × 0.44 juice share (Muir 2007 total fructans: none detected)"},
+      "gos": {"g":0,"src":"muir2009","note":"lemon juice: not detected"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"lemon juice: not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"lemon juice: not detected"}
     },
     "olive-oil": {
       "excessFructose": {"g":0,"src":"composition","note":"animal product or fat: no plant carbohydrate"},
@@ -338,20 +340,20 @@
       "mannitol": {"g":0,"src":"composition","note":"animal product or fat: no plant carbohydrate"}
     },
     "chickpeas-tin": {
-      "excessFructose": null,
+      "excessFructose": {"g":0.04,"src":"biesiekierski2011","note":"canned chickpeas"},
       "lactose": {"g":0,"src":"composition","note":"plant food"},
-      "fructans": null,
-      "gos": {"g":0.19,"src":"liljebo2020","note":"canned chickpeas; stated in the article text"},
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":0.16,"src":"biesiekierski2011","note":"canned chickpeas"},
+      "gos": {"g":0.19,"src":"biesiekierski2011","note":"canned chickpeas"},
+      "sorbitol": {"g":0,"src":"biesiekierski2011","note":"canned chickpeas: not detected"},
+      "mannitol": {"g":0,"src":"biesiekierski2011","note":"canned chickpeas: not detected"}
     },
     "lentils-red": {
       "excessFructose": {"g":0,"src":"siva2019","note":"fructose below glucose"},
       "lactose": {"g":0,"src":"composition","note":"plant food"},
       "fructans": {"g":0.37,"src":"siva2019","note":"mean of red dehulled and split; short-chain FOS only"},
       "gos": {"g":4.45,"src":"siva2019","note":"mean of red dehulled and split (dry); cooking and draining lowers this"},
-      "sorbitol": {"g":0.63,"src":"siva2019","note":"mean of red dehulled and split"},
-      "mannitol": {"g":0.02,"src":"siva2019","note":"mean of red dehulled and split"}
+      "sorbitol": {"g":0,"src":"biesiekierski2011","note":"boiled red lentils: not detected (Siva 2019 measured 0.65 g/100 g in dry seed)"},
+      "mannitol": {"g":0,"src":"biesiekierski2011","note":"boiled red lentils: not detected"}
     },
     "peanut-butter": {
       "excessFructose": {"g":0,"src":"usda"},
@@ -418,12 +420,12 @@
       "mannitol": {"g":0,"src":"torbica2025","note":"not detected"}
     },
     "red-chilli": {
-      "excessFructose": null,
+      "excessFructose": {"g":0,"src":"muir2009","note":"fructose below glucose"},
       "lactose": {"g":0,"src":"composition","note":"plant food"},
-      "fructans": null,
-      "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":0.43,"src":"muir2009","note":"red chilli; nystose + kestose (Muir 2007 total fructans: none detected)"},
+      "gos": {"g":0,"src":"muir2009","note":"not detected"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"not detected"}
     },
     "chilli-flakes": {
       "excessFructose": null,
@@ -516,18 +518,18 @@
     "red-onion": {
       "excessFructose": {"g":0,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": {"g":6.3,"src":"liljebo2020","note":"proxy: onion bulb; from Muir 2007"},
-      "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":1.8,"src":"muir2007","note":"Spanish (red) onion"},
+      "gos": {"g":0.19,"src":"muir2009","note":"proxy: white onion (raffinose)"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"proxy: white onion, not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"proxy: white onion, not detected"}
     },
     "red-pepper": {
       "excessFructose": {"g":0.32,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": null,
-      "gos": null,
-      "sorbitol": {"g":0.37,"src":"liljebo2020","note":"bell peppers (yellow, green, red); polyols, type not stated; from Muir 2009"},
-      "mannitol": null
+      "fructans": {"g":0,"src":"muir2007","note":"red capsicum; not detected (<0.4 g/100 g dry weight)"},
+      "gos": {"g":0,"src":"muir2009","note":"not detected"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"not detected"}
     },
     "apple-cider-vinegar": {
       "excessFructose": {"g":0.2,"src":"usda"},
@@ -548,34 +550,34 @@
     "tomato-paste": {
       "excessFructose": {"g":0.1,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": {"g":0,"src":"chumpitazi2018","note":"proxy: fresh tomato, not detected"},
-      "gos": {"g":0,"src":"chumpitazi2018","note":"proxy: fresh tomato, not detected"},
-      "sorbitol": {"g":0,"src":"chumpitazi2018","note":"proxy: fresh tomato, not detected"},
-      "mannitol": {"g":0,"src":"chumpitazi2018","note":"proxy: fresh tomato, not detected"}
+      "fructans": {"g":0.44,"src":"muir2009","note":"proxy: fresh tomato 0.09 scaled by carbohydrate (18.9 vs 3.89 g/100 g)"},
+      "gos": {"g":0,"src":"muir2009","note":"proxy: fresh tomato, not detected"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"proxy: fresh tomato, not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"proxy: fresh tomato, not detected"}
     },
     "eggplant": {
       "excessFructose": {"g":0,"src":"usda"},
       "lactose": {"g":0,"src":"composition","note":"plant food"},
-      "fructans": null,
+      "fructans": {"g":0,"src":"muir2007","note":"not detected (<0.4 g/100 g dry weight)"},
       "gos": null,
-      "sorbitol": null,
+      "sorbitol": {"g":0.11,"src":"muir2009"},
       "mannitol": null
     },
     "baby-marrow": {
       "excessFructose": {"g":0.31,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": null,
-      "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":0.29,"src":"muir2007","note":"zucchini"},
+      "gos": {"g":0,"src":"muir2009","note":"not detected"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"not detected"}
     },
     "basmati-rice": {
       "excessFructose": {"g":0,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
       "fructans": {"g":0.03,"src":"pejcz2024","note":"basmati rice"},
       "gos": {"g":0.009,"src":"natale2025","note":"basmati rice (raffinose)"},
-      "sorbitol": {"g":0,"src":"chumpitazi2018","note":"proxy: cooked white rice, not detected"},
-      "mannitol": {"g":0,"src":"chumpitazi2018","note":"proxy: cooked white rice, not detected"}
+      "sorbitol": {"g":0,"src":"yao2014"},
+      "mannitol": {"g":0,"src":"yao2014"}
     },
     "saffron": {
       "excessFructose": null,
@@ -598,8 +600,8 @@
       "lactose": {"g":0,"src":"usda"},
       "fructans": null,
       "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "sorbitol": {"g":0,"src":"yao2014","note":"almonds"},
+      "mannitol": {"g":0,"src":"yao2014","note":"almonds"}
     },
     "lactose-free-sour-cream": {
       "excessFructose": {"g":0,"src":"composition","note":"dairy: no plant carbohydrate or polyols"},
@@ -642,12 +644,12 @@
       "mannitol": {"g":0,"src":"composition","note":"animal product or fat: no plant carbohydrate"}
     },
     "fresh-ginger": {
-      "excessFructose": null,
+      "excessFructose": {"g":0,"src":"muir2009","note":"fructose below glucose"},
       "lactose": {"g":0,"src":"composition","note":"plant food"},
-      "fructans": null,
-      "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"g":0,"src":"muir2007","note":"ginger root; not detected (<0.4 g/100 g dry weight)"},
+      "gos": {"g":0,"src":"muir2009","note":"not detected"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"not detected"}
     },
     "ground-turmeric": {
       "excessFructose": {"g":0.07,"src":"usda"},
@@ -684,18 +686,18 @@
     "tomato-passata": {
       "excessFructose": {"g":0,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
-      "fructans": {"g":0,"src":"chumpitazi2018","note":"proxy: fresh tomato, not detected"},
-      "gos": {"g":0,"src":"chumpitazi2018","note":"proxy: fresh tomato, not detected"},
-      "sorbitol": {"g":0,"src":"chumpitazi2018","note":"proxy: fresh tomato, not detected"},
-      "mannitol": {"g":0,"src":"chumpitazi2018","note":"proxy: fresh tomato, not detected"}
+      "fructans": {"g":0.21,"src":"muir2009","note":"proxy: fresh tomato 0.09 scaled by carbohydrate (8.98 vs 3.89 g/100 g)"},
+      "gos": {"g":0,"src":"muir2009","note":"proxy: fresh tomato, not detected"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"proxy: fresh tomato, not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"proxy: fresh tomato, not detected"}
     },
     "coconut-milk": {
       "excessFructose": null,
       "lactose": {"g":0,"src":"composition","note":"plant food"},
       "fructans": null,
       "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "sorbitol": {"g":0.1,"src":"yao2014"},
+      "mannitol": {"g":0,"src":"yao2014"}
     },
     "red-wine-vinegar": {
       "excessFructose": null,
