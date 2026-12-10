@@ -121,3 +121,14 @@ for (const ing of ingredients) {
 }
 if (!check) writeFileSync(FODMAP_FILE, formatFodmapFile(fodmaps));
 console.log(`${fodmapChanged} FODMAP value${fodmapChanged === 1 ? '' : 's'} ${check ? 'differ' : 'updated'}.`);
+
+// List what is still unknown (negligible ingredients aside), to look up later.
+const negligible = new Set(fodmaps.negligible.ingredients);
+const unknown = ingredients
+  .filter((ing) => !negligible.has(ing.id))
+  .map((ing) => [ing.id, FODMAP_FIELDS.filter((k) => fodmaps.ingredients[ing.id][k] === null)] as const)
+  .filter(([, ks]) => ks.length);
+if (unknown.length) {
+  console.log(`\nFODMAP values still unknown (${unknown.length} ingredients; fill them in ${FODMAP_FILE}):`);
+  for (const [id, ks] of unknown) console.log(`  ${id.padEnd(28)} ${ks.join(', ')}`);
+}
