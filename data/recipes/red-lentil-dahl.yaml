@@ -24,7 +24,6 @@ ingredients:
   - use: { ingredient: basmati-rice, amount: 250, unit: g, note: dry, for about 740 g cooked rice, to serve }
     substitutes:
       - { ingredient: rice-white, amount: 250, unit: g, note: dry }
-    optional: true
 instructions:
   - In a large pot over medium heat, fry the onion in the oil for 5 minutes, stirring often. Add the garlic and ginger and cook 1 more minute, until fragrant.
   - Stir in the garam masala, turmeric and chilli flakes. Add a few tablespoons of water if it's too dry.
