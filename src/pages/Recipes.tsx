@@ -3,8 +3,8 @@ import { Link } from 'react-router-dom';
 import { recipeNutrition } from '../../shared/nutrition';
 import { cheapestStore, costRecipe } from '../../shared/pricing';
 import { STORE_NAMES } from '../../shared/types';
-import { Empty, NutritionLine } from '../components';
-import { dietClashes, INGREDIENT_MAP, RECIPES, usePriceOptions, usePrices } from '../lib/data';
+import { Empty, FodmapDots, NutritionLine } from '../components';
+import { dietClashes, FODMAP_MAX, INGREDIENT_MAP, RECIPE_FODMAPS, RECIPES, usePriceOptions, usePrices } from '../lib/data';
 import { rand } from '../lib/format';
 import { useAppState } from '../lib/store';
 
@@ -51,7 +51,10 @@ export default function RecipesPage() {
         {shown.map(({ r, best, perServing, nutrition, clashes }) => (
           <li key={r.id}>
             <Link to={`/recipes/${r.id}`} className="recipe-card">
-              <div className="recipe-name">{r.name}</div>
+              <div className="recipe-title">
+                <div className="recipe-name">{r.name}</div>
+                <FodmapDots f={RECIPE_FODMAPS.get(r.id)!} max={FODMAP_MAX} />
+              </div>
               <div className="tags">
                 {r.tags.map((t) => (
                   <span key={t} className="chip">

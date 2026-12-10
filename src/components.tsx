@@ -1,4 +1,6 @@
 import type { ReactNode } from 'react';
+import type { FodmapField, RecipeFodmaps } from '../shared/fodmap';
+import { FODMAP_DOT_ORDER, FODMAP_LABELS } from '../shared/fodmap';
 import { cheapestStore } from '../shared/pricing';
 import type { Nutrients, StoreId } from '../shared/types';
 import { STORE_NAMES, STORES } from '../shared/types';
@@ -46,5 +48,53 @@ export function NutritionLine({ n, full, inline, suffix = '' }: { n: Nutrients; 
       {full && ` · ${g(n.carbs)} carbs · ${g(n.fat)} fat`}
       {suffix}
     </Tag>
+  );
+}
+
+/**
+ * Continuous green → yellow → red, for 0 → 1. Lightness peaks at yellow so the
+ * middle of the scale doesn't look muddy.
+ */
+export function fodmapColour(t: number): string {
+  const x = Math.min(1, Math.max(0, t));
+  const hue = 145 - 120 * x;
+  const light = 0.62 + 0.24 * Math.max(0, 1 - Math.abs(x - 0.5) * 2.4);
+  return `oklch(${light.toFixed(3)} 0.19 ${hue.toFixed(1)})`;
+}
+
+const grams = (g: number) => (g === 0 ? '0 g' : g < 0.01 ? '<0.01 g' : g < 1 ? `${g.toFixed(2)} g` : `${g.toFixed(1)} g`);
+
+/** "0.42 g", or "≥ 0.42 g" when some ingredients' values are unknown. */
+export const fodmapAmountLabel = (f: RecipeFodmaps, k: FodmapField) => `${f[k].unknown.length ? '≥ ' : ''}${grams(f[k].g)}`;
+
+/**
+ * Six FODMAP dots in the Monash app's layout (fructose, lactose, mannitol /
+ * sorbitol, GOS, fructan), coloured on a continuous scale from 0 (green) to the
+ * highest amount per serving among all recipes (red). A dashed ring marks a
+ * lower bound: some ingredients' values for that FODMAP are unknown.
+ */
+export function FodmapDots({ f, max, labelled }: { f: RecipeFodmaps; max: Record<FodmapField, number>; labelled?: boolean }) {
+  const title = FODMAP_DOT_ORDER.map((k) => `${FODMAP_LABELS[k]}: ${fodmapAmountLabel(f, k)}`).join('\n');
+  return (
+    <div className={`fodmap-dots ${labelled ? 'labelled' : ''}`} title={labelled ? undefined : `FODMAPs per serving\n${title}`} aria-label={labelled ? undefined : `FODMAPs per serving: ${title.replace(/\n/g, ', ')}`}>
+      {FODMAP_DOT_ORDER.map((k) => {
+        const partial = f[k].unknown.length > 0;
+        const dot = (
+          <span
+            className={`fodmap-dot ${partial ? 'partial' : ''}`}
+            style={{ background: fodmapColour(max[k] > 0 ? f[k].g / max[k] : 0) }}
+            title={labelled && partial ? `Unknown for: ${f[k].unknown.join(', ')}` : undefined}
+          />
+        );
+        if (!labelled) return <span key={k}>{dot}</span>;
+        return (
+          <div key={k} className="fodmap-cell">
+            {dot}
+            <div className="fodmap-name">{FODMAP_LABELS[k]}</div>
+            <div className="fodmap-amount">{fodmapAmountLabel(f, k)}</div>
+          </div>
+        );
+      })}
+    </div>
   );
 }

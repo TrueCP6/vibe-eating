@@ -17,10 +17,15 @@ export const sumNutrients = (list: Nutrients[]): Nutrients => list.reduce((a, b)
 /** Nutrients in an amount of an ingredient, or undefined if it has no data or the unit can't be converted. */
 export function amountNutrients(amount: number, unit: string, ing: IngredientDef): Nutrients | undefined {
   if (!ing.nutrition) return undefined;
+  const gramsOrMl = amountGrams(amount, unit, ing);
+  return gramsOrMl === undefined ? undefined : scaleNutrients(ing.nutrition, gramsOrMl / 100);
+}
+
+/** An amount of an ingredient in g (ml for ml ingredients), or undefined if the unit can't be converted. */
+export function amountGrams(amount: number, unit: string, ing: IngredientDef): number | undefined {
   const base = recipeQtyToBase(amount, unit, ing);
   if (base === undefined) return undefined;
-  const gramsOrMl = ing.unit === 'ea' ? (ing.perEach ? base * ing.perEach : undefined) : base;
-  return gramsOrMl === undefined ? undefined : scaleNutrients(ing.nutrition, gramsOrMl / 100);
+  return ing.unit === 'ea' ? (ing.perEach ? base * ing.perEach : undefined) : base;
 }
 
 export interface RecipeNutrition {
