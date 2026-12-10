@@ -2,6 +2,7 @@ name: One-pan baked butter chicken
 servings: 6
 tags: [chicken, curry, oven]
 source: https://www.recipetineats.com/one-pan-baked-butter-chicken
+time: { prep: 10, cook: 45, total: 55 }  # plus 5 min rest; optional overnight marinade not counted
 ingredients:
   # Chicken
   - use: { ingredient: chicken-thighs, amount: 1.2, unit: kg, note: bone-in (about 6 pieces), skin removed }

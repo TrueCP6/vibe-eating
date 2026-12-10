@@ -6,6 +6,9 @@ One YAML file per recipe; the file name (without `.yaml`) is the recipe id. Reci
 name: Baharat chicken with chickpeas
 servings: 4
 tags: [dinner]
+source: https://example.com/recipe
+# Published minutes for `servings`, from the source. No published time? Estimate it from the method and add `estimated: true`.
+time: { prep: 15, cook: 30, total: 45 }
 ingredients:
   # `use` is what the recipe calls for. `substitutes` are fallbacks, best first.
   - use: { ingredient: chinese-cooking-wine, amount: 2, unit: tbsp }
@@ -31,4 +34,5 @@ notes: optional free text
 - `unit`: `g`, `kg`, `ml`, `l`, `tsp`, `tbsp`, `cup` (250 ml) or `ea` (items).
 - `use` may also be a list, if the recipe's first choice is itself a combination.
 - When pricing at a store, the app uses the first option (`use`, then each substitute in order) that the store has.
+- `time` seeds the cooking-time prediction (Q1–Q3 on the recipe page), which then learns from the times logged in the app (`shared/cookTime.ts`).
 - `npm test` checks every recipe parses and only references known ingredients and units.

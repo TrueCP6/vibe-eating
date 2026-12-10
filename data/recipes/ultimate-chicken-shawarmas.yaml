@@ -2,6 +2,7 @@ name: Ultimate chicken shawarmas
 servings: 4
 tags: [chicken, wraps, middle-eastern]
 source: cookbook photo (user)
+time: { prep: 20, cook: 60, total: 80, estimated: true }  # no time in the book: estimated from the method (30 min marinade, 20–24 min frying, assembly)
 notes: The book says it serves 2–8 and makes 6–8 shawarmas; costed here as 4 servings of 2 shawarmas each. Greek yoghurt is lactose-free; where a store has none, plain lactose-free yoghurt is used.
 ingredients:
   # Chicken and marinade

@@ -2,6 +2,7 @@ name: Quick & easy red lentil dahl
 servings: 8
 tags: [vegan, vegetarian, curry, one-pot, legume]
 source: https://www.noracooks.com/red-lentil-dahl/
+time: { prep: 10, cook: 20, total: 30 }
 ingredients:
   - use: { ingredient: olive-oil, amount: 1, unit: tbsp }
   - use: { ingredient: onions, amount: 1, unit: ea, note: large yellow onion, chopped small }

@@ -2,6 +2,7 @@ name: Authentic chimichurri
 servings: 8
 tags: [sauce, vegetarian, quick, no-cook]
 source: https://cafedelites.com/authentic-chimichurri-uruguay-argentina/
+time: { prep: 10, cook: 0, total: 10 }
 ingredients:
   - use: { ingredient: olive-oil, amount: 0.5, unit: cup }
   - use: { ingredient: red-wine-vinegar, amount: 2, unit: tbsp }

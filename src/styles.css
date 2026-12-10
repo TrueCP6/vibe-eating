@@ -794,3 +794,28 @@ code {
 .have-name { flex: 1; }
 .have-qty { font-variant-numeric: tabular-nums; color: var(--muted); white-space: nowrap; }
 .have-item input { width: 1.1rem; height: 1.1rem; min-height: 0; padding: 0; margin: 0; flex: none; accent-color: var(--accent); }
+
+/* Cooking-time log */
+.cook-log-form > input {
+  flex: 0 0 5rem;
+  width: 5rem;
+}
+.cook-log {
+  list-style: none;
+  padding: 0;
+  margin: 0.4rem 0;
+}
+.cook-log li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.2rem 0;
+}
+.link-btn {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 1.1rem;
+  padding: 0 0.3rem;
+}
