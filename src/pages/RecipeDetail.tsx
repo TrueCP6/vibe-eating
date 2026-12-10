@@ -2,11 +2,12 @@ import { useMemo, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { recipeNutrition } from '../../shared/nutrition';
 import { cheapestStore, costRecipe } from '../../shared/pricing';
+import { FODMAP_DOT_ORDER, FODMAP_LABELS } from '../../shared/fodmap';
 import type { Component } from '../../shared/recipes';
 import { STORE_NAMES, STORES } from '../../shared/types';
 import { RECIPE_UNITS, scaledAmount } from '../../shared/units';
-import { Empty, NutritionLine, StoreTotals } from '../components';
-import { dietClashes, INGREDIENT_MAP, RECIPE_MAP, usePriceOptions, usePrices } from '../lib/data';
+import { Empty, FodmapDots, fodmapColour, NutritionLine, StoreTotals } from '../components';
+import { dietClashes, FODMAP_MAX, INGREDIENT_MAP, RECIPE_FODMAPS, RECIPE_MAP, usePriceOptions, usePrices } from '../lib/data';
 import { rand } from '../lib/format';
 import { setState, useAppState } from '../lib/store';
 
@@ -33,6 +34,8 @@ export default function RecipeDetail() {
   const scale = servings / recipe.servings;
   const ids = recipe.ingredients.flatMap((i) => i.options[0].map((c) => c.ingredient));
   const clashes = dietClashes(ids, settings.avoidTags, settings.avoidIngredients);
+  const fodmaps = RECIPE_FODMAPS.get(recipe.id)!;
+  const partial = FODMAP_DOT_ORDER.filter((k) => fodmaps[k].unknown.length).map((k) => `${FODMAP_LABELS[k]} unknown for ${fodmaps[k].unknown.join(', ')}`);
 
   return (
     <div className="page">
@@ -64,6 +67,15 @@ export default function RecipeDetail() {
         From USDA FoodData Central values per ingredient, for the recipe as written ({recipe.servings} serving{recipe.servings === 1 ? '' : 's'}; first choices, not
         substitutions{recipe.ingredients.some((i) => i.optional) ? ', without optional extras' : ''}).
         {nutrition.missing.length > 0 && ` Not counted: ${nutrition.missing.join(', ')}.`}
+      </p>
+
+      <h3>FODMAPs per serving</h3>
+      <FodmapDots f={fodmaps} max={FODMAP_MAX} labelled />
+      <p className="muted small">
+        Colour runs from none
+        <span className="fodmap-scale" style={{ background: `linear-gradient(to right, ${[0, 0.25, 0.5, 0.75, 1].map(fodmapColour).join(', ')})` }} />
+        to the most of each FODMAP in any one recipe, not to recommended limits.
+        {partial.length > 0 && ` A dashed ring and "≥" mean some values are unknown, so the amount is at least that: ${partial.join('; ')}.`}
       </p>
 
       <h2>Cost of ingredients used</h2>

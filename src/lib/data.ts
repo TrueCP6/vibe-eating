@@ -1,5 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import catalogue from '../../data/ingredients.json';
+import fodmapData from '../../data/fodmap.json';
+import type { FodmapFile, RecipeFodmaps } from '../../shared/fodmap';
+import { fodmapMaxima, recipeFodmaps } from '../../shared/fodmap';
 import type { IngredientDef, PriceFile, PriceHistory } from '../../shared/types';
 import type { PriceOptions } from '../../shared/pricing';
 import type { Recipe } from '../../shared/recipes';
@@ -14,6 +17,10 @@ export const RECIPES: Recipe[] = Object.entries(recipeFiles)
   .map(([path, text]) => parseRecipe(path.split('/').pop()!.replace(/\.yaml$/, ''), text))
   .sort((a, b) => a.name.localeCompare(b.name));
 export const RECIPE_MAP = new Map(RECIPES.map((r) => [r.id, r]));
+
+/** FODMAPs per serving of each recipe, and the highest of each across all recipes (the top of the colour scale). */
+export const RECIPE_FODMAPS = new Map<string, RecipeFodmaps>(RECIPES.map((r) => [r.id, recipeFodmaps(r, INGREDIENT_MAP, fodmapData as unknown as FodmapFile)]));
+export const FODMAP_MAX = fodmapMaxima([...RECIPE_FODMAPS.values()]);
 
 export const ALL_TAGS = [...new Set(INGREDIENTS.flatMap((i) => i.tags ?? []))].sort();
 
