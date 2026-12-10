@@ -48,6 +48,7 @@ Personal meal app for one user (South Africa) with unusual dietary requirements 
 - **Already have**: tick off ingredients already at home (incl. substitutes); each shows the total amount the whole basket needs, so the user can judge whether what's left is enough; ticked ones aren't bought and the optimiser reruns over the rest. An item is covered if any of its options is fully at home; parts of a multi-ingredient substitute that are at home aren't bought.
 - **FODMAP dots**: each recipe shows 6 dots in the Monash app's layout and order (top: fructose, lactose, mannitol; bottom: sorbitol, GOS, fructan), on a **continuous colour scale** (not just green/yellow/red) whose maximum is the **highest amount among all recipes**, not recommended limits. Unlabelled in the recipe list (next to the title); labelled with explicit quantities on the recipe page. *(inferred: amounts per serving; unknown values shown as a lower bound.)*
 - **Recipe page**: no explanatory text for the colour scale or the nutrition basis; data source attributions go at the **very bottom of the page in small text**.
+- **Cook mode**: a toggle on the recipe page that keeps the phone or laptop screen from turning off while it's on.
 - Everything else is not specified yet: don't build or extend other UI until the user does. The rest of `src/` is a provisional placeholder.
 
 ## Open questions

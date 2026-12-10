@@ -7,6 +7,7 @@ import type { Component } from '../../shared/recipes';
 import { STORE_NAMES, STORES } from '../../shared/types';
 import { RECIPE_UNITS, scaledAmount } from '../../shared/units';
 import { Empty, FodmapDots, NutritionLine, StoreTotals } from '../components';
+import { CookModeToggle } from '../lib/cookMode';
 import { dietClashes, FODMAP_FILE, FODMAP_MAX, INGREDIENT_MAP, RECIPE_FODMAPS, RECIPE_MAP, usePriceOptions, usePrices } from '../lib/data';
 import { rand } from '../lib/format';
 import { setState, useAppState } from '../lib/store';
@@ -45,6 +46,7 @@ export default function RecipeDetail() {
     <div className="page">
       <div className="page-head">
         <h1>{recipe.name}</h1>
+        <CookModeToggle />
         <button
           className="btn"
           onClick={() => {
