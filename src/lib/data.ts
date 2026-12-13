@@ -61,7 +61,7 @@ export function useHistory(): PriceHistory {
 
 export function usePriceOptions(): PriceOptions {
   const { settings, pins } = useAppState();
-  return useMemo(() => ({ usePromos: settings.usePromos, pins }), [settings.usePromos, pins]);
+  return useMemo(() => ({ usePromos: settings.usePromos, pins, blacklist: settings.blacklist }), [settings.usePromos, pins, settings.blacklist]);
 }
 
 /** Why a recipe clashes with my dietary settings (empty = fine). */
