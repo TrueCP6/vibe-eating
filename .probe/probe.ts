@@ -53,4 +53,20 @@ async function ww() {
 }
 
 await pnp();
-await ww();
+const r = await fetch('https://www.pnp.co.za/pnphybris/v2/pnp-spa/products/search?query=milk&pageSize=1&fields=FULL&storeCode=WC18', { method: 'POST', headers: { 'Content-Type': 'application/json', 'User-Agent': USER_AGENT }, body: '{}' });
+console.log('\n=== PNP plain search status', r.status);
+const b = await chromium.launch();
+const pg = await (await b.newContext({ userAgent: USER_AGENT, locale: 'en-ZA' })).newPage();
+pg.on('response', async (res) => {
+  try {
+    if (!res.url().includes('pnphybris')) return;
+    const t = await res.text();
+    console.log(`\n=== PNP XHR ${res.status()} ${res.url().slice(0, 250)} (${t.length})`);
+    if (/ngredient/i.test(t)) console.log(find(JSON.parse(t)).slice(0, 15).join('\n'));
+  } catch {}
+});
+await pg.goto('https://www.pnp.co.za/All-Products/Food-Cupboard/Spices-%26-Seasonings/Stock-%26-Gravy/Stock-Cubes-%26-Powder/knorr-vegetable-stock-pot-4-x-28g/p/000000000000515687_EA', { waitUntil: 'networkidle', timeout: 90000 }).catch((e) => console.log('goto', e.message));
+const txt = await pg.evaluate(() => document.body.innerText);
+const k = txt.search(/Ingredients/i);
+console.log('\n=== PNP page text:', k < 0 ? txt.slice(0, 800) : txt.slice(k, k + 1200));
+await b.close();
