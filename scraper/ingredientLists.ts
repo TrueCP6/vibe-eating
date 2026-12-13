@@ -13,7 +13,7 @@ export type IngredientListFetcher = (p: Product) => Promise<string | undefined>;
 
 /** Only the cheapest few matches per ingredient are checked: those are the ones the app picks from. */
 const PER_INGREDIENT = 6;
-const MAX_NEW_PER_STORE = 250;
+const MAX_NEW_PER_STORE = 150;
 
 /** Ingredient lists in a prices file, by "store:product id". Take this before scraping replaces the products. */
 export function knownIngredientLists(prices: PriceFile | null): Map<string, string> {
