@@ -13,4 +13,5 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - run: npx tsx .probe/probe.ts
+      - run: npm run scrape -- --stores=pnp,woolworths --only=vegetable-stock,dark-chocolate,peanut-butter || true
+      - run: npx tsx .probe/show.ts
