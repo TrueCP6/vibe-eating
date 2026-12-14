@@ -8,9 +8,29 @@ export interface PriceOptions {
   usePromos: boolean;
   /** Pinned product id per ingredient per store (overrides auto pick). */
   pins: Record<string, Partial<Record<StoreId, string>>>;
+  /** Blacklisted words, e.g. "palm oil": products (and catalogue ingredients) mentioning one are never picked. */
+  blacklist?: string[];
 }
 
 const lc = (s: string) => s.toLowerCase();
+
+const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/** The first blacklisted word found in any of the texts (matched case-insensitively at the start of a word), or undefined. */
+export function blacklistHit(texts: (string | undefined)[], blacklist: readonly string[] | undefined): string | undefined {
+  if (!blacklist?.length) return undefined;
+  const hay = texts.filter(Boolean).join('\n');
+  return blacklist.find((w) => w.trim() && new RegExp(`(^|[^\\p{L}\\p{N}])${escapeRe(w.trim())}`, 'iu').test(hay));
+}
+
+/** Blacklisted word a product mentions in its name, brand or ingredient list (when the store gives one). */
+export const productBlacklistHit = (p: Product, blacklist: readonly string[] | undefined) => blacklistHit([p.name, p.brand, p.ingredients], blacklist);
+
+/** Blacklisted word in a catalogue ingredient's name or id: it is then unavailable everywhere (recipes use their substitutions). */
+export const ingredientBlacklistHit = (ing: IngredientDef, blacklist: readonly string[] | undefined) => blacklistHit([ing.name, ing.id.replace(/-/g, ' ')], blacklist);
+
+/** Whether a product can be bought for an ingredient: in stock (or unknown) and not blacklisted. */
+export const usable = (p: Product, opts: Pick<PriceOptions, 'blacklist'>) => p.inStock !== false && !productBlacklistHit(p, opts.blacklist);
 
 export function matchesIngredient(p: Product, ing: IngredientDef): boolean {
   const name = lc(p.name);
@@ -44,12 +64,13 @@ export function packQty(p: Product, ing: IngredientDef): number | undefined {
 
 /** Every product that can supply an ingredient at a store: the pinned one only, else all matches with a known pack size. */
 export function candidateProducts(prices: PriceFile | undefined, ing: IngredientDef, store: StoreId, opts: PriceOptions): ProductPick[] {
+  if (ingredientBlacklistHit(ing, opts.blacklist)) return [];
   const list = prices?.ingredients[ing.id]?.[store] ?? [];
   const pinId = opts.pins[ing.id]?.[store];
-  const pinned = pinId ? list.filter((p) => p.id === pinId && p.inStock !== false) : []; // out of stock: fall back to other matches
+  const pinned = pinId ? list.filter((p) => p.id === pinId && usable(p, opts)) : []; // out of stock or blacklisted: fall back to other matches
   const out: ProductPick[] = [];
   for (const p of pinned.length ? pinned : list.filter((x) => matchesIngredient(x, ing))) {
-    if (p.inStock === false) continue;
+    if (!usable(p, opts)) continue;
     const perBase = pricePerBase(p, ing, opts);
     const pack = packQty(p, ing);
     if (perBase !== undefined && pack) out.push({ product: p, perBase, pack, pinned: pinned.length > 0 });
@@ -88,11 +109,12 @@ export function purchaseOptions(prices: PriceFile | undefined, ing: IngredientDe
 
 /** Best product for an ingredient at one store: pinned, else cheapest per unit among matches. */
 export function pickProduct(prices: PriceFile | undefined, ing: IngredientDef, store: StoreId, opts: PriceOptions): ProductPick | undefined {
+  if (ingredientBlacklistHit(ing, opts.blacklist)) return undefined;
   const list = prices?.ingredients[ing.id]?.[store] ?? [];
   const pinId = opts.pins[ing.id]?.[store];
   if (pinId) {
     const p = list.find((x) => x.id === pinId);
-    if (p && p.inStock !== false) {
+    if (p && usable(p, opts)) {
       const perBase = pricePerBase(p, ing, opts);
       const pack = packQty(p, ing);
       if (perBase !== undefined && pack) return { product: p, perBase, pack, pinned: true };
@@ -100,7 +122,7 @@ export function pickProduct(prices: PriceFile | undefined, ing: IngredientDef, s
   }
   let best: ProductPick | undefined;
   for (const p of list) {
-    if (!matchesIngredient(p, ing) || p.inStock === false) continue;
+    if (!matchesIngredient(p, ing) || !usable(p, opts)) continue;
     const perBase = pricePerBase(p, ing, opts);
     const pack = packQty(p, ing);
     if (perBase === undefined || !pack) continue;

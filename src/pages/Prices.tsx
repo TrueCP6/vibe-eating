@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { cheapestStore, effectivePrice, matchesIngredient, pickProduct, pricePerBase } from '../../shared/pricing';
+import { cheapestStore, effectivePrice, ingredientBlacklistHit, matchesIngredient, pickProduct, pricePerBase, productBlacklistHit } from '../../shared/pricing';
 import type { IngredientDef, StoreId } from '../../shared/types';
 import { STORE_NAMES, STORES } from '../../shared/types';
 import { unitPriceLabel } from '../../shared/units';
@@ -30,7 +30,7 @@ export default function PricesPage() {
     });
 
   const wins: Partial<Record<StoreId, number>> = {};
-  const rows = INGREDIENTS.filter((i) => !q || i.name.toLowerCase().includes(q.toLowerCase())).map((ing) => {
+  const rows = INGREDIENTS.filter((i) => !ingredientBlacklistHit(i, opts.blacklist) && (!q || i.name.toLowerCase().includes(q.toLowerCase()))).map((ing) => {
     const picks = Object.fromEntries(STORES.map((s) => [s, pickProduct(prices, ing, s, opts)]));
     const best = cheapestStore(Object.fromEntries(STORES.map((s) => [s, picks[s]?.perBase])));
     if (best) wins[best] = (wins[best] ?? 0) + 1;
@@ -80,8 +80,10 @@ export default function PricesPage() {
             {open === ing.id && (
               <div className="candidates">
                 {STORES.map((s) => {
-                  // Only products that count as this ingredient and are in stock.
-                  const list = (prices.ingredients[ing.id]?.[s] ?? []).filter((p) => matchesIngredient(p, ing) && p.inStock !== false);
+                  // Only products that count as this ingredient, are in stock and aren't blacklisted.
+                  const matching = (prices.ingredients[ing.id]?.[s] ?? []).filter((p) => matchesIngredient(p, ing) && p.inStock !== false);
+                  const list = matching.filter((p) => !productBlacklistHit(p, opts.blacklist));
+                  const hidden = matching.length - list.length;
                   const chosen = picks[s]?.product.id;
                   return (
                     <div key={s} className="cand-store">
@@ -94,6 +96,7 @@ export default function PricesPage() {
                         )}
                       </h3>
                       {list.length === 0 && <p className="muted small">No matching products in stock.</p>}
+                      {hidden > 0 && <p className="muted small">{hidden} blacklisted product{hidden > 1 ? 's' : ''} hidden.</p>}
                       <ul>
                         {list.map((p) => {
                           const per = pricePerBase(p, ing, opts);

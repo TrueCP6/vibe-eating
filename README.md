@@ -8,6 +8,7 @@ A personal meal planner that costs recipes against **Checkers**, **Pick n Pay** 
 - **Compare stores**: per-ingredient price per kg / L / item, recipe cost per store, and a weekly basket total per store (rounded up to whole packs) plus a "cheapest mix" split.
 - **Recipes live in the repo** (`data/recipes/*.yaml`, see its README): instructions plus ingredients, each with an ordered list of substitutions (a substitution can be several ingredients). Each store is priced with the best option it stocks.
 - **Cheapest way to order**: an exact MILP solver (HiGHS) picks which store(s) to order from, including each delivery service's fee, minimum order and item limits (`data/stores.json`), any mix of pack sizes, and substitutions. It splits across stores only when that's cheaper overall. Try it: `npx tsx scripts/plan.ts penne-arrabbiata:4 golden-saffron-rice-bake:10`.
+- **Blacklist**: add words such as "palm oil" in Settings. Products whose name, brand or ingredient list mentions one are never picked, offered or bought; a blacklisted catalogue ingredient makes recipes use their substitution. The scraper reads ingredient lists from Woolworths product pages and Pick n Pay product details for the cheapest few matches of each ingredient the recipes use, keeps them between runs, and fetches at most 150 new ones per store per run. Checkers lists aren't fetched yet, so Checkers products are only checked by name.
 - **Your diet**: mark ingredient types or specific ingredients to avoid; clashing recipes are flagged and hidden.
 
 ## Stack

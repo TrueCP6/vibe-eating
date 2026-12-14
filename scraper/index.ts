@@ -22,7 +22,9 @@ import type { IngredientDef, PriceFile, PriceHistory, Product, StoreId } from '.
 import { STORES } from '../shared/types';
 import { pause } from './http';
 import { searchCheckers } from './stores/checkers';
-import { PNP_STORE_CODE, searchPnp } from './stores/pnp';
+import { PNP_STORE_CODE, pnpIngredientList, searchPnp } from './stores/pnp';
+import type { IngredientListFetcher } from './ingredientLists';
+import { carryOverIngredientLists, fetchIngredientLists, knownIngredientLists } from './ingredientLists';
 import { WoolworthsScraper } from './stores/woolworths';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -65,6 +67,7 @@ async function main() {
 
   const overrides = readJson<ProductOverrides>(OVERRIDES, {});
   const prev = readJson<PriceFile | null>(PRICES, null);
+  const knownLists = knownIngredientLists(prev);
   const out: PriceFile = {
     generatedAt: new Date().toISOString(),
     stores: prev?.stores ?? ({} as PriceFile['stores']),
@@ -79,6 +82,13 @@ async function main() {
     checkers: searchCheckers,
     woolworths: (q, n) => ww!.search(q, n),
   };
+
+  // Ingredient lists (for the blacklist); Checkers' isn't fetched yet.
+  const listFetchers: Partial<Record<StoreId, IngredientListFetcher>> = {
+    pnp: pnpIngredientList,
+    woolworths: (p) => ww!.ingredientList(p),
+  };
+  const recipeIds = inRecipes ?? recipeIngredientIds();
 
   await Promise.all(
     stores.map(async (store) => {
@@ -106,6 +116,10 @@ async function main() {
         await pause();
       }
       const ok = failures < ingredients.length;
+      carryOverIngredientLists(out, knownLists);
+      const fetchList = listFetchers[store];
+      if (ok && fetchList && !flag('no-ingredient-lists'))
+        await fetchIngredientLists(out, ingredients.filter((i) => recipeIds.has(i.id)), store, fetchList).catch((e) => console.warn(`[${store}] ingredient lists failed: ${e}`));
       const now = new Date().toISOString();
       const branch =
         store === 'pnp' ? (PNP_STORE_CODE === location.pnp.storeCode ? location.pnp.name : `Pick n Pay ${PNP_STORE_CODE}`) : store === 'woolworths' && ww?.storeId ? location.woolworths.name : undefined;

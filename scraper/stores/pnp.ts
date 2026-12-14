@@ -1,6 +1,7 @@
 import type { Product } from '../../shared/types';
 import { parseSize } from '../../shared/units';
 import { parsePromoPrice, postJson } from '../http';
+import { findIngredientsText } from '../ingredientLists';
 
 import location from '../../data/location.json' with { type: 'json' };
 
@@ -69,4 +70,11 @@ function toProduct(p: PnpProduct): Product {
     image: p.images?.find((i) => i.format === 'product')?.url,
     inStock: p.stock?.stockLevelStatus ? p.stock.stockLevelStatus !== 'outOfStock' : undefined,
   };
+}
+
+/** The product's ingredient list, from its full product details (where the listing has one). */
+export async function pnpIngredientList(p: Product): Promise<string | undefined> {
+  const code = p.id.split('@')[0]; // weighed options share their product's code
+  const data = await postJson<unknown>(`https://www.pnp.co.za/pnphybris/v2/pnp-spa/products/${encodeURIComponent(code)}?fields=FULL&storeCode=${STORE_CODE}`, {});
+  return findIngredientsText(data);
 }

@@ -4,6 +4,7 @@ import location from '../../data/location.json' with { type: 'json' };
 import type { Product } from '../../shared/types';
 import { parseSize } from '../../shared/units';
 import { parsePromoPrice, USER_AGENT } from '../http';
+import { clean } from '../ingredientLists';
 
 /**
  * Woolworths blocks plain HTTP clients, so we load the normal search page in
@@ -81,6 +82,22 @@ export class WoolworthsScraper {
     return stock;
   }
 
+  /**
+   * The product's ingredient list. The product page embeds its data, ingredients
+   * included, as JSON ("INGREDIENTS":"Water, Salt, …") before the accordion that
+   * shows it is opened.
+   */
+  async ingredientList(p: Product): Promise<string | undefined> {
+    if (!this.ctx) await this.open();
+    const page = await this.ctx!.newPage();
+    try {
+      await page.goto(p.url ?? `https://www.woolworths.co.za/prod/_/A-${p.id}`, { waitUntil: 'domcontentloaded', timeout: 60_000 });
+      return woolworthsIngredients(await page.content());
+    } finally {
+      await page.close();
+    }
+  }
+
   async close() {
     await this.browser?.close();
   }
@@ -144,5 +161,17 @@ export class WoolworthsScraper {
     } finally {
       await page.close();
     }
+  }
+}
+
+/** The ingredient list embedded in a Woolworths product page's data, if it has one. */
+export function woolworthsIngredients(html: string): string | undefined {
+  const m = html.match(/"INGREDIENTS"\s*:\s*("(?:[^"\\]|\\.)*")/);
+  if (!m) return undefined;
+  try {
+    const text = clean(JSON.parse(m[1]) as string);
+    return text || undefined;
+  } catch {
+    return undefined;
   }
 }
