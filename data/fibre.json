@@ -1202,17 +1202,17 @@
     },
     "coconut-milk": {
       "profile": "coconut",
-      "usdaTotal": null,
+      "usdaTotal": {"g":1,"src":"estimate","note":"USDA lists no fibre for canned coconut milk; typical labels give about 0.5–2 g per 100 ml"},
       "fructans": null,
       "gos": null,
-      "pectin": null,
-      "betaGlucan": null,
-      "gums": null,
+      "pectin": {"g":0,"src":"profile"},
+      "betaGlucan": {"g":0,"src":"profile"},
+      "gums": {"g":0.15,"src":"profile"},
       "resistantStarch": {"g":0,"src":"composition","note":"little or no starch"},
-      "hemicellulose": null,
-      "cellulose": null,
-      "lignin": null,
-      "chitin": null
+      "hemicellulose": {"g":0.35,"src":"profile"},
+      "cellulose": {"g":0.4,"src":"profile"},
+      "lignin": {"g":0.1,"src":"profile"},
+      "chitin": {"g":0,"src":"profile"}
     },
     "red-wine-vinegar": {
       "profile": "none",
