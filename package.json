@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "scrape": "tsx scraper/index.ts",
-    "checkers": "tsx scripts/checkers.ts",
+    "checkers": "tsx scripts/scrape-local.ts --stores=checkers",
+    "scrape-all": "tsx scripts/scrape-local.ts",
     "icons": "node scripts/make-icons.mjs"
   },
   "dependencies": {

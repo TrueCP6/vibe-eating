@@ -33,23 +33,26 @@ npm run scrape -- --stores=pnp --only=lactose-free-milk,eggs-large
 npm run scrape -- --recipe-ingredients   # the daily stock check
 ```
 
-## Checkers prices (run on your computer, weekly)
+## Scraping from your computer
 
-Checkers returns HTTP 403 to cloud servers (GitHub Actions included), so its prices come from your own computer. Once:
+Checkers returns HTTP 403 to cloud servers (GitHub Actions included), so its prices come from your own computer. You can also scrape every store from there. Once:
 
 ```bash
 git clone https://github.com/TrueCP6/vibe-eating.git && cd vibe-eating
-npm install          # needs Node 22+ and git (with push access to the repo)
+npm install                    # needs Node 22+ and git (with push access to the repo)
+npx playwright install chromium   # only for Woolworths (npm run scrape-all)
 ```
 
-Then each week (e.g. Sunday after 06:17, once the Pick n Pay and Woolworths run is in):
+Then, from the repo on `main`:
 
 ```bash
-npm run checkers             # full Checkers price scrape, ~5 minutes
-npm run checkers -- --stock  # optional: quick refresh of just what the recipes use
+npm run scrape-all             # all three stores: pull main, scrape, commit and push (~15 minutes)
+npm run scrape-all -- --stock  # quick refresh of just what the recipes use
+npm run checkers               # just Checkers (~5 minutes), e.g. after the GitHub run
+npm run scrape-all -- --stores=pnp,woolworths   # any subset
 ```
 
-It pulls the latest `main`, scrapes Checkers, and commits and pushes only the Checkers data (`scripts/publish-prices.ts` lays it over the latest prices, so it never overwrites the GitHub run's Pick n Pay and Woolworths data, or vice versa). If Checkers blocks your connection too, it says so and publishes nothing; the app keeps the last Checkers prices.
+Each pulls the latest `main`, scrapes, and commits and pushes only the data of the stores that succeeded (`scripts/publish-prices.ts` lays it over the latest prices, so it never overwrites another run's data). A store that fails, e.g. because it blocks your connection, says so and keeps its previous prices.
 
 ## Tracked ingredients
 
