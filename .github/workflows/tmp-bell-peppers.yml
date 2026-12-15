@@ -1,4 +1,5 @@
 name: TEMP fill bell peppers
+# run 2: red + green blend
 on:
   push:
     branches: [claude/project-thread-4fjjik]
