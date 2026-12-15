@@ -1,0 +1,31 @@
+name: TEMP fill bell peppers
+on:
+  push:
+    branches: [claude/project-thread-4fjjik]
+    paths: [.github/workflows/tmp-bell-peppers.yml]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/project-thread-4fjjik }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx tsx scripts/nutrition.ts
+      - name: USDA descriptions
+        run: node -e "const f=require('./.cache/fdc/FoodData_Central_sr_legacy_food_json_2018-04.json').SRLegacyFoods;for(const x of f)if(/^Peppers, sweet/.test(x.description))console.log(x.fdcId,x.description)"
+      - run: npx playwright install --with-deps chromium
+      - run: npm run scrape -- --stores=pnp,woolworths --only=bell-peppers
+        continue-on-error: true
+      - run: npx tsx scripts/audit-matches.ts bell-peppers
+      - name: Commit
+        run: |
+          git config user.name "price-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data public/data
+          git commit -m "Fill bell pepper nutrition and prices (temporary workflow)" || true
+          git push

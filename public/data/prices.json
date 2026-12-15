@@ -47929,6 +47929,430 @@
      "inStock": false
     }
    ]
+  },
+  "bell-peppers": {
+   "pnp": [
+    {
+     "store": "pnp",
+     "id": "000000000000695163_EA",
+     "name": "Ina Paarman's Roasted Red Pepper Pesto 125g",
+     "brand": "INA PAARMANS KITCHEN (PTY) LTD",
+     "price": 55.99,
+     "size": {
+      "qty": 125,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Pesto/ina-paarman-s-roasted-red-pepper-pesto-125g/p/000000000000695163_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h68/h8b/11189031075870/silo-product-image-v2-01Jun2023-183300-6003105003741-Straight_on-149253-6632_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001001689_EA",
+     "name": "PnP Red Pepper Hummus 125g",
+     "brand": "PICK N PAY",
+     "price": 39.99,
+     "size": {
+      "qty": 125,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Deli-%26-Party/Dips-%26-Pates/Dips/pnp-red-pepper-hummus-125g/p/000000000001001689_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hf4/h6f/15864550129694/silo-product-image-v2-05Sep2025-180037-6009242004917-Straight_on-350775-1090_400Wx400H",
+     "inStock": false
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000436151_EA",
+     "name": "Ina Paarman's Roasted Red Pepper Sauce 400g",
+     "brand": "INA PAARMAN'S",
+     "price": 79.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Pasta-Sauce/ina-paarman-s-roasted-red-pepper-sauce-400g/p/000000000000436151_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hec/h39/32609465991198/silo-product-image-v2-10Jan2026-180120-6003105003208-Straight_on-395474-2446_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000468084_EA",
+     "name": "Lancewood Sweet Red Pepper Dip 175g",
+     "brand": "VECTOR LOGISTICS/LANCEWOOD",
+     "price": 37.99,
+     "size": {
+      "qty": 175,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Deli-%26-Party/Dips-%26-Pates/Dips/lancewood-sweet-red-pepper-dip-175g/p/000000000000468084_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h24/h88/11578596720670/silo-product-image-v2-14Feb2025-180044-6009617222328-Straight_on-291246-18_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001046012_EA",
+     "name": "PnP Roasted Red Pepper & Chilli Pesto 130g",
+     "brand": "PICK N PAY",
+     "price": 59.99,
+     "size": {
+      "qty": 130,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Pesto/pnp-roasted-red-pepper-chilli-pesto-130g/p/000000000001046012_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h7c/h7b/68669906386974/silo-product-image-v2-29Aug2026-060103-6009242284623-Straight_on-462066-280_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000875914_EA",
+     "name": "Santa Anna's Tomato & Red Pepper Salsa 375g",
+     "brand": "TWO OCEANS MARKETING",
+     "price": 84.99,
+     "size": {
+      "qty": 375,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Condiments%2C-Sauces-%26-Dressing/Sauces/Salsa-%26-Relish/santa-anna-s-tomato-red-pepper-salsa-375g/p/000000000000875914_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h9b/hf0/11214052818974/silo-product-image-v2-29Jun2023-180135-6001651180008-Straight_on-159038-597_400Wx400H",
+     "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000001033085_EA",
+     "name": "Pomi Finely Chopped Tomatoes With Red Pepper & Chili 390g",
+     "brand": "POMI",
+     "price": 49.99,
+     "size": {
+      "qty": 390,
+      "unit": "g"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Pasta-Sauce/pomi-finely-chopped-tomatoes-with-red-pepper-chili-390g/p/000000000001033085_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hd9/52111547170846/silo-product-image-v2-29May2026-180042-8032793343660-Straight_on-433988-83_400Wx400H",
+     "inStock": true
+    }
+   ],
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009233581069",
+     "name": "Single Red Pepper",
+     "price": 19.99,
+     "size": {
+      "qty": 1,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233581069",
+     "image": "https://assets.woolworthsstatic.co.za/Single-Red-Pepper-6009233581069.jpg?V=V6KA&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTI1LzYwMDkyMzM1ODEwNjlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20170622",
+     "name": "Tricolore Peppers 240 g",
+     "price": 38.99,
+     "size": {
+      "qty": 240,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20170622",
+     "image": "https://assets.woolworthsstatic.co.za/Tricolore-Peppers-240-g-20170622.jpg?V=dFfQ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTA0LzIwMTcwNjIyX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20198695",
+     "name": "Colour Peppers",
+     "brand": "3 Colour Peppers",
+     "price": 46.99,
+     "url": "https://www.woolworths.co.za/prod/_/A-20198695",
+     "image": "https://assets.woolworthsstatic.co.za/3-Colour-Peppers-20198695.jpg?V=X0bd&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTE0LzIwMTk4Njk1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20004224",
+     "name": "Colore Peppers 450 g",
+     "price": 44.99,
+     "size": {
+      "qty": 450,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20004224",
+     "image": "https://assets.woolworthsstatic.co.za/Colore-Peppers-450-g-20004224.jpg?V=HS1I&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTA0LzIwMDA0MjI0X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6001009000903",
+     "name": "Snacking Peppers 250 g",
+     "price": 32.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001009000903",
+     "image": "https://assets.woolworthsstatic.co.za/Snacking-Peppers-250-g-6001009000903.jpg?V=3$Ha&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTExLTEyLzYwMDEwMDkwMDA5MDNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20191719",
+     "name": "Single Yellow Pepper",
+     "price": 19.99,
+     "size": {
+      "qty": 1,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20191719",
+     "image": "https://assets.woolworthsstatic.co.za/Single-Yellow-Pepper-20191719.jpg?V=AuKe&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTI1LzIwMTkxNzE5X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20089146",
+     "name": "Sweet Peppers 2 pk",
+     "price": 34.99,
+     "size": {
+      "qty": 2,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20089146",
+     "image": "https://assets.woolworthsstatic.co.za/Sweet-Peppers-2-pk-20089146.jpg?V=gzM7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTExLzIwMDg5MTQ2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20090029",
+     "name": "Green Peppers 2 pk",
+     "price": 24.99,
+     "size": {
+      "qty": 2,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20090029",
+     "image": "https://assets.woolworthsstatic.co.za/Green-Peppers-2-pk-20090029.jpg?V=Za8O&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTIyLzIwMDkwMDI5X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20191726",
+     "name": "Green Pepper",
+     "price": 19.99,
+     "url": "https://www.woolworths.co.za/prod/_/A-20191726",
+     "image": "https://assets.woolworthsstatic.co.za/Green-Pepper-20191726.jpg?V=$nG0&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTI1LzIwMTkxNzI2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009195026189",
+     "name": "Snacking Peppers  150 g",
+     "price": 24.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009195026189",
+     "image": "https://assets.woolworthsstatic.co.za/Snacking-Peppers-150-g-6009195026189.jpg?V=mom8&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTE0LzYwMDkxOTUwMjYxODlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6008000859707",
+     "name": "Pimento Peppers 2 pk",
+     "price": 32.99,
+     "size": {
+      "qty": 2,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6008000859707",
+     "image": "https://assets.woolworthsstatic.co.za/Pimento-Peppers-2-pk-6008000859707.jpg?V=ilpj&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTE4LzYwMDgwMDA4NTk3MDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178603796",
+     "name": "Mixed Chillies 150 g",
+     "price": 28.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178603796",
+     "image": "https://assets.woolworthsstatic.co.za/Mixed-Chillies-150-g-6009178603796.jpg?V=udne&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA3LTI0LzYwMDkxNzg2MDM3OTZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ],
+   "checkers": [
+    {
+     "store": "checkers",
+     "id": "6124af1f8a39202ae30248f1",
+     "name": "Ina Paarman's Kitchen Roasted Red Pepper Pesto 125g",
+     "brand": "Ina Paarman's Kitchen",
+     "price": 54.99,
+     "size": {
+      "qty": 125,
+      "unit": "g"
+     },
+     "url": "https://www.checkers.co.za/search?Search=Ina%20Paarman's%20Kitchen%20Roasted%20Red%20Pepper%20Pesto%20125g",
+     "image": "https://catalog.sixty60.co.za/v2/files/6a59e939bb512c6ea464814e?width=600&height=600",
+     "inStock": true
+    },
+    {
+     "store": "checkers",
+     "id": "602b93cf53c61418474124f6",
+     "name": "Robertsons Cayenne Pepper Spice Envelope 7g",
+     "brand": "Robertsons",
+     "price": 3.99,
+     "size": {
+      "qty": 7,
+      "unit": "g"
+     },
+     "url": "https://www.checkers.co.za/search?Search=Robertsons%20Cayenne%20Pepper%20Spice%20Envelope%207g",
+     "image": "https://catalog.sixty60.co.za/v2/files/6a59e752e21e2ad876c2eca4?width=600&height=600",
+     "inStock": true
+    },
+    {
+     "store": "checkers",
+     "id": "6214d9228588d69adf44359c",
+     "name": "Santa Anna's Mild Tomato & Red Pepper Salsa 375g",
+     "brand": "Santa Anna's",
+     "price": 79.99,
+     "size": {
+      "qty": 375,
+      "unit": "g"
+     },
+     "url": "https://www.checkers.co.za/search?Search=Santa%20Anna's%20Mild%20Tomato%20%26%20Red%20Pepper%20Salsa%20375g",
+     "image": "https://catalog.sixty60.co.za/v2/files/6a5a1c113aa42bba1adf5349?width=600&height=600",
+     "inStock": true
+    },
+    {
+     "store": "checkers",
+     "id": "5db2b6bd280e5b57ebe9a256",
+     "name": "Sweet Baby Peppers 250g",
+     "brand": "Freshmark",
+     "price": 29.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.checkers.co.za/search?Search=Sweet%20Baby%20Peppers%20250g",
+     "image": "https://catalog.sixty60.co.za/v2/files/6a7373f106b5a620e3f511d0?width=600&height=600",
+     "inStock": true
+    },
+    {
+     "store": "checkers",
+     "id": "5d3af645f434cf8420738176",
+     "name": "Mixed Peppers 4-Pack",
+     "brand": "Freshmark",
+     "price": 39.99,
+     "url": "https://www.checkers.co.za/search?Search=Mixed%20Peppers%204-Pack",
+     "image": "https://catalog.sixty60.co.za/v2/files/6aabda07e056ef55d24fcfbc?width=600&height=600",
+     "inStock": true,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     }
+    },
+    {
+     "store": "checkers",
+     "id": "5e99ac07ed60393617a6af97",
+     "name": "Robertsons Paprika Spice 44g",
+     "brand": "Robertsons",
+     "price": 32.99,
+     "promo": "Buy 2 For R40",
+     "size": {
+      "qty": 44,
+      "unit": "g"
+     },
+     "url": "https://www.checkers.co.za/search?Search=Robertsons%20Paprika%20Spice%2044g",
+     "image": "https://catalog.sixty60.co.za/v2/files/6a59e63950dd11c9a900053c?width=600&height=600",
+     "inStock": true
+    },
+    {
+     "store": "checkers",
+     "id": "602b93ba53c6141847411c6d",
+     "name": "PEPPADEW Chopped Mild Piquanté Peppers 400g",
+     "brand": "PEPPADEW",
+     "price": 74.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.checkers.co.za/search?Search=PEPPADEW%20Chopped%20Mild%20Piquant%C3%A9%20Peppers%20400g",
+     "image": "https://catalog.sixty60.co.za/v2/files/6a73d2ae4310979fe6da4281?width=600&height=600",
+     "inStock": true
+    },
+    {
+     "store": "checkers",
+     "id": "602b93ba53c6141847411c6f",
+     "name": "PEPPADEW Mild Chopped Sweet Piquanté Peppers 280g",
+     "brand": "PEPPADEW",
+     "price": 59.99,
+     "size": {
+      "qty": 280,
+      "unit": "g"
+     },
+     "url": "https://www.checkers.co.za/search?Search=PEPPADEW%20Mild%20Chopped%20Sweet%20Piquant%C3%A9%20Peppers%20280g",
+     "image": "https://catalog.sixty60.co.za/v2/files/6a6741b46aff24c3f5b5e450?width=600&height=600",
+     "inStock": true
+    },
+    {
+     "store": "checkers",
+     "id": "5d3af644f434cf8420738146",
+     "name": "PEPPADEW Hot Piquante Peppers 400g",
+     "brand": "PEPPADEW",
+     "price": 74.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.checkers.co.za/search?Search=PEPPADEW%20Hot%20Piquante%20Peppers%20400g",
+     "image": "https://catalog.sixty60.co.za/v2/files/6a646d138e9eb28ede762e57?width=600&height=600",
+     "inStock": true
+    },
+    {
+     "store": "checkers",
+     "id": "6124af118a39202ae302489c",
+     "name": "By den Weg Marinated Peppers 280g",
+     "brand": "By den Weg",
+     "price": 79.99,
+     "size": {
+      "qty": 280,
+      "unit": "g"
+     },
+     "url": "https://www.checkers.co.za/search?Search=By%20den%20Weg%20Marinated%20Peppers%20280g",
+     "image": "https://catalog.sixty60.co.za/v2/files/6a73d46b5858699c71db4ccf?width=600&height=600",
+     "inStock": true
+    },
+    {
+     "store": "checkers",
+     "id": "5d3af64df434cf842073838c",
+     "name": "Trio Peppers 3-Pack",
+     "brand": "Freshmark",
+     "price": 39.99,
+     "url": "https://www.checkers.co.za/search?Search=Trio%20Peppers%203-Pack",
+     "image": "https://catalog.sixty60.co.za/v2/files/6aabda06876bf95967541eac?width=600&height=600",
+     "inStock": true,
+     "size": {
+      "qty": 3,
+      "unit": "ea"
+     }
+    },
+    {
+     "store": "checkers",
+     "id": "5d3af64df434cf842073838d",
+     "name": "Mixed Pepper Duo 2-Pack",
+     "brand": "Freshmark",
+     "price": 26.99,
+     "url": "https://www.checkers.co.za/search?Search=Mixed%20Pepper%20Duo%202-Pack",
+     "image": "https://catalog.sixty60.co.za/v2/files/6b19468a20bc5c646325d619?width=600&height=600",
+     "inStock": false,
+     "size": {
+      "qty": 2,
+      "unit": "ea"
+     }
+    }
+   ]
   }
  }
 }
