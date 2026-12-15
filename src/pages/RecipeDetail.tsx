@@ -66,7 +66,7 @@ export default function RecipeDetail() {
   const fodmapSources = recipeFodmapSources(recipe, FODMAP_FILE).filter((r) => r !== 'composition');
   const fibre = RECIPE_FIBRE.get(recipe.id)!;
   const fibreTotal = sumFibre(fibre);
-  const fibreSources = recipeFibreSources(recipe, FIBRE_FILE).filter((r) => r !== 'composition' && r !== 'fodmap');
+  const fibreSources = recipeFibreSources(recipe, FIBRE_FILE).filter((r) => r !== 'composition' && r !== 'fodmap' && r !== 'split');
   const fibrePartial = FIBRE_TYPES.filter((t) => fibre[t].unknown.length).map((t) => `${FIBRE_INFO[t].label} unknown for ${fibre[t].unknown.join(', ')}`);
   const partial = FODMAP_DOT_ORDER.filter((k) => fodmaps[k].unknown.length).map((k) => `${FODMAP_LABELS[k]} unknown for ${fodmaps[k].unknown.join(', ')}`);
 
