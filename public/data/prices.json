@@ -22220,6 +22220,19 @@
      "url": "https://www.woolworths.co.za/prod/_/A-6009178603796",
      "image": "https://assets.woolworthsstatic.co.za/Mixed-Chillies-150-g-6009178603796.jpg?V=udne&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA3LTI0LzYwMDkxNzg2MDM3OTZfaGVyby5qcGcifQ&&w=310&q=85",
      "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20089139",
+     "name": "Mixed Peppers 4 pk",
+     "price": 46.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20089139",
+     "image": "https://assets.woolworthsstatic.co.za/Mixed-Peppers-4-pk-20089139.jpg?V=qrri&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTIyLzIwMDg5MTM5X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
     }
    ],
    "checkers": [
