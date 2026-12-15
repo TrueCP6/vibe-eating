@@ -1,4 +1,6 @@
 import type { ReactNode } from 'react';
+import type { FibreAmount, RecipeFibre } from '../shared/fibre';
+import { classTypes, FIBRE_CLASSES, sumFibre } from '../shared/fibre';
 import type { FodmapField, RecipeFodmaps } from '../shared/fodmap';
 import { FODMAP_DOT_ORDER, FODMAP_LABELS } from '../shared/fodmap';
 import { cheapestStore } from '../shared/pricing';
@@ -95,6 +97,43 @@ export function FodmapDots({ f, max, labelled }: { f: RecipeFodmaps; max: Record
           </div>
         );
       })}
+    </div>
+  );
+}
+
+const fibreGrams = (a: FibreAmount, f = 1) => `${a.unknown.length ? '≥ ' : ''}${grams(a.g * f)}`;
+
+/**
+ * Fibre in the four solubility × fermentability classes, per serving and for the
+ * selected number of servings.
+ */
+export function FibreTable({ f, servings }: { f: RecipeFibre; servings: number }) {
+  const rows = [
+    { key: 'total', label: 'Total', amount: sumFibre(f), className: 'fibre-total' },
+    ...FIBRE_CLASSES.map((c) => ({ key: c.id, label: c.label, amount: sumFibre(f, classTypes(c)), className: 'fibre-class' })),
+  ];
+  return (
+    <div className="table-wrap">
+      <table className="cost-table fibre-table">
+        <thead>
+          <tr>
+            <th>Fibre</th>
+            <th className="num">Per serving</th>
+            <th className="num">
+              {servings} serving{servings === 1 ? '' : 's'}
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr key={r.key} className={r.className}>
+              <td>{r.label}</td>
+              <td className="num">{fibreGrams(r.amount)}</td>
+              <td className="num">{fibreGrams(r.amount, servings)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
     </div>
   );
 }
