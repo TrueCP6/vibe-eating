@@ -11,11 +11,15 @@
  *   npx tsx scripts/nutrition.ts --check    only report differences
  *
  * It also fills the FODMAP values in data/fodmap.json whose src is "usda" (excess
- * fructose = fructose − glucose, and lactose), from the same USDA foods.
+ * fructose = fructose − glucose, and lactose), from the same USDA foods, and each
+ * ingredient's fibre in data/fibre.json: usdaTotal (total dietary fibre) whose src
+ * is "usda", then the types derived from it and from the FODMAP file.
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import type { FibreFile } from '../shared/fibre';
+import { deriveFibre, formatFibreFile } from '../shared/fibre';
 import type { FodmapFile } from '../shared/fodmap';
 import { FODMAP_FIELDS, formatFodmapFile } from '../shared/fodmap';
 import type { IngredientDef, Nutrients } from '../shared/types';
@@ -24,11 +28,14 @@ const DATASET = 'FoodData_Central_sr_legacy_food_json_2018-04';
 const CACHE = '.cache/fdc';
 const FILE = 'data/ingredients.json';
 const FODMAP_FILE = 'data/fodmap.json';
+const FIBRE_FILE = 'data/fibre.json';
 
 /** Sugars USDA lists for a food; undefined = not analysed. */
 type Sugars = { fructose?: number; glucose?: number; lactose?: number };
 
-function loadUsda(): Map<number, { description: string; n: Nutrients; sugars: Sugars }> {
+type UsdaFood = { description: string; n: Nutrients; sugars: Sugars; fibre?: number };
+
+function loadUsda(): Map<number, UsdaFood> {
   const json = join(CACHE, `${DATASET}.json`);
   if (!existsSync(json)) {
     mkdirSync(CACHE, { recursive: true });
@@ -39,16 +46,17 @@ function loadUsda(): Map<number, { description: string; n: Nutrients; sugars: Su
   }
   type Food = { fdcId: number; description: string; foodNutrients: { amount?: number; nutrient?: { number: string } }[] };
   const foods = (JSON.parse(readFileSync(json, 'utf8')) as { SRLegacyFoods: Food[] }).SRLegacyFoods;
-  const map = new Map<number, { description: string; n: Nutrients; sugars: Sugars }>();
+  const map = new Map<number, UsdaFood>();
   for (const f of foods) {
     const listed = (num: string) => f.foodNutrients.find((x) => x.nutrient?.number === num);
     const get = (num: string) => listed(num)?.amount ?? 0;
     const sugar = (num: string) => (listed(num) ? get(num) : undefined);
-    // 208 energy (kcal), 203 protein, 205 carbohydrate (by difference), 204 total fat; 212 fructose, 211 glucose, 213 lactose
+    // 208 energy (kcal), 203 protein, 205 carbohydrate (by difference), 204 total fat; 212 fructose, 211 glucose, 213 lactose; 291 total dietary fibre
     map.set(f.fdcId, {
       description: f.description,
       n: { kcal: get('208'), protein: get('203'), carbs: get('205'), fat: get('204') },
       sugars: { fructose: sugar('212'), glucose: sugar('211'), lactose: sugar('213') },
+      fibre: sugar('291'),
     });
   }
   return map;
@@ -121,6 +129,37 @@ for (const ing of ingredients) {
 }
 if (!check) writeFileSync(FODMAP_FILE, formatFodmapFile(fodmaps));
 console.log(`${fodmapChanged} FODMAP value${fodmapChanged === 1 ? '' : 's'} ${check ? 'differ' : 'updated'}.`);
+
+// Fibre: the USDA total, then the types derived from it and from the FODMAPs.
+const fibre = JSON.parse(readFileSync(FIBRE_FILE, 'utf8')) as FibreFile;
+let fibreChanged = 0;
+for (const ing of ingredients) {
+  const r = fibre.ingredients[ing.id];
+  if (!r) throw new Error(`${ing.id}: missing from ${FIBRE_FILE}`);
+  const src = ing.nutritionSource!;
+  if ('estimate' in src || (r.usdaTotal && r.usdaTotal.src !== 'usda')) continue;
+  const parts: [number, number][] = typeof src.usda === 'number' ? [[src.usda, 1]] : src.usda;
+  const total = parts.reduce((a, [, w]) => a + w, 0);
+  // A food USDA lists no fibre for counts as 0 if it has (almost) no carbohydrate.
+  const per100 = parts.reduce((a, [id, w]) => {
+    const food = usda.get(id)!;
+    const x = food.fibre ?? (food.n.carbs < 1 ? 0 : NaN);
+    return a + (x * w) / total;
+  }, 0);
+  if (Number.isNaN(per100)) {
+    console.log(`${ing.id.padEnd(28)} fibre: USDA lists none; fill usdaTotal in ${FIBRE_FILE} by hand`);
+    continue;
+  }
+  const g = +(per100 * (src.factor ?? 1) * (ing.unit === 'ml' ? (ing.density ?? 1) : 1)).toFixed(2);
+  if (r.usdaTotal?.g !== g) {
+    fibreChanged++;
+    console.log(`${ing.id.padEnd(28)} fibre: ${r.usdaTotal?.g ?? null} -> ${g}`);
+    r.usdaTotal = { g, src: 'usda' };
+  }
+}
+const derivedChanged = deriveFibre(fibre, fodmaps);
+if (!check) writeFileSync(FIBRE_FILE, formatFibreFile(fibre));
+console.log(`${fibreChanged} fibre total${fibreChanged === 1 ? '' : 's'} and ${derivedChanged} fibre type value${derivedChanged === 1 ? '' : 's'} ${check ? 'differ' : 'updated'}.`);
 
 // List what is still unknown (negligible ingredients aside), to look up later.
 const negligible = new Set(fodmaps.negligible.ingredients);

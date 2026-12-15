@@ -1,10 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
 import catalogue from '../../data/ingredients.json';
 import fodmapData from '../../data/fodmap.json';
+import fibreData from '../../data/fibre.json';
+import type { FibreFile, RecipeFibre } from '../../shared/fibre';
+import { recipeFibre } from '../../shared/fibre';
 import type { FodmapFile, RecipeFodmaps } from '../../shared/fodmap';
 import { fodmapMaxima, recipeFodmaps } from '../../shared/fodmap';
 
 export const FODMAP_FILE = fodmapData as unknown as FodmapFile;
+export const FIBRE_FILE = fibreData as unknown as FibreFile;
 import type { IngredientDef, PriceFile, PriceHistory } from '../../shared/types';
 import type { PriceOptions } from '../../shared/pricing';
 import type { Recipe } from '../../shared/recipes';
@@ -23,6 +27,9 @@ export const RECIPE_MAP = new Map(RECIPES.map((r) => [r.id, r]));
 /** FODMAPs per serving of each recipe, and the highest of each across all recipes (the top of the colour scale). */
 export const RECIPE_FODMAPS = new Map<string, RecipeFodmaps>(RECIPES.map((r) => [r.id, recipeFodmaps(r, INGREDIENT_MAP, FODMAP_FILE)]));
 export const FODMAP_MAX = fodmapMaxima([...RECIPE_FODMAPS.values()]);
+
+/** Fibre by type per serving of each recipe (spices' unknown fructans and GOS count as 0, as for FODMAPs). */
+export const RECIPE_FIBRE = new Map<string, RecipeFibre>(RECIPES.map((r) => [r.id, recipeFibre(r, INGREDIENT_MAP, FIBRE_FILE, FODMAP_FILE.negligible.ingredients)]));
 
 export const ALL_TAGS = [...new Set(INGREDIENTS.flatMap((i) => i.tags ?? []))].sort();
 
