@@ -860,6 +860,19 @@
       "lignin": {"g":0.11,"src":"split"},
       "chitin": {"g":0,"src":"split"}
     },
+    "bell-peppers": {
+      "profile": "vegetable",
+      "measured": {"soluble":10,"insoluble":12.4,"cellulose":9,"src":"englyst1988","note":"pepper, green, raw (Englyst measured green only)"},
+      "usdaTotal": {"g":1.9,"src":"usda"},
+      "fructans": {"g":0,"src":"fodmap"},
+      "gos": {"g":0,"src":"fodmap"},
+      "solublePolysaccharides": {"g":0.81,"src":"split"},
+      "resistantStarch": {"g":0,"src":"composition","note":"little or no starch"},
+      "insolubleNonCellulosic": {"g":0.27,"src":"split"},
+      "cellulose": {"g":0.73,"src":"split"},
+      "lignin": {"g":0.1,"src":"split"},
+      "chitin": {"g":0,"src":"split"}
+    },
     "apple-cider-vinegar": {
       "profile": "none",
       "measured": null,
