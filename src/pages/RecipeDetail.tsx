@@ -4,7 +4,7 @@ import { posteriorModel, priorModel, timeQuartiles } from '../../shared/cookTime
 import { recipeNutrition } from '../../shared/nutrition';
 import { cheapestStore, costRecipe } from '../../shared/pricing';
 import { FODMAP_DOT_ORDER, FODMAP_LABELS, recipeFodmapSources } from '../../shared/fodmap';
-import { FIBRE_INFO, FIBRE_TYPES, recipeFibreSources } from '../../shared/fibre';
+import { FIBRE_INFO, FIBRE_TYPES, recipeFibreSources, sumFibre } from '../../shared/fibre';
 import type { Component } from '../../shared/recipes';
 import { STORE_NAMES, STORES } from '../../shared/types';
 import { RECIPE_UNITS, scaledAmount } from '../../shared/units';
@@ -65,6 +65,7 @@ export default function RecipeDetail() {
   const fodmaps = RECIPE_FODMAPS.get(recipe.id)!;
   const fodmapSources = recipeFodmapSources(recipe, FODMAP_FILE).filter((r) => r !== 'composition');
   const fibre = RECIPE_FIBRE.get(recipe.id)!;
+  const fibreTotal = sumFibre(fibre);
   const fibreSources = recipeFibreSources(recipe, FIBRE_FILE).filter((r) => r !== 'composition' && r !== 'fodmap');
   const fibrePartial = FIBRE_TYPES.filter((t) => fibre[t].unknown.length).map((t) => `${FIBRE_INFO[t].label} unknown for ${fibre[t].unknown.join(', ')}`);
   const partial = FODMAP_DOT_ORDER.filter((k) => fodmaps[k].unknown.length).map((k) => `${FODMAP_LABELS[k]} unknown for ${fodmaps[k].unknown.join(', ')}`);
@@ -101,11 +102,9 @@ export default function RecipeDetail() {
       )}
 
       <h2>Per serving</h2>
-      <NutritionLine n={nutrition.perServing} full />
+      <NutritionLine n={nutrition.perServing} full suffix={` · ${fibreTotal.unknown.length ? '≥ ' : ''}${Math.round(fibreTotal.g)} g fibre`} />
       <h3>FODMAPs per serving</h3>
       <FodmapDots f={fodmaps} max={FODMAP_MAX} labelled />
-      <h3>Fibre</h3>
-      <FibreTable f={fibre} servings={servings} />
       <h2>Cost of ingredients used</h2>
       <StoreTotals
         totals={Object.fromEntries(costs.filter((c) => c.missing.length < recipe.ingredients.length).map((c) => [c.store, c.total]))}
@@ -194,6 +193,9 @@ export default function RecipeDetail() {
           ))}
         </ul>
       )}
+
+      <h2>Fibre</h2>
+      <FibreTable f={fibre} servings={servings} />
 
       <footer className="sources muted small">
         <p>
