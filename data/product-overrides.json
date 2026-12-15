@@ -16,5 +16,49 @@
       },
       "note": "about 150 g per net (from the user); the listing gives no weight"
     }
+  },
+  "checkers": {
+    "5d3af645f434cf8420738176": {
+      "name": "Mixed Peppers 4-Pack",
+      "size": {
+        "qty": 4,
+        "unit": "ea"
+      },
+      "note": "4 peppers; the listing gives no size"
+    },
+    "5d3af64df434cf842073838c": {
+      "name": "Trio Peppers 3-Pack",
+      "size": {
+        "qty": 3,
+        "unit": "ea"
+      },
+      "note": "3 peppers; the listing gives no size"
+    },
+    "5d3af64df434cf842073838d": {
+      "name": "Mixed Pepper Duo 2-Pack",
+      "size": {
+        "qty": 2,
+        "unit": "ea"
+      },
+      "note": "2 peppers; the listing gives no size"
+    }
+  },
+  "woolworths": {
+    "20198695": {
+      "name": "Colour Peppers",
+      "size": {
+        "qty": 3,
+        "unit": "ea"
+      },
+      "note": "brand field reads \"3 Colour Peppers\"; the listing gives no size"
+    },
+    "20191726": {
+      "name": "Green Pepper",
+      "size": {
+        "qty": 1,
+        "unit": "ea"
+      },
+      "note": "a single pepper; the listing gives no size"
+    }
   }
 }

@@ -4,12 +4,13 @@ import { posteriorModel, priorModel, timeQuartiles } from '../../shared/cookTime
 import { recipeNutrition } from '../../shared/nutrition';
 import { cheapestStore, costRecipe } from '../../shared/pricing';
 import { FODMAP_DOT_ORDER, FODMAP_LABELS, recipeFodmapSources } from '../../shared/fodmap';
+import { FIBRE_INFO, FIBRE_TYPES, recipeFibreSources, sumFibre } from '../../shared/fibre';
 import type { Component } from '../../shared/recipes';
 import { STORE_NAMES, STORES } from '../../shared/types';
 import { RECIPE_UNITS, scaledAmount } from '../../shared/units';
-import { Empty, FodmapDots, NutritionLine, StoreTotals } from '../components';
+import { Empty, FibreTable, FodmapDots, NutritionLine, StoreTotals } from '../components';
 import { CookModeToggle } from '../lib/cookMode';
-import { dietClashes, FODMAP_FILE, FODMAP_MAX, INGREDIENT_MAP, RECIPE_FODMAPS, RECIPE_MAP, usePriceOptions, usePrices } from '../lib/data';
+import { dietClashes, FIBRE_FILE, FODMAP_FILE, FODMAP_MAX, INGREDIENT_MAP, RECIPE_FIBRE, RECIPE_FODMAPS, RECIPE_MAP, usePriceOptions, usePrices } from '../lib/data';
 import { rand } from '../lib/format';
 import { setState, useAppState } from '../lib/store';
 
@@ -63,6 +64,10 @@ export default function RecipeDetail() {
   const clashes = dietClashes(ids, settings.avoidTags, settings.avoidIngredients);
   const fodmaps = RECIPE_FODMAPS.get(recipe.id)!;
   const fodmapSources = recipeFodmapSources(recipe, FODMAP_FILE).filter((r) => r !== 'composition');
+  const fibre = RECIPE_FIBRE.get(recipe.id)!;
+  const fibreTotal = sumFibre(fibre);
+  const fibreSources = recipeFibreSources(recipe, FIBRE_FILE).filter((r) => r !== 'composition' && r !== 'fodmap' && r !== 'split');
+  const fibrePartial = FIBRE_TYPES.filter((t) => fibre[t].unknown.length).map((t) => `${FIBRE_INFO[t].label} unknown for ${fibre[t].unknown.join(', ')}`);
   const partial = FODMAP_DOT_ORDER.filter((k) => fodmaps[k].unknown.length).map((k) => `${FODMAP_LABELS[k]} unknown for ${fodmaps[k].unknown.join(', ')}`);
 
   return (
@@ -97,7 +102,7 @@ export default function RecipeDetail() {
       )}
 
       <h2>Per serving</h2>
-      <NutritionLine n={nutrition.perServing} full />
+      <NutritionLine n={nutrition.perServing} full suffix={` · ${fibreTotal.unknown.length ? '≥ ' : ''}${Math.round(fibreTotal.g)} g fibre`} />
       <h3>FODMAPs per serving</h3>
       <FodmapDots f={fodmaps} max={FODMAP_MAX} labelled />
       <h2>Cost of ingredients used</h2>
@@ -189,12 +194,16 @@ export default function RecipeDetail() {
         </ul>
       )}
 
+      <h2>Fibre</h2>
+      <FibreTable f={fibre} servings={servings} />
+
       <footer className="sources muted small">
         <p>
           Nutrition and FODMAPs are per serving of the recipe as written ({recipe.servings} serving{recipe.servings === 1 ? '' : 's'}; first choices
           {recipe.ingredients.some((i) => i.optional) ? ', without optional extras' : ''}).
           {nutrition.missing.length > 0 && ` Nutrition leaves out ${nutrition.missing.join(', ')}.`}
           {partial.length > 0 && ` "≥" marks a FODMAP amount that is a lower bound: ${partial.join('; ')}.`}
+          {fibrePartial.length > 0 && ` "≥" marks a fibre amount that is a lower bound: ${fibrePartial.join('; ')}.`}
         </p>
         {recipe.time && (
           <p>
@@ -209,6 +218,12 @@ export default function RecipeDetail() {
           </p>
         )}
         <p>Nutrition: USDA FoodData Central, SR Legacy (2018).</p>
+        <p>Fibre: fructans and GOS as for FODMAPs, plus:</p>
+        <ul>
+          {fibreSources.map((r) => (
+            <li key={r}>{r === 'usda' ? 'USDA FoodData Central, SR Legacy (2018), total dietary fibre.' : FIBRE_FILE.references[r]}</li>
+          ))}
+        </ul>
         <p>FODMAPs:</p>
         <ul>
           {fodmapSources.map((r) => (

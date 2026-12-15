@@ -79,6 +79,8 @@ export interface Product {
   image?: string;
   /** Stock at the configured branch (data/location.json): false = out of stock, undefined = unknown. */
   inStock?: boolean;
+  /** Ingredient list from the product page, when the store gives one (checked against the blacklist). */
+  ingredients?: string;
 }
 
 export interface StoreRunStatus {

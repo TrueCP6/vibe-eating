@@ -8,6 +8,14 @@ export default function SettingsPage() {
   const file = useRef<HTMLInputElement>(null);
   const [newIng, setNewIng] = useState({ name: '', search: '', unit: 'g' as BaseUnit, include: '', exclude: '', tags: '' });
   const [copied, setCopied] = useState(false);
+  const [banWord, setBanWord] = useState('');
+
+  const setBlacklist = (update: (list: string[]) => string[]) => setState((s) => ({ ...s, settings: { ...s.settings, blacklist: update(s.settings.blacklist) } }));
+  const addBan = () => {
+    const w = banWord.trim().toLowerCase();
+    if (w) setBlacklist((list) => (list.includes(w) ? list : [...list, w]));
+    setBanWord('');
+  };
 
   const toggle = (key: 'avoidTags' | 'avoidIngredients', v: string) =>
     setState((s) => {
@@ -64,6 +72,32 @@ export default function SettingsPage() {
           />
           Use loyalty-card promo prices (Smart Shopper, Xtra Savings) when they're cheaper
         </label>
+      </section>
+
+      <section className="card">
+        <h2>Blacklist</h2>
+        <p className="muted small">Products mentioning one of these words are never picked or offered, at any store.</p>
+        <form
+          className="row"
+          onSubmit={(e) => {
+            e.preventDefault();
+            addBan();
+          }}
+        >
+          <input className="grow" value={banWord} onChange={(e) => setBanWord(e.target.value)} placeholder="palm oil" aria-label="Word to blacklist" />
+          <button className="btn ghost" type="submit" disabled={!banWord.trim()}>
+            Add
+          </button>
+        </form>
+        {settings.blacklist.length > 0 && (
+          <div className="chips">
+            {settings.blacklist.map((w) => (
+              <button key={w} className="chip toggle on" onClick={() => setBlacklist((list) => list.filter((x) => x !== w))} title="Remove from blacklist">
+                {w} ×
+              </button>
+            ))}
+          </div>
+        )}
       </section>
 
       <section className="card">
