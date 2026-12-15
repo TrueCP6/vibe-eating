@@ -42,5 +42,23 @@
       },
       "note": "2 peppers; the listing gives no size"
     }
+  },
+  "woolworths": {
+    "20198695": {
+      "name": "Colour Peppers",
+      "size": {
+        "qty": 3,
+        "unit": "ea"
+      },
+      "note": "brand field reads \"3 Colour Peppers\"; the listing gives no size"
+    },
+    "20191726": {
+      "name": "Green Pepper",
+      "size": {
+        "qty": 1,
+        "unit": "ea"
+      },
+      "note": "a single pepper; the listing gives no size"
+    }
   }
 }

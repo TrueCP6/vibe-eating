@@ -1,19 +1,18 @@
 {
- "generatedAt": "2026-12-15T10:29:41.872Z",
+ "generatedAt": "2026-12-14T07:48:12.294Z",
  "stores": {
   "pnp": {
-   "ok": false,
+   "ok": true,
    "scrapedAt": "2026-12-01T13:14:12.377Z",
    "stockCheckedAt": "2026-12-03T03:49:26.121Z",
    "products": 1011,
-   "branch": "Pick n Pay Claremont",
-   "error": "The operation was aborted due to timeout"
+   "branch": "Pick n Pay Claremont"
   },
   "woolworths": {
    "ok": true,
    "scrapedAt": "2026-12-14T10:42:27.031Z",
-   "stockCheckedAt": "2026-12-15T10:31:11.445Z",
-   "products": 12,
+   "stockCheckedAt": "2026-12-14T10:42:27.031Z",
+   "products": 1099,
    "branch": "Woolworths Cavendish (store 3701)"
   },
   "checkers": {
@@ -22107,7 +22106,11 @@
      "price": 46.99,
      "url": "https://www.woolworths.co.za/prod/_/A-20198695",
      "image": "https://assets.woolworthsstatic.co.za/3-Colour-Peppers-20198695.jpg?V=X0bd&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTE0LzIwMTk4Njk1X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
+     "inStock": true,
+     "size": {
+      "qty": 3,
+      "unit": "ea"
+     }
     },
     {
      "store": "woolworths",
@@ -22181,7 +22184,11 @@
      "price": 19.99,
      "url": "https://www.woolworths.co.za/prod/_/A-20191726",
      "image": "https://assets.woolworthsstatic.co.za/Green-Pepper-20191726.jpg?V=$nG0&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTI1LzIwMTkxNzI2X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
+     "inStock": true,
+     "size": {
+      "qty": 1,
+      "unit": "ea"
+     }
     },
     {
      "store": "woolworths",
@@ -22288,7 +22295,11 @@
      "price": 39.99,
      "url": "https://www.checkers.co.za/search?Search=Mixed%20Peppers%204-Pack",
      "image": "https://catalog.sixty60.co.za/v2/files/6aabda07e056ef55d24fcfbc?width=600&height=600",
-     "inStock": true
+     "inStock": true,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     }
     },
     {
      "store": "checkers",
@@ -22369,7 +22380,11 @@
      "price": 39.99,
      "url": "https://www.checkers.co.za/search?Search=Trio%20Peppers%203-Pack",
      "image": "https://catalog.sixty60.co.za/v2/files/6aabda06876bf95967541eac?width=600&height=600",
-     "inStock": true
+     "inStock": true,
+     "size": {
+      "qty": 3,
+      "unit": "ea"
+     }
     },
     {
      "store": "checkers",
@@ -22379,7 +22394,11 @@
      "price": 26.99,
      "url": "https://www.checkers.co.za/search?Search=Mixed%20Pepper%20Duo%202-Pack",
      "image": "https://catalog.sixty60.co.za/v2/files/6b19468a20bc5c646325d619?width=600&height=600",
-     "inStock": false
+     "inStock": false,
+     "size": {
+      "qty": 2,
+      "unit": "ea"
+     }
     }
    ]
   },
@@ -48041,7 +48060,11 @@
      "price": 46.99,
      "url": "https://www.woolworths.co.za/prod/_/A-20198695",
      "image": "https://assets.woolworthsstatic.co.za/3-Colour-Peppers-20198695.jpg?V=X0bd&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTE0LzIwMTk4Njk1X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
+     "inStock": true,
+     "size": {
+      "qty": 3,
+      "unit": "ea"
+     }
     },
     {
      "store": "woolworths",
@@ -48154,7 +48177,11 @@
      "price": 19.99,
      "url": "https://www.woolworths.co.za/prod/_/A-20191726",
      "image": "https://assets.woolworthsstatic.co.za/Green-Pepper-20191726.jpg?V=$nG0&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTI1LzIwMTkxNzI2X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
+     "inStock": true,
+     "size": {
+      "qty": 1,
+      "unit": "ea"
+     }
     },
     {
      "store": "woolworths",
