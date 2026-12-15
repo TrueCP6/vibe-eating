@@ -1,18 +1,19 @@
 {
- "generatedAt": "2026-12-14T07:48:12.294Z",
+ "generatedAt": "2026-12-15T10:29:41.872Z",
  "stores": {
   "pnp": {
-   "ok": true,
+   "ok": false,
    "scrapedAt": "2026-12-01T13:14:12.377Z",
    "stockCheckedAt": "2026-12-03T03:49:26.121Z",
    "products": 1011,
-   "branch": "Pick n Pay Claremont"
+   "branch": "Pick n Pay Claremont",
+   "error": "The operation was aborted due to timeout"
   },
   "woolworths": {
    "ok": true,
    "scrapedAt": "2026-12-14T10:42:27.031Z",
-   "stockCheckedAt": "2026-12-14T10:42:27.031Z",
-   "products": 1099,
+   "stockCheckedAt": "2026-12-15T10:31:11.445Z",
+   "products": 12,
    "branch": "Woolworths Cavendish (store 3701)"
   },
   "checkers": {
@@ -48034,32 +48035,6 @@
    "woolworths": [
     {
      "store": "woolworths",
-     "id": "6009233581069",
-     "name": "Single Red Pepper",
-     "price": 19.99,
-     "size": {
-      "qty": 1,
-      "unit": "ea"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009233581069",
-     "image": "https://assets.woolworthsstatic.co.za/Single-Red-Pepper-6009233581069.jpg?V=V6KA&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTI1LzYwMDkyMzM1ODEwNjlfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20170622",
-     "name": "Tricolore Peppers 240 g",
-     "price": 38.99,
-     "size": {
-      "qty": 240,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20170622",
-     "image": "https://assets.woolworthsstatic.co.za/Tricolore-Peppers-240-g-20170622.jpg?V=dFfQ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTA0LzIwMTcwNjIyX2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
      "id": "20198695",
      "name": "Colour Peppers",
      "brand": "3 Colour Peppers",
@@ -48083,6 +48058,32 @@
     },
     {
      "store": "woolworths",
+     "id": "20170622",
+     "name": "Tricolore Peppers 240 g",
+     "price": 38.99,
+     "size": {
+      "qty": 240,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20170622",
+     "image": "https://assets.woolworthsstatic.co.za/Tricolore-Peppers-240-g-20170622.jpg?V=dFfQ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTA0LzIwMTcwNjIyX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233581069",
+     "name": "Single Red Pepper",
+     "price": 19.99,
+     "size": {
+      "qty": 1,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233581069",
+     "image": "https://assets.woolworthsstatic.co.za/Single-Red-Pepper-6009233581069.jpg?V=V6KA&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTI1LzYwMDkyMzM1ODEwNjlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
      "id": "6001009000903",
      "name": "Snacking Peppers 250 g",
      "price": 32.99,
@@ -48096,28 +48097,15 @@
     },
     {
      "store": "woolworths",
-     "id": "20191719",
-     "name": "Single Yellow Pepper",
-     "price": 19.99,
+     "id": "20089139",
+     "name": "Mixed Peppers 4 pk",
+     "price": 46.99,
      "size": {
-      "qty": 1,
+      "qty": 4,
       "unit": "ea"
      },
-     "url": "https://www.woolworths.co.za/prod/_/A-20191719",
-     "image": "https://assets.woolworthsstatic.co.za/Single-Yellow-Pepper-20191719.jpg?V=AuKe&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTI1LzIwMTkxNzE5X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "20089146",
-     "name": "Sweet Peppers 2 pk",
-     "price": 34.99,
-     "size": {
-      "qty": 2,
-      "unit": "ea"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-20089146",
-     "image": "https://assets.woolworthsstatic.co.za/Sweet-Peppers-2-pk-20089146.jpg?V=gzM7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTExLzIwMDg5MTQ2X2hlcm8uanBnIn0&&w=310&q=85",
+     "url": "https://www.woolworths.co.za/prod/_/A-20089139",
+     "image": "https://assets.woolworthsstatic.co.za/Mixed-Peppers-4-pk-20089139.jpg?V=qrri&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTIyLzIwMDg5MTM5X2hlcm8uanBnIn0&&w=310&q=85",
      "inStock": true
     },
     {
@@ -48135,11 +48123,50 @@
     },
     {
      "store": "woolworths",
+     "id": "20089146",
+     "name": "Sweet Peppers 2 pk",
+     "price": 34.99,
+     "size": {
+      "qty": 2,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20089146",
+     "image": "https://assets.woolworthsstatic.co.za/Sweet-Peppers-2-pk-20089146.jpg?V=gzM7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTExLzIwMDg5MTQ2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20191719",
+     "name": "Single Yellow Pepper",
+     "price": 19.99,
+     "size": {
+      "qty": 1,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20191719",
+     "image": "https://assets.woolworthsstatic.co.za/Single-Yellow-Pepper-20191719.jpg?V=AuKe&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTI1LzIwMTkxNzE5X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
      "id": "20191726",
      "name": "Green Pepper",
      "price": 19.99,
      "url": "https://www.woolworths.co.za/prod/_/A-20191726",
      "image": "https://assets.woolworthsstatic.co.za/Green-Pepper-20191726.jpg?V=$nG0&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTI1LzIwMTkxNzI2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173240866",
+     "name": "Sweet Peppers 600 g",
+     "price": 42.99,
+     "size": {
+      "qty": 600,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173240866",
+     "image": "https://assets.woolworthsstatic.co.za/Sweet-Peppers-600-g-6009173240866.jpg?V=Bbin&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEyLTAzLzYwMDkxNzMyNDA4NjZfaGVyby5qcGcifQ&&w=310&q=85",
      "inStock": true
     },
     {
@@ -48153,32 +48180,6 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-6009195026189",
      "image": "https://assets.woolworthsstatic.co.za/Snacking-Peppers-150-g-6009195026189.jpg?V=mom8&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTE0LzYwMDkxOTUwMjYxODlfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6008000859707",
-     "name": "Pimento Peppers 2 pk",
-     "price": 32.99,
-     "size": {
-      "qty": 2,
-      "unit": "ea"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6008000859707",
-     "image": "https://assets.woolworthsstatic.co.za/Pimento-Peppers-2-pk-6008000859707.jpg?V=ilpj&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTE4LzYwMDgwMDA4NTk3MDdfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true
-    },
-    {
-     "store": "woolworths",
-     "id": "6009178603796",
-     "name": "Mixed Chillies 150 g",
-     "price": 28.99,
-     "size": {
-      "qty": 150,
-      "unit": "g"
-     },
-     "url": "https://www.woolworths.co.za/prod/_/A-6009178603796",
-     "image": "https://assets.woolworthsstatic.co.za/Mixed-Chillies-150-g-6009178603796.jpg?V=udne&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA3LTI0LzYwMDkxNzg2MDM3OTZfaGVyby5qcGcifQ&&w=310&q=85",
      "inStock": true
     }
    ],

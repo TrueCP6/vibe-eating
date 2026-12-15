@@ -538,7 +538,7 @@
       "mannitol": {"g":0,"src":"muir2009","note":"not detected"}
     },
     "bell-peppers": {
-      "excessFructose": {"g":0.2,"src":"usda"},
+      "excessFructose": {"g":0.14,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
       "fructans": {"g":0,"src":"muir2007","note":"proxy: red capsicum, not detected (<0.4 g/100 g dry weight)"},
       "gos": {"g":0,"src":"muir2009","note":"proxy: red capsicum, not detected"},
