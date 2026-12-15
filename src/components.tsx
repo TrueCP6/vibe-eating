@@ -1,7 +1,6 @@
 import type { ReactNode } from 'react';
-import { Fragment } from 'react';
 import type { FibreAmount, RecipeFibre } from '../shared/fibre';
-import { classTypes, FIBRE_CLASSES, FIBRE_INFO, sumFibre } from '../shared/fibre';
+import { classTypes, FIBRE_CLASSES, sumFibre } from '../shared/fibre';
 import type { FodmapField, RecipeFodmaps } from '../shared/fodmap';
 import { FODMAP_DOT_ORDER, FODMAP_LABELS } from '../shared/fodmap';
 import { cheapestStore } from '../shared/pricing';
@@ -105,18 +104,20 @@ export function FodmapDots({ f, max, labelled }: { f: RecipeFodmaps; max: Record
 const fibreGrams = (a: FibreAmount, f = 1) => `${a.unknown.length ? '≥ ' : ''}${grams(a.g * f)}`;
 
 /**
- * Fibre by type, grouped into solubility × fermentability classes, per serving
- * and for the selected number of servings. Types and classes with none are left out.
+ * Fibre in the four solubility × fermentability classes, per serving and for the
+ * selected number of servings.
  */
 export function FibreTable({ f, servings }: { f: RecipeFibre; servings: number }) {
-  const shown = (a: FibreAmount) => a.g > 0.005 || a.unknown.length > 0;
-  const total = sumFibre(f);
+  const rows = [
+    { key: 'total', label: 'Total', amount: sumFibre(f), className: 'fibre-total' },
+    ...FIBRE_CLASSES.map((c) => ({ key: c.id, label: c.label, amount: sumFibre(f, classTypes(c)), className: 'fibre-class' })),
+  ];
   return (
     <div className="table-wrap">
       <table className="cost-table fibre-table">
         <thead>
           <tr>
-            <th>Type</th>
+            <th>Fibre</th>
             <th className="num">Per serving</th>
             <th className="num">
               {servings} serving{servings === 1 ? '' : 's'}
@@ -124,32 +125,13 @@ export function FibreTable({ f, servings }: { f: RecipeFibre; servings: number }
           </tr>
         </thead>
         <tbody>
-          <tr className="fibre-total">
-            <td>Total</td>
-            <td className="num">{fibreGrams(total)}</td>
-            <td className="num">{fibreGrams(total, servings)}</td>
-          </tr>
-          {FIBRE_CLASSES.map((c) => {
-            const types = classTypes(c).filter((t) => shown(f[t]));
-            if (!types.length) return null;
-            const sub = sumFibre(f, types);
-            return (
-              <Fragment key={c.id}>
-                <tr className="fibre-class">
-                  <td>{c.label}</td>
-                  <td className="num">{fibreGrams(sub)}</td>
-                  <td className="num">{fibreGrams(sub, servings)}</td>
-                </tr>
-                {types.map((t) => (
-                  <tr key={t} className="fibre-type">
-                    <td>{FIBRE_INFO[t].label}</td>
-                    <td className="num">{fibreGrams(f[t])}</td>
-                    <td className="num">{fibreGrams(f[t], servings)}</td>
-                  </tr>
-                ))}
-              </Fragment>
-            );
-          })}
+          {rows.map((r) => (
+            <tr key={r.key} className={r.className}>
+              <td>{r.label}</td>
+              <td className="num">{fibreGrams(r.amount)}</td>
+              <td className="num">{fibreGrams(r.amount, servings)}</td>
+            </tr>
+          ))}
         </tbody>
       </table>
     </div>

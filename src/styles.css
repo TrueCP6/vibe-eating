@@ -825,16 +825,6 @@ code {
 .fibre-table .fibre-total td {
   font-weight: 700;
 }
-.fibre-table .fibre-class td {
-  font-weight: 600;
-  border-bottom: none;
-  padding-top: 0.8rem;
-}
-.fibre-table .fibre-type td {
-  color: var(--muted);
-  padding-top: 0.2rem;
-  padding-bottom: 0.2rem;
-}
-.fibre-table .fibre-type td:first-child {
+.fibre-table .fibre-class td:first-child {
   padding-left: 1.2rem;
 }
