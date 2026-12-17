@@ -22069,6 +22069,20 @@
      "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Pasta-Sauce/pomi-finely-chopped-tomatoes-with-red-pepper-chili-390g/p/000000000001033085_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hd9/52111547170846/silo-product-image-v2-29May2026-180042-8032793343660-Straight_on-433988-83_400Wx400H",
      "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672876_EA",
+     "name": "PnP Robot Pepper 3 Pack",
+     "brand": "PICK N PAY",
+     "price": 39.99,
+     "size": {
+      "qty": 3,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Tomatoes-%26-Peppers/pnp-robot-pepper-3-pack/p/000000000000672876_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd0/h53/28753483300894/silo-product-image-v2-12Nov2025-180035-6001007300371-Straight_on-371436-61_400Wx400H",
+     "inStock": true
     }
    ],
    "woolworths": [
