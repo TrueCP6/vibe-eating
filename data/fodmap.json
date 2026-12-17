@@ -786,7 +786,7 @@
       "mannitol": null
     },
     "bread-white": {
-      "excessFructose": {"g":0,"src":"usda"},
+      "excessFructose": {"g":0.86,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
       "fructans": null,
       "gos": null,
@@ -818,7 +818,7 @@
       "mannitol": null
     },
     "raisins": {
-      "excessFructose": {"g":0,"src":"usda"},
+      "excessFructose": {"g":4.2,"src":"usda"},
       "lactose": {"g":0,"src":"composition","note":"plant food"},
       "fructans": null,
       "gos": null,
@@ -826,7 +826,7 @@
       "mannitol": null
     },
     "sultanas": {
-      "excessFructose": {"g":0,"src":"usda"},
+      "excessFructose": {"g":3.7,"src":"usda"},
       "lactose": {"g":0,"src":"composition","note":"plant food"},
       "fructans": null,
       "gos": null,
