@@ -24,6 +24,14 @@ export interface IngredientDef {
   /** Search term sent to every store (override per store with `searches`). */
   search: string;
   searches?: Partial<Record<StoreId, string>>;
+  /** Extra searches per store whose results are added to this ingredient's products (to scrape the `packs` below). */
+  extraSearches?: Partial<Record<StoreId, string[]>>;
+  /**
+   * Products whose name doesn't match (e.g. a mixed pepper pack for red pepper)
+   * but that can still supply this ingredient: per store, product id -> how much
+   * of the ingredient one pack gives (the whole pack price is paid for it).
+   */
+  packs?: Partial<Record<StoreId, Record<string, { name: string; supplies: Size }>>>;
   /** Every word/phrase here must appear in a product name for it to count ("a|b" = either). */
   include?: string[];
   /** A product is ignored if its name contains any of these. */

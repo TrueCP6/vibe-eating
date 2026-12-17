@@ -32,7 +32,14 @@ export const ingredientBlacklistHit = (ing: IngredientDef, blacklist: readonly s
 /** Whether a product can be bought for an ingredient: in stock (or unknown) and not blacklisted. */
 export const usable = (p: Product, opts: Pick<PriceOptions, 'blacklist'>) => p.inStock !== false && !productBlacklistHit(p, opts.blacklist);
 
+/** The `packs` entry that lets this product supply the ingredient despite its name (e.g. a mixed pepper pack), if any. */
+export const packFor = (p: Product, ing: IngredientDef) => ing.packs?.[p.store]?.[p.id];
+
+/** How much of the ingredient one of this product gives: the `packs` amount, else the pack size. */
+const sizeFor = (p: Product, ing: IngredientDef) => packFor(p, ing)?.supplies ?? p.size;
+
 export function matchesIngredient(p: Product, ing: IngredientDef): boolean {
+  if (packFor(p, ing)) return true;
   const name = lc(p.name);
   // Each include term must match; "a|b" means either word will do (e.g. "oregano|origanum").
   if (ing.include?.some((w) => !lc(w).split('|').some((alt) => name.includes(alt)))) return false;
@@ -50,16 +57,18 @@ export function effectivePrice(p: Product, opts: Pick<PriceOptions, 'usePromos'>
 
 /** Price per base unit of the ingredient (R per g / ml / item), or undefined if unknown size. */
 export function pricePerBase(p: Product, ing: IngredientDef, opts: Pick<PriceOptions, 'usePromos'>): number | undefined {
-  if (!p.size) return undefined;
-  const qty = convertBase(p.size.qty, p.size.unit, ing.unit, ing);
+  const size = sizeFor(p, ing);
+  if (!size) return undefined;
+  const qty = convertBase(size.qty, size.unit, ing.unit, ing);
   if (!qty) return undefined;
   return effectivePrice(p, opts) / qty;
 }
 
 /** Pack size of a product in the ingredient's base unit. */
 export function packQty(p: Product, ing: IngredientDef): number | undefined {
-  if (!p.size) return undefined;
-  return convertBase(p.size.qty, p.size.unit, ing.unit, ing);
+  const size = sizeFor(p, ing);
+  if (!size) return undefined;
+  return convertBase(size.qty, size.unit, ing.unit, ing);
 }
 
 /** Every product that can supply an ingredient at a store: the pinned one only, else all matches with a known pack size. */
