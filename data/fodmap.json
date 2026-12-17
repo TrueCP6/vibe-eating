@@ -22,7 +22,7 @@
   },
   "negligible": {
     "note": "These are used in such small amounts (spices, dried and fresh herbs, vinegars, vanilla, raising agents: at most a few grams per serving) that they add almost nothing to a meal's FODMAPs, so their unknown values can stay null and count as 0. Garlic powder is not in this list: it is very high in fructans.",
-    "ingredients": ["baharat","ground-cumin","ground-coriander","paprika","ground-cinnamon","chilli-flakes","black-pepper","cayenne-pepper","chilli-powder","ground-turmeric","allspice","ground-nutmeg","garam-masala","saffron","dried-oregano","mixed-herbs","dried-parsley","parsley","fresh-coriander","apple-cider-vinegar","red-wine-vinegar","vanilla-extract","vanilla-essence","baking-powder","salt","bicarbonate-of-soda"]
+    "ingredients": ["baharat","ground-cumin","ground-coriander","paprika","ground-cinnamon","chilli-flakes","black-pepper","cayenne-pepper","chilli-powder","ground-turmeric","allspice","ground-nutmeg","garam-masala","saffron","dried-oregano","mixed-herbs","dried-parsley","parsley","fresh-coriander","apple-cider-vinegar","red-wine-vinegar","vanilla-extract","vanilla-essence","baking-powder","salt","bicarbonate-of-soda","curry-powder"]
   },
   "ingredients": {
     "lactose-free-milk": {
@@ -537,6 +537,14 @@
       "sorbitol": {"g":0,"src":"muir2009","note":"not detected"},
       "mannitol": {"g":0,"src":"muir2009","note":"not detected"}
     },
+    "bell-peppers": {
+      "excessFructose": {"g":0.14,"src":"usda"},
+      "lactose": {"g":0,"src":"usda"},
+      "fructans": {"g":0,"src":"muir2007","note":"proxy: red capsicum, not detected (<0.4 g/100 g dry weight)"},
+      "gos": {"g":0,"src":"muir2009","note":"proxy: red capsicum, not detected"},
+      "sorbitol": {"g":0,"src":"muir2009","note":"proxy: red capsicum, not detected"},
+      "mannitol": {"g":0,"src":"muir2009","note":"proxy: red capsicum, not detected"}
+    },
     "apple-cider-vinegar": {
       "excessFructose": {"g":0.2,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
@@ -771,6 +779,54 @@
     },
     "vegetable-stock-concentrate": {
       "excessFructose": null,
+      "lactose": {"g":0,"src":"composition","note":"plant food"},
+      "fructans": null,
+      "gos": null,
+      "sorbitol": null,
+      "mannitol": null
+    },
+    "bread-white": {
+      "excessFructose": {"g":0.86,"src":"usda"},
+      "lactose": {"g":0,"src":"usda"},
+      "fructans": null,
+      "gos": null,
+      "sorbitol": null,
+      "mannitol": null
+    },
+    "curry-powder": {
+      "excessFructose": null,
+      "lactose": {"g":0,"src":"composition","note":"plant food"},
+      "fructans": null,
+      "gos": null,
+      "sorbitol": null,
+      "mannitol": null
+    },
+    "chutney": {
+      "excessFructose": null,
+      "lactose": {"g":0,"src":"composition","note":"plant food"},
+      "fructans": null,
+      "gos": null,
+      "sorbitol": null,
+      "mannitol": null
+    },
+    "apricot-jam": {
+      "excessFructose": null,
+      "lactose": {"g":0,"src":"composition","note":"plant food"},
+      "fructans": null,
+      "gos": null,
+      "sorbitol": null,
+      "mannitol": null
+    },
+    "raisins": {
+      "excessFructose": {"g":4.2,"src":"usda"},
+      "lactose": {"g":0,"src":"composition","note":"plant food"},
+      "fructans": null,
+      "gos": null,
+      "sorbitol": null,
+      "mannitol": null
+    },
+    "sultanas": {
+      "excessFructose": {"g":3.7,"src":"usda"},
       "lactose": {"g":0,"src":"composition","note":"plant food"},
       "fructans": null,
       "gos": null,
