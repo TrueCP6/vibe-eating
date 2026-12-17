@@ -1,0 +1,27 @@
+167532 | Bread, white wheat | kcal 238 fru 2.7 glu 1.5 fib 9.2
+167706 | Jams, preserves, marmalade, reduced sugar | kcal 151 fru - glu - fib 1.5
+168164 | Raisins, golden, seedless | kcal 301 fru 34.7 glu 31 fib 3.3
+168165 | Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program) | kcal 299 fru 34.7 glu 30.5 fib 4.5
+168166 | Raisins, seeded | kcal 296 fru - glu - fib 6.8
+168585 | Nuts, coconut meat, dried (desiccated), creamed | kcal 684 fru - glu - fib -
+168586 | Nuts, coconut meat, dried (desiccated), sweetened, shredded | kcal 501 fru - glu - fib 4.5
+169058 | Jams and preserves, no sugar (with sodium saccharin), any flavor | kcal 132 fru - glu - fib 2.5
+169641 | Jams and preserves | kcal 278 fru - glu - fib 1.1
+170170 | Nuts, coconut meat, dried (desiccated), not sweetened | kcal 660 fru - glu - fib 16.3
+170280 | Jams, preserves, marmalades, sweetened with fruit juice | kcal 212 fru - glu - fib 0.9
+170577 | Nuts, coconut meat, dried (desiccated), sweetened, flaked, packaged | kcal 456 fru 0.01 glu 0.53 fib 9.9
+170578 | Nuts, coconut meat, dried (desiccated), sweetened, flaked, canned | kcal 443 fru - glu - fib 4.5
+170579 | Nuts, coconut meat, dried (desiccated), toasted | kcal 592 fru - glu - fib -
+170645 | Jams and preserves, apricot | kcal 242 fru - glu - fib 0.3
+170924 | Spices, curry powder | kcal 325 fru 0.79 glu 1.14 fib 53.2
+171417 | Salad dressing, home recipe, vinegar and oil | kcal 449 fru - glu - fib 0
+172237 | Vinegar, distilled | kcal 18 fru - glu - fib 0
+172240 | Vinegar, red wine | kcal 19 fru - glu - fib 0
+172241 | Vinegar, balsamic | kcal 88 fru 7.38 glu 7.57 fib -
+172818 | Bread, white, commercially prepared, low sodium, no salt | kcal 267 fru - glu - fib 2.3
+172826 | Bread, white, commercially prepared, toasted, low sodium no salt | kcal 293 fru - glu - fib -
+173469 | Vinegar, cider | kcal 21 fru 0.3 glu 0.1 fib 0
+174924 | Bread, white, commercially prepared (includes soft bread crumbs) | kcal 266 fru 2.43 glu 1.57 fib 2.7
+174925 | Bread, white, commercially prepared, toasted | kcal 290 fru - glu - fib 2.9
+174926 | Bread, white, prepared from recipe, made with nonfat dry milk | kcal 274 fru - glu - fib 2
+174927 | Bread, white, prepared from recipe, made with low fat (2%) milk | kcal 285 fru - glu - fib 2
