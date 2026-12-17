@@ -1,0 +1,74 @@
+name: Bobotie
+servings: 6
+tags: [beef, curry, oven]
+source: Rob's family method, with quantities from a tripled recipe (12–18 servings) scaled back to one batch
+time: { prep: 20, cook: 50, total: 70, estimated: true }  # no published time: estimated from the method (onions and mince ~15 min, bake ~30–35 min)
+ingredients:
+  # Mince
+  - use: { ingredient: bread-white, amount: 50, unit: g }
+    substitutes:
+      - { ingredient: bread-brown, amount: 50, unit: g }
+    note: 1 thick slice
+  - use: { ingredient: lactose-free-milk, amount: 250, unit: ml }
+    note: to soak the bread; what's left goes into the topping
+  - use: { ingredient: butter-salted, amount: 30, unit: g }
+    substitutes:
+      - { ingredient: sunflower-oil, amount: 2, unit: tbsp }
+  - use: { ingredient: onions, amount: 1, unit: ea }
+    note: large, finely chopped or coarsely grated
+  - use: { ingredient: curry-powder, amount: 2, unit: tsp }
+    substitutes:
+      - - { ingredient: garam-masala, amount: 1.5, unit: tsp }
+        - { ingredient: ground-turmeric, amount: 0.5, unit: tsp }
+    note: add more to taste
+  - use: { ingredient: lemons, amount: 1, unit: ea }
+    note: juice of about ¾ lemon (2½ tbsp)
+  - use: { ingredient: salt, amount: 1, unit: tsp }
+    note: in the mince, plus a pinch for the topping
+  - use: { ingredient: black-pepper, amount: 0.25, unit: tsp }
+  - use: { ingredient: beef-mince, amount: 500, unit: g }
+    substitutes:
+      - { ingredient: lamb-mince, amount: 500, unit: g }
+  - use: { ingredient: chutney, amount: 1, unit: tbsp }
+  - use: { ingredient: apricot-jam, amount: 1, unit: tbsp }
+    optional: true
+    note: if you have it
+  - use: { ingredient: apple-cider-vinegar, amount: 1, unit: tsp }
+    substitutes:
+      - { ingredient: red-wine-vinegar, amount: 1, unit: tsp }
+    note: a little; any vinegar
+  - use: { ingredient: sugar-white, amount: 1, unit: tsp }
+    substitutes:
+      - { ingredient: brown-sugar, amount: 1, unit: tsp }
+  - use: { ingredient: raisins, amount: 50, unit: g }
+    substitutes:
+      - { ingredient: sultanas, amount: 50, unit: g }
+    note: about ⅓ cup
+  - use: { ingredient: eggs-large, amount: 3, unit: ea }
+    note: 1 into the mince, 2 for the topping
+  # Topping
+  - use: { ingredient: ground-turmeric, amount: 0.25, unit: tsp }
+    note: a dash of borrie, to make the topping yellow
+  # To serve
+  - use: { ingredient: rice-white, amount: 300, unit: g }
+    optional: true
+  - use: { ingredient: chutney, amount: 6, unit: tbsp }
+    optional: true
+    note: to serve
+  - use: { ingredient: bananas, amount: 2, unit: ea }
+    optional: true
+    note: sliced, to serve
+  - use: { ingredient: desiccated-coconut, amount: 30, unit: g }
+    optional: true
+    note: to sprinkle
+instructions:
+  - Soak the bread in the milk.
+  - Melt the butter in a large pan and fry the onions until glassy.
+  - Add the curry powder, lemon juice, salt and pepper. Add the mince and fry a bit, breaking it up.
+  - Squeeze the milk out of the bread (keep the milk) and add the bread to the pan. Add the chutney, apricot jam, vinegar, sugar and raisins, and stir it through nicely.
+  - Take the pan off the heat, add 1 raw egg and stir it through. Taste for salt; you can add more curry powder if you want.
+  - Pour the mince into an ovenproof dish (or a few) and smooth the top.
+  - Beat the leftover milk from the bread with the other 2 eggs, a pinch of salt and the turmeric, and pour it over the mince.
+  - Bake at 170–180°C for about 30–35 minutes, just until the custard on top has set. Don't overcook it, or it will dry out.
+  - Serve with rice, chutney, sliced bananas and coconut.
+notes: Rob's method. The tripled version it was scaled from also lists 9 fresh lemon leaves (optional), pushed into the mince before baking; they aren't sold in the shops, so they're left out here (bay leaves are the usual stand-in). Rob's method says 2 eggs into the mince; for a single batch this uses 1 in the mince and 2 in the topping (3 in all, one more than the tripled list's 6 ÷ 3) so the custard sets well.

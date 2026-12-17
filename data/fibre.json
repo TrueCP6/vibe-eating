@@ -1262,6 +1262,97 @@
       "cellulose": {"g":0.17,"src":"split"},
       "lignin": {"g":0.03,"src":"split"},
       "chitin": {"g":0,"src":"split"}
+    },
+    "bread-white": {
+      "profile": "refined-wheat",
+      "measured": null,
+      "usdaTotal": {"g":0,"src":"usda"},
+      "fructans": null,
+      "gos": null,
+      "solublePolysaccharides": {"g":0,"src":"split"},
+      "resistantStarch": {"g":1,"src":"patterson2020","note":"white bread"},
+      "insolubleNonCellulosic": {"g":0,"src":"split"},
+      "cellulose": {"g":0,"src":"split"},
+      "lignin": {"g":0,"src":"split"},
+      "chitin": {"g":0,"src":"split"}
+    },
+    "curry-powder": {
+      "profile": "spice",
+      "measured": null,
+      "usdaTotal": {"g":0,"src":"usda"},
+      "fructans": null,
+      "gos": null,
+      "solublePolysaccharides": {"g":0,"src":"split"},
+      "resistantStarch": {"g":0,"src":"composition","note":"little or no starch"},
+      "insolubleNonCellulosic": {"g":0,"src":"split"},
+      "cellulose": {"g":0,"src":"split"},
+      "lignin": {"g":0,"src":"split"},
+      "chitin": {"g":0,"src":"split"}
+    },
+    "chutney": {
+      "profile": "fruit",
+      "measured": null,
+      "usdaTotal": {"g":1,"src":"estimate","note":"USDA has no chutney; typical fruit chutney labels give about 0.5–1.5 g per 100 g"},
+      "fructans": null,
+      "gos": null,
+      "solublePolysaccharides": {"g":0,"src":"split"},
+      "resistantStarch": {"g":0,"src":"composition","note":"little or no starch"},
+      "insolubleNonCellulosic": {"g":0,"src":"split"},
+      "cellulose": {"g":0,"src":"split"},
+      "lignin": {"g":0,"src":"split"},
+      "chitin": {"g":0,"src":"split"}
+    },
+    "apricot-jam": {
+      "profile": "fruit",
+      "measured": null,
+      "usdaTotal": {"g":0,"src":"usda"},
+      "fructans": null,
+      "gos": null,
+      "solublePolysaccharides": {"g":0,"src":"split"},
+      "resistantStarch": {"g":0,"src":"composition","note":"little or no starch"},
+      "insolubleNonCellulosic": {"g":0,"src":"split"},
+      "cellulose": {"g":0,"src":"split"},
+      "lignin": {"g":0,"src":"split"},
+      "chitin": {"g":0,"src":"split"}
+    },
+    "raisins": {
+      "profile": "fruit",
+      "measured": null,
+      "usdaTotal": {"g":0,"src":"usda"},
+      "fructans": null,
+      "gos": null,
+      "solublePolysaccharides": {"g":0,"src":"split"},
+      "resistantStarch": {"g":0,"src":"composition","note":"little or no starch"},
+      "insolubleNonCellulosic": {"g":0,"src":"split"},
+      "cellulose": {"g":0,"src":"split"},
+      "lignin": {"g":0,"src":"split"},
+      "chitin": {"g":0,"src":"split"}
+    },
+    "sultanas": {
+      "profile": "fruit",
+      "measured": null,
+      "usdaTotal": {"g":0,"src":"usda"},
+      "fructans": null,
+      "gos": null,
+      "solublePolysaccharides": {"g":0,"src":"split"},
+      "resistantStarch": {"g":0,"src":"composition","note":"little or no starch"},
+      "insolubleNonCellulosic": {"g":0,"src":"split"},
+      "cellulose": {"g":0,"src":"split"},
+      "lignin": {"g":0,"src":"split"},
+      "chitin": {"g":0,"src":"split"}
+    },
+    "desiccated-coconut": {
+      "profile": "coconut",
+      "measured": {"soluble":1.9,"insoluble":12.4,"cellulose":1.6,"src":"englyst1988","note":"fresh coconut"},
+      "usdaTotal": {"g":0,"src":"usda"},
+      "fructans": null,
+      "gos": null,
+      "solublePolysaccharides": {"g":0,"src":"split"},
+      "resistantStarch": {"g":0,"src":"composition","note":"little or no starch"},
+      "insolubleNonCellulosic": {"g":0,"src":"split"},
+      "cellulose": {"g":0,"src":"split"},
+      "lignin": {"g":0,"src":"split"},
+      "chitin": {"g":0,"src":"split"}
     }
   }
 }

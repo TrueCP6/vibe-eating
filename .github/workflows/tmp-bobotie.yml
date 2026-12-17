@@ -1,4 +1,5 @@
-name: TEMP bobotie USDA lookup
+name: TEMP bobotie fill
+# run 2: nutrition + prices for the new ingredients
 on:
   push:
     branches: [claude/project-thread-4gpih5]
@@ -12,11 +13,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { ref: claude/project-thread-4gpih5 }
-      - run: |
-          D=FoodData_Central_sr_legacy_food_json_2018-04
-          mkdir -p .cache/fdc && curl -sSfL -o .cache/fdc/$D.zip https://fdc.nal.usda.gov/fdc-datasets/$D.zip && unzip -oq .cache/fdc/$D.zip -d .cache/fdc
-          node -e "const f=require('./.cache/fdc/$D.json').SRLegacyFoods;const re=/^(Bread, white|Spices, curry|Raisins|Jams|Chutney|Nuts, coconut meat, dried|.*chutney|.*Vinegar)/i;const g=(x,n)=>{const v=x.foodNutrients.find(y=>y.nutrient?.number===n);return v?v.amount:'-'};for(const x of f)if(re.test(x.description))console.log(x.fdcId,'|',x.description,'| kcal',g(x,'208'),'fru',g(x,'212'),'glu',g(x,'211'),'fib',g(x,'291'))" > tmp-usda-candidates.txt
-      - run: |
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx tsx scripts/nutrition.ts
+      - run: npx playwright install --with-deps chromium
+      - run: npm run scrape -- --stores=pnp,woolworths --only=bread-white,curry-powder,chutney,apricot-jam,raisins,sultanas,desiccated-coconut
+        continue-on-error: true
+      - run: for i in $(echo bread-white,curry-powder,chutney,apricot-jam,raisins,sultanas,desiccated-coconut | tr , ' '); do npx tsx scripts/audit-matches.ts $i; done > tmp-audit.txt 2>&1 || true
+      - run: node -e "const p=require('./public/data/prices.json');const ids='bread-white,curry-powder,chutney,apricot-jam,raisins,sultanas,desiccated-coconut'.split(',');console.log(JSON.stringify(p,(k,v)=>v,0).length);for(const s of Object.keys(p.stores||p))console.log(s)" >> tmp-audit.txt 2>&1 || true
+      - name: Commit
+        run: |
           git config user.name "price-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tmp-usda-candidates.txt && git commit -m "temp: USDA candidates" && git push
+          git add data public/data tmp-audit.txt
+          git commit -m "Fill bobotie ingredient nutrition and prices (temporary workflow)" || true
+          git push
