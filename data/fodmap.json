@@ -832,14 +832,6 @@
       "gos": null,
       "sorbitol": null,
       "mannitol": null
-    },
-    "desiccated-coconut": {
-      "excessFructose": null,
-      "lactose": {"g":0,"src":"composition","note":"plant food"},
-      "fructans": null,
-      "gos": null,
-      "sorbitol": null,
-      "mannitol": null
     }
   }
 }

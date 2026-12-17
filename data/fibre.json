@@ -1340,19 +1340,6 @@
       "cellulose": {"g":1.06,"src":"split"},
       "lignin": {"g":0.17,"src":"split"},
       "chitin": {"g":0,"src":"split"}
-    },
-    "desiccated-coconut": {
-      "profile": "coconut",
-      "measured": {"soluble":1.9,"insoluble":12.4,"cellulose":1.6,"src":"englyst1988","note":"fresh coconut"},
-      "usdaTotal": {"g":16.3,"src":"usda"},
-      "fructans": null,
-      "gos": null,
-      "solublePolysaccharides": {"g":2.06,"src":"split"},
-      "resistantStarch": {"g":0,"src":"composition","note":"little or no starch"},
-      "insolubleNonCellulosic": {"g":11.69,"src":"split"},
-      "cellulose": {"g":1.73,"src":"split"},
-      "lignin": {"g":0.82,"src":"split"},
-      "chitin": {"g":0,"src":"split"}
     }
   }
 }
