@@ -1,19 +1,18 @@
 {
- "generatedAt": "2026-12-17T11:05:48.834Z",
+ "generatedAt": "2026-12-14T07:48:12.294Z",
  "stores": {
   "pnp": {
-   "ok": false,
+   "ok": true,
    "scrapedAt": "2026-12-01T13:14:12.377Z",
    "stockCheckedAt": "2026-12-03T03:49:26.121Z",
    "products": 1011,
-   "branch": "Pick n Pay Claremont",
-   "error": "HTTP 503 from www.pnp.co.za"
+   "branch": "Pick n Pay Claremont"
   },
   "woolworths": {
    "ok": true,
    "scrapedAt": "2026-12-14T10:42:27.031Z",
-   "stockCheckedAt": "2026-12-17T11:10:04.158Z",
-   "products": 84,
+   "stockCheckedAt": "2026-12-14T10:42:27.031Z",
+   "products": 1099,
    "branch": "Woolworths Cavendish (store 3701)"
   },
   "checkers": {
@@ -5625,8 +5624,7 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-20033897",
      "image": "https://assets.woolworthsstatic.co.za/White-Sandwich-Bread-700-g-20033897.jpg?V=f8vp&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTA4LTE5LzIwMDMzODk3X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true,
-     "ingredients": "White bread wheat flour (wheat flour), Water, Yeast, Salt, may contain acidity regulator seasonally, Soybean flour, Emulsifiers, Vegetable fat (Palm fruit), Preservative (Calcium propionate), Potassium chloride, Flour improvers, Mineral salts (Electrolytic iron and Zinc oxide) and Vitamins (B3, B6, B1, B2, A and folic acid)."
+     "inStock": true
     },
     {
      "store": "woolworths",
@@ -5639,8 +5637,7 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-6009226001468",
      "image": "https://assets.woolworthsstatic.co.za/White-Bread-700-g-6009226001468.jpg?V=TQ7X&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA2LTE4LzYwMDkyMjYwMDE0NjhfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true,
-     "ingredients": "Composite flours (White bread wheat flour, industrial wheat flour), Water, Sourdough Culture (Water, Wheat flour, Starter Culture [Water, Wheat Flour, Lactobacillus Culture, Salt]), Vegetable oil (Canola Seed), Wheat gluten, Yeast, Preservative (Calcium Propionate), Flour Improver."
+     "inStock": true
     },
     {
      "store": "woolworths",
@@ -5666,8 +5663,7 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-6009204921986",
      "image": "https://assets.woolworthsstatic.co.za/High-Fibre-White-Bread-700-g-6009204921986.jpg?V=Ha@U&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA2LTE4LzYwMDkyMDQ5MjE5ODZfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true,
-     "ingredients": "LIST:White bread flour (Wheat Flour), Water, Yeast, Cellulose, Wheat Gluten, Vegetable fat (Palm Fat), Soya Protein Isolate, Salt, Vitamin A, Sugar, Preservative (Calcium Propionate), Soya Flour, Sodium Stearoyl-2-Lactylate, Emulsifiers (Mono-and Diglycerides of Fatty Acids), Enzymes, Potassium Chloride, Calcium Carbonate, Wheat Flour, Ascorbic Acid."
+     "inStock": true
     },
     {
      "store": "woolworths",
@@ -5694,8 +5690,7 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-20018702",
      "image": "https://assets.woolworthsstatic.co.za/White-Thick-Slice-Bread-700-g-20018702.jpg?V=W7DN&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTI5LzIwMDE4NzAyX2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true,
-     "ingredients": "White bread wheat flour, Water, Yeast, Salt, May contain acidity regulator seasonally, Soybean flour, Emulsifiers (Vegetable origin), Vegetable fat (Palm fruit), Preservative (Calcium propionate), Potassium chloride, Flour improvers, Mineral salts (Electrolytic iron and Zinc oxide) and Vitamins (Vitamin B3,Vitamin B6, Vitamin B1, Vitamin B2, Vitamin A and Folic acid)."
+     "inStock": true
     },
     {
      "store": "woolworths",
@@ -13503,8 +13498,7 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-20076559",
      "image": "https://assets.woolworthsstatic.co.za/Smooth-Apricot-Jam-450-g-20076559.jpg?V=fDvX&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEyLTA2LzIwMDc2NTU5X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true,
-     "ingredients": "Glucose, Apricot Purée, Sugar, Pectin, Acidity Regulator, Antifoaming Agent Made with 35 g apricot purée per 100 g"
+     "inStock": true
     },
     {
      "store": "woolworths",
@@ -28259,8 +28253,7 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-20167080",
      "image": "https://assets.woolworthsstatic.co.za/Cape-Malay-Curry-Powder-65-g-20167080.jpg?V=X3x2&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA3LzIwMTY3MDgwX2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true,
-     "ingredients": "Coriander, Turmeric, Cumin, Ginger, Fennel, Yellow mustard, Chilli, Fenugreek, Salt, Cinnamon, Garlic, Onion, Cloves, Black pepper, Curry leaves, Bay leaves, Turmeric oil."
+     "inStock": true
     },
     {
      "store": "woolworths",
@@ -28286,8 +28279,7 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-6001009014085",
      "image": "https://assets.woolworthsstatic.co.za/Hot-Curry-55-g-6001009014085.jpg?V=okm1&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA3LzYwMDEwMDkwMTQwODVfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true,
-     "ingredients": "Chillies (40%), Coriander, Turmeric, Fenugreek, Cumin, Fennel, Ginger, Paprika, Black pepper, Celery, Cinnamon."
+     "inStock": true
     },
     {
      "store": "woolworths",
@@ -35356,8 +35348,7 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-6009184539386",
      "image": "https://assets.woolworthsstatic.co.za/Desiccated-Coconut-200-g-6009184539386.jpg?V=rCTE&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE0LTA5LTI1LzYwMDkxODQ1MzkzODZfaGVyby5qcGcifQ&&w=310&q=85",
-     "inStock": true,
-     "ingredients": "Desiccated coconut, Preservative: Sulphur dioxide."
+     "inStock": true
     },
     {
      "store": "woolworths",
@@ -43781,8 +43772,7 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-20033897",
      "image": "https://assets.woolworthsstatic.co.za/White-Sandwich-Bread-700-g-20033897.jpg?V=f8vp&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTA4LTE5LzIwMDMzODk3X2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true,
-     "ingredients": "White bread wheat flour (wheat flour), Water, Yeast, Salt, may contain acidity regulator seasonally, Soybean flour, Emulsifiers, Vegetable fat (Palm fruit), Preservative (Calcium propionate), Potassium chloride, Flour improvers, Mineral salts (Electrolytic iron and Zinc oxide) and Vitamins (B3, B6, B1, B2, A and folic acid)."
+     "inStock": true
     },
     {
      "store": "woolworths",
@@ -43808,8 +43798,7 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-20018702",
      "image": "https://assets.woolworthsstatic.co.za/White-Thick-Slice-Bread-700-g-20018702.jpg?V=W7DN&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTI5LzIwMDE4NzAyX2hlcm8uanBnIn0&&w=310&q=85",
-     "inStock": true,
-     "ingredients": "White bread wheat flour, Water, Yeast, Salt, May contain acidity regulator seasonally, Soybean flour, Emulsifiers (Vegetable origin), Vegetable fat (Palm fruit), Preservative (Calcium propionate), Potassium chloride, Flour improvers, Mineral salts (Electrolytic iron and Zinc oxide) and Vitamins (Vitamin B3,Vitamin B6, Vitamin B1, Vitamin B2, Vitamin A and Folic acid)."
+     "inStock": true
     }
    ],
    "checkers": [
