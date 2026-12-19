@@ -18,6 +18,7 @@
     "muir2009": "Muir JG et al. Measurement of short-chain carbohydrates in common Australian vegetables and fruits by HPLC. J Agric Food Chem 2009;57(2):554-565. doi:10.1021/jf802700e. HPLC-ELSD, g/100 g fresh weight; GOS = raffinose + stachyose; FOS (nystose + kestose) used for fructans only where Muir 2007 found none by its less sensitive total-fructan assay.",
     "yao2014": "Yao CK et al. Dietary sorbitol and mannitol: food content and distinct absorption patterns between healthy individuals and patients with irritable bowel syndrome. J Hum Nutr Diet 2014;27(Suppl 2):263-275. doi:10.1111/jhn.12144. HPLC-ELSD, g/100 g edible portion.",
     "usda-foundation": "USDA FoodData Central, Foundation Foods (April 2025 release): measured lactose for the named food (fdcId in the note).",
+    "ispiryan2020": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci 2020;92:102916. doi:10.1016/j.jcs.2020.102916. HPAEC-PAD, g/100 g dry matter (Table 2); n.d. counted as 0; GOS = raffinose + stachyose + verbascose.",
     "derived": "Calculated from another value in this file; the note gives the calculation."
   },
   "negligible": {
@@ -154,12 +155,12 @@
       "mannitol": {"g":0,"src":"biesiekierski2011","note":"oats, dry: not detected"}
     },
     "bread-flour": {
-      "excessFructose": null,
+      "excessFructose": {"g":0,"src":"ispiryan2020","note":"biscuit flour (soft wheat): fructose 0.05 below glucose 0.07 g/100 g dry matter"},
       "lactose": {"g":0,"src":"composition","note":"plant food"},
       "fructans": {"g":1.04,"src":"pejcz2019","note":"type 450 white wheat flour, 1.18 g/100 g dry matter at USDA 11.9% moisture"},
-      "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "gos": {"g":0.08,"src":"ispiryan2020","note":"biscuit flour (soft wheat), raffinose/stachyose 0.09 g/100 g dry matter at USDA 11.9% moisture"},
+      "sorbitol": {"g":0,"src":"ispiryan2020","note":"biscuit flour (soft wheat): not detected"},
+      "mannitol": {"g":0,"src":"ispiryan2020","note":"biscuit flour (soft wheat): not detected"}
     },
     "bread-brown": {
       "excessFructose": {"g":0.14,"src":"biesiekierski2011","note":"proxy: wholemeal wheat bread"},
@@ -613,7 +614,7 @@
       "excessFructose": {"g":0,"src":"usda"},
       "lactose": {"g":0,"src":"usda"},
       "fructans": null,
-      "gos": null,
+      "gos": {"g":0.58,"src":"liljebo2020","note":"proxy: linseed, almond and sunflower (LSA) mix; from Biesiekierski 2011"},
       "sorbitol": {"g":0,"src":"yao2014","note":"almonds"},
       "mannitol": {"g":0,"src":"yao2014","note":"almonds"}
     },
