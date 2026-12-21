@@ -4,14 +4,16 @@ import type { IngredientDef, StoreId } from '../../shared/types';
 import { STORE_NAMES, STORES } from '../../shared/types';
 import { unitPriceLabel } from '../../shared/units';
 import { Empty } from '../components';
-import { INGREDIENTS, useHistory, usePriceOptions, usePrices } from '../lib/data';
+import { useCatalogue, useHistory, usePriceOptions, usePrices } from '../lib/data';
 import { ago, rand } from '../lib/format';
-import { setState } from '../lib/store';
+import { setState, useAppState } from '../lib/store';
 
 export default function PricesPage() {
   const { prices, loading } = usePrices();
   const history = useHistory();
   const opts = usePriceOptions();
+  const { ingredients } = useCatalogue();
+  const { settings } = useAppState();
   const [q, setQ] = useState('');
   const [open, setOpen] = useState<string>();
 
@@ -30,7 +32,7 @@ export default function PricesPage() {
     });
 
   const wins: Partial<Record<StoreId, number>> = {};
-  const rows = INGREDIENTS.filter((i) => !ingredientBlacklistHit(i, opts.blacklist) && (!q || i.name.toLowerCase().includes(q.toLowerCase()))).map((ing) => {
+  const rows = ingredients.filter((i) => !ingredientBlacklistHit(i, opts.blacklist) && (!q || i.name.toLowerCase().includes(q.toLowerCase()))).map((ing) => {
     const picks = Object.fromEntries(STORES.map((s) => [s, pickProduct(prices, ing, s, opts)]));
     const best = cheapestStore(Object.fromEntries(STORES.map((s) => [s, picks[s]?.perBase])));
     if (best) wins[best] = (wins[best] ?? 0) + 1;
@@ -65,7 +67,8 @@ export default function PricesPage() {
               <span className="ing-name">{ing.name}</span>
               {STORES.map((s) => {
                 const p = picks[s];
-                const prev = prevDay?.[ing.id]?.[s];
+                // The history is of lactose-free products, so ordinary dairy has nothing to compare with.
+                const prev = !settings.lactoseFree && ing.regular ? undefined : prevDay?.[ing.id]?.[s];
                 const change = p && prev ? (p.perBase - prev) / prev : 0;
                 return (
                   <span key={s} className={`cell ${best === s ? 'best-cell' : ''}`}>

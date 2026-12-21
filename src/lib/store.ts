@@ -4,10 +4,10 @@ import type { StoreId } from '../../shared/types';
 
 export interface Settings {
   usePromos: boolean;
-  /** Ingredient tags I avoid, e.g. "gluten", "dairy". */
-  avoidTags: string[];
-  /** Specific ingredient ids I avoid. */
-  avoidIngredients: string[];
+  /** Only buy lactose-free milk, yoghurt and cheese; off = ordinary dairy may be bought too. */
+  lactoseFree: boolean;
+  /** Show the FODMAP dots on the recipe list and recipe pages. */
+  showFodmaps: boolean;
   /** Blacklisted words (e.g. "palm oil"): products mentioning one are never picked or offered. */
   blacklist: string[];
 }
@@ -30,22 +30,39 @@ export interface AppState {
 
 const KEY = 'vibe-eating:v1';
 
+const DEFAULT_BLACKLIST = ['palm oil'];
+
 const initial = (): AppState => ({
   version: 1,
   pins: {},
-  settings: { usePromos: false, avoidTags: [], avoidIngredients: [], blacklist: [] },
+  settings: { usePromos: false, lactoseFree: true, showFodmaps: true, blacklist: [...DEFAULT_BLACKLIST] },
   plan: [],
   have: [],
   cookLog: {},
 });
 
+/** Fill in anything a saved state or backup lacks, and drop settings that no longer exist. */
+function restore(saved: AppState): AppState {
+  const base = initial();
+  const old: Partial<Settings> = saved.settings ?? {};
+  // Saved before palm oil was blacklisted by default (when lactoseFree didn't exist): add it once; removing it later sticks.
+  const blacklist = old.lactoseFree === undefined ? [...new Set([...DEFAULT_BLACKLIST, ...(old.blacklist ?? [])])] : (old.blacklist ?? base.settings.blacklist);
+  return {
+    ...base,
+    ...saved,
+    settings: {
+      usePromos: old.usePromos ?? base.settings.usePromos,
+      lactoseFree: old.lactoseFree ?? base.settings.lactoseFree,
+      showFodmaps: old.showFodmaps ?? base.settings.showFodmaps,
+      blacklist,
+    },
+  };
+}
+
 function load(): AppState {
   try {
     const raw = localStorage.getItem(KEY);
-    if (raw) {
-      const saved = JSON.parse(raw) as AppState;
-      return { ...initial(), ...saved, settings: { ...initial().settings, ...saved.settings } };
-    }
+    if (raw) return restore(JSON.parse(raw) as AppState);
   } catch {
     /* storage unavailable: fall back to defaults */
   }
@@ -70,7 +87,7 @@ export function setState(update: (s: AppState) => AppState) {
 }
 
 export function replaceState(next: AppState) {
-  setState(() => ({ ...initial(), ...next, settings: { ...initial().settings, ...next.settings } }));
+  setState(() => restore(next));
 }
 
 export function resetState() {

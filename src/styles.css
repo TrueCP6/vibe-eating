@@ -347,6 +347,9 @@ button:focus-visible {
   margin-top: 2px;
   flex: none;
 }
+.setting-note {
+  display: block;
+}
 
 .stepper {
   display: inline-flex;
@@ -620,21 +623,6 @@ button:focus-visible {
   font-weight: 700;
 }
 
-/* Recipe form */
-.form label {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  font-size: 0.85rem;
-  color: var(--muted);
-  margin: 0.5rem 0;
-}
-.form label input,
-.form label select,
-.form label textarea {
-  color: var(--text);
-  font-size: 1rem;
-}
 fieldset {
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -670,16 +658,6 @@ legend {
     grid-column: auto;
   }
 }
-.snippet {
-  background: var(--bg);
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  padding: 0.6rem;
-  font-size: 0.8rem;
-  white-space: pre-wrap;
-  word-break: break-word;
-}
-
 /* Prices */
 .status-row {
   display: grid;

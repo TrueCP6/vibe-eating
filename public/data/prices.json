@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-21T20:31:26.389Z",
+ "generatedAt": "2026-12-14T07:48:12.294Z",
  "stores": {
   "pnp": {
    "ok": true,
    "scrapedAt": "2026-12-01T13:14:12.377Z",
-   "stockCheckedAt": "2026-12-21T20:33:40.271Z",
-   "products": 151,
+   "stockCheckedAt": "2026-12-03T03:49:26.121Z",
+   "products": 1011,
    "branch": "Pick n Pay Claremont"
   },
   "woolworths": {
    "ok": true,
    "scrapedAt": "2026-12-14T10:42:27.031Z",
-   "stockCheckedAt": "2026-12-21T20:35:32.783Z",
-   "products": 138,
+   "stockCheckedAt": "2026-12-14T10:42:27.031Z",
+   "products": 1099,
    "branch": "Woolworths Cavendish (store 3701)"
   },
   "checkers": {
