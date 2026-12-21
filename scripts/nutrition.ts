@@ -11,7 +11,7 @@
  *   npx tsx scripts/nutrition.ts --check    only report differences
  *
  * It also fills the FODMAP values in data/fodmap.json whose src is "usda" (excess
- * fructose = fructose − glucose, and lactose), from the same USDA foods, and each
+ * fructose = fructose − glucose, and lactose) with their bounds, from the same USDA foods, and each
  * ingredient's fibre in data/fibre.json: usdaTotal (total dietary fibre) whose src
  * is "usda", then the types derived from it and from the FODMAP file.
  */
@@ -20,7 +20,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { FibreFile } from '../shared/fibre';
 import { deriveFibre, formatFibreFile } from '../shared/fibre';
-import type { FodmapFile } from '../shared/fodmap';
+import type { FodmapFile, FodmapValue } from '../shared/fodmap';
 import { FODMAP_FIELDS, formatFodmapFile } from '../shared/fodmap';
 import type { IngredientDef, Nutrients } from '../shared/types';
 
@@ -31,7 +31,7 @@ const FODMAP_FILE = 'data/fodmap.json';
 const FIBRE_FILE = 'data/fibre.json';
 
 /** Sugars USDA lists for a food; undefined = not analysed. */
-type Sugars = { fructose?: number; glucose?: number; lactose?: number };
+type Sugars = { fructose?: number; glucose?: number; lactose?: number; total?: number };
 
 type UsdaFood = { description: string; n: Nutrients; sugars: Sugars; fibre?: number };
 
@@ -51,11 +51,11 @@ function loadUsda(): Map<number, UsdaFood> {
     const listed = (num: string) => f.foodNutrients.find((x) => x.nutrient?.number === num);
     const get = (num: string) => listed(num)?.amount ?? 0;
     const sugar = (num: string) => (listed(num) ? get(num) : undefined);
-    // 208 energy (kcal), 203 protein, 205 carbohydrate (by difference), 204 total fat; 212 fructose, 211 glucose, 213 lactose; 291 total dietary fibre
+    // 208 energy (kcal), 203 protein, 205 carbohydrate (by difference), 204 total fat; 212 fructose, 211 glucose, 213 lactose, 269 total sugars; 291 total dietary fibre
     map.set(f.fdcId, {
       description: f.description,
       n: { kcal: get('208'), protein: get('203'), carbs: get('205'), fat: get('204') },
-      sugars: { fructose: sugar('212'), glucose: sugar('211'), lactose: sugar('213') },
+      sugars: { fructose: sugar('212'), glucose: sugar('211'), lactose: sugar('213'), total: sugar('269') },
       fibre: sugar('291'),
     });
   }
@@ -99,7 +99,11 @@ for (const ing of ingredients) {
 if (!check) writeFileSync(FILE, `[\n${ingredients.map((i) => `  ${JSON.stringify(i)}`).join(',\n')}\n]\n`);
 console.log(`${changed} ingredient${changed === 1 ? '' : 's'} ${check ? 'differ' : 'updated'}.`);
 
-// FODMAPs: fill the USDA-derived values.
+// FODMAPs: fill the USDA-derived values and their bounds (the rules are listed under "bounds" in the file).
+/** Natural variation allowed around a measured value. */
+const SPREAD = 0.3;
+/** Error allowed on fructose and glucose each; it adds up in their difference. */
+const SUGAR_ERROR = 0.15;
 const fodmaps = JSON.parse(readFileSync(FODMAP_FILE, 'utf8')) as FodmapFile;
 let fodmapChanged = 0;
 for (const ing of ingredients) {
@@ -118,12 +122,30 @@ for (const ing of ingredients) {
         if (x === undefined) throw new Error(`${ing.id}.${k}: USDA food ${id} lists no ${s}`);
         return a + (x * w) / total;
       }, 0);
-    const per100 = k === 'lactose' ? avg('lactose') : Math.max(0, avg('fructose') - avg('glucose'));
-    const g = +(per100 * (src.factor ?? 1) * (ing.unit === 'ml' ? (ing.density ?? 1) : 1)).toFixed(2);
-    if (g !== val.g) {
+    const scale = (src.factor ?? 1) * (ing.unit === 'ml' ? (ing.density ?? 1) : 1);
+    const scaled = (x: number) => +(Math.max(0, x) * scale).toFixed(2);
+    let next: Pick<FodmapValue, 'min' | 'max' | 'g'>;
+    if (val.basis === 'ceiling') {
+      // What the sugars and fibre USDA lists leave over; excess fructose can be at most all the sugar.
+      const max = parts.reduce((a, [id, w]) => {
+        const { n, sugars, fibre } = usda.get(id)!;
+        return a + ((k === 'excessFructose' ? (sugars.total ?? n.carbs) : Math.max(0, n.carbs - (sugars.total ?? 0) - (fibre ?? 0))) * w) / total;
+      }, 0);
+      next = { min: 0, max: scaled(max) };
+    } else if (k === 'lactose') {
+      const x = avg('lactose');
+      next = { min: scaled(x * (1 - SPREAD)), max: scaled(x * (1 + SPREAD)), g: scaled(x) };
+    } else {
+      const [f, g] = [avg('fructose'), avg('glucose')];
+      next = { min: scaled(f * (1 - SUGAR_ERROR) - g * (1 + SUGAR_ERROR)), max: scaled(f * (1 + SUGAR_ERROR) - g * (1 - SUGAR_ERROR)), g: scaled(f - g) };
+    }
+    // A bound the note widens with another source is kept.
+    if (val.basis === 'cited') next = { ...next, min: Math.min(next.min, val.min), max: Math.max(next.max, val.max) };
+    if (next.min !== val.min || next.max !== val.max || next.g !== val.g) {
       fodmapChanged++;
-      console.log(`${ing.id.padEnd(28)} ${k}: ${val.g} -> ${g}`);
-      val.g = g;
+      console.log(`${ing.id.padEnd(28)} ${k}: ${val.g} (${val.min}–${val.max}) -> ${next.g} (${next.min}–${next.max})`);
+      const { src: s, note, basis } = val;
+      r[k] = { ...next, basis, src: s, ...(note ? { note } : {}) };
     }
   }
 }

@@ -3,7 +3,7 @@ import { useNavigate, useParams } from 'react-router-dom';
 import { posteriorModel, priorModel, timeQuartiles } from '../../shared/cookTime';
 import { recipeNutrition } from '../../shared/nutrition';
 import { cheapestStore, costRecipe } from '../../shared/pricing';
-import { FODMAP_DOT_ORDER, FODMAP_LABELS, recipeFodmapSources } from '../../shared/fodmap';
+import { FODMAP_DOT_ORDER, FODMAP_LABELS, recipeFodmapSources, unmeasuredFodmaps } from '../../shared/fodmap';
 import { FIBRE_INFO, FIBRE_TYPES, recipeFibreSources, sumFibre } from '../../shared/fibre';
 import type { Component } from '../../shared/recipes';
 import { STORE_NAMES, STORES } from '../../shared/types';
@@ -68,6 +68,7 @@ export default function RecipeDetail() {
   const fibreTotal = sumFibre(fibre);
   const fibreSources = recipeFibreSources(recipe, FIBRE_FILE).filter((r) => r !== 'composition' && r !== 'fodmap' && r !== 'split');
   const fibrePartial = FIBRE_TYPES.filter((t) => fibre[t].unknown.length).map((t) => `${FIBRE_INFO[t].label} unknown for ${fibre[t].unknown.join(', ')}`);
+  const unmeasured = unmeasuredFodmaps(recipe, INGREDIENT_MAP, FODMAP_FILE);
   const partial = FODMAP_DOT_ORDER.filter((k) => fodmaps[k].unknown.length).map((k) => `${FODMAP_LABELS[k]} unknown for ${fodmaps[k].unknown.join(', ')}`);
 
   return (
@@ -202,6 +203,8 @@ export default function RecipeDetail() {
           Nutrition and FODMAPs are per serving of the recipe as written ({recipe.servings} serving{recipe.servings === 1 ? '' : 's'}; first choices
           {recipe.ingredients.some((i) => i.optional) ? ', without optional extras' : ''}).
           {nutrition.missing.length > 0 && ` Nutrition leaves out ${nutrition.missing.join(', ')}.`}
+          {' FODMAP amounts are a lower and an upper bound.'}
+          {unmeasured.length > 0 && ` No measurement was found for some FODMAPs in ${unmeasured.join(', ')}, so those upper bounds are the most there is room for and usually far too high.`}
           {partial.length > 0 && ` "≥" marks a FODMAP amount that is a lower bound: ${partial.join('; ')}.`}
           {fibrePartial.length > 0 && ` "≥" marks a fibre amount that is a lower bound: ${fibrePartial.join('; ')}.`}
         </p>

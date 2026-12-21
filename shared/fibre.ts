@@ -135,7 +135,7 @@ export function deriveFibre(file: FibreFile, fodmaps: FodmapFile): number {
     for (const t of FODMAP_TYPES) {
       if (r[t] && r[t]!.src !== 'fodmap') continue;
       const v = fodmaps.ingredients[id]?.[t];
-      set(r, t, v ? { g: v.g, src: 'fodmap' } : null);
+      set(r, t, v?.g !== undefined ? { g: v.g, src: 'fodmap' } : null); // bounds alone give no single amount
     }
   }
   return changed;
