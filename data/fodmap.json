@@ -19,7 +19,7 @@
     "yao2014": "Yao CK et al. Dietary sorbitol and mannitol: food content and distinct absorption patterns between healthy individuals and patients with irritable bowel syndrome. J Hum Nutr Diet 2014;27(Suppl 2):263-275. doi:10.1111/jhn.12144. HPLC-ELSD, g/100 g edible portion.",
     "usda-foundation": "USDA FoodData Central, Foundation Foods (April 2025 release): measured lactose for the named food (fdcId in the note).",
     "ispiryan2020": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci 2020;92:102916. doi:10.1016/j.jcs.2020.102916. HPAEC-PAD, g/100 g dry matter (Table 2); n.d. counted as 0; GOS = raffinose + stachyose + verbascose.",
-    "monash-app": "Monash University FODMAP Diet app, traffic lights (screenshot 2026-12-19), read with the green cutoffs of Varney J et al. FODMAPs: food composition, defining cutoff values and international application. J Gastroenterol Hepatol 2017;32(S1):53-61. doi:10.1111/jgh.13698.",
+    "monash-app": "Monash University FODMAP Diet app, traffic lights (screenshots 2026-12-19 and 2026-12-21), read with the green cutoffs of Varney J et al. FODMAPs: food composition, defining cutoff values and international application. J Gastroenterol Hepatol 2017;32(S1):53-61. doi:10.1111/jgh.13698.",
     "chutney-label": "Mrs H.S. Ball's Original Recipe Chutney label: carbohydrate 43 g, of which sugars 40.7 g per 100 g.",
     "estimate": "Typical product label, estimated by hand.",
     "monash-reported": "Monash app serving sizes as reported by others, not read in the app: George Eats (coconut milk, nuts), FODMAP Everyday (dark chocolate, pine nuts), Lauren Renlund's 2023 chart (tomatoes) and Diet vs Disease's 2024 stacking guide (raisins, sultanas, red pepper); read with the green cutoffs of Varney 2017 (doi:10.1111/jgh.13698).",
@@ -35,7 +35,7 @@
     "conflict": "One method found it and the total-fructan assay found none: 0 to 30% above.",
     "limit": "Not detected: 0 to the detection limit. Muir 2007: 0.4 g per 100 g dry weight. Muir 2009: 0.5 g per 100 g dry weight for each sugar (0.05 g/L, 1 g in 100 ml), so twice that for GOS. Others: 0.1 g per 100 g, since each reports amounts that small.",
     "label": "Lactose-free claim: 0 to 0.1 g. Woolworths states under 0.01% for its milk and yoghurt; the other brands give no figure, so ten times that is allowed.",
-    "monash": "Green in the Monash app: 0 to the green cutoff per serve divided by the largest green serve. Cutoffs: fructans + GOS 0.3 g (grains, legumes, nuts, seeds) or 0.2 g (other foods), sorbitol 0.2 g, mannitol 0.2 g, excess fructose 0.15 g (Varney 2017 allows 0.4 g for fresh fruit and vegetables with no other FODMAP; Monash has since applied the smaller cutoff to vegetables), lactose 1 g.",
+    "monash": "Green in the Monash app: 0 to the green cutoff per serve divided by the largest green serve. Where a larger serve is amber, that serve holds more than the cutoff, so the lower bound is the cutoff divided by the smallest amber serve. Cutoffs: fructans + GOS 0.3 g (grains, legumes, nuts, seeds) or 0.2 g (other foods), sorbitol 0.2 g, mannitol 0.2 g, excess fructose 0.15 g (Varney 2017 allows 0.4 g for fresh fruit and vegetables with no other FODMAP; Monash has since applied the smaller cutoff to vegetables), lactose 1 g.",
     "ceiling": "No measurement: 0 to the most there is room for, which is the carbohydrate left after the listed sugars and fibre (for excess fructose, all the sugar). Usually far above the real amount.",
     "fruit": "Jam and chutney: only the fruit can add it, so the fruit share on the label times the fruit's own value.",
     "label-order": "Labels list ingredients by weight, so the nth is at most 1/n of the product. Usually far above the real amount.",
@@ -43,7 +43,7 @@
   },
   "negligible": {
     "note": "These are used in such small amounts (spices, dried and fresh herbs, vinegars, vanilla, raising agents: at most a few grams per serving) that they add almost nothing to a meal's FODMAPs, so their unknown values can stay null and count as 0. Garlic powder is not in this list: it is very high in fructans.",
-    "ingredients": ["baharat","ground-cumin","ground-coriander","paprika","ground-cinnamon","chilli-flakes","black-pepper","cayenne-pepper","chilli-powder","ground-turmeric","allspice","ground-nutmeg","garam-masala","saffron","dried-oregano","mixed-herbs","dried-parsley","parsley","fresh-coriander","apple-cider-vinegar","red-wine-vinegar","vanilla-extract","vanilla-essence","baking-powder","salt","bicarbonate-of-soda","curry-powder"]
+    "ingredients": ["baharat","ground-cumin","ground-coriander","paprika","ground-cinnamon","chilli-flakes","black-pepper","cayenne-pepper","chilli-powder","ground-turmeric","allspice","ground-nutmeg","garam-masala","saffron","dried-oregano","mixed-herbs","dried-parsley","parsley","apple-cider-vinegar","red-wine-vinegar","vanilla-extract","vanilla-essence","baking-powder","salt","bicarbonate-of-soda","curry-powder"]
   },
   "ingredients": {
     "lactose-free-milk": {
@@ -201,7 +201,7 @@
     "pita-breads": {
       "excessFructose": {"min":0.08,"max":0.32,"g":0.16,"basis":"proxy","src":"biesiekierski2011","note":"proxy: white wheat bread"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"plant food"},
-      "fructans": {"min":0.34,"max":1.36,"g":0.68,"basis":"proxy","src":"biesiekierski2011","note":"proxy: white wheat bread"},
+      "fructans": {"min":0.3,"max":1.36,"g":0.68,"basis":"cited","src":"biesiekierski2011","note":"proxy: white wheat bread, half to double; lower bound from naan in the Monash app (green at 92 g, amber at 100 g)"},
       "gos": {"min":0.1,"max":0.4,"g":0.2,"basis":"proxy","src":"biesiekierski2011","note":"proxy: white wheat bread"},
       "sorbitol": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"yao2014","note":"naan bread"},
       "mannitol": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"yao2014","note":"naan bread"}
@@ -551,7 +551,7 @@
       "mannitol": {"min":0,"max":0.08,"g":0,"basis":"limit","src":"muir2009","note":"proxy: white onion, not detected"}
     },
     "red-pepper": {
-      "excessFructose": {"min":0,"max":0.35,"g":0.32,"basis":"monash","src":"monash-reported","note":"green at 43 g; single value: USDA fructose − glucose"},
+      "excessFructose": {"min":0.25,"max":0.35,"g":0.32,"basis":"monash","src":"monash-app","note":"amber at 59 g, red at 75 g; green at 43 g as reported by Diet vs Disease; single value: USDA fructose − glucose"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0,"max":0.06,"g":0,"basis":"limit","src":"muir2007","note":"red capsicum; not detected (<0.4 g/100 g dry weight)"},
       "gos": {"min":0,"max":0.14,"g":0,"basis":"limit","src":"muir2009","note":"not detected"},
@@ -647,12 +647,12 @@
       "mannitol": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"dairy: no plant carbohydrate or polyols"}
     },
     "fresh-coriander": {
-      "excessFructose": null,
+      "excessFructose": {"min":0,"max":0.94,"basis":"monash","src":"monash-app","note":"green at 16 g, the largest serve listed"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"plant food"},
-      "fructans": null,
-      "gos": null,
-      "sorbitol": null,
-      "mannitol": null
+      "fructans": {"min":0,"max":1.25,"basis":"monash","src":"monash-app","note":"green at 16 g, the largest serve listed"},
+      "gos": {"min":0,"max":1.25,"basis":"monash","src":"monash-app","note":"green at 16 g, the largest serve listed"},
+      "sorbitol": {"min":0,"max":1.25,"basis":"monash","src":"monash-app","note":"green at 16 g, the largest serve listed"},
+      "mannitol": {"min":0,"max":1.25,"basis":"monash","src":"monash-app","note":"green at 16 g, the largest serve listed"}
     },
     "allspice": {
       "excessFructose": null,
@@ -839,9 +839,9 @@
       "mannitol": {"min":0,"max":0.29,"basis":"fruit","src":"muir2009","note":"35–56% fruit; highest stone fruit: clingstone peach"}
     },
     "raisins": {
-      "excessFructose": {"min":1.88,"max":4.2,"g":4.2,"basis":"cited","src":"monash-reported","note":"green up to 4 g only, with excess fructose the likely limit; lower bound half of that cutoff, upper bound the USDA value"},
+      "excessFructose": {"min":3,"max":4.2,"g":4.2,"basis":"cited","src":"monash-app","note":"amber at 5 g, red at 30 g, so above 3; upper bound the USDA value"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"plant food"},
-      "fructans": {"min":0,"max":5,"basis":"monash","src":"monash-reported","note":"green at 4 g; short chains under 0.1 (Natale 2025)"},
+      "fructans": {"min":0,"max":0.67,"basis":"monash","src":"monash-app","note":"green at 30 g; short chains under 0.1 (Natale 2025)"},
       "gos": {"min":0.04,"max":0.07,"g":0.05,"basis":"measured","src":"natale2025","note":"raisins (raffinose)"},
       "sorbitol": {"min":0,"max":0.43,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh grapes, not detected; limit scaled to 85% dry matter"},
       "mannitol": {"min":0,"max":0.43,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh grapes, not detected; limit scaled to 85% dry matter"}
@@ -849,7 +849,7 @@
     "sultanas": {
       "excessFructose": {"min":1.07,"max":3.7,"g":3.7,"basis":"cited","src":"monash-reported","note":"green up to 7 g only, with excess fructose the likely limit; lower bound half of that cutoff, upper bound the USDA value"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"plant food"},
-      "fructans": {"min":0,"max":2.86,"basis":"monash","src":"monash-reported","note":"green at 7 g; short chains under 0.1 (Natale 2025)"},
+      "fructans": {"min":0,"max":1.33,"basis":"proxy","src":"monash-app","note":"proxy: raisins, green at 30 g (at most 0.67), doubled; short chains under 0.1 (Natale 2025)"},
       "gos": {"min":0.04,"max":0.07,"g":0.05,"basis":"measured","src":"natale2025","note":"raisins (raffinose)"},
       "sorbitol": {"min":0,"max":0.43,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh grapes, not detected; limit scaled to 85% dry matter"},
       "mannitol": {"min":0,"max":0.43,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh grapes, not detected; limit scaled to 85% dry matter"}
