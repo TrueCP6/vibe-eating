@@ -99,6 +99,10 @@ async function main() {
         const query = ing.searches?.[store] ?? ing.search;
         try {
           const products = (await searchers[store](query, RESULTS_PER_SEARCH)).map((p) => applyOverride(p, overrides));
+          for (const extra of ing.extraSearches?.[store] ?? []) {
+            await pause();
+            for (const p of await searchers[store](extra, RESULTS_PER_SEARCH)) if (!products.some((x) => x.id === p.id)) products.push(applyOverride(p, overrides));
+          }
           (out.ingredients[ing.id] ??= {})[store] = products;
           found += products.length;
           const best = pickProduct(out, ing, store, { usePromos: false, pins: {} });

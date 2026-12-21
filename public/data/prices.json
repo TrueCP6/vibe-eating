@@ -22069,6 +22069,20 @@
      "url": "https://www.pnp.co.za/All-Products/Food-Cupboard/Cooking-Sauces-%26-Meal-Kits/Pasta-Sauce/pomi-finely-chopped-tomatoes-with-red-pepper-chili-390g/p/000000000001033085_EA",
      "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/h1c/hd9/52111547170846/silo-product-image-v2-29May2026-180042-8032793343660-Straight_on-433988-83_400Wx400H",
      "inStock": true
+    },
+    {
+     "store": "pnp",
+     "id": "000000000000672876_EA",
+     "name": "PnP Robot Pepper 3 Pack",
+     "brand": "PICK N PAY",
+     "price": 39.99,
+     "size": {
+      "qty": 3,
+      "unit": "ea"
+     },
+     "url": "https://www.pnp.co.za/All-Products/Fresh-Fruit-%26-Vegetables/Fresh-Vegetables/Tomatoes-%26-Peppers/pnp-robot-pepper-3-pack/p/000000000000672876_EA",
+     "image": "https://cdn-prd-02.pnp.co.za/sys-master/images/hd0/h53/28753483300894/silo-product-image-v2-12Nov2025-180035-6001007300371-Straight_on-371436-61_400Wx400H",
+     "inStock": true
     }
    ],
    "woolworths": [
@@ -22227,6 +22241,19 @@
      },
      "url": "https://www.woolworths.co.za/prod/_/A-6009178603796",
      "image": "https://assets.woolworthsstatic.co.za/Mixed-Chillies-150-g-6009178603796.jpg?V=udne&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA3LTI0LzYwMDkxNzg2MDM3OTZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20089139",
+     "name": "Mixed Peppers 4 pk",
+     "price": 46.99,
+     "size": {
+      "qty": 4,
+      "unit": "ea"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20089139",
+     "image": "https://assets.woolworthsstatic.co.za/Mixed-Peppers-4-pk-20089139.jpg?V=qrri&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA0LTIyLzIwMDg5MTM5X2hlcm8uanBnIn0&&w=310&q=85",
      "inStock": true
     }
    ],
@@ -48379,6 +48406,994 @@
       "qty": 2,
       "unit": "ea"
      }
+    }
+   ]
+  },
+  "bread-white": {
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009226001468",
+     "name": "White Bread 700 g",
+     "price": 34.99,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226001468",
+     "image": "https://assets.woolworthsstatic.co.za/White-Bread-700-g-6009226001468.jpg?V=TQ7X&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA2LTE4LzYwMDkyMjYwMDE0NjhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Composite flours (White bread wheat flour, industrial wheat flour), Water, Sourdough Culture (Water, Wheat flour, Starter Culture [Water, Wheat Flour, Lactobacillus Culture, Salt]), Vegetable oil (Canola Seed), Wheat gluten, Yeast, Preservative (Calcium Propionate), Flour Improver."
+    },
+    {
+     "store": "woolworths",
+     "id": "20018702",
+     "name": "White Thick Slice Bread 700 g",
+     "price": 22.99,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20018702",
+     "image": "https://assets.woolworthsstatic.co.za/White-Thick-Slice-Bread-700-g-20018702.jpg?V=W7DN&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTI5LzIwMDE4NzAyX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "White bread wheat flour, Water, Yeast, Salt, May contain acidity regulator seasonally, Soybean flour, Emulsifiers (Vegetable origin), Vegetable fat (Palm fruit), Preservative (Calcium propionate), Potassium chloride, Flour improvers, Mineral salts (Electrolytic iron and Zinc oxide) and Vitamins (Vitamin B3,Vitamin B6, Vitamin B1, Vitamin B2, Vitamin A and Folic acid)."
+    },
+    {
+     "store": "woolworths",
+     "id": "20033897",
+     "name": "White Sandwich Bread 700 g",
+     "price": 22.99,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20033897",
+     "image": "https://assets.woolworthsstatic.co.za/White-Sandwich-Bread-700-g-20033897.jpg?V=f8vp&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTA4LTE5LzIwMDMzODk3X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "White bread wheat flour (wheat flour), Water, Yeast, Salt, may contain acidity regulator seasonally, Soybean flour, Emulsifiers, Vegetable fat (Palm fruit), Preservative (Calcium propionate), Potassium chloride, Flour improvers, Mineral salts (Electrolytic iron and Zinc oxide) and Vitamins (B3, B6, B1, B2, A and folic acid)."
+    },
+    {
+     "store": "woolworths",
+     "id": "6009204921986",
+     "name": "High Fibre White Bread 700 g",
+     "price": 30.99,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009204921986",
+     "image": "https://assets.woolworthsstatic.co.za/High-Fibre-White-Bread-700-g-6009204921986.jpg?V=Ha@U&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA2LTE4LzYwMDkyMDQ5MjE5ODZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "LIST:White bread flour (Wheat Flour), Water, Yeast, Cellulose, Wheat Gluten, Vegetable fat (Palm Fat), Soya Protein Isolate, Salt, Vitamin A, Sugar, Preservative (Calcium Propionate), Soya Flour, Sodium Stearoyl-2-Lactylate, Emulsifiers (Mono-and Diglycerides of Fatty Acids), Enzymes, Potassium Chloride, Calcium Carbonate, Wheat Flour, Ascorbic Acid."
+    },
+    {
+     "store": "woolworths",
+     "id": "6001009005168",
+     "name": "Thick Slice Brown Bread 700 g",
+     "price": 20.99,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001009005168",
+     "image": "https://assets.woolworthsstatic.co.za/Thick-Slice-Brown-Bread-700-g-6001009005168.jpg?V=ld97&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTI5LzYwMDEwMDkwMDUxNjhfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20067113",
+     "name": "Brown Sandwich Bread 700 g",
+     "price": 20.99,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20067113",
+     "image": "https://assets.woolworthsstatic.co.za/Brown-Sandwich-Bread-700-g-20067113.jpg?V=ytOT&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTA4LTE5LzIwMDY3MTEzX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009204547407",
+     "name": "Crushed Wheat Loaf 400 g",
+     "brand": "GUT CLUB™",
+     "price": 57.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009204547407",
+     "image": "https://assets.woolworthsstatic.co.za/Crushed-Wheat-Loaf-400-g-6009204547407.jpg?V=9l@A&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTEwLTE1LzYwMDkyMDQ1NDc0MDdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20061685",
+     "name": "Soft Rye Bread 500 g",
+     "price": 51.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20061685",
+     "image": "https://assets.woolworthsstatic.co.za/Soft-Rye-Bread-500-g-20061685.jpg?V=ZPax&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTE2LzIwMDYxNjg1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009245607573",
+     "name": "Seeded Bread 800 g",
+     "brand": "GUT CLUB™",
+     "price": 38.99,
+     "size": {
+      "qty": 800,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009245607573",
+     "image": "https://assets.woolworthsstatic.co.za/Seeded-Bread-800-g-6009245607573.jpg?V=lvgS&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA2LTE4LzYwMDkyNDU2MDc1NzNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6001009031341",
+     "name": "Tante Anna Wholewheat Brown Bread 700 g",
+     "price": 29.99,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001009031341",
+     "image": "https://assets.woolworthsstatic.co.za/Tante-Anna-Wholewheat-Brown-Bread-700-g-6001009031341.jpg?V=j8F9&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA2LTE4LzYwMDEwMDkwMzEzNDFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009204921979",
+     "name": "High Fibre Wholewheat Brown Bread 700 g",
+     "price": 28.99,
+     "size": {
+      "qty": 700,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009204921979",
+     "image": "https://assets.woolworthsstatic.co.za/High-Fibre-Wholewheat-Brown-Bread-700-g-6009204921979.jpg?V=mOul&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTAxLTI5LzYwMDkyMDQ5MjE5NzlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "2571850000000",
+     "name": "Sourdough Bread",
+     "price": 56.99,
+     "url": "https://www.woolworths.co.za/prod/_/A-2571850000000",
+     "image": "https://assets.woolworthsstatic.co.za/Sourdough-Bread-2571850000000.jpg?V=$hUo&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTEyLTAxLzI1NzE4NTAwMDAwMDBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "curry-powder": {
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6001038201555",
+     "name": "Robertsons Rajah Medium Curry Powder 100 g",
+     "price": 31.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001038201555",
+     "image": "https://assets.woolworthsstatic.co.za/Robertsons-Rajah-Medium-Curry-Powder-100-g-6001038201555.jpg?V=lyZq&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE5LzYwMDEwMzgyMDE1NTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Wheat Bran (Gluten) , Coriander, Tumeric, Chilli, Methee, Cumin"
+    },
+    {
+     "store": "woolworths",
+     "id": "6001038203252",
+     "name": "Robertsons Rajah Mild and Spicy Curry Powder 100 g",
+     "price": 31.99,
+     "size": {
+      "qty": 100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001038203252",
+     "image": "https://assets.woolworthsstatic.co.za/Robertsons-Rajah-Mild-and-Spicy-Curry-Powder-100-g-6001038203252.jpg?V=SS7a&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE5LzYwMDEwMzgyMDMyNTJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Coriander, Wheat Bran (gluten), Turmeric, Chilli, Methee, Garlic, Cumin, Cassia, Celery, Ginger, Fennel."
+    },
+    {
+     "store": "woolworths",
+     "id": "20167080",
+     "name": "Cape Malay Curry Powder 65 g",
+     "price": 34.99,
+     "size": {
+      "qty": 65,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20167080",
+     "image": "https://assets.woolworthsstatic.co.za/Cape-Malay-Curry-Powder-65-g-20167080.jpg?V=X3x2&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA3LzIwMTY3MDgwX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Coriander, Turmeric, Cumin, Ginger, Fennel, Yellow mustard, Chilli, Fenugreek, Salt, Cinnamon, Garlic, Onion, Cloves, Black pepper, Curry leaves, Bay leaves, Turmeric oil."
+    },
+    {
+     "store": "woolworths",
+     "id": "6001009014085",
+     "name": "Hot Curry 55 g",
+     "price": 34.99,
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001009014085",
+     "image": "https://assets.woolworthsstatic.co.za/Hot-Curry-55-g-6001009014085.jpg?V=okm1&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA3LzYwMDEwMDkwMTQwODVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Chillies (40%), Coriander, Turmeric, Fenugreek, Cumin, Fennel, Ginger, Paprika, Black pepper, Celery, Cinnamon."
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182310635",
+     "name": "Butter Chicken Curry Spice Blend 55 g",
+     "price": 39.99,
+     "size": {
+      "qty": 55,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182310635",
+     "image": "https://assets.woolworthsstatic.co.za/Butter-Chicken-Curry-Spice-Blend-55-g-6009182310635.jpg?V=9esy&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEwLTI4LzYwMDkxODIzMTA2MzVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184138732",
+     "name": "Mother in Law Spice Mix 45 g",
+     "price": 29.99,
+     "size": {
+      "qty": 45,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184138732",
+     "image": "https://assets.woolworthsstatic.co.za/Mother-in-Law-Spice-Mix-45-g-6009184138732.jpg?V=Ku0o&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA3LzYwMDkxODQxMzg3MzJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182309936",
+     "name": "Garam Masala Blend 60 g",
+     "price": 39.99,
+     "size": {
+      "qty": 60,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182309936",
+     "image": "https://assets.woolworthsstatic.co.za/Garam-Masala-Blend-60-g-6009182309936.jpg?V=A3VO&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEwLTI4LzYwMDkxODIzMDk5MzZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233359255",
+     "name": "Butter Chicken Spice Blend 75 g",
+     "price": 51.99,
+     "size": {
+      "qty": 75,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233359255",
+     "image": "https://assets.woolworthsstatic.co.za/Butter-Chicken-Spice-Blend-75-g-6009233359255.jpg?V=TqKl&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA5LTMwLzYwMDkyMzMzNTkyNTVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184138763",
+     "name": "Meat Masala 50 g",
+     "price": 39.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184138763",
+     "image": "https://assets.woolworthsstatic.co.za/Meat-Masala-50-g-6009184138763.jpg?V=8G3U&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA3LzYwMDkxODQxMzg3NjNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233359231",
+     "name": "Tikka Spice Blend 75 g",
+     "price": 51.99,
+     "size": {
+      "qty": 75,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233359231",
+     "image": "https://assets.woolworthsstatic.co.za/Tikka-Spice-Blend-75-g-6009233359231.jpg?V=4kw6&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA5LTMwLzYwMDkyMzMzNTkyMzFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009223535454",
+     "name": "Hot Seasoning 70 g",
+     "price": 23.99,
+     "size": {
+      "qty": 70,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009223535454",
+     "image": "https://assets.woolworthsstatic.co.za/Hot-Seasoning-70-g-6009223535454.jpg?V=MYw2&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIxLTA4LTE5LzYwMDkyMjM1MzU0NTRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009184138749",
+     "name": "Chicken Masala 50 g",
+     "price": 29.99,
+     "size": {
+      "qty": 50,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009184138749",
+     "image": "https://assets.woolworthsstatic.co.za/Chicken-Masala-50-g-6009184138749.jpg?V=yhxN&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDE4LTAzLTA3LzYwMDkxODQxMzg3NDlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "chutney": {
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6001092500052",
+     "name": "Mrs H.S.Ball's Original Recipe Chutney 470 g",
+     "price": 45.99,
+     "size": {
+      "qty": 470,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001092500052",
+     "image": "https://assets.woolworthsstatic.co.za/Mrs-H-S-Ball-s-Original-Recipe-Chutney-470-g-6001092500052.jpg?V=gsec&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE5LzYwMDEwOTI1MDAwNTJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Brown Sugar, Vinegar, Water, Peach, Apricot, Modified Maize Starch, Salt, Spices (Cayenne Pepper) Colourants (Caramel."
+    },
+    {
+     "store": "woolworths",
+     "id": "6001092500106",
+     "name": "Mrs H.S.Ball's Hot Chutney 470 g",
+     "price": 45.99,
+     "size": {
+      "qty": 470,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001092500106",
+     "image": "https://assets.woolworthsstatic.co.za/Mrs-H-S-Ball-s-Hot-Chutney-470-g-6001092500106.jpg?V=RLrj&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE5LzYwMDEwOTI1MDAxMDZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Brown Sugar, Water, Acids (Vinegar) Peach, Apricot, Starches (Modified Maize Starch) Salt, Spices (Cayenne Pepper) Colourants (Caramel) Peppers."
+    },
+    {
+     "store": "woolworths",
+     "id": "6001087313087",
+     "name": "Mrs H.S.Ball's Original Chutney 1.1 kg",
+     "price": 89.99,
+     "size": {
+      "qty": 1100,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001087313087",
+     "image": "https://assets.woolworthsstatic.co.za/Mrs-H-S-Ball-s-Original-Chutney-1-1-kg-6001087313087.jpg?V=HzV$&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE5LzYwMDEwODczMTMwODdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Brown Sugar, Water, Acids (Vinegar) Peach, Apricot, Starches (Modified Maize Starch) Salt, Spices (Cayenne Pepper) Colourants (Caramel."
+    },
+    {
+     "store": "woolworths",
+     "id": "6001092500151",
+     "name": "Mrs H.S.Ball's Peach Chutney 470 g",
+     "price": 45.99,
+     "size": {
+      "qty": 470,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001092500151",
+     "image": "https://assets.woolworthsstatic.co.za/Mrs-H-S-Ball-s-Peach-Chutney-470-g-6001092500151.jpg?V=dokT&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE5LzYwMDEwOTI1MDAxNTFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Brown Sugar, Water, Acids (Vinegar) Peach, Starches (Modified Maize Starch) Salt, Colourants (Caramel."
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875734973",
+     "name": "Dhania Chutney 400 g",
+     "price": 58.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875734973",
+     "image": "https://assets.woolworthsstatic.co.za/Dhania-Chutney-400-g-6007875734973.jpg?V=ekbi&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTI5LzYwMDc4NzU3MzQ5NzNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Tomato, Sugar, Water, Vinegar, Salt, Vegetable oil (Sunflower seed), Corn starch, Paprika Flakes, Dried coriander, Dried Garlic, Fenugreek seed, Turmeric, Curry powder (Cayenne pepper, Ginger, Garlic, Chilli, Spices), Flavouring, Paprika, Stabiliser, Acidity regulator: Citric acid, Chilli, Mint"
+    },
+    {
+     "store": "woolworths",
+     "id": "20002817",
+     "name": "PEPPADEW Piquanté Pepper Chutney 400 g",
+     "price": 58.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20002817",
+     "image": "https://assets.woolworthsstatic.co.za/PEPPADEW-Piquante-Pepper-Chutney-400-g-20002817.jpg?V=iKn4&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTI5LzIwMDAyODE3X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Piquanté pepper (25%) (Contains: Piquanté pepper, Vinegar, Acidity regulators, Firming agent: Calcium chloride), Water, Tomato, Sugar, Onion, Green pepper, Tomato concentrate, Corn starch, Salt, Mustard, Dried Garlic, Paprika, Ginger, Paprika oleoresin, Antifoaming agent."
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182655842",
+     "name": "Spicy Jalapeño Chutney 400 g",
+     "price": 58.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182655842",
+     "image": "https://assets.woolworthsstatic.co.za/Spicy-Jalapeno-Chutney-400-g-6009182655842.jpg?V=FPSx&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTI5LzYwMDkxODI2NTU4NDJfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6005000439960",
+     "name": "Fruit Chutney Flavoured Potato Crisps 125 g",
+     "brand": "WCUT™ Fruit Chutney Flavoured Potato Crisps 125 g",
+     "price": 23.99,
+     "size": {
+      "qty": 125,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6005000439960",
+     "image": "https://assets.woolworthsstatic.co.za/WCUT-Fruit-Chutney-Flavoured-Potato-Crisps-125-g-6005000439960.jpg?V=Nd6n&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTAyLzYwMDUwMDA0Mzk5NjBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6007875957105",
+     "name": "Sweet Onion Relish 400 g",
+     "price": 63.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6007875957105",
+     "image": "https://assets.woolworthsstatic.co.za/Sweet-Onion-Relish-400-g-6007875957105.jpg?V=sU7d&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTI5LzYwMDc4NzU5NTcxMDVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173678669",
+     "name": "Mild Mango Atchar 400 g",
+     "price": 56.99,
+     "size": {
+      "qty": 400,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173678669",
+     "image": "https://assets.woolworthsstatic.co.za/Mild-Mango-Atchar-400-g-6009173678669.jpg?V=FlE$&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTEwLTE2LzYwMDkxNzM2Nzg2NjlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233357060",
+     "name": "Green Mango Chutney 300 g",
+     "price": 53.99,
+     "size": {
+      "qty": 300,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233357060",
+     "image": "https://assets.woolworthsstatic.co.za/Green-Mango-Chutney-300-g-6009233357060.jpg?V=vT7l&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA2LTE4LzYwMDkyMzMzNTcwNjBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009233431241",
+     "name": "Coriander, Green Chilli and Mint Chutney 220 g",
+     "price": 56.99,
+     "size": {
+      "qty": 220,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009233431241",
+     "image": "https://assets.woolworthsstatic.co.za/Coriander-Green-Chilli-and-Mint-Chutney-220-g-6009233431241.jpg?V=kKQS&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEwLTEwLzYwMDkyMzM0MzEyNDFfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "apricot-jam": {
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20076559",
+     "name": "Smooth Apricot Jam 450 g",
+     "price": 34.99,
+     "size": {
+      "qty": 450,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20076559",
+     "image": "https://assets.woolworthsstatic.co.za/Smooth-Apricot-Jam-450-g-20076559.jpg?V=fDvX&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEyLTA2LzIwMDc2NTU5X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Glucose, Apricot Purée, Sugar, Pectin, Acidity Regulator, Antifoaming Agent Made with 35 g apricot purée per 100 g"
+    },
+    {
+     "store": "woolworths",
+     "id": "20003050",
+     "name": "Apricot Jam with Extra Fruit 340 g",
+     "price": 78.99,
+     "size": {
+      "qty": 340,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20003050",
+     "image": "https://assets.woolworthsstatic.co.za/Apricot-Jam-with-Extra-Fruit-340-g-20003050.jpg?V=EFCe&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA4LTE0LzIwMDAzMDUwX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Apricot (56%), White (Sugar), Syrup (Glucose), Rapid set (Pectins), Acidity Regulators (Citric Acid), Antifoaming Agents (Dimethyl Polysiloxane)."
+    },
+    {
+     "store": "woolworths",
+     "id": "6001009010377",
+     "name": "Smooth Apricot Jam 900 g",
+     "price": 55.99,
+     "size": {
+      "qty": 900,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001009010377",
+     "image": "https://assets.woolworthsstatic.co.za/Smooth-Apricot-Jam-900-g-6001009010377.jpg?V=zAg@&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAxLTA5LzYwMDEwMDkwMTAzNzdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "3608580713890",
+     "name": "Bonne Maman Apricot Jam 370 g",
+     "price": 118.99,
+     "size": {
+      "qty": 370,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-3608580713890",
+     "image": "https://assets.woolworthsstatic.co.za/Bonne-Maman-Apricot-Jam-370-g-3608580713890.jpg?V=258T&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE5LzM2MDg1ODA3MTM4OTBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Apricot, Sugar (Sugar Cane), Concentrated Lemon Juice, Pectins."
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173468413",
+     "name": "Apricot Jam 220 g",
+     "price": 74.99,
+     "size": {
+      "qty": 220,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173468413",
+     "image": "https://assets.woolworthsstatic.co.za/Apricot-Jam-220-g-6009173468413.jpg?V=yOrA&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTE0LzYwMDkxNzM0Njg0MTNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Sugar, Apricot (44%), Water, Pectins, Lemon Juice from Concentrate."
+    },
+    {
+     "store": "woolworths",
+     "id": "6009182110334",
+     "name": "Smooth Apricot and Peach Jam 450 g",
+     "price": 44.99,
+     "size": {
+      "qty": 450,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009182110334",
+     "image": "https://assets.woolworthsstatic.co.za/Smooth-Apricot-and-Peach-Jam-450-g-6009182110334.jpg?V=dtaa&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTE0LzYwMDkxODIxMTAzMzRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Cane Sugar Syrup, Apricot Purée, Peach Purée, Thickeners (Pectins), Acidity Regulators (Citric Acid)."
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173744883",
+     "name": "Smooth Strawberry Jam 450 g",
+     "price": 50.99,
+     "size": {
+      "qty": 450,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173744883",
+     "image": "https://assets.woolworthsstatic.co.za/Smooth-Strawberry-Jam-450-g-6009173744883.jpg?V=n9c7&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTIxLzYwMDkxNzM3NDQ4ODNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20003036",
+     "name": "Strawberry Jam with Extra Fruit 340 g",
+     "price": 83.99,
+     "size": {
+      "qty": 340,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20003036",
+     "image": "https://assets.woolworthsstatic.co.za/Strawberry-Jam-with-Extra-Fruit-340-g-20003036.jpg?V=ReGc&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTExLTE5LzIwMDAzMDM2X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009211676510",
+     "name": "Mixed Citrus Marmalade 340 g",
+     "price": 88.99,
+     "size": {
+      "qty": 340,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009211676510",
+     "image": "https://assets.woolworthsstatic.co.za/Mixed-Citrus-Marmalade-340-g-6009211676510.jpg?V=pF6H&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA2LTI2LzYwMDkyMTE2NzY1MTBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178922187",
+     "name": "Extra Fruit Pineapple Jam 340 g",
+     "price": 79.99,
+     "size": {
+      "qty": 340,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178922187",
+     "image": "https://assets.woolworthsstatic.co.za/Extra-Fruit-Pineapple-Jam-340-g-6009178922187.jpg?V=5ZUo&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI2LTA5LTE0LzYwMDkxNzg5MjIxODdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "3608580713883",
+     "name": "Bonne Maman Strawberry Jam 370 g",
+     "price": 118.99,
+     "size": {
+      "qty": 370,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-3608580713883",
+     "image": "https://assets.woolworthsstatic.co.za/Bonne-Maman-Strawberry-Jam-370-g-3608580713883.jpg?V=EtUq&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE5LzM2MDg1ODA3MTM4ODNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009173744845",
+     "name": "Mixed Berry Jam 450 g",
+     "price": 50.99,
+     "size": {
+      "qty": 450,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009173744845",
+     "image": "https://assets.woolworthsstatic.co.za/Mixed-Berry-Jam-450-g-6009173744845.jpg?V=8wIH&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTEyLTA2LzYwMDkxNzM3NDQ4NDVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "raisins": {
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "20024345",
+     "name": "Thompson Seedless Raisins 500 g",
+     "price": 64.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20024345",
+     "image": "https://assets.woolworthsstatic.co.za/Thompson-Seedless-Raisins-500-g-20024345.jpg?V=Imrb&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTE1LzIwMDI0MzQ1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Raisins, Traces of Vegetable oil (Sunflower Oil, Citric acid).."
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217744336",
+     "name": "Thompson Seedless Raisins 250 g",
+     "price": 34.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217744336",
+     "image": "https://assets.woolworthsstatic.co.za/Thompson-Seedless-Raisins-250-g-6009217744336.jpg?V=UmG4&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTEyLTA2LzYwMDkyMTc3NDQzMzZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Thompson Raisins, Vegetable oil* (Sunflower Seed).*Trace amount of vegetable oil to prevent suface crystallization."
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217821204",
+     "name": "Mixed Seedless Raisin Selection 250 g",
+     "price": 34.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217821204",
+     "image": "https://assets.woolworthsstatic.co.za/Mixed-Seedless-Raisin-Selection-250-g-6009217821204.jpg?V=K3eJ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTE1LzYwMDkyMTc4MjEyMDRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226717086",
+     "name": "Thompson Seedless Raisins Snack Packs 5 x 30 g",
+     "price": 55.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226717086",
+     "image": "https://assets.woolworthsstatic.co.za/Thompson-Seedless-Raisins-Snack-Packs-5-x-30-g-6009226717086.jpg?V=2eA0&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTA0LzYwMDkyMjY3MTcwODZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217744343",
+     "name": "Sultanas Seedless Raisins 500 g",
+     "price": 61.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217744343",
+     "image": "https://assets.woolworthsstatic.co.za/Sultanas-Seedless-Raisins-500-g-6009217744343.jpg?V=tYXD&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTEyLTA2LzYwMDkyMTc3NDQzNDNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Sultana, High Oleic (Sunflower Oil)."
+    },
+    {
+     "store": "woolworths",
+     "id": "6009189898389",
+     "name": "Dried Cranberries 250 g",
+     "price": 84.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009189898389",
+     "image": "https://assets.woolworthsstatic.co.za/Dried-Cranberries-250-g-6009189898389.jpg?V=Exu4&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTIyLzYwMDkxODk4OTgzODlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20109608",
+     "name": "Bananas Tray 1.2 kg",
+     "price": 51.99,
+     "size": {
+      "qty": 1200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20109608",
+     "image": "https://assets.woolworthsstatic.co.za/Bananas-Tray-1-2-kg-20109608.jpg?V=3JAK&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA1LTEwLzIwMTA5NjA4X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20096281",
+     "name": "Seedless White Grapes 1 kg",
+     "price": 104.99,
+     "size": {
+      "qty": 1000,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20096281",
+     "image": "https://assets.woolworthsstatic.co.za/Seedless-White-Grapes-1-kg-20096281.jpg?V=qAzb&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTA1LzIwMDk2MjgxX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20018375",
+     "name": "Seedless White Grapes 500 g",
+     "price": 63.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20018375",
+     "image": "https://assets.woolworthsstatic.co.za/Seedless-White-Grapes-500-g-20018375.jpg?V=Mb4g&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTAyLTA1LzIwMDE4Mzc1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20096250",
+     "name": "Seedless Red Grapes 500 g",
+     "price": 63.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20096250",
+     "image": "https://assets.woolworthsstatic.co.za/Seedless-Red-Grapes-500-g-20096250.jpg?V=YLhi&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTIyLzIwMDk2MjUwX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20017279",
+     "name": "Local Strawberries 250 g",
+     "price": 59.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20017279",
+     "image": "https://assets.woolworthsstatic.co.za/Local-Strawberries-250-g-20017279.jpg?V=w6tR&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA1LTE3LzIwMDE3Mjc5X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20017385",
+     "name": "Raspberries 160 g",
+     "price": 63.99,
+     "size": {
+      "qty": 160,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20017385",
+     "image": "https://assets.woolworthsstatic.co.za/Raspberries-160-g-20017385.jpg?V=Zj2H&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTA5LTIwLzIwMDE3Mzg1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    }
+   ]
+  },
+  "sultanas": {
+   "woolworths": [
+    {
+     "store": "woolworths",
+     "id": "6009217744343",
+     "name": "Sultanas Seedless Raisins 500 g",
+     "price": 61.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217744343",
+     "image": "https://assets.woolworthsstatic.co.za/Sultanas-Seedless-Raisins-500-g-6009217744343.jpg?V=tYXD&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTEyLTA2LzYwMDkyMTc3NDQzNDNfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Sultana, High Oleic (Sunflower Oil)."
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217821204",
+     "name": "Mixed Seedless Raisin Selection 250 g",
+     "price": 34.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217821204",
+     "image": "https://assets.woolworthsstatic.co.za/Mixed-Seedless-Raisin-Selection-250-g-6009217821204.jpg?V=K3eJ&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTE1LzYwMDkyMTc4MjEyMDRfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20024345",
+     "name": "Thompson Seedless Raisins 500 g",
+     "price": 64.99,
+     "size": {
+      "qty": 500,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20024345",
+     "image": "https://assets.woolworthsstatic.co.za/Thompson-Seedless-Raisins-500-g-20024345.jpg?V=Imrb&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTExLTE1LzIwMDI0MzQ1X2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Raisins, Traces of Vegetable oil (Sunflower Oil, Citric acid).."
+    },
+    {
+     "store": "woolworths",
+     "id": "6009217744336",
+     "name": "Thompson Seedless Raisins 250 g",
+     "price": 34.99,
+     "size": {
+      "qty": 250,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009217744336",
+     "image": "https://assets.woolworthsstatic.co.za/Thompson-Seedless-Raisins-250-g-6009217744336.jpg?V=UmG4&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTEyLTA2LzYwMDkyMTc3NDQzMzZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true,
+     "ingredients": "Thompson Raisins, Vegetable oil* (Sunflower Seed).*Trace amount of vegetable oil to prevent suface crystallization."
+    },
+    {
+     "store": "woolworths",
+     "id": "6009178950210",
+     "name": "Dry Roasted and Salted Peanuts and Raisins 450 g",
+     "price": 64.99,
+     "size": {
+      "qty": 450,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009178950210",
+     "image": "https://assets.woolworthsstatic.co.za/Dry-Roasted-and-Salted-Peanuts-and-Raisins-450-g-6009178950210.jpg?V=x$T@&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA2LTA5LzYwMDkxNzg5NTAyMTBfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226717086",
+     "name": "Thompson Seedless Raisins Snack Packs 5 x 30 g",
+     "price": 55.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226717086",
+     "image": "https://assets.woolworthsstatic.co.za/Thompson-Seedless-Raisins-Snack-Packs-5-x-30-g-6009226717086.jpg?V=2eA0&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA5LTA0LzYwMDkyMjY3MTcwODZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009226992957",
+     "name": "Dry Roasted and Salted Peanuts and Raisins 5 x 40 g",
+     "price": 77.99,
+     "size": {
+      "qty": 200,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009226992957",
+     "image": "https://assets.woolworthsstatic.co.za/Dry-Roasted-and-Salted-Peanuts-and-Raisins-5-x-40-g-6009226992957.jpg?V=SV3U&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI0LTAxLTE5LzYwMDkyMjY5OTI5NTdfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20159290",
+     "name": "Roasted and Salted Peanuts and Raisins 40 g",
+     "price": 17.99,
+     "size": {
+      "qty": 40,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20159290",
+     "image": "https://assets.woolworthsstatic.co.za/Roasted-and-Salted-Peanuts-and-Raisins-40-g-20159290.jpg?V=9h6l&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIyLTA3LTA2LzIwMTU5MjkwX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009211595279",
+     "name": "Roasted and Salted Peanuts and Raisins 150 g",
+     "price": 37.99,
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009211595279",
+     "image": "https://assets.woolworthsstatic.co.za/Roasted-and-Salted-Peanuts-and-Raisins-150-g-6009211595279.jpg?V=FGQ9&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIzLTA3LTEyLzYwMDkyMTE1OTUyNzlfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "20000950",
+     "name": "CHUCKLES® Raisins in Milk Chocolate 150 g",
+     "brand": "Chuckles",
+     "price": 67.99,
+     "promo": "Buy any 2 Save 20% Chuckles or Selected Boxed Chocolates",
+     "size": {
+      "qty": 150,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-20000950",
+     "image": "https://assets.woolworthsstatic.co.za/CHUCKLES-Raisins-in-Milk-Chocolate-150-g-20000950.jpg?V=c@fr&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTAyLTE0LzIwMDAwOTUwX2hlcm8uanBnIn0&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6009211727335",
+     "name": "CHUCKLES® Raisins in Milk Chocolate Bulk Pack 300 g",
+     "brand": "Chuckles",
+     "price": 104.99,
+     "promo": "Buy any 2 Save 20% Chuckles or Selected Boxed Chocolates",
+     "size": {
+      "qty": 300,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6009211727335",
+     "image": "https://assets.woolworthsstatic.co.za/CHUCKLES-Raisins-in-Milk-Chocolate-Bulk-Pack-300-g-6009211727335.jpg?V=m$k1&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDIwLTAyLTE0LzYwMDkyMTE3MjczMzVfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
+    },
+    {
+     "store": "woolworths",
+     "id": "6001065601106",
+     "name": "Cadbury Dairy Milk Rum & Raisin Flavoured Chocolate Bar 80 g",
+     "price": 25.99,
+     "size": {
+      "qty": 80,
+      "unit": "g"
+     },
+     "url": "https://www.woolworths.co.za/prod/_/A-6001065601106",
+     "image": "https://assets.woolworthsstatic.co.za/Cadbury-Dairy-Milk-Rum-Raisin-Flavoured-Chocolate-Bar-80-g-6001065601106.jpg?V=iOyA&o=eyJidWNrZXQiOiJ3dy1vbmxpbmUtaW1hZ2UtcmVzaXplIiwia2V5IjoiaW1hZ2VzL2VsYXN0aWNlcmEvcHJvZHVjdHMvaGVyby8yMDI1LTA1LTE5LzYwMDEwNjU2MDExMDZfaGVyby5qcGcifQ&&w=310&q=85",
+     "inStock": true
     }
    ]
   }
