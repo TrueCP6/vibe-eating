@@ -587,7 +587,7 @@
       "mannitol": {"min":0,"max":0.22,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh tomato, not detected"}
     },
     "eggplant": {
-      "excessFructose": {"min":0,"max":0.43,"g":0,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"muir2009","note":"fructose 1.11 far below glucose 2.59"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"plant food"},
       "fructans": {"min":0,"max":0.04,"g":0,"basis":"limit","src":"muir2007","note":"not detected (<0.4 g/100 g dry weight)"},
       "gos": {"min":0,"max":0.11,"basis":"monash","src":"monash-app","note":"green at 178 g (fructans + GOS together under the cutoff)"},
@@ -606,7 +606,7 @@
       "excessFructose": {"min":0,"max":0.01,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0.02,"max":0.04,"g":0.03,"basis":"measured","src":"pejcz2024","note":"basmati rice"},
-      "gos": {"min":0.01,"max":0.01,"g":0.009,"basis":"measured","src":"natale2025","note":"basmati rice (raffinose)"},
+      "gos": {"min":0.006,"max":0.012,"g":0.009,"basis":"measured","src":"natale2025","note":"basmati rice (raffinose)"},
       "sorbitol": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"yao2014"},
       "mannitol": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"yao2014"}
     },
