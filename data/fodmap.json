@@ -147,7 +147,7 @@
       "mannitol": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"animal product or fat: no plant carbohydrate"}
     },
     "rice-white": {
-      "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.01,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0.04,"max":0.07,"g":0.05,"basis":"measured","src":"pejcz2024","note":"white long-grain rice"},
       "gos": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"chumpitazi2018","note":"cooked white rice: not detected"},
@@ -155,7 +155,7 @@
       "mannitol": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"chumpitazi2018","note":"cooked white rice: not detected"}
     },
     "pasta-spaghetti": {
-      "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.02,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0.45,"max":2.16,"g":1.08,"basis":"cited","src":"torbica2025","note":"mean of 4 refined semolina pastas (dry); lower bound allows for the 40% lost in cooking water (Ispiryan 2020), upper for longer chains this method misses"},
       "gos": {"min":0.03,"max":0.05,"g":0.04,"basis":"measured","src":"torbica2025","note":"mean of 4 refined semolina pastas (dry)"},
@@ -203,7 +203,7 @@
       "mannitol": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"yao2014","note":"naan bread"}
     },
     "potatoes": {
-      "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.04,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0,"max":0.08,"g":0,"basis":"limit","src":"muir2007","note":"unpeeled; not detected (<0.4 g/100 g dry weight)"},
       "gos": {"min":0,"max":0.2,"g":0,"basis":"limit","src":"muir2009","note":"not detected"},
@@ -227,7 +227,7 @@
       "mannitol": {"min":0,"max":0.2,"g":0,"basis":"limit","src":"muir2009","note":"not detected"}
     },
     "tomatoes": {
-      "excessFructose": {"min":0,"max":0.18,"g":0.12,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.51,"g":0.12,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0,"max":0.12,"g":0.09,"basis":"conflict","src":"muir2009","note":"common tomato; kestose (Muir 2007 total fructans: none detected)"},
       "gos": {"min":0,"max":0.09,"g":0,"basis":"limit","src":"muir2009","note":"not detected"},
@@ -235,7 +235,7 @@
       "mannitol": {"min":0,"max":0.05,"g":0,"basis":"limit","src":"muir2009","note":"not detected"}
     },
     "cherry-tomatoes": {
-      "excessFructose": {"min":0,"max":0.18,"g":0.12,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.51,"g":0.12,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0.06,"max":0.1,"g":0.08,"basis":"cited","src":"muir2007","note":"trace (0.5–0.9 g/100 g dry weight at 11% dry matter)"},
       "gos": {"min":0,"max":0.11,"g":0,"basis":"limit","src":"muir2009","note":"cherry tomato: not detected"},
@@ -251,7 +251,7 @@
       "mannitol": {"min":1.84,"max":3.42,"g":2.63,"basis":"measured","src":"muir2009","note":"button"}
     },
     "chopped-tomatoes": {
-      "excessFructose": {"min":0,"max":0.11,"g":0.07,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.45,"g":0.07,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0,"max":0.16,"g":0.08,"basis":"proxy","src":"muir2009","note":"proxy: fresh tomato 0.09 scaled by carbohydrate (3.47 vs 3.89 g/100 g)"},
       "gos": {"min":0,"max":0.08,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh tomato, not detected"},
@@ -259,7 +259,7 @@
       "mannitol": {"min":0,"max":0.04,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh tomato, not detected"}
     },
     "gherkins": {
-      "excessFructose": {"min":0,"max":0.05,"g":0.03,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.19,"g":0.03,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0,"max":0.04,"g":0,"basis":"limit","src":"muir2007","note":"proxy: cucumber; not detected (<0.4 g/100 g dry weight)"},
       "gos": {"min":0,"max":0.11,"g":0,"basis":"limit","src":"muir2009","note":"proxy: cucumber, not detected"},
@@ -267,7 +267,7 @@
       "mannitol": {"min":0,"max":0.06,"g":0,"basis":"limit","src":"muir2009","note":"proxy: cucumber, not detected"}
     },
     "carrots": {
-      "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.13,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0,"max":0.08,"g":0,"basis":"limit","src":"muir2007","note":"not detected (<0.4 g/100 g dry weight)"},
       "gos": {"min":0,"max":0.2,"g":0,"basis":"limit","src":"muir2009","note":"not detected"},
@@ -275,7 +275,7 @@
       "mannitol": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"muir2009","note":"not detected"}
     },
     "spinach": {
-      "excessFructose": {"min":0,"max":0.06,"g":0.04,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.08,"g":0.04,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0.1,"max":0.18,"g":0.14,"basis":"measured","src":"muir2007","note":"baby spinach"},
       "gos": {"min":0,"max":0.14,"g":0,"basis":"limit","src":"muir2009","note":"baby spinach: not detected"},
@@ -283,7 +283,7 @@
       "mannitol": {"min":0,"max":0.07,"g":0,"basis":"limit","src":"muir2009","note":"baby spinach: not detected"}
     },
     "bananas": {
-      "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":1.34,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0.11,"max":0.3,"g":0.15,"basis":"short-chain","src":"chumpitazi2018","note":"firm banana"},
       "gos": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"chumpitazi2018","note":"firm banana: not detected"},
@@ -291,7 +291,7 @@
       "mannitol": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"chumpitazi2018","note":"firm banana: not detected"}
     },
     "apples-red": {
-      "excessFructose": {"min":0,"max":4.79,"g":3.19,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":1.9,"max":4.48,"g":3.19,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0.01,"max":0.1,"g":0.01,"basis":"short-chain","src":"liljebo2020","note":"apple; from Campbell 1997"},
       "gos": {"min":0,"max":0.21,"g":0,"basis":"limit","src":"muir2009","note":"proxy: other apples, not detected"},
@@ -299,7 +299,7 @@
       "mannitol": {"min":0,"max":0.11,"g":0,"basis":"limit","src":"muir2009","note":"proxy: other apples, not detected"}
     },
     "apples-golden-delicious": {
-      "excessFructose": {"min":0,"max":6.35,"g":4.23,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":3.03,"max":5.43,"g":4.23,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0.01,"max":0.1,"g":0.01,"basis":"short-chain","src":"liljebo2020","note":"apple; from Campbell 1997"},
       "gos": {"min":0,"max":0.21,"g":0,"basis":"limit","src":"muir2009","note":"proxy: other apples, not detected"},
@@ -307,7 +307,7 @@
       "mannitol": {"min":0,"max":0.11,"g":0,"basis":"limit","src":"muir2009","note":"proxy: other apples, not detected"}
     },
     "apples-granny-smith": {
-      "excessFructose": {"min":0.14,"max":2.34,"g":2.34,"basis":"cited","src":"usda","note":"lower bound: Muir 2009 measured only 0.14 in this variety, unpeeled"},
+      "excessFructose": {"min":0.14,"max":3.49,"g":2.34,"basis":"cited","src":"usda","note":"lower bound: Muir 2009 measured only 0.14 in this variety, unpeeled"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0.01,"max":0.1,"g":0.01,"basis":"short-chain","src":"liljebo2020","note":"apple; from Campbell 1997"},
       "gos": {"min":0,"max":0.18,"g":0,"basis":"limit","src":"muir2009","note":"not detected"},
@@ -315,7 +315,7 @@
       "mannitol": {"min":0,"max":0.09,"g":0,"basis":"limit","src":"muir2009","note":"not detected"}
     },
     "apples-pink-lady": {
-      "excessFructose": {"min":0.49,"max":3.47,"g":3.47,"basis":"cited","src":"usda","note":"lower bound: Muir 2009 measured only 0.49 in this variety, unpeeled"},
+      "excessFructose": {"min":0.49,"max":4.72,"g":3.47,"basis":"cited","src":"usda","note":"lower bound: Muir 2009 measured only 0.49 in this variety, unpeeled"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0.01,"max":0.1,"g":0.01,"basis":"short-chain","src":"liljebo2020","note":"apple; from Campbell 1997"},
       "gos": {"min":0,"max":0.21,"g":0,"basis":"limit","src":"muir2009","note":"not detected"},
@@ -323,7 +323,7 @@
       "mannitol": {"min":0,"max":0.11,"g":0,"basis":"limit","src":"muir2009","note":"not detected"}
     },
     "lemons": {
-      "excessFructose": {"min":0,"max":0.08,"g":0.05,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.19,"g":0.05,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0,"max":0.07,"g":0.05,"basis":"conflict","src":"muir2009","note":"lemon juice kestose 0.11 × 0.44 juice share (Muir 2007 total fructans: none detected)"},
       "gos": {"min":0,"max":0.07,"g":0,"basis":"limit","src":"muir2009","note":"lemon juice: not detected"},
@@ -379,7 +379,7 @@
       "mannitol": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"biesiekierski2011","note":"boiled red lentils: not detected"}
     },
     "peanut-butter": {
-      "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.03,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0.01,"max":0.1,"g":0.02,"basis":"short-chain","src":"chumpitazi2018","note":"Skippy peanut butter"},
       "gos": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"chumpitazi2018","note":"peanut butter: not detected"},
@@ -411,7 +411,7 @@
       "mannitol": null
     },
     "paprika": {
-      "excessFructose": {"min":0,"max":6.12,"g":4.08,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":2.68,"max":5.48,"g":4.08,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": null,
       "gos": null,
@@ -419,7 +419,7 @@
       "mannitol": null
     },
     "ground-cinnamon": {
-      "excessFructose": {"min":0,"max":0.11,"g":0.07,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.39,"g":0.07,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": null,
       "gos": null,
@@ -427,7 +427,7 @@
       "mannitol": null
     },
     "penne": {
-      "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.02,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0.45,"max":2.16,"g":1.08,"basis":"cited","src":"torbica2025","note":"mean of 4 refined semolina pastas (dry); lower bound allows for the 40% lost in cooking water (Ispiryan 2020), upper for longer chains this method misses"},
       "gos": {"min":0.03,"max":0.05,"g":0.04,"basis":"measured","src":"torbica2025","note":"mean of 4 refined semolina pastas (dry)"},
@@ -435,7 +435,7 @@
       "mannitol": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"torbica2025","note":"not detected"}
     },
     "fusilli": {
-      "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.02,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0.45,"max":2.16,"g":1.08,"basis":"cited","src":"torbica2025","note":"mean of 4 refined semolina pastas (dry); lower bound allows for the 40% lost in cooking water (Ispiryan 2020), upper for longer chains this method misses"},
       "gos": {"min":0.03,"max":0.05,"g":0.04,"basis":"measured","src":"torbica2025","note":"mean of 4 refined semolina pastas (dry)"},
@@ -459,7 +459,7 @@
       "mannitol": null
     },
     "black-pepper": {
-      "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.06,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": null,
       "gos": null,
@@ -499,7 +499,7 @@
       "mannitol": null
     },
     "garlic-powder": {
-      "excessFructose": {"min":0,"max":0.36,"g":0.24,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0.18,"max":0.3,"g":0.24,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":29.47,"max":54.73,"g":42.1,"basis":"measured","src":"derived","note":"garlic 45 g/100 g dry weight (Muir 2007) × 93.5% dry matter of garlic powder (USDA)"},
       "gos": {"min":0,"max":0.94,"g":0,"basis":"limit","src":"derived","note":"fresh garlic has none (Muir 2009), so neither does dried"},
@@ -531,7 +531,7 @@
       "mannitol": null
     },
     "brown-sugar": {
-      "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.13,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"cane sugar with molasses: sucrose, glucose and fructose; no fructans, GOS or polyols"},
       "gos": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"cane sugar with molasses: sucrose, glucose and fructose; no fructans, GOS or polyols"},
@@ -547,7 +547,7 @@
       "mannitol": {"min":0,"max":0.08,"g":0,"basis":"limit","src":"muir2009","note":"proxy: white onion, not detected"}
     },
     "red-pepper": {
-      "excessFructose": {"min":0,"max":0.48,"g":0.32,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.95,"g":0.32,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0,"max":0.06,"g":0,"basis":"limit","src":"muir2007","note":"red capsicum; not detected (<0.4 g/100 g dry weight)"},
       "gos": {"min":0,"max":0.14,"g":0,"basis":"limit","src":"muir2009","note":"not detected"},
@@ -555,7 +555,7 @@
       "mannitol": {"min":0,"max":0.07,"g":0,"basis":"limit","src":"muir2009","note":"not detected"}
     },
     "bell-peppers": {
-      "excessFructose": {"min":0,"max":0.21,"g":0.14,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.63,"g":0.14,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0,"max":0.06,"g":0,"basis":"limit","src":"muir2007","note":"proxy: red capsicum, not detected (<0.4 g/100 g dry weight)"},
       "gos": {"min":0,"max":0.14,"g":0,"basis":"limit","src":"muir2009","note":"proxy: red capsicum, not detected"},
@@ -563,7 +563,7 @@
       "mannitol": {"min":0,"max":0.07,"g":0,"basis":"limit","src":"muir2009","note":"proxy: red capsicum, not detected"}
     },
     "apple-cider-vinegar": {
-      "excessFructose": {"min":0,"max":0.3,"g":0.2,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0.14,"max":0.26,"g":0.2,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": null,
       "gos": null,
@@ -579,7 +579,7 @@
       "mannitol": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"animal product or fat: no plant carbohydrate"}
     },
     "tomato-paste": {
-      "excessFructose": {"min":0,"max":0.15,"g":0.1,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":1.84,"g":0.1,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0,"max":0.88,"g":0.44,"basis":"proxy","src":"muir2009","note":"proxy: fresh tomato 0.09 scaled by carbohydrate (18.9 vs 3.89 g/100 g)"},
       "gos": {"min":0,"max":0.44,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh tomato, not detected"},
@@ -587,7 +587,7 @@
       "mannitol": {"min":0,"max":0.22,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh tomato, not detected"}
     },
     "eggplant": {
-      "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.43,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"plant food"},
       "fructans": {"min":0,"max":0.04,"g":0,"basis":"limit","src":"muir2007","note":"not detected (<0.4 g/100 g dry weight)"},
       "gos": {"min":0,"max":0.11,"basis":"monash","src":"monash-app","note":"green at 178 g (fructans + GOS together under the cutoff)"},
@@ -595,7 +595,7 @@
       "mannitol": {"min":0,"max":0.11,"basis":"monash","src":"monash-app","note":"green at 178 g"}
     },
     "baby-marrow": {
-      "excessFructose": {"min":0,"max":0.47,"g":0.31,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.68,"g":0.31,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0.2,"max":0.38,"g":0.29,"basis":"measured","src":"muir2007","note":"zucchini"},
       "gos": {"min":0,"max":0.12,"g":0,"basis":"limit","src":"muir2009","note":"not detected"},
@@ -603,7 +603,7 @@
       "mannitol": {"min":0,"max":0.06,"g":0,"basis":"limit","src":"muir2009","note":"not detected"}
     },
     "basmati-rice": {
-      "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.01,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0.02,"max":0.04,"g":0.03,"basis":"measured","src":"pejcz2024","note":"basmati rice"},
       "gos": {"min":0.01,"max":0.01,"g":0.009,"basis":"measured","src":"natale2025","note":"basmati rice (raffinose)"},
@@ -619,17 +619,17 @@
       "mannitol": null
     },
     "pine-nuts": {
-      "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.02,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
-      "fructans": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
-      "gos": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
-      "sorbitol": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
-      "mannitol": {"min":0,"max":0,"basis":"ceiling","src":"usda"}
+      "fructans": {"min":0,"max":5.81,"basis":"ceiling","src":"usda"},
+      "gos": {"min":0,"max":5.81,"basis":"ceiling","src":"usda"},
+      "sorbitol": {"min":0,"max":5.81,"basis":"ceiling","src":"usda"},
+      "mannitol": {"min":0,"max":5.81,"basis":"ceiling","src":"usda"}
     },
     "flaked-almonds": {
       "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
-      "fructans": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
+      "fructans": {"min":0,"max":4.75,"basis":"ceiling","src":"usda"},
       "gos": {"min":0.29,"max":1.16,"g":0.58,"basis":"proxy","src":"liljebo2020","note":"proxy: linseed, almond and sunflower (LSA) mix; from Biesiekierski 2011"},
       "sorbitol": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"yao2014","note":"almonds"},
       "mannitol": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"yao2014","note":"almonds"}
@@ -683,7 +683,7 @@
       "mannitol": {"min":0,"max":0.09,"g":0,"basis":"limit","src":"muir2009","note":"not detected"}
     },
     "ground-turmeric": {
-      "excessFructose": {"min":0,"max":0.11,"g":0.07,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.19,"g":0.07,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": null,
       "gos": null,
@@ -699,7 +699,7 @@
       "mannitol": null
     },
     "chilli-powder": {
-      "excessFructose": {"min":0,"max":3.23,"g":2.15,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":1.19,"max":3.11,"g":2.15,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": null,
       "gos": null,
@@ -715,7 +715,7 @@
       "mannitol": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"animal product or fat: no plant carbohydrate"}
     },
     "tomato-passata": {
-      "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":0.67,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0,"max":0.42,"g":0.21,"basis":"proxy","src":"muir2009","note":"proxy: fresh tomato 0.09 scaled by carbohydrate (8.98 vs 3.89 g/100 g)"},
       "gos": {"min":0,"max":0.21,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh tomato, not detected"},
@@ -723,10 +723,10 @@
       "mannitol": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh tomato, not detected"}
     },
     "coconut-milk": {
-      "excessFructose": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
+      "excessFructose": {"min":0,"max":2.81,"basis":"ceiling","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"plant food"},
-      "fructans": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
-      "gos": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
+      "fructans": {"min":0,"max":2.81,"basis":"ceiling","src":"usda"},
+      "gos": {"min":0,"max":2.81,"basis":"ceiling","src":"usda"},
       "sorbitol": {"min":0.07,"max":0.13,"g":0.1,"basis":"measured","src":"yao2014"},
       "mannitol": {"min":0,"max":0.1,"g":0,"basis":"limit","src":"yao2014"}
     },
@@ -741,10 +741,10 @@
     "vegetable-stock": {
       "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
-      "fructans": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
-      "gos": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
-      "sorbitol": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
-      "mannitol": {"min":0,"max":0,"basis":"ceiling","src":"usda"}
+      "fructans": {"min":0,"max":0.38,"basis":"ceiling","src":"usda"},
+      "gos": {"min":0,"max":0.38,"basis":"ceiling","src":"usda"},
+      "sorbitol": {"min":0,"max":0.38,"basis":"ceiling","src":"usda"},
+      "mannitol": {"min":0,"max":0.38,"basis":"ceiling","src":"usda"}
     },
     "vanilla-extract": {
       "excessFructose": null,
@@ -781,18 +781,18 @@
     "dark-chocolate": {
       "excessFructose": {"min":0,"max":0,"g":0,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
-      "fructans": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
-      "gos": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
-      "sorbitol": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
-      "mannitol": {"min":0,"max":0,"basis":"ceiling","src":"usda"}
+      "fructans": {"min":0,"max":11,"basis":"ceiling","src":"usda"},
+      "gos": {"min":0,"max":11,"basis":"ceiling","src":"usda"},
+      "sorbitol": {"min":0,"max":11,"basis":"ceiling","src":"usda"},
+      "mannitol": {"min":0,"max":11,"basis":"ceiling","src":"usda"}
     },
     "vegetable-stock-powder": {
-      "excessFructose": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
+      "excessFructose": {"min":0,"max":14.5,"basis":"ceiling","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"plant food"},
-      "fructans": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
-      "gos": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
-      "sorbitol": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
-      "mannitol": {"min":0,"max":0,"basis":"ceiling","src":"usda"}
+      "fructans": {"min":0,"max":50.2,"basis":"ceiling","src":"usda"},
+      "gos": {"min":0,"max":50.2,"basis":"ceiling","src":"usda"},
+      "sorbitol": {"min":0,"max":50.2,"basis":"ceiling","src":"usda"},
+      "mannitol": {"min":0,"max":50.2,"basis":"ceiling","src":"usda"}
     },
     "vegetable-stock-concentrate": {
       "excessFructose": {"min":0,"max":12,"basis":"ceiling","src":"estimate","note":"all the carbohydrate of a typical stock-pot label"},
@@ -803,7 +803,7 @@
       "mannitol": {"min":0,"max":12,"basis":"ceiling","src":"estimate","note":"all the carbohydrate of a typical stock-pot label"}
     },
     "bread-white": {
-      "excessFructose": {"min":0,"max":1.29,"g":0.86,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0.26,"max":1.46,"g":0.86,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"usda"},
       "fructans": {"min":0.14,"max":0.88,"g":0.68,"basis":"cited","src":"biesiekierski2011","note":"white wheat bread; lower bound: white loaf in Ispiryan 2020"},
       "gos": {"min":0.14,"max":0.26,"g":0.2,"basis":"measured","src":"biesiekierski2011","note":"white wheat bread"},
@@ -827,25 +827,25 @@
       "mannitol": {"min":0,"max":2.3,"basis":"ceiling","src":"chutney-label"}
     },
     "apricot-jam": {
-      "excessFructose": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
+      "excessFructose": {"min":0,"max":43.4,"basis":"ceiling","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"plant food"},
-      "fructans": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
-      "gos": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
-      "sorbitol": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
-      "mannitol": {"min":0,"max":0,"basis":"ceiling","src":"usda"}
+      "fructans": {"min":0,"max":20.7,"basis":"ceiling","src":"usda"},
+      "gos": {"min":0,"max":20.7,"basis":"ceiling","src":"usda"},
+      "sorbitol": {"min":0,"max":20.7,"basis":"ceiling","src":"usda"},
+      "mannitol": {"min":0,"max":20.7,"basis":"ceiling","src":"usda"}
     },
     "raisins": {
-      "excessFructose": {"min":0,"max":6.3,"g":4.2,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":13.98,"g":4.2,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"plant food"},
-      "fructans": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
+      "fructans": {"min":0,"max":9.6,"basis":"ceiling","src":"usda"},
       "gos": {"min":0,"max":0.85,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh grapes, not detected; limit scaled to 85% dry matter"},
       "sorbitol": {"min":0,"max":0.43,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh grapes, not detected; limit scaled to 85% dry matter"},
       "mannitol": {"min":0,"max":0.43,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh grapes, not detected; limit scaled to 85% dry matter"}
     },
     "sultanas": {
-      "excessFructose": {"min":0,"max":5.55,"g":3.7,"basis":"sugars","src":"usda"},
+      "excessFructose": {"min":0,"max":13.56,"g":3.7,"basis":"sugars","src":"usda"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"plant food"},
-      "fructans": {"min":0,"max":0,"basis":"ceiling","src":"usda"},
+      "fructans": {"min":0,"max":11,"basis":"ceiling","src":"usda"},
       "gos": {"min":0,"max":0.85,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh grapes, not detected; limit scaled to 85% dry matter"},
       "sorbitol": {"min":0,"max":0.43,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh grapes, not detected; limit scaled to 85% dry matter"},
       "mannitol": {"min":0,"max":0.43,"g":0,"basis":"limit","src":"muir2009","note":"proxy: fresh grapes, not detected; limit scaled to 85% dry matter"}
