@@ -67,6 +67,6 @@ describe('recipeFodmaps', () => {
   });
 
   it('names the ingredients that only have a ceiling', () => {
-    expect(unmeasuredFodmaps(recipe([ing('pine-nuts', 10, 'g'), ing('garlic-powder', 1, 'g')]), ings, file)).toEqual([ings.get('pine-nuts')!.name]);
+    expect(unmeasuredFodmaps(recipe([ing('vegetable-stock', 10, 'ml'), ing('garlic-powder', 1, 'g')]), ings, file)).toEqual([ings.get('vegetable-stock')!.name]);
   });
 });
