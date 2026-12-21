@@ -66,16 +66,23 @@ export function fodmapColour(t: number): string {
 
 const grams = (g: number) => (g === 0 ? '0 g' : g < 0.01 ? '<0.01 g' : g < 1 ? `${g.toFixed(2)} g` : `${g.toFixed(1)} g`);
 
-/** "0.42 g", or "≥ 0.42 g" when some ingredients' values are unknown. */
-export const fodmapAmountLabel = (f: RecipeFodmaps, k: FodmapField) => `${f[k].unknown.length ? '≥ ' : ''}${grams(f[k].g)}`;
+/** "0.12–0.35 g" (lower to upper bound), or "0 g" when both read the same. */
+export function fodmapAmountLabel(f: RecipeFodmaps, k: FodmapField): string {
+  const { min, max, unknown } = f[k];
+  if (unknown.length) return `≥ ${grams(min)}`;
+  const [lo, hi] = [grams(min), grams(max)];
+  return lo === hi ? hi : `${lo.replace(' g', '')}–${hi}`;
+}
 
 /**
  * Six FODMAP dots in the Monash app's layout (fructose, lactose, mannitol /
  * sorbitol, GOS, fructan), coloured on a continuous scale from 0 (green) to the
- * highest amount per serving among all recipes (red). A dashed ring marks a
- * lower bound: some ingredients' values for that FODMAP are unknown.
+ * highest amount per serving among all recipes (red). Each dot runs from the
+ * colour of its lower bound (left) to that of its upper bound (right), so an
+ * even dot is a certain one. A dashed ring marks an ingredient with no bounds.
  */
 export function FodmapDots({ f, max, labelled }: { f: RecipeFodmaps; max: Record<FodmapField, number>; labelled?: boolean }) {
+  const colour = (k: FodmapField, g: number) => fodmapColour(max[k] > 0 ? g / max[k] : 0);
   const title = FODMAP_DOT_ORDER.map((k) => `${FODMAP_LABELS[k]}: ${fodmapAmountLabel(f, k)}`).join('\n');
   return (
     <div className={`fodmap-dots ${labelled ? 'labelled' : ''}`} title={labelled ? undefined : `FODMAPs per serving\n${title}`} aria-label={labelled ? undefined : `FODMAPs per serving: ${title.replace(/\n/g, ', ')}`}>
@@ -84,7 +91,7 @@ export function FodmapDots({ f, max, labelled }: { f: RecipeFodmaps; max: Record
         const dot = (
           <span
             className={`fodmap-dot ${partial ? 'partial' : ''}`}
-            style={{ background: fodmapColour(max[k] > 0 ? f[k].g / max[k] : 0) }}
+            style={{ background: `linear-gradient(90deg, ${colour(k, f[k].min)} 20%, ${colour(k, f[k].max)} 80%)` }}
             title={labelled && partial ? `Unknown for: ${f[k].unknown.join(', ')}` : undefined}
           />
         );
