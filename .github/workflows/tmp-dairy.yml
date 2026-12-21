@@ -1,0 +1,32 @@
+name: Temp regular dairy prices
+on:
+  push:
+    branches: [claude/project-thread-3x166w]
+permissions:
+  contents: write
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: USDA lactose
+        run: |
+          npx tsx scripts/nutrition.ts --check > /dev/null
+          node -e '
+          const f=require("./.cache/fdc/FoodData_Central_sr_legacy_food_json_2018-04.json").SRLegacyFoods;
+          const pick=(x)=>x.fdcId+" | "+x.description+" | "+x.foodNutrients.filter(n=>["213","269","205"].includes(n.nutrient?.number)).map(n=>n.nutrient.number+"="+n.amount).join(" ");
+          for(const x of f) if(/^(Milk, whole|Cheese, (cheddar|gouda|edam)|Yogurt, (plain|Greek, plain)|Cream, (sour|cultured)|Sour cream)/i.test(x.description)) console.log("USDA "+pick(x))' | tee /tmp/usda.txt
+      - run: npx playwright install --with-deps chromium
+      - run: npm run scrape -- --stores=pnp,woolworths --only=lactose-free-milk,lactose-free-cheddar,lactose-free-gouda,lactose-free-yoghurt,lactose-free-greek-yoghurt,lactose-free-sour-cream
+        continue-on-error: true
+      - run: |
+          git config user.name "price-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp /tmp/usda.txt tmp-usda.txt
+          git add public/data tmp-usda.txt
+          git commit -m "temp: regular dairy prices and USDA lactose [skip ci]"
+          git push origin HEAD:claude/project-thread-3x166w

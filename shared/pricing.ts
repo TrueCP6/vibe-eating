@@ -76,7 +76,7 @@ export function candidateProducts(prices: PriceFile | undefined, ing: Ingredient
   if (ingredientBlacklistHit(ing, opts.blacklist)) return [];
   const list = prices?.ingredients[ing.id]?.[store] ?? [];
   const pinId = opts.pins[ing.id]?.[store];
-  const pinned = pinId ? list.filter((p) => p.id === pinId && usable(p, opts)) : []; // out of stock or blacklisted: fall back to other matches
+  const pinned = pinId ? list.filter((p) => p.id === pinId && matchesIngredient(p, ing) && usable(p, opts)) : []; // out of stock, blacklisted or no longer allowed (ordinary dairy): fall back to other matches
   const out: ProductPick[] = [];
   for (const p of pinned.length ? pinned : list.filter((x) => matchesIngredient(x, ing))) {
     if (!usable(p, opts)) continue;
@@ -123,7 +123,7 @@ export function pickProduct(prices: PriceFile | undefined, ing: IngredientDef, s
   const pinId = opts.pins[ing.id]?.[store];
   if (pinId) {
     const p = list.find((x) => x.id === pinId);
-    if (p && usable(p, opts)) {
+    if (p && matchesIngredient(p, ing) && usable(p, opts)) {
       const perBase = pricePerBase(p, ing, opts);
       const pack = packQty(p, ing);
       if (perBase !== undefined && pack) return { product: p, perBase, pack, pinned: true };
