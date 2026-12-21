@@ -14,6 +14,7 @@ import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import location from '../data/location.json' with { type: 'json' };
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { allowRegularDairy } from '../shared/dairy';
 import type { ProductOverrides } from '../shared/overrides';
 import { applyOverride } from '../shared/overrides';
 import { pickProduct } from '../shared/pricing';
@@ -99,7 +100,7 @@ async function main() {
         const query = ing.searches?.[store] ?? ing.search;
         try {
           const products = (await searchers[store](query, RESULTS_PER_SEARCH)).map((p) => applyOverride(p, overrides));
-          for (const extra of ing.extraSearches?.[store] ?? []) {
+          for (const extra of [...(ing.extraSearches?.[store] ?? []), ...(ing.regular ? [ing.regular.search] : [])]) {
             await pause();
             for (const p of await searchers[store](extra, RESULTS_PER_SEARCH)) if (!products.some((x) => x.id === p.id)) products.push(applyOverride(p, overrides));
           }
@@ -123,7 +124,7 @@ async function main() {
       carryOverIngredientLists(out, knownLists);
       const fetchList = listFetchers[store];
       if (ok && fetchList && !flag('no-ingredient-lists'))
-        await fetchIngredientLists(out, ingredients.filter((i) => recipeIds.has(i.id)), store, fetchList).catch((e) => console.warn(`[${store}] ingredient lists failed: ${e}`));
+        await fetchIngredientLists(out, ingredients.filter((i) => recipeIds.has(i.id)).flatMap((i) => (i.regular ? [i, allowRegularDairy(i)] : [i])), store, fetchList).catch((e) => console.warn(`[${store}] ingredient lists failed: ${e}`));
       const now = new Date().toISOString();
       const branch =
         store === 'pnp' ? (PNP_STORE_CODE === location.pnp.storeCode ? location.pnp.name : `Pick n Pay ${PNP_STORE_CODE}`) : store === 'woolworths' && ww?.storeId ? location.woolworths.name : undefined;

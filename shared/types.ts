@@ -1,3 +1,5 @@
+import type { FodmapValue } from './fodmap';
+
 export const STORES = ['checkers', 'pnp', 'woolworths'] as const;
 export type StoreId = (typeof STORES)[number];
 
@@ -59,6 +61,21 @@ export interface IngredientDef {
   /** Where `nutrition` comes from: USDA FoodData Central ids (filled by scripts/nutrition.ts) or a hand estimate. */
   nutritionSource?: { usda: number | [number, number][]; factor?: number; note?: string } | { estimate: string };
   tags?: string[];
+  /** Lactose-free dairy only: the ordinary version, allowed when the lactose-free setting is off (see dairy.ts). */
+  regular?: RegularDairy;
+}
+
+export interface RegularDairy {
+  /** Shown instead of the lactose-free name. */
+  name: string;
+  /** Extra search at every store, whose results are added to this ingredient's products. */
+  search: string;
+  /** Replaces the ingredient's `include`; must also match the lactose-free products. */
+  include: string[];
+  /** Added to the ingredient's `exclude`. */
+  exclude?: string[];
+  /** Lactose per 100 g (per 100 ml for ml ingredients); the other FODMAPs don't differ. */
+  lactose: FodmapValue;
 }
 
 export interface Nutrients {

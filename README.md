@@ -71,9 +71,10 @@ Each pulls the latest `main`, scrapes, and commits and pushes only the data of t
 - `roundUp` marks an ingredient indivisible: when servings are scaled, its amount rounds up to a multiple of that many items (`1` = whole eggs, tins, onions; `0.5` = halves, used for lemons). Tins use `perEach` as the tin size (400 g).
 - `searches`: optional per-store search terms, e.g. `{ "woolworths": "cake wheat flour" }`.
 - `extraSearches`: optional extra per-store searches whose results are added, e.g. `{ "woolworths": ["mixed peppers"] }`.
+- `regular`: on lactose-free dairy only, the ordinary version that may also be bought when **Lactose-free alternatives** is off in Settings: its `name`, an extra `search`, the `include` that replaces the ingredient's own, extra `exclude` words, and its `lactose` (same shape as in `data/fodmap.json`).
 - `packs`: products whose name doesn't match but that can still supply the ingredient, per store, by product id, with how much one pack gives (whole pack price). E.g. mixed pepper packs count as one red pepper: `{ "checkers": { "<id>": { "name": "Mixed Peppers 4-Pack", "supplies": { "qty": 1, "unit": "ea" } } } }`.
 
-The Settings page has a helper that builds an entry for you. In the Prices tab you can **pin** a specific product per store if the automatic pick (cheapest per unit that matches) isn't what you buy.
+In the Prices tab you can **pin** a specific product per store if the automatic pick (cheapest per unit that matches) isn't what you buy.
 
 ## Deploy
 

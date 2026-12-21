@@ -3,19 +3,20 @@ import { useNavigate, useParams } from 'react-router-dom';
 import { posteriorModel, priorModel, timeQuartiles } from '../../shared/cookTime';
 import { recipeNutrition } from '../../shared/nutrition';
 import { cheapestStore, costRecipe } from '../../shared/pricing';
-import { FODMAP_DOT_ORDER, FODMAP_LABELS, recipeFodmapSources, unmeasuredFodmaps } from '../../shared/fodmap';
-import { FIBRE_INFO, FIBRE_TYPES, recipeFibreSources, sumFibre } from '../../shared/fibre';
+import { FODMAP_DOT_ORDER, FODMAP_FIELDS, FODMAP_LABELS, recipeFodmapSources, unmeasuredFodmaps } from '../../shared/fodmap';
+import { FIBRE_INFO, FIBRE_TYPES, FODMAP_TYPES, recipeFibreSources, sumFibre } from '../../shared/fibre';
 import type { Component } from '../../shared/recipes';
+import type { IngredientDef } from '../../shared/types';
 import { STORE_NAMES, STORES } from '../../shared/types';
 import { RECIPE_UNITS, scaledAmount } from '../../shared/units';
 import { Empty, FibreTable, FodmapDots, NutritionLine, StoreTotals } from '../components';
 import { CookModeToggle } from '../lib/cookMode';
-import { dietClashes, FIBRE_FILE, FODMAP_FILE, FODMAP_MAX, INGREDIENT_MAP, RECIPE_FIBRE, RECIPE_FODMAPS, RECIPE_MAP, usePriceOptions, usePrices } from '../lib/data';
+import { FIBRE_FILE, RECIPE_FIBRE, RECIPE_MAP, useCatalogue, usePriceOptions, usePrices } from '../lib/data';
 import { rand } from '../lib/format';
 import { setState, useAppState } from '../lib/store';
 
-const fmt = (c: Component, scale: number) => {
-  const ing = INGREDIENT_MAP.get(c.ingredient);
+const formatComponent = (c: Component, scale: number, ingredientMap: Map<string, IngredientDef>) => {
+  const ing = ingredientMap.get(c.ingredient);
   const amount = scaledAmount(c.amount, c.unit, scale, ing);
   const raw = c.amount * scale;
   const rounded = Math.abs(amount - raw) > 1e-9 ? ` [rounded up from ${+raw.toFixed(2)}]` : '';
@@ -38,14 +39,16 @@ export default function RecipeDetail() {
   const { settings, cookLog } = useAppState();
   const { prices } = usePrices();
   const opts = usePriceOptions();
+  const { ingredientMap, fodmapFile, recipeFodmaps, fodmapMax } = useCatalogue();
+  const fmt = (c: Component, scale: number) => formatComponent(c, scale, ingredientMap);
   const recipe = id ? RECIPE_MAP.get(id) : undefined;
   const [servings, setServings] = useState(recipe?.servings ?? 1);
   const [logServings, setLogServings] = useState('');
   const [logMinutes, setLogMinutes] = useState('');
   const log = (recipe && cookLog?.[recipe.id]) ?? [];
   const timeModel = useMemo(() => (recipe?.time ? posteriorModel(priorModel(recipe.time, recipe.servings), log) : undefined), [recipe, log]);
-  const costs = useMemo(() => (recipe ? costRecipe(recipe, INGREDIENT_MAP, prices, opts, servings) : []), [recipe, prices, opts, servings]);
-  const nutrition = useMemo(() => (recipe ? recipeNutrition(recipe, INGREDIENT_MAP) : undefined), [recipe]);
+  const costs = useMemo(() => (recipe ? costRecipe(recipe, ingredientMap, prices, opts, servings) : []), [recipe, ingredientMap, prices, opts, servings]);
+  const nutrition = useMemo(() => (recipe ? recipeNutrition(recipe, ingredientMap) : undefined), [recipe, ingredientMap]);
   if (!recipe || !nutrition) return <Empty>Recipe not found.</Empty>;
 
   const scale = servings / recipe.servings;
@@ -60,15 +63,14 @@ export default function RecipeDetail() {
   };
   const removeLog = (i: number) =>
     setState((s) => ({ ...s, cookLog: { ...s.cookLog, [recipe.id]: (s.cookLog?.[recipe.id] ?? []).filter((_, j) => j !== i) } }));
-  const ids = recipe.ingredients.flatMap((i) => i.options[0].map((c) => c.ingredient));
-  const clashes = dietClashes(ids, settings.avoidTags, settings.avoidIngredients);
-  const fodmaps = RECIPE_FODMAPS.get(recipe.id)!;
-  const fodmapSources = recipeFodmapSources(recipe, FODMAP_FILE).filter((r) => r !== 'composition');
+  const fodmaps = recipeFodmaps.get(recipe.id)!;
+  // With the dots hidden, the fructans and GOS still count towards the fibre, so their sources stay.
+  const fodmapSources = recipeFodmapSources(recipe, fodmapFile, settings.showFodmaps ? FODMAP_FIELDS : FODMAP_TYPES).filter((r) => r !== 'composition');
   const fibre = RECIPE_FIBRE.get(recipe.id)!;
   const fibreTotal = sumFibre(fibre);
   const fibreSources = recipeFibreSources(recipe, FIBRE_FILE).filter((r) => r !== 'composition' && r !== 'fodmap' && r !== 'split');
   const fibrePartial = FIBRE_TYPES.filter((t) => fibre[t].unknown.length).map((t) => `${FIBRE_INFO[t].label} unknown for ${fibre[t].unknown.join(', ')}`);
-  const unmeasured = unmeasuredFodmaps(recipe, INGREDIENT_MAP, FODMAP_FILE);
+  const unmeasured = unmeasuredFodmaps(recipe, ingredientMap, fodmapFile);
   const partial = FODMAP_DOT_ORDER.filter((k) => fodmaps[k].unknown.length).map((k) => `${FODMAP_LABELS[k]} unknown for ${fodmaps[k].unknown.join(', ')}`);
 
   return (
@@ -86,7 +88,6 @@ export default function RecipeDetail() {
           Add to basket
         </button>
       </div>
-      {clashes.length > 0 && <p className="warn">Clashes with your diet settings: {clashes.join(', ')}</p>}
       <div className="row">
         <span className="muted">Servings</span>
         <div className="stepper">
@@ -104,8 +105,12 @@ export default function RecipeDetail() {
 
       <h2>Per serving</h2>
       <NutritionLine n={nutrition.perServing} full suffix={` · ${fibreTotal.unknown.length ? '≥ ' : ''}${Math.round(fibreTotal.g)} g fibre`} />
-      <h3>FODMAPs per serving</h3>
-      <FodmapDots f={fodmaps} max={FODMAP_MAX} labelled />
+      {settings.showFodmaps && (
+        <>
+          <h3>FODMAPs per serving</h3>
+          <FodmapDots f={fodmaps} max={fodmapMax} labelled />
+        </>
+      )}
       <h2>Cost of ingredients used</h2>
       <StoreTotals
         totals={Object.fromEntries(costs.filter((c) => c.missing.length < recipe.ingredients.length).map((c) => [c.store, c.total]))}
@@ -200,12 +205,12 @@ export default function RecipeDetail() {
 
       <footer className="sources muted small">
         <p>
-          Nutrition and FODMAPs are per serving of the recipe as written ({recipe.servings} serving{recipe.servings === 1 ? '' : 's'}; first choices
+          Nutrition{settings.showFodmaps && ' and FODMAPs'} {settings.showFodmaps ? 'are' : 'is'} per serving of the recipe as written ({recipe.servings} serving{recipe.servings === 1 ? '' : 's'}; first choices
           {recipe.ingredients.some((i) => i.optional) ? ', without optional extras' : ''}).
           {nutrition.missing.length > 0 && ` Nutrition leaves out ${nutrition.missing.join(', ')}.`}
-          {' FODMAP amounts are a lower and an upper bound.'}
-          {unmeasured.length > 0 && ` No measurement was found for some FODMAPs in ${unmeasured.join(', ')}, so those upper bounds are the most there is room for and usually far too high.`}
-          {partial.length > 0 && ` "≥" marks a FODMAP amount that is a lower bound: ${partial.join('; ')}.`}
+          {settings.showFodmaps && ' FODMAP amounts are a lower and an upper bound.'}
+          {settings.showFodmaps && unmeasured.length > 0 && ` No measurement was found for some FODMAPs in ${unmeasured.join(', ')}, so those upper bounds are the most there is room for and usually far too high.`}
+          {settings.showFodmaps && partial.length > 0 && ` "≥" marks a FODMAP amount that is a lower bound: ${partial.join('; ')}.`}
           {fibrePartial.length > 0 && ` "≥" marks a fibre amount that is a lower bound: ${fibrePartial.join('; ')}.`}
         </p>
         {recipe.time && (
@@ -221,16 +226,16 @@ export default function RecipeDetail() {
           </p>
         )}
         <p>Nutrition: USDA FoodData Central, SR Legacy (2018).</p>
-        <p>Fibre: fructans and GOS as for FODMAPs, plus:</p>
+        <p>Fibre: fructans and GOS as {settings.showFodmaps ? 'for FODMAPs' : 'listed below'}, plus:</p>
         <ul>
           {fibreSources.map((r) => (
             <li key={r}>{r === 'usda' ? 'USDA FoodData Central, SR Legacy (2018), total dietary fibre.' : FIBRE_FILE.references[r]}</li>
           ))}
         </ul>
-        <p>FODMAPs:</p>
+        <p>{settings.showFodmaps ? 'FODMAPs' : 'Fructans and GOS'}:</p>
         <ul>
           {fodmapSources.map((r) => (
-            <li key={r}>{r === 'usda' ? 'USDA FoodData Central, SR Legacy (2018).' : citation(FODMAP_FILE.references[r])}</li>
+            <li key={r}>{r === 'usda' ? 'USDA FoodData Central, SR Legacy (2018).' : citation(fodmapFile.references[r])}</li>
           ))}
         </ul>
       </footer>

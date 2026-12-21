@@ -1,13 +1,10 @@
 import { useRef, useState } from 'react';
-import type { BaseUnit, IngredientDef } from '../../shared/types';
-import { ALL_TAGS, INGREDIENTS } from '../lib/data';
+import type { Settings } from '../lib/store';
 import { getState, replaceState, resetState, setState, useAppState } from '../lib/store';
 
 export default function SettingsPage() {
   const { settings } = useAppState();
   const file = useRef<HTMLInputElement>(null);
-  const [newIng, setNewIng] = useState({ name: '', search: '', unit: 'g' as BaseUnit, include: '', exclude: '', tags: '' });
-  const [copied, setCopied] = useState(false);
   const [banWord, setBanWord] = useState('');
 
   const setBlacklist = (update: (list: string[]) => string[]) => setState((s) => ({ ...s, settings: { ...s.settings, blacklist: update(s.settings.blacklist) } }));
@@ -17,11 +14,7 @@ export default function SettingsPage() {
     setBanWord('');
   };
 
-  const toggle = (key: 'avoidTags' | 'avoidIngredients', v: string) =>
-    setState((s) => {
-      const list = s.settings[key];
-      return { ...s, settings: { ...s.settings, [key]: list.includes(v) ? list.filter((x) => x !== v) : [...list, v] } };
-    });
+  const set = (change: Partial<Settings>) => setState((s) => ({ ...s, settings: { ...s.settings, ...change } }));
 
   const exportData = () => {
     const blob = new Blob([JSON.stringify(getState(), null, 2)], { type: 'application/json' });
@@ -43,34 +36,25 @@ export default function SettingsPage() {
     }
   };
 
-  const split = (s: string) => s.split(',').map((x) => x.trim()).filter(Boolean);
-  const slug = newIng.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  const def: IngredientDef = {
-    id: slug,
-    name: newIng.name,
-    unit: newIng.unit,
-    search: newIng.search || newIng.name,
-    perishable: true,
-    ...(newIng.include ? { include: split(newIng.include) } : {}),
-    ...(newIng.exclude ? { exclude: split(newIng.exclude) } : {}),
-    ...(newIng.tags ? { tags: split(newIng.tags) } : {}),
-  };
-  const snippet = JSON.stringify(def);
-  const clash = INGREDIENTS.some((i) => i.id === slug);
-
   return (
     <div className="page">
       <h1>Settings</h1>
 
       <section className="card">
-        <h2>Prices</h2>
+        <h2>Diet</h2>
         <label className="check">
-          <input
-            type="checkbox"
-            checked={settings.usePromos}
-            onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, usePromos: e.target.checked } }))}
-          />
-          Use loyalty-card promo prices (Smart Shopper, Xtra Savings) when they're cheaper
+          <input type="checkbox" checked={settings.lactoseFree} onChange={(e) => set({ lactoseFree: e.target.checked })} />
+          <span>
+            Lactose-free alternatives
+            <span className="muted small setting-note">Only buy lactose-free milk, yoghurt and cheese. When off, ordinary dairy is allowed too and the cheapest is picked.</span>
+          </span>
+        </label>
+        <label className="check">
+          <input type="checkbox" checked={settings.showFodmaps} onChange={(e) => set({ showFodmaps: e.target.checked })} />
+          <span>
+            Show FODMAPs
+            <span className="muted small setting-note">The coloured dots in the recipe list and on each recipe page.</span>
+          </span>
         </label>
       </section>
 
@@ -84,7 +68,7 @@ export default function SettingsPage() {
             addBan();
           }}
         >
-          <input className="grow" value={banWord} onChange={(e) => setBanWord(e.target.value)} placeholder="palm oil" aria-label="Word to blacklist" />
+          <input className="grow" value={banWord} onChange={(e) => setBanWord(e.target.value)} placeholder="Add a word" aria-label="Word to blacklist" />
           <button className="btn ghost" type="submit" disabled={!banWord.trim()}>
             Add
           </button>
@@ -101,78 +85,11 @@ export default function SettingsPage() {
       </section>
 
       <section className="card">
-        <h2>My diet</h2>
-        <p className="muted small">Recipes using these get flagged and hidden from the recipe list by default.</p>
-        <h3>Avoid ingredient types</h3>
-        <div className="chips">
-          {ALL_TAGS.map((t) => (
-            <button key={t} className={`chip toggle ${settings.avoidTags.includes(t) ? 'on' : ''}`} onClick={() => toggle('avoidTags', t)}>
-              {t}
-            </button>
-          ))}
-        </div>
-        <h3>Avoid specific ingredients</h3>
-        <div className="chips">
-          {INGREDIENTS.map((i) => (
-            <button key={i.id} className={`chip toggle ${settings.avoidIngredients.includes(i.id) ? 'on' : ''}`} onClick={() => toggle('avoidIngredients', i.id)}>
-              {i.name}
-            </button>
-          ))}
-        </div>
-      </section>
-
-      <section className="card">
-        <h2>Tracked ingredients</h2>
-        <p className="muted small">
-          The weekly scrape searches every store for each ingredient in <code>data/ingredients.json</code>. Build an entry here, then add it to that file (or ask
-          Claude to). It gets prices on the next scrape.
-        </p>
-        <div className="form">
-          <div className="row">
-            <label className="grow">
-              Name
-              <input value={newIng.name} onChange={(e) => setNewIng({ ...newIng, name: e.target.value })} placeholder="Coconut milk" />
-            </label>
-            <label>
-              Measured in
-              <select value={newIng.unit} onChange={(e) => setNewIng({ ...newIng, unit: e.target.value as BaseUnit })}>
-                <option value="g">grams</option>
-                <option value="ml">ml</option>
-                <option value="ea">items</option>
-              </select>
-            </label>
-          </div>
-          <label>
-            Search term
-            <input value={newIng.search} onChange={(e) => setNewIng({ ...newIng, search: e.target.value })} placeholder="coconut milk tin" />
-          </label>
-          <div className="row">
-            <label className="grow">
-              Name must contain
-              <input value={newIng.include} onChange={(e) => setNewIng({ ...newIng, include: e.target.value })} placeholder="coconut, milk" />
-            </label>
-            <label className="grow">
-              Skip names containing
-              <input value={newIng.exclude} onChange={(e) => setNewIng({ ...newIng, exclude: e.target.value })} placeholder="powder, drink, lite" />
-            </label>
-          </div>
-          <label>
-            Tags
-            <input value={newIng.tags} onChange={(e) => setNewIng({ ...newIng, tags: e.target.value })} placeholder="pantry, dairy-free" />
-          </label>
-          {newIng.name && (
-            <>
-              {clash && <p className="warn small">An ingredient with id “{slug}” already exists.</p>}
-              <pre className="snippet">{snippet}</pre>
-              <button
-                className="btn ghost"
-                onClick={() => navigator.clipboard?.writeText(snippet).then(() => setCopied(true), () => undefined)}
-              >
-                {copied ? 'Copied' : 'Copy entry'}
-              </button>
-            </>
-          )}
-        </div>
+        <h2>Prices</h2>
+        <label className="check">
+          <input type="checkbox" checked={settings.usePromos} onChange={(e) => set({ usePromos: e.target.checked })} />
+          Use loyalty-card promo prices (Smart Shopper, Xtra Savings) when they're cheaper
+        </label>
       </section>
 
       <section className="card">

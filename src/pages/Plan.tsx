@@ -8,7 +8,7 @@ import { STORE_NAMES, STORES } from '../../shared/types';
 import type { IngredientDef } from '../../shared/types';
 import { formatQty, recipeQtyToBase, roundUpBase } from '../../shared/units';
 import { Empty, NutritionLine } from '../components';
-import { INGREDIENT_MAP, RECIPE_MAP, RECIPES, usePriceOptions, usePrices } from '../lib/data';
+import { RECIPE_MAP, RECIPES, useCatalogue, usePriceOptions, usePrices } from '../lib/data';
 import { ago, rand } from '../lib/format';
 import { getHighs, STORE_TERMS } from '../lib/solver';
 import { setState, useAppState } from '../lib/store';
@@ -22,6 +22,7 @@ export default function BasketPage() {
   const haveSet = useMemo(() => new Set(have), [have]);
   const { prices, loading } = usePrices();
   const opts = usePriceOptions();
+  const { ingredientMap } = useCatalogue();
   const [result, setResult] = useState<PurchaseComparison>();
   const [error, setError] = useState<string>();
   const [solving, setSolving] = useState(false);
@@ -44,7 +45,7 @@ export default function BasketPage() {
         if (item.optional) continue;
         item.options.forEach((option, o) =>
           option.forEach((c) => {
-            const ing = INGREDIENT_MAP.get(c.ingredient);
+            const ing = ingredientMap.get(c.ingredient);
             const raw = ing && recipeQtyToBase(c.amount * (servings / recipe.servings), c.unit, ing);
             const target = o === 0 ? main : subs;
             target.set(c.ingredient, (target.get(c.ingredient) ?? 0) + (raw ? roundUpBase(raw, ing) : 0));
@@ -53,11 +54,11 @@ export default function BasketPage() {
       }
     const list = (m: Map<string, number>) =>
       [...m].flatMap(([id, qty]) => {
-        const ingredient = INGREDIENT_MAP.get(id);
+        const ingredient = ingredientMap.get(id);
         return ingredient ? [{ ingredient, qty }] : [];
       }).sort((a, b) => a.ingredient.name.localeCompare(b.ingredient.name));
     return { main: list(main), subs: list(new Map([...subs].filter(([id]) => !main.has(id)))) };
-  }, [entries]);
+  }, [entries, ingredientMap]);
   const toggleHave = (id: string) => setState((s) => ({ ...s, have: s.have.includes(id) ? s.have.filter((x) => x !== id) : [...s.have, id] }));
   const haveInBasket = [...tickable.main, ...tickable.subs].filter((i) => haveSet.has(i.ingredient.id)).length;
 
@@ -69,14 +70,14 @@ export default function BasketPage() {
     let cancelled = false;
     setSolving(true);
     getHighs()
-      .then((highs) => comparePurchases(entries, INGREDIENT_MAP, prices, opts, STORE_TERMS, highs, haveSet))
+      .then((highs) => comparePurchases(entries, ingredientMap, prices, opts, STORE_TERMS, highs, haveSet))
       .then((r) => !cancelled && (setResult(r), setError(undefined)))
       .catch((e: Error) => !cancelled && setError(e.message))
       .finally(() => !cancelled && setSolving(false));
     return () => {
       cancelled = true;
     };
-  }, [entries, prices, opts, haveSet]);
+  }, [entries, ingredientMap, prices, opts, haveSet]);
 
   const update = (i: number, servings: number) =>
     setState((s) => ({ ...s, plan: s.plan.map((p, j) => (j === i ? { ...p, servings: Math.max(1, servings) } : p)) }));
@@ -102,7 +103,7 @@ export default function BasketPage() {
               <li key={i}>
                 <div className="plan-name">
                   <Link to={`/recipes/${r.id}`}>{r.name}</Link>
-                  <NutritionLine n={recipeNutrition(r, INGREDIENT_MAP).perServing} suffix=" per serving" />
+                  <NutritionLine n={recipeNutrition(r, ingredientMap).perServing} suffix=" per serving" />
                 </div>
                 <div className="stepper" aria-label="servings">
                   <button onClick={() => update(i, p.servings - 1)} aria-label="fewer servings">−</button>
@@ -119,7 +120,7 @@ export default function BasketPage() {
             Whole basket:{' '}
             <NutritionLine
               inline
-              n={sumNutrients(entries.map(({ recipe, servings }) => scaleNutrients(recipeNutrition(recipe, INGREDIENT_MAP).perServing, servings)))}
+              n={sumNutrients(entries.map(({ recipe, servings }) => scaleNutrients(recipeNutrition(recipe, ingredientMap).perServing, servings)))}
             />
           </p>
         )}
