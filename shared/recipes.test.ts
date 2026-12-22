@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { buildBaskets, costRecipe } from './pricing';
+import { buildBaskets, costRecipe, recipeAtStore } from './pricing';
+import { recipeNutrition } from './nutrition';
 import { parseRecipe, validateRecipe } from './recipes';
 import type { IngredientDef, PriceFile, Product, StoreId } from './types';
 
@@ -95,5 +96,33 @@ describe('substitutions', () => {
     expect(baskets.checkers.lines.map((l) => l.ingredient.id)).toEqual(['coriander', 'cumin', 'mirin']);
     expect(baskets.pnp.lines.find((l) => l.ingredient.id === 'baharat')).toMatchObject({ baseQty: 20, packs: 1, cost: 50 });
     expect(baskets.woolworths.missing).toHaveLength(4);
+  });
+});
+
+describe('nutrition as bought at a store', () => {
+  const food = (id: string, kcal: number): [string, IngredientDef] => [id, { ...ing(id), nutrition: { kcal, protein: 0, carbs: 0, fat: 0 } }];
+  const map = new Map([food('wine', 100), food('sherry', 200), food('mirin', 300), food('cumin', 50)]);
+  const r = parseRecipe(
+    'n',
+    `
+name: n
+servings: 2
+ingredients:
+  - use: { ingredient: wine, amount: 100, unit: g }
+    substitutes:
+      - { ingredient: sherry, amount: 100, unit: g }
+      - { ingredient: mirin, amount: 50, unit: g }
+  - use: { ingredient: cumin, amount: 100, unit: g }
+instructions: [x]
+`,
+  );
+  const kcal = (store: StoreId) => {
+    const cost = costRecipe(r, map, prices, { usePromos: false, pins: {} }).find((c) => c.store === store)!;
+    return recipeNutrition(recipeAtStore(r, cost), map).perServing.kcal;
+  };
+  it('counts the substitution, in its own amount, only where the store needs it', () => {
+    expect(kcal('pnp')).toBe((100 + 50) / 2); // wine in stock; the missing cumin still counts as written
+    expect(kcal('checkers')).toBe((150 + 50) / 2); // mirin instead of wine
+    expect(recipeNutrition(r, map).perServing.kcal).toBe(75); // the recipe itself is unchanged
   });
 });

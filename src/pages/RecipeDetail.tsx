@@ -11,7 +11,7 @@ import { STORE_NAMES, STORES } from '../../shared/types';
 import { RECIPE_UNITS, scaledAmount } from '../../shared/units';
 import { Empty, FibreTable, FodmapDots, NutritionLine, StoreTotals } from '../components';
 import { CookModeToggle } from '../lib/cookMode';
-import { FIBRE_FILE, RECIPE_FIBRE, RECIPE_MAP, useCatalogue, usePriceOptions, usePrices } from '../lib/data';
+import { FIBRE_FILE, RECIPE_FIBRE, RECIPE_MAP, useCatalogue, useCheapestRecipes, usePriceOptions, usePrices } from '../lib/data';
 import { rand } from '../lib/format';
 import { setState, useAppState } from '../lib/store';
 
@@ -39,7 +39,8 @@ export default function RecipeDetail() {
   const { settings, cookLog } = useAppState();
   const { prices } = usePrices();
   const opts = usePriceOptions();
-  const { ingredientMap, fodmapFile, recipeFodmaps, fodmapMax } = useCatalogue();
+  const { ingredientMap, fodmapFile, recipeFodmaps } = useCatalogue();
+  const { fodmapMax } = useCheapestRecipes();
   const fmt = (c: Component, scale: number) => formatComponent(c, scale, ingredientMap);
   const recipe = id ? RECIPE_MAP.get(id) : undefined;
   const [servings, setServings] = useState(recipe?.servings ?? 1);
@@ -117,7 +118,7 @@ export default function RecipeDetail() {
         missing={Object.fromEntries(costs.map((c) => [c.store, c.missing.length]))}
         note={(s) => {
           const c = costs.find((x) => x.store === s)!;
-          return c.substituted ? <div className="muted small">{c.substituted} substitution{c.substituted === 1 ? '' : 's'}</div> : null;
+          return c.substituted ? <div className="warn-text small">{c.substituted} substitution{c.substituted === 1 ? '' : 's'}</div> : null;
         }}
       />
 
