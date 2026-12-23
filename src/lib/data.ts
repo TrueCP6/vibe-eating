@@ -10,8 +10,10 @@ import { fodmapMaxima, recipeFodmaps } from '../../shared/fodmap';
 
 const FODMAP_FILE = fodmapData as unknown as FodmapFile;
 export const FIBRE_FILE = fibreData as unknown as FibreFile;
-import type { IngredientDef, PriceFile, PriceHistory } from '../../shared/types';
+import type { IngredientDef, Nutrients, PriceFile, PriceHistory, StoreId } from '../../shared/types';
+import { recipeNutrition } from '../../shared/nutrition';
 import type { PriceOptions } from '../../shared/pricing';
+import { cheapestStore, costRecipe, recipeAtStore } from '../../shared/pricing';
 import type { Recipe } from '../../shared/recipes';
 import { parseRecipe } from '../../shared/recipes';
 import { useAppState } from './store';
@@ -28,9 +30,8 @@ export interface Catalogue {
   ingredients: IngredientDef[];
   ingredientMap: Map<string, IngredientDef>;
   fodmapFile: FodmapFile;
-  /** FODMAPs per serving of each recipe, and the highest of each across all recipes (the top of the colour scale). */
+  /** FODMAPs per serving of each recipe as written. */
   recipeFodmaps: Map<string, RecipeFodmaps>;
-  fodmapMax: Record<FodmapField, number>;
 }
 
 function buildCatalogue(lactoseFree: boolean): Catalogue {
@@ -39,7 +40,7 @@ function buildCatalogue(lactoseFree: boolean): Catalogue {
   const ingredientMap = new Map(ingredients.map((i) => [i.id, i]));
   const fodmapFile = fodmapsWithDairySetting(FODMAP_FILE, all, lactoseFree);
   const fodmaps = new Map(RECIPES.map((r) => [r.id, recipeFodmaps(r, ingredientMap, fodmapFile)]));
-  return { ingredients, ingredientMap, fodmapFile, recipeFodmaps: fodmaps, fodmapMax: fodmapMaxima([...fodmaps.values()]) };
+  return { ingredients, ingredientMap, fodmapFile, recipeFodmaps: fodmaps };
 }
 
 const catalogues = new Map<boolean, Catalogue>();
@@ -55,6 +56,44 @@ export function useCatalogue(): Catalogue {
 export const RECIPE_FIBRE = new Map<string, RecipeFibre>(
   RECIPES.map((r) => [r.id, recipeFibre(r, new Map((catalogue as IngredientDef[]).map((i) => [i.id, i])), FIBRE_FILE, FODMAP_FILE.negligible.ingredients)]),
 );
+
+export interface CheapestRecipe {
+  recipe: Recipe;
+  /** Cheapest store that can supply everything, if any. */
+  store?: StoreId;
+  /** Cost of the ingredients used, at that store. */
+  perServing?: number;
+  /** Per serving as bought at that store, with its substitutions (as written if no store has everything). */
+  nutrition: Nutrients;
+  fodmaps: RecipeFodmaps;
+}
+
+/**
+ * Every recipe as bought at its cheapest store, and the top of the FODMAP colour
+ * scale: the highest amount across the recipes, as bought or as written, so the
+ * recipe list and the recipe pages share one scale.
+ */
+export function useCheapestRecipes(): { recipes: CheapestRecipe[]; fodmapMax: Record<FodmapField, number> } {
+  const { prices } = usePrices();
+  const opts = usePriceOptions();
+  const { ingredientMap, fodmapFile, recipeFodmaps: asWritten } = useCatalogue();
+  return useMemo(() => {
+    const recipes = RECIPES.map((recipe) => {
+      const costs = costRecipe(recipe, ingredientMap, prices, opts);
+      const store = cheapestStore(Object.fromEntries(costs.filter((c) => !c.missing.length).map((c) => [c.store, c.total])));
+      const cost = costs.find((c) => c.store === store);
+      const bought = cost ? recipeAtStore(recipe, cost) : recipe;
+      return {
+        recipe,
+        store,
+        perServing: cost && cost.total / recipe.servings,
+        nutrition: recipeNutrition(bought, ingredientMap).perServing,
+        fodmaps: recipeFodmaps(bought, ingredientMap, fodmapFile),
+      };
+    });
+    return { recipes, fodmapMax: fodmapMaxima([...asWritten.values(), ...recipes.map((r) => r.fodmaps)]) };
+  }, [prices, opts, ingredientMap, fodmapFile, asWritten]);
+}
 
 const url = (p: string) => `${import.meta.env.BASE_URL}data/${p}`;
 

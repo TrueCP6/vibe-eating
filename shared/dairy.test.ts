@@ -52,10 +52,22 @@ describe('lactose-free setting', () => {
     ['lactose-free-gouda', 'Clover Gouda Cheese 800g', true],
     ['lactose-free-yoghurt', 'Crystal Valley Double Cream Plain Yoghurt 1kg', true],
     ['lactose-free-yoghurt', 'Dairy Free Plain Coconut Yoghurt 500g', false],
+    ['lactose-free-greek-yoghurt', 'Greek Style Double Cream Plain Yoghurt 1 kg', true],
+    ['lactose-free-greek-yoghurt', 'LANCEWOOD Plain Double Cream Yoghurt 1kg', false],
   ])('off: %s from "%s" is %s', (id, name, expected) => {
     const p = { ...product('x', name, 10), size: undefined };
     expect(matchesIngredient(p, off.get(id)!)).toBe(expected);
     expect(matchesIngredient(p, on.get(id)!)).toBe(false);
+  });
+
+  it('double cream yoghurt is plain yoghurt, not Greek, with the setting on or off', () => {
+    const p = { ...product('x', 'LANCEWOOD Lactose Free Double Cream Plain Yoghurt 1kg', 45), size: undefined };
+    for (const m of [on, off]) {
+      expect(matchesIngredient(p, m.get('lactose-free-greek-yoghurt')!)).toBe(false);
+      expect(matchesIngredient(p, m.get('lactose-free-yoghurt')!)).toBe(true);
+    }
+    const greek = { ...p, name: 'Lactose Free Greek Style Yoghurt 1kg' };
+    expect(matchesIngredient(greek, on.get('lactose-free-greek-yoghurt')!)).toBe(true);
   });
 
   it('the optimiser buys ordinary milk only when it is off', async () => {

@@ -216,6 +216,17 @@ export function costRecipe(recipe: Recipe, ingredients: Map<string, IngredientDe
   });
 }
 
+/** The recipe as filled at one store: each slot keeps only the option that store supplies, so nutrition and FODMAPs count its substitutions. */
+export function recipeAtStore(recipe: Recipe, cost: RecipeStoreCost): Recipe {
+  return {
+    ...recipe,
+    ingredients: recipe.ingredients.map((item, i) => {
+      const r = cost.items[i];
+      return r ? { ...item, options: [item.options[r.optionIndex]] } : item;
+    }),
+  };
+}
+
 export interface BasketLine {
   ingredient: IngredientDef;
   baseQty: number;

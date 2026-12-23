@@ -24,6 +24,7 @@
     "estimate": "Typical product label, estimated by hand.",
     "monash-reported": "Monash app serving sizes as reported by others, not read in the app: George Eats (coconut milk, nuts), FODMAP Everyday (dark chocolate, pine nuts), Lauren Renlund's 2023 chart (tomatoes) and Diet vs Disease's 2024 stacking guide (raisins, sultanas, red pepper); read with the green cutoffs of Varney 2017 (doi:10.1111/jgh.13698).",
     "curry-label": "Robertsons Rajah Mild and Spicy Curry Powder ingredient list; garlic powder from this file, wheat bran 3.40 g/100 g dry matter from Ispiryan 2020.",
+    "stock-label": "Ina Paarman's Vegetable Stock Powder label (paarman.co.za, read 2026-12-22): salt, then 35% dehydrated vegetables: onions, carrots, mushrooms, sun-dried tomatoes, garlic, celery. Each vegetable's own bounds in this file, dried to 5% moisture (water from USDA); celery mannitol 1.5 g/100 g from Yao 2014 via Liljebo 2020. Labels of the other brands (Denny, Woolworths) weren't found online.",
     "derived": "Calculated from another value in this file; the note gives the calculation."
   },
   "bounds": {
@@ -39,6 +40,7 @@
     "ceiling": "No measurement: 0 to the most there is room for, which is the carbohydrate left after the listed sugars and fibre (for excess fructose, all the sugar). Usually far above the real amount.",
     "fruit": "Jam and chutney: only the fruit can add it, so the fruit share on the label times the fruit's own value.",
     "label-order": "Labels list ingredients by weight, so the nth is at most 1/n of the product. Usually far above the real amount.",
+    "label-mix": "The label gives the share of a mix and the order of what's in it, but not each amount. The highest total over every split that keeps that order (each ingredient at least as heavy as the next), doubled because other brands' recipes differ; 0 below, since they may have hardly any.",
     "cited": "Another published figure widens the range; the note says which."
   },
   "negligible": {
@@ -791,12 +793,12 @@
       "mannitol": {"min":0,"max":0.16,"basis":"monash","src":"monash-reported","note":"only lactose limits it at 80 g, lactose and fructans at 125 g; so under the cutoff at 125 g"}
     },
     "vegetable-stock-powder": {
-      "excessFructose": {"min":0,"max":14.5,"basis":"ceiling","src":"usda"},
+      "excessFructose": {"min":0,"max":1.11,"basis":"label-mix","src":"stock-label","note":"dried vegetables; the added sugar is sucrose"},
       "lactose": {"min":0,"max":0,"g":0,"basis":"none","src":"composition","note":"plant food"},
-      "fructans": {"min":0,"max":50.2,"basis":"ceiling","src":"usda"},
-      "gos": {"min":0,"max":50.2,"basis":"ceiling","src":"usda"},
-      "sorbitol": {"min":0,"max":50.2,"basis":"ceiling","src":"usda"},
-      "mannitol": {"min":0,"max":50.2,"basis":"ceiling","src":"usda"}
+      "fructans": {"min":0,"max":16.67,"basis":"label-mix","src":"stock-label","note":"onion and garlic; label range 1.12–8.34. Massel powder, with less of both, is green at 1.5 g in the Monash app (screenshot 2026-12-22), so under 13.3"},
+      "gos": {"min":0,"max":1.53,"basis":"label-mix","src":"stock-label","note":"dried vegetables"},
+      "sorbitol": {"min":0,"max":0.78,"basis":"label-mix","src":"stock-label","note":"dried vegetables"},
+      "mannitol": {"min":0,"max":10.39,"basis":"label-mix","src":"stock-label","note":"mushrooms and celery; label range 0–5.2"}
     },
     "vegetable-stock-concentrate": {
       "excessFructose": {"min":0,"max":12,"basis":"ceiling","src":"estimate","note":"all the carbohydrate of a typical stock-pot label"},
